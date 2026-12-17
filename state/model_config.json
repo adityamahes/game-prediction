@@ -1,14 +1,16 @@
 {
  "elo": {
-  "k": 20,
+  "k": 28,
   "k_euro": 1.6,
   "k_cup": 0.6,
-  "home_adv": 55.0,
+  "home_adv": 75,
   "regress": 0.1,
   "new_offset": -60,
-  "unknown_start": 1350.0
+  "unknown_start": 1350.0,
+  "pi_lambda": 0.06,
+  "pi_gamma": 0.5
  },
- "model": "ensemble",
+ "model": "boosted_trees",
  "scope": "euro",
  "lookback": 10,
  "half_life": null,
@@ -38,23 +40,28 @@
   "is_second_leg",
   "first_leg_gd",
   "is_ucl",
-  "comp_tier"
+  "comp_tier",
+  "home_pi_home",
+  "away_pi_away",
+  "home_pi_away",
+  "away_pi_home",
+  "pi_gd"
  ],
  "calibration": {
-  "temperature": 0.9687,
-  "draw_shift": -0.0887,
-  "log_loss_before": 0.89775,
-  "log_loss_after": 0.89667,
+  "temperature": 1.0031,
+  "draw_shift": -0.0636,
+  "log_loss_before": 0.89783,
+  "log_loss_after": 0.89755,
   "n": 753
  },
  "backtest_metrics": {
   "n": 753,
   "accuracy": 0.5962815405046481,
-  "log_loss": 0.8977451573649476,
-  "rps": 0.1890759014140576,
-  "brier": 0.524706680618689
+  "log_loss": 0.8978312611579895,
+  "rps": 0.18932916392255492,
+  "brier": 0.5248724518521307
  },
- "tuned_at": "2026-12-17T20:45:05.806665",
+ "tuned_at": "2026-12-17T21:20:29.268639",
  "test_seasons": [
   2021,
   2022,
