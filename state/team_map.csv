@@ -3,7 +3,7 @@ espn_id,espn_name,club_id,method,confidence
 598,1. FC Union Berlin,89,results,1.0
 3585,AC Horsens,2414,name,1.0
 103,AC Milan,5,results,1.0
-22292,AC Virtus,50022292,new,0.0
+22292,AC Virtus,20519,name,0.9
 2726,ADO Den Haag,1268,name,1.0
 887,AEK Athens,2441,results,1.0
 4039,AEK Larnaca,2156,results,1.0
@@ -18,12 +18,12 @@ espn_id,espn_name,club_id,method,confidence
 140,AZ Alkmaar,1090,results,1.0
 3278,Aalesund,5619,results,0.909
 263,Aberdeen,370,results,1.0
-21607,Académico de Viseu,50021607,new,0.0
+21607,Académico de Viseu,7788,name,1.0
 139,Ajax Amsterdam,610,results,1.0
 2991,Akhmat Grozny,3725,results,1.0
 22271,Akron Tolyatti,71985,results,1.0
 9078,Alanyaspor,11282,results,1.0
-17858,Alashkert FC,50017858,new,0.0
+17858,Alashkert FC,37914,name,0.9
 96,Alavés,1108,results,1.0
 131800,Aluminij,50131800,new,0.0
 21613,Alverca,2521,results,1.0
@@ -32,8 +32,8 @@ espn_id,espn_name,club_id,method,confidence
 7868,Angers,1420,results,1.0
 3794,Antalyaspor,589,results,1.0
 17544,Antwerp,1096,results,1.0
-525,Apollon Limassol,50000525,new,0.0
-20024,Ararat-Armenia,50020024,new,0.0
+525,Apollon Limassol,429,name,1.0
+20024,Ararat-Armenia,53453,name,1.0
 11553,Aris,605,results,1.0
 15784,Arouca,8024,results,1.0
 359,Arsenal,11,results,1.0
@@ -41,24 +41,24 @@ espn_id,espn_name,club_id,method,confidence
 362,Aston Villa,405,results,1.0
 105,Atalanta,800,results,1.0
 93,Athletic Club,621,results,1.0
-21528,Atlètic Club d'Escaldes,50021528,new,0.0
+21528,Atlètic Club d'Escaldes,64780,name,1.0
 1068,Atlético Madrid,13,results,1.0
 6790,Atromitos,3060,results,1.0
-21540,Austria Lustenau,50021540,new,0.0
+21540,Austria Lustenau,3383,name,0.9
 1382,Austria Vienna,14,results,1.0
-497,BATE Borisov,50000497,new,0.0
+497,BATE Borisov,713,name,1.0
 7834,BK Häcken,1109,results,1.0
-21526,Ballkani,50021526,new,0.0
+21526,Ballkani,28082,name,1.0
 83,Barcelona,131,results,1.0
 131,Bayer Leverkusen,15,results,1.0
 132,Bayern Munich,27,results,1.0
-5218,Beitar Jerusalem,50005218,new,0.0
+5218,Beitar Jerusalem,3793,name,1.0
 1929,Benfica,294,results,1.0
 1895,Besiktas,114,results,1.0
 2980,Bodo/Glimt,501,results,1.0
 615,Bohemians,715,name,0.9
 107,Bologna,1025,results,1.0
-20710,Borac Banja Luka,50020710,new,0.0
+20710,Borac Banja Luka,3900,name,1.0
 124,Borussia Dortmund,16,results,1.0
 268,Borussia Mönchengladbach,18,results,1.0
 2994,Braga,1075,results,1.0
@@ -69,10 +69,10 @@ espn_id,espn_name,club_id,method,confidence
 379,Burnley,1132,results,1.0
 3472,C.D. Nacional,982,results,1.0
 5260,CFR Cluj-Napoca,7769,name,0.9
-21947,CSKA 1948 Sofia,50021947,new,0.0
+21947,CSKA 1948 Sofia,61955,name,0.9
 1963,CSKA Moscow,2410,results,1.0
-10834,CSKA Sofia,50010834,new,0.0
-7590,Caernarfon,50007590,new,0.0
+10834,CSKA Sofia,208,name,1.0
+7590,Caernarfon,22461,name,0.9
 2925,Cagliari,1390,results,1.0
 21581,Casa Pia,3268,results,1.0
 7656,Caykur Rizespor,126,results,1.0
@@ -81,79 +81,79 @@ espn_id,espn_name,club_id,method,confidence
 3610,Cercle Brugge KSV,520,results,1.0
 363,Chelsea,631,results,1.0
 570,Club Brugge,2282,results,1.0
-2723,Coleraine,50002723,new,0.0
+2723,Coleraine,3831,name,1.0
 2572,Como,1047,results,1.0
-7591,Connah's Quay,50007591,new,0.0
-388,Coventry City,50000388,new,0.0
+7591,Connah's Quay,22499,name,0.9
+388,Coventry City,990,name,1.0
 4050,Cremonese,2239,results,1.0
 384,Crystal Palace,873,results,1.0
 532,Debrecen,50000532,new,0.0
-21001,Decic,50021001,new,0.0
+21001,Decic,11065,name,0.9
 20856,Degerfors IF,3641,results,1.0
 7878,Dender,9010,results,1.0
 90,Deportivo,897,name,0.9
-2712,Derry City,50002712,new,0.0
-8284,Dila Gori,50008284,new,0.0
-515,Dinamo City,50000515,new,0.0
-2539,Dinamo Minsk,50002539,new,0.0
+2712,Derry City,920,name,1.0
+8284,Dila Gori,32017,name,1.0
+515,Dinamo City,588,name,1.0
+2539,Dinamo Minsk,1180,name,1.0
 596,Dinamo Moscow,121,results,1.0
 498,Dinamo Tbilisi,312,name,0.9
 597,Dinamo Zagreb,419,name,1.0
 2339,Djurgården,1044,results,1.0
-19243,Drita Gjilan,50019243,new,0.0
-21944,Dukagjini,50021944,new,0.0
-19247,Dunajska Streda,50019247,new,0.0
+19243,Drita Gjilan,33741,name,0.9
+21944,Dukagjini,46887,name,0.9
+19247,Dunajska Streda,4529,name,0.9
 261,Dundee,511,results,1.0
 264,Dundee United,1519,results,1.0
 440,Dynamo Kyiv,338,name,1.0
 22300,Dynamo Makhachkala,75231,results,1.0
-21943,Egnatia,50021943,new,0.0
+21943,Egnatia,27114,name,0.9
 125,Eintracht Frankfurt,24,results,1.0
 3751,Elche,1531,results,1.0
 19267,Erzurum BB,50019267,new,0.0
 88,Espanyol,714,results,1.0
 12216,Estoril,1465,results,1.0
 21610,Estrela,2431,results,1.0
-17503,Europa FC,50017503,new,0.0
+17503,Europa FC,42246,name,1.0
 368,Everton,29,results,1.0
 2566,Excelsior,798,results,1.0
 20729,Eyupspor,7160,results,1.0
 909,F.C. København,50000909,new,0.0
-12124,FC Astana,50012124,new,0.0
+12124,FC Astana,22220,name,1.0
 131796,FC Atert Bissen,50131796,new,0.0
 3841,FC Augsburg,167,results,1.0
 21949,FC Baltika Kaliningrad,2741,results,1.0
 21950,FC Blau-Weiß Linz,2157,results,1.0
 122,FC Cologne,3,results,1.0
-7759,FC Differdange 03,50007759,new,0.0
+7759,FC Differdange 03,11914,name,1.0
 12698,FC Famalicao,3329,results,1.0
 130912,FC Fredericia,5776,name,1.0
 145,FC Groningen,202,results,1.0
 131860,FC Hradec Králové,1897,name,1.0
-19248,FC Ilves,50019248,new,0.0
-3726,FC Inter Turku,50003726,new,0.0
-3364,FC Koper,50003364,new,0.0
+19248,FC Ilves,3189,name,0.9
+3726,FC Inter Turku,8042,name,1.0
+3364,FC Koper,433,name,1.0
 2540,FC Levadia Tallinn,50002540,new,0.0
 7672,FC Lugano,2790,name,1.0
 572,FC Midtjylland,865,results,1.0
-11440,FC Milsami,50011440,new,0.0
-20712,FC Noah,50020712,new,0.0
+11440,FC Milsami,30686,name,0.9
+20712,FC Noah,60368,name,0.9
 3101,FC Nordsjælland,2778,name,0.917
 437,FC Porto,720,results,1.0
 3076,FC Sion,321,name,1.0
-3929,FC Spartak Trnava,50003929,new,0.0
+3929,FC Spartak Trnava,365,name,1.0
 3024,FC Thun,938,name,1.0
 152,FC Twente,317,results,1.0
 153,FC Utrecht,200,results,1.0
-562,FC Vaduz,50000562,new,0.0
+562,FC Vaduz,163,name,1.0
 2727,FC Volendam,724,results,1.0
 484,FCSB,50000484,new,0.0
-21948,FK Auda,50021948,new,0.0
-18283,FK Liepaja,50018283,new,0.0
-10414,FK Qarabag,50010414,new,0.0
-551,FK Sarajevo,50000551,new,0.0
-2940,FK Sileks ,50002940,new,0.0
-8281,FK Sutjeska,50008281,new,0.0
+21948,FK Auda,8606,name,1.0
+18283,FK Liepaja,43162,name,1.0
+10414,FK Qarabag,10625,name,1.0
+551,FK Sarajevo,282,name,1.0
+2940,FK Sileks ,535,name,0.9
+8281,FK Sutjeska,3070,name,0.9
 21539,Fakel Voronezh,1124,name,1.0
 254,Falkirk,1191,results,1.0
 20736,Fatih Karagümrük,6646,results,1.0
@@ -161,9 +161,9 @@ espn_id,espn_name,club_id,method,confidence
 622,Ferencvaros,279,results,1.0
 142,Feyenoord Rotterdam,234,results,1.0
 109,Fiorentina,430,results,1.0
-8594,Fiorita,50008594,new,0.0
-12146,Flora,50012146,new,0.0
-7857,Floriana FC,50007857,new,0.0
+8594,Fiorita,24349,name,1.0
+12146,Flora,1002,name,0.9
+7857,Floriana FC,10603,name,1.0
 143,Fortuna Sittard,385,results,1.0
 3039,Fredrikstad,3837,results,1.0
 4057,Frosinone,8970,name,1.0
@@ -178,25 +178,25 @@ espn_id,espn_name,club_id,method,confidence
 2922,Getafe,3709,results,1.0
 3699,Gil Vicente,2424,results,1.0
 9812,Girona,12321,results,1.0
-571,Glentoran,50000571,new,0.0
+571,Glentoran,9026,name,1.0
 3706,Go Ahead Eagles,1435,results,1.0
 8180,Gornik Zabrze,428,name,1.0
 789,Goztepe,1467,results,1.0
 21846,Grazer AK,316,results,1.0
-12367,Györi ETO FC,50012367,new,0.0
-566,HB Torshavn,50000566,new,0.0
-502,HJK Helsinki,50000502,new,0.0
+12367,Györi ETO FC,6055,name,0.9
+566,HB Torshavn,4313,name,1.0
+502,HJK Helsinki,1008,name,1.0
 489,Hajduk Split,447,name,1.0
 3017,Halmstads BK,1011,results,1.0
 21380,Hamarkameratene,4309,results,0.9
 127,Hamburg SV,41,results,1.0
 2495,Hammarby IF,1059,results,1.0
-7858,Hamrun Spartans,50007858,new,0.0
-13083,Hapoel Be'er,50013083,new,0.0
-1037,Hapoel Tel Aviv,50001037,new,0.0
+7858,Hamrun Spartans,17149,name,1.0
+13083,Hapoel Be'er,2976,name,0.9
+1037,Hapoel Tel Aviv,1017,name,1.0
 262,Heart of Midlothian,43,results,1.0
 146,Heerenveen,306,results,1.0
-21945,Hegelmann,50021945,new,0.0
+21945,Hegelmann,69752,name,1.0
 119,Hellas Verona,276,results,1.0
 3708,Heracles Almelo,1304,results,1.0
 258,Hibernian,903,results,1.0
@@ -206,8 +206,8 @@ espn_id,espn_name,club_id,method,confidence
 2556,IFK Göteborg,801,results,1.0
 8547,IK Sirius,7945,results,1.0
 6750,IK Start,267,results,1.0
-20025,Iberia 1999,50020025,new,0.0
-20703,Inter D'Escaldes,50020703,new,0.0
+20025,Iberia 1999,41133,name,0.9
+20703,Inter D'Escaldes,41916,name,1.0
 110,Internazionale,46,results,1.0
 373,Ipswich Town,677,name,1.0
 2575,Iraklis,47,name,0.9
@@ -216,18 +216,18 @@ espn_id,espn_name,club_id,method,confidence
 11505,Jagiellonia Bialystok,2300,name,1.0
 111,Juventus,506,results,1.0
 3611,KAA Gent,157,results,1.0
-22287,KF Malisheva,50022287,new,0.0
+22287,KF Malisheva,80996,name,0.9
 8151,KF Shkëndija,50008151,new,0.0
 22165,KFUM Oslo,23184,results,1.0
-2547,KI Klaksvik,50002547,new,0.0
+2547,KI Klaksvik,6170,name,1.0
 5786,KV Kortrijk,601,name,1.0
 7879,KV Mechelen,354,results,1.0
 606,KVC Westerlo,968,results,1.0
-2528,Kairat Almaty,50002528,new,0.0
-132429,Kalamata,50132429,new,0.0
+2528,Kairat Almaty,10482,name,1.0
+132429,Kalamata,9,name,0.9
 3052,Kalmar FF,3654,results,1.0
 6870,Kasimpasa,10484,results,1.0
-20028,Kauno Zalgiris,50020028,new,0.0
+20028,Kauno Zalgiris,40090,name,1.0
 3643,Kayserispor,3205,results,1.0
 21969,Kifisia,30120,results,1.0
 260,Kilmarnock,2553,results,1.0
@@ -240,7 +240,7 @@ espn_id,espn_name,club_id,method,confidence
 4411,LASK Linz,413,results,1.0
 131795,LNZ Cherkasy,63007,name,1.0
 10418,Larissa FC,4603,results,1.0
-20039,Larne,50020039,new,0.0
+20039,Larne,3461,name,1.0
 112,Lazio,398,results,1.0
 3236,Le Havre AC,738,results,1.0
 2697,Le Mans,50002697,new,0.0
@@ -250,29 +250,29 @@ espn_id,espn_name,club_id,method,confidence
 175,Lens,826,results,1.0
 5276,Levadiakos,2672,results,1.0
 1538,Levante,3368,results,1.0
-490,Levski Sofia,50000490,new,0.0
+490,Levski Sofia,156,name,1.0
 166,Lille,1082,results,1.0
 987,Lillestrom,353,results,1.0
-17856,Lincoln Red Imps,50017856,new,0.0
-2555,Linfield,50002555,new,0.0
+17856,Lincoln Red Imps,38204,name,1.0
+2555,Linfield,3471,name,1.0
 364,Liverpool,31,results,1.0
 259,Livingston,1241,results,1.0
 442,Lokomotiv Moscow,932,results,1.0
 22269,Lommel SK,50022269,new,0.0
 273,Lorient,1158,results,1.0
-13018,Ludogorets Razgrad,50013018,new,0.0
+13018,Ludogorets Razgrad,31614,name,1.0
 7860,Lyngby Boldklub,369,name,1.0
 167,Lyon,1041,results,1.0
-131794,ML Vitebsk,50131794,new,0.0
-2491,MSK Zilina,50002491,new,0.0
-524,Maccabi Tel-Aviv,50000524,new,0.0
+131794,ML Vitebsk,17959,name,0.9
+2491,MSK Zilina,1443,name,1.0
+524,Maccabi Tel-Aviv,119,name,1.0
 2950,Mainz,39,results,1.0
 84,Mallorca,237,results,1.0
 2720,Malmö FF,496,results,1.0
 382,Manchester City,281,results,1.0
 360,Manchester United,985,results,1.0
 552,Maritimo,1301,name,0.9
-2948,Marsaxlokk FC,50002948,new,0.0
+2948,Marsaxlokk FC,10605,name,1.0
 176,Marseille,244,results,1.0
 177,Metz,347,results,1.0
 20301,Mjällby AIF,2719,results,1.0
@@ -280,53 +280,53 @@ espn_id,espn_name,club_id,method,confidence
 131793,Mondorf-les-Bains,50131793,new,0.0
 4007,Monza,2919,name,1.0
 3696,Moreirense,979,results,1.0
-22290,Mornar,50022290,new,0.0
+22290,Mornar,4639,name,0.9
 266,Motherwell,987,results,1.0
 99,Málaga,1084,name,1.0
 141,NAC Breda,132,results,1.0
 147,NEC Nijmegen,467,results,1.0
-22288,NK Bravo,50022288,new,0.0
+22288,NK Bravo,26985,name,1.0
 3362,NK Celje,710,results,1.0
-2710,NSI Runavik,50002710,new,0.0
+2710,NSI Runavik,11540,name,1.0
 165,Nantes,995,results,1.0
 114,Napoli,6195,results,1.0
-504,Neftchi,50000504,new,0.0
+504,Neftchi,8031,name,0.9
 361,Newcastle United,762,results,1.0
 2502,Nice,417,results,1.0
 13150,Nizhny Novgorod,49702,results,1.0
-10376,Nomme Kalju,50010376,new,0.0
+10376,Nomme Kalju,22783,name,0.9
 393,Nottingham Forest,703,results,1.0
 1010,OFI Crete,653,results,1.0
 131798,OFK Petrovac,50131798,new,0.0
 5579,OH Leuven,2727,results,1.0
 11550,Odense Boldklub,173,name,1.0
 435,Olympiacos,683,results,1.0
-617,Omonia Nicosia,50000617,new,0.0
+617,Omonia Nicosia,829,name,1.0
 97,Osasuna,331,results,1.0
 605,PAOK,1091,results,1.0
 2565,PEC Zwolle,1269,results,1.0
 148,PSV Eindhoven,383,results,1.0
-22281,Pafos,50022281,new,0.0
-20718,Paide Linnameeskond,50020718,new,0.0
-11523,Paksi SE,50011523,new,0.0
+22281,Pafos,45457,name,1.0
+20718,Paide Linnameeskond,23371,name,1.0
+11523,Paksi SE,12163,name,0.9
 443,Panathinaikos,265,results,1.0
 11431,Panetolikos,6418,results,1.0
-21004,Panevezys,50021004,new,0.0
+21004,Panevezys,49149,name,1.0
 21970,Panserraikos FC,3385,results,1.0
 6851,Paris FC,10004,results,1.0
 160,Paris Saint-Germain,583,results,1.0
 115,Parma,130,results,1.0
 541,Partizan Belgrade,669,name,1.0
-20038,Penybont FC,50020038,new,0.0
-19250,Petrocub,50019250,new,0.0
+20038,Penybont FC,62026,name,1.0
+19250,Petrocub,46643,name,0.9
 3956,Pisa,4172,results,1.0
 22294,Polissya Zhitomir,53646,name,0.882
-2493,Pyunik,50002493,new,0.0
+2493,Pyunik,10301,name,0.9
 131235,RAAL La Louvière,3901,results,1.0
 11420,RB Leipzig,23826,results,1.0
 2790,RB Salzburg,409,results,1.0
 938,Racing Genk,1184,results,1.0
-87,Racing Santander,50000087,new,0.0
+87,Racing Santander,630,name,1.0
 21005,Raków Czestochowa,9644,results,1.0
 3132,Randers FC,5724,name,1.0
 257,Rangers,124,results,1.0
@@ -337,11 +337,11 @@ espn_id,espn_name,club_id,method,confidence
 92,Real Oviedo,2497,results,1.0
 89,Real Sociedad,681,results,1.0
 2290,Red Star Belgrade,159,name,1.0
-19246,Riga FC,50019246,new,0.0
+19246,Riga FC,48325,name,1.0
 12030,Rigas Futbola Skola,50012030,new,0.0
 2988,Rijeka,144,results,1.0
 3822,Rio Ave,2425,results,1.0
-21927,Rodina Moscow,50021927,new,0.0
+21927,Rodina Moscow,59024,name,1.0
 438,Rosenborg,195,results,1.0
 3852,Rostov,1083,results,1.0
 3616,Royal Charleroi SC,172,results,1.0
@@ -352,26 +352,26 @@ espn_id,espn_name,club_id,method,confidence
 4405,SC Rheindorf Altach,3551,results,1.0
 620,SK Brann,1100,results,1.0
 3746,SK Sturm Graz,122,results,1.0
-10388,SV Elversberg,50010388,new,0.0
+10388,SV Elversberg,64,name,1.0
 3759,SV Josko Ried,266,results,1.0
-21922,Sabah FK,50021922,new,0.0
+21922,Sabah FK,63993,name,1.0
 11429,Samsunspor,152,results,1.0
 3279,Sandefjord,6399,results,1.0
 12215,Santa Clara,2423,results,1.0
-542,Santa Coloma,50000542,new,0.0
+542,Santa Coloma,10854,name,1.0
 5002,Sarpsborg FK,10217,results,1.0
 3997,Sassuolo,6574,results,1.0
 133,Schalke 04,33,name,1.0
 243,Sevilla,368,results,1.0
 493,Shakhtar Donetsk,660,results,1.0
-2564,Shamrock Rovers,50002564,new,0.0
-20297,Shelbourne,50020297,new,0.0
-614,Sheriff Tiraspol,50000614,new,0.0
+2564,Shamrock Rovers,3258,name,1.0
+20297,Shelbourne,3909,name,1.0
+614,Sheriff Tiraspol,2481,name,1.0
 609,Sigma Olomouc,2311,results,1.0
 607,Silkeborg IF,1177,name,1.0
 936,Sint-Truidense,475,results,1.0
 494,Slavia Prague,62,name,1.0
-521,Slovan Bratislava,50000521,new,0.0
+521,Slovan Bratislava,540,name,1.0
 20019,Sochi,41231,results,1.0
 433,Sparta Prague,197,results,1.0
 151,Sparta Rotterdam,468,results,1.0
@@ -380,48 +380,48 @@ espn_id,espn_name,club_id,method,confidence
 267,St Johnstone,2578,name,1.0
 250,St Mirren,465,results,1.0
 557,St. Gallen,257,name,1.0
-18751,St. Joseph's,50018751,new,0.0
+18751,St. Joseph's,38208,name,1.0
 270,St. Pauli,35,results,1.0
 169,Stade Rennais,273,results,1.0
 559,Standard Liege,3057,results,1.0
-7949,Stjarnan,50007949,new,0.0
+7949,Stjarnan,21875,name,0.9
 180,Strasbourg,667,results,1.0
 366,Sunderland,289,results,1.0
 8118,Sønderjyske Fodbold,5817,name,0.973
 7911,TSG Hoffenheim,533,results,1.0
 6907,TSV Hartberg,4467,results,1.0
 3735,Telstar,1434,results,1.0
-576,The New Saints,50000576,new,0.0
-6748,Tobol Kostanay,50006748,new,0.0
+576,The New Saints,10734,name,1.0
+6748,Tobol Kostanay,10481,name,1.0
 12706,Tondela,7179,results,1.0
 239,Torino,416,results,1.0
-612,Torpedo Kutaisi,50000612,new,0.0
-21615,Torreense,50021615,new,0.0
+612,Torpedo Kutaisi,253,name,1.0
+21615,Torreense,2432,name,0.9
 367,Tottenham Hotspur,148,results,1.0
 179,Toulouse,415,results,1.0
 997,Trabzonspor,449,results,1.0
-8591,Tre Fiori,50008591,new,0.0
+8591,Tre Fiori,10617,name,1.0
 5270,Tromso,1293,results,1.0
 170,Troyes,1095,name,0.9
-22291,UNA Strassen,50022291,new,0.0
+22291,UNA Strassen,21835,name,1.0
 118,Udinese,410,results,1.0
 5807,Union St.-Gilloise,3948,results,1.0
 8091,Universitatea Cluj,6429,name,1.0
 8089,Universitatea Craiova,40812,name,1.0
 94,Valencia,1049,results,1.0
-2698,Valletta,50002698,new,0.0
-6742,Valur Reykjavik,50006742,new,0.0
-560,Vardar,50000560,new,0.0
+2698,Valletta,6335,name,1.0
+6742,Valur Reykjavik,1033,name,1.0
+560,Vardar,77,name,0.9
 561,Varteks,50000561,new,0.0
 12498,Vejle Boldklub,443,name,1.0
-8070,Velez Mostar,50008070,new,0.0
+8070,Velez Mostar,628,name,1.0
 17530,Venezia,607,name,1.0
 131799,Vestri,50131799,new,0.0
 134,VfB Stuttgart,79,results,1.0
 138,VfL Wolfsburg,82,results,1.0
 3153,Viborg FF,1063,name,1.0
 510,Viking FK,239,results,1.0
-8249,Vikingur Reykjavik,50008249,new,0.0
+8249,Vikingur Reykjavik,5849,name,1.0
 11706,Viktoria Plzen,941,name,1.0
 102,Villarreal,1050,results,1.0
 5309,Vitória de Guimaraes,2420,results,1.0
@@ -430,7 +430,7 @@ espn_id,espn_name,club_id,method,confidence
 20043,Volos NFC,60949,results,1.0
 22163,Västerås SK,5202,results,1.0
 2791,Vålerenga,76,results,0.909
-13238,Víkingur,50013238,new,0.0
+13238,Víkingur,24832,name,0.9
 18794,WSG Swarovski Tirol,2446,results,1.0
 13450,Waasland-Beveren,28643,name,0.9
 137,Werder Bremen,86,results,1.0
@@ -439,12 +439,12 @@ espn_id,espn_name,club_id,method,confidence
 13294,Wolfsberger,4441,results,1.0
 380,Wolverhampton Wanderers,543,results,1.0
 131792,Yelimay,50131792,new,0.0
-523,Zalgiris Vilnius,50000523,new,0.0
+523,Zalgiris Vilnius,602,name,1.0
 22298,Zeleznicar Pancevo,59358,name,1.0
 2533,Zenit St Petersburg,964,results,1.0
-540,Zimbru Chisinau,50000540,new,0.0
-18754,Zira FK,50018754,new,0.0
-5239,Zrinjski Mostar,50005239,new,0.0
+540,Zimbru Chisinau,2714,name,1.0
+18754,Zira FK,46710,name,1.0
+5239,Zrinjski Mostar,6808,name,0.9
 4691,Zulte-Waregem,3508,results,1.0
 132334,Çorum FK,44006,name,0.727
 131552,Örgryte IS,1118,results,1.0
