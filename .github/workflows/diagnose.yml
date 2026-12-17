@@ -1,0 +1,13 @@
+name: Diagnose data sources
+on: workflow_dispatch
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install pandas numpy
+      - run: python scripts/diagnose.py
