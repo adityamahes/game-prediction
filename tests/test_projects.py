@@ -86,3 +86,19 @@ def test_scout(monkeypatch):
     assert report == "# OpenAI report" and "shortlist" in calls["openai"]["messages"][1]["content"]
     _, _, report = run(club, budget=40e6, needs=2, llm="anthropic", synthetic=True, quiet=True)
     assert report == "# Claude report" and calls["anthropic"]["system"]
+
+
+def test_transfer_market(tmp_path, monkeypatch):
+    monkeypatch.setenv("UCL_STATE_DIR", str(tmp_path))
+    import importlib
+
+    import transfer_market.__main__ as tmm
+    import ucl.config
+
+    importlib.reload(ucl.config)
+    tmm = importlib.reload(tmm)
+    out = tmm.main(["--synthetic", "--min-value", "100000"])
+    assert out["value"]["mae_log"] < out["value"]["mae_no_change"]  # beats "value stays the same"
+    fc = out["forecast"]
+    assert len(fc) > 100 and fc.p_move.between(0, 1).all()
+    assert (tmp_path / "transfers" / "REPORT.md").exists() and (tmp_path / "transfers" / "forecast_log.csv").exists()

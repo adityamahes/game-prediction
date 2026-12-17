@@ -1,5 +1,6 @@
 """AI Player Scout: analyse a squad and recommend signings within a budget.
 
+    python -m scout --club "Real Madrid" --budget 100m
     python -m scout --club Arsenal --budget 80m
     python -m scout --club "Man Utd" --budget 120m --max-age 26 --needs 2 --llm anthropic
     python -m scout --club Northbridge --budget 50m --synthetic
@@ -31,13 +32,21 @@ def parse_money(text: str) -> float:
     return float(m.group(1)) * {"": 1, "k": 1e3, "m": 1e6, "b": 1e9}[m.group(2)]
 
 
-def run(club: str, budget: float, max_age: float = 30, needs: int = 3, league: str = PREMIER_LEAGUE,
+def run(club: str, budget: float, max_age: float = 30, needs: int = 3, league: str | None = None,
         leagues: list[str] | None = None, llm: str = "auto", synthetic: bool | None = None, quiet: bool = False):
     leagues = leagues or TOP5_LEAGUES
     say = (lambda *a: None) if quiet else print
     games = load("games", synthetic)
     players = load("players", synthetic)
     clubs = load("clubs", synthetic)
+    if league is None:  # any club: prefer this season's Champions League clubs, then everyone
+        cl = games[games.competition_id == "CL"]
+        cl_ids = set(cl[cl.season == cl.season.max()][["home_club_id", "away_club_id"]].values.ravel())
+        try:
+            row = resolve_club(club, clubs[clubs.club_id.isin(cl_ids)])
+        except ValueError:
+            row = resolve_club(club, clubs)
+        league = row.domestic_competition_id
     lg = games[games.competition_id == league]
     season = int(lg.season.max())
     league_ids = sorted(set(lg[lg.season == season][["home_club_id", "away_club_id"]].values.ravel()))
@@ -90,7 +99,7 @@ def main(argv=None):
     ap.add_argument("--budget", type=parse_money, default=parse_money("60m"), help="e.g. 80m (default 60m)")
     ap.add_argument("--max-age", type=float, default=30)
     ap.add_argument("--needs", type=int, default=3, help="how many position groups to scout for")
-    ap.add_argument("--league", default=PREMIER_LEAGUE, help="the club's league")
+    ap.add_argument("--league", default=None, help="the club's league (default: worked out from the club)")
     ap.add_argument("--leagues", default=",".join(TOP5_LEAGUES), help="leagues to scout in")
     ap.add_argument("--llm", choices=["auto", "openai", "anthropic", "none"], default="auto")
     ap.add_argument("--synthetic", action="store_true")

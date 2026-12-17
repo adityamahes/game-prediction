@@ -9,6 +9,7 @@ every Spanish rating rises relative to every Dutch one.
 Each feature uses only games played *before* kickoff.
 
   strength     global Elo (home, away, difference, expected score)
+  league       average Elo of each club's domestic league (how tough its week-in week-out games are)
   form         Elo-adjusted form: average of (actual - expected) over the last
                10 games, so beating weak teams doesn't count as good form
   attack/def   goals for and against per game over the last 10 games
@@ -33,7 +34,7 @@ KNOCKOUT_WORDS = ("last 16", "quarter", "semi", "final", "intermediate", "round 
                   "knockout", "leg", "qualifying")
 QUALIFIERS = {"CLQ", "ELQ", "ECLQ"}
 
-SIDE = ["elo", "form_resid", "gf10", "ga10", "rest_days", "squad_value", "cl_games_3y", "cl_ppg_3y"]
+SIDE = ["elo", "league_elo", "form_resid", "gf10", "ga10", "rest_days", "squad_value", "cl_games_3y", "cl_ppg_3y"]
 FEATURES = ([f"home_{f}" for f in SIDE] + [f"away_{f}" for f in SIDE]
             + ["elo_diff", "elo_expect", "squad_value_diff", "form_diff", "neutral", "is_knockout", "is_second_leg",
                "first_leg_gd", "is_ucl", "comp_tier"])
@@ -43,6 +44,7 @@ FEATURE_GROUPS = {
     "squad_value": ["home_squad_value", "away_squad_value", "squad_value_diff"],
     "experience": ["home_cl_games_3y", "away_cl_games_3y", "home_cl_ppg_3y", "away_cl_ppg_3y"],
     "fatigue": ["home_rest_days", "away_rest_days"],
+    "league": ["home_league_elo", "away_league_elo"],
     "stage": ["neutral", "is_knockout", "is_second_leg", "first_leg_gd"],
 }
 COMP_TIER = {"CL": 2, "EL": 1, "UCOL": 0, "CLQ": 0.5, "ELQ": -0.5, "ECLQ": -1, "USC": 2}
@@ -83,6 +85,7 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
     rows, brier, n_brier = [], 0.0, 0
     current_season = None
     warm = [False]  # promoted-club offset only applies after the first year of data
+    league_cache = [None, {}]
     first_date = g.date.min()
 
     def league_mean(lg, min_clubs=1):
@@ -121,6 +124,11 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
         exp_h = 1 / (1 + 10 ** ((ra - rh - hfa) / 400))
 
         if collect and comp in feature_comps:
+            if league_cache[0] != date:  # league averages, recomputed once per match day
+                sums = defaultdict(lambda: [0.0, 0])
+                for c, lg in league_of.items():
+                    sums[lg][0] += rating[c]; sums[lg][1] += 1
+                league_cache[:] = [date, {lg: t / n for lg, (t, n) in sums.items() if n >= 8}]
             ko = is_knockout(rnd, comp)
             pair = (comp, season, frozenset((h, a)))
             first = ko_meetings.get(pair) if ko else None
@@ -134,6 +142,7 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
             for side, c in (("home", h), ("away", a)):
                 hh = hist[c]
                 row[f"{side}_elo"] = rating[c]
+                row[f"{side}_league_elo"] = league_cache[1].get(league_of.get(c), np.nan)
                 row[f"{side}_form_resid"] = np.mean([x[0] for x in hh]) if hh else np.nan
                 row[f"{side}_gf10"] = np.mean([x[1] for x in hh]) if hh else np.nan
                 row[f"{side}_ga10"] = np.mean([x[2] for x in hh]) if hh else np.nan

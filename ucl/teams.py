@@ -105,6 +105,8 @@ def build_team_map(events: pd.DataFrame, tm_games: pd.DataFrame, clubs: pd.DataF
     rows = {}
     if existing is not None and len(existing):
         for r in existing.itertuples():
+            if r.method == "new":
+                continue  # try again: more data or a bigger name pool may identify it now
             rows[int(r.espn_id)] = dict(espn_id=int(r.espn_id), espn_name=r.espn_name, club_id=int(r.club_id),
                                         method=r.method, confidence=float(r.confidence))
     # results vote (overrides earlier name guesses, never earlier votes)

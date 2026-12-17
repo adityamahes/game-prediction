@@ -61,6 +61,11 @@ def combine(tm: pd.DataFrame, lv: pd.DataFrame) -> pd.DataFrame:
 def club_names(synthetic: bool | None = None, team_map: pd.DataFrame | None = None) -> dict[int, str]:
     clubs = load("clubs", synthetic)
     names = dict(zip(clubs.club_id.astype("int64"), clubs.name.map(short_name)))
+    raw = load("games", synthetic)
+    for idc, nc in (("home_club_id", "home_club_name"), ("away_club_id", "away_club_name")):
+        for cid, nm in zip(raw[idc], raw[nc]):
+            if cid == cid and nm == nm and int(cid) not in names:
+                names[int(cid)] = short_name(nm)
     if team_map is not None and len(team_map):
         for r in team_map.itertuples():
             if r.club_id not in names or r.club_id >= NEW_CLUB_OFFSET:
@@ -80,7 +85,12 @@ def load_all_games(synthetic: bool | None = None, refresh: bool = False, getter=
     if not len(events):
         return tm.sort_values(["date", "game_id"]).reset_index(drop=True), pd.DataFrame(
             columns=["espn_id", "espn_name", "club_id", "method", "confidence"])
-    clubs = load("clubs", synthetic)
+    clubs = load("clubs", synthetic)[["club_id", "name", "domestic_competition_id"]]
+    raw = load("games", synthetic)  # clubs outside the covered leagues only appear here (e.g. European opponents)
+    extra = pd.concat([raw[["home_club_id", "home_club_name"]].set_axis(["club_id", "name"], axis=1),
+                       raw[["away_club_id", "away_club_name"]].set_axis(["club_id", "name"], axis=1)]).dropna()
+    extra = extra[~extra.club_id.isin(clubs.club_id)].drop_duplicates("club_id")
+    clubs = pd.concat([clubs, extra.assign(domestic_competition_id=None)], ignore_index=True)
     tmap = teams.build_team_map(events, tm, clubs, teams.load_saved(), verbose=verbose)
     teams.save(tmap)
     games = combine(tm, live_games(events, tmap))

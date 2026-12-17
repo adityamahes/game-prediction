@@ -5,6 +5,8 @@ order [home win, draw, away win].
 """
 from __future__ import annotations
 
+import warnings
+
 import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import poisson
@@ -14,6 +16,10 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from common.models import HAS_XGB
+
+
+warnings.filterwarnings("ignore", category=FutureWarning, module="sklearn")
+warnings.filterwarnings("ignore", message=".*did not converge.*")
 
 
 def _pipe(est):

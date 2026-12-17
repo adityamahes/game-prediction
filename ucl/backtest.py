@@ -105,7 +105,9 @@ def main(argv=None, games: pd.DataFrame | None = None):
         games, _ = load_all_games(synthetic, refresh=not (args.no_refresh or synthetic))
     cl = games[(games.competition_id == UCL) & (games.status == "post")]
     counts = cl.groupby("season").size()
-    complete = counts[counts >= 0.9 * counts.max()].index.tolist()
+    latest = cl.date.max()
+    current = latest.year if latest.month >= 7 else latest.year - 1
+    complete = [s for s, n in counts.items() if s < current and n >= 100]
     test_seasons = sorted(complete)[-args.folds:]
     print(f"Walk-forward test seasons: {test_seasons} ({int(counts[test_seasons].sum())} Champions League games)")
 

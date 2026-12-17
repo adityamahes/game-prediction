@@ -2,6 +2,8 @@
 HistGradientBoosting (same family of model: gradient-boosted trees)."""
 from __future__ import annotations
 
+import warnings
+
 from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression, Ridge
@@ -16,6 +18,10 @@ except ImportError:  # pragma: no cover - depends on the environment
     HAS_XGB = False
 
 BOOSTER_NAME = "xgboost" if HAS_XGB else "hist_gradient_boosting"
+
+
+warnings.filterwarnings("ignore", category=FutureWarning, module="sklearn")
+warnings.filterwarnings("ignore", message=".*did not converge.*")
 
 
 def linear_classifier(C: float = 0.3):

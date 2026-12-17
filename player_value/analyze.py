@@ -1,6 +1,7 @@
 """Find over- and undervalued players: model estimate vs current market value.
 
-    python -m player_value.analyze                       # Premier League, latest season
+    python -m player_value.analyze                       # players at Champions League clubs
+    python -m player_value.analyze --league GB1          # Premier League only
     python -m player_value.analyze --player "Bukayo Saka"
     python -m player_value.analyze --league ES1 --top 20
 
@@ -15,7 +16,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from common.data import MODELS_DIR, OUTPUTS_DIR, PREMIER_LEAGUE, short_name
+from common.data import MODELS_DIR, OUTPUTS_DIR, PREMIER_LEAGUE, load, short_name
 from player_value.features import build_player_seasons, design_matrix
 
 
@@ -34,14 +35,21 @@ def load_model(synthetic: bool | None):
     return joblib.load(path)
 
 
-def score_players(league: str = PREMIER_LEAGUE, season: int | None = None, synthetic: bool | None = None,
+def score_players(league: str = "CL", season: int | None = None, synthetic: bool | None = None,
                   min_share: float = 0.25, bundle: dict | None = None, ps: pd.DataFrame | None = None) -> pd.DataFrame:
     """Model value for every regular player in ``league`` in ``season`` (default: latest)."""
     bundle = bundle or load_model(synthetic)
     if ps is None:
-        ps = build_player_seasons(sorted(set(bundle["leagues"]) | {league}), synthetic)
-    season = season or int(ps[ps.league_id == league].season.max())
-    rows = ps[(ps.league_id == league) & (ps.season == season) & (ps.minutes_share >= min_share)].copy()
+        ps = build_player_seasons(sorted(set(bundle["leagues"]) | ({league} - {"CL"})), synthetic)
+    if league == "CL":  # every player at a club in this season's Champions League (top-5 leagues)
+        games = load("games", synthetic)
+        cl = games[games.competition_id == "CL"]
+        ids = set(cl[cl.season == cl.season.max()][["home_club_id", "away_club_id"]].values.ravel())
+        season = season or int(ps.season.max())
+        rows = ps[ps.club_id.isin(ids) & (ps.season == season) & (ps.minutes_share >= min_share)].copy()
+    else:
+        season = season or int(ps[ps.league_id == league].season.max())
+        rows = ps[(ps.league_id == league) & (ps.season == season) & (ps.minutes_share >= min_share)].copy()
     rows = rows[rows.current_value.notna() & rows.age.notna()]
     model = bundle["model"]
     if season <= bundle["trained_through_season"]:
@@ -85,7 +93,7 @@ def plot(rows: pd.DataFrame, path, title: str, n_labels: int = 6) -> None:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--league", default=PREMIER_LEAGUE)
+    ap.add_argument("--league", default="CL", help="CL = all players at this season's Champions League clubs, or a league id like GB1")
     ap.add_argument("--season", type=int, help="season start year (default: latest)")
     ap.add_argument("--player", help="look up one player by name")
     ap.add_argument("--top", type=int, default=10)
