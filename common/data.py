@@ -27,10 +27,10 @@ RAW_DIR = Path(os.environ.get("PLML_DATA_DIR", ROOT / "data" / "raw"))
 MODELS_DIR = ROOT / "models"
 OUTPUTS_DIR = ROOT / "outputs"
 
-TABLES = ["competitions", "clubs", "games", "players", "appearances", "player_valuations"]
+TABLES = ["competitions", "clubs", "games", "players", "appearances", "player_valuations", "transfers"]
 PREMIER_LEAGUE = "GB1"
 TOP5_LEAGUES = ["GB1", "ES1", "IT1", "L1", "FR1"]  # England, Spain, Italy, Germany, France
-DATE_COLUMNS = ["date", "date_of_birth", "contract_expiration_date"]
+DATE_COLUMNS = ["date", "date_of_birth", "contract_expiration_date", "transfer_date"]
 
 
 def use_synthetic(flag: bool | None = None) -> bool:

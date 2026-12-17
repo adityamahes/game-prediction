@@ -120,7 +120,7 @@ def make_dataset(seed: int = 7, first_season: int = 2018, n_seasons: int = 8,
         for sub in SQUAD_TEMPLATE:
             add_player(sub, c.club_id, first_season, int(rng.integers(18, 34)), c.base + rng.normal(0, 0.3))
 
-    games, app_chunks, vals = [], [], []
+    games, app_chunks, vals, transfers = [], [], [], []
     game_id = 1
 
     for si, season in enumerate(seasons):
@@ -151,6 +151,9 @@ def make_dataset(seed: int = 7, first_season: int = 2018, n_seasons: int = 8,
                 same = np.where(act & (sub_arr == sub_arr[i]) & (club_arr != club_arr[i]))[0]
                 if len(same):
                     o = int(rng.choice(same))
+                    for a, b in ((i, o), (o, i)):
+                        transfers.append((a + 10000, pd.Timestamp(season, 7, 1), f"{season % 100:02d}/{(season + 1) % 100:02d}",
+                                          pl["club"][a], pl["club"][b]))
                     pl["club"][i], pl["club"][o] = pl["club"][o], pl["club"][i]
 
         Q = np.array(pl["q"]); SUB = np.array(pl["sub"]); CLUB = np.array(pl["club"])
@@ -231,6 +234,62 @@ def make_dataset(seed: int = 7, first_season: int = 2018, n_seasons: int = 8,
                         s_min[pids] += mins[on]; s_goals[pids] += goals; s_ast[pids] += assists
                     game_id += 1
 
+        # ---------------------------------------------------------- Champions League
+        def club_strength(club):
+            idx = np.where(ACTIVE & (CLUB == club))[0]
+            sub, q = SUB[idx], Q[idx]
+            best = np.concatenate([np.sort(q[sub == slot])[::-1][: _XI.count(slot)] for slot in set(_XI)])
+            bsub = np.concatenate([[slot] * min(_XI.count(slot), (sub == slot).sum()) for slot in set(_XI)])
+            return best[~_IS_DEF[bsub]].mean(), best[_IS_DEF[bsub]].mean()
+
+        ranked = {comp: sorted(clubs.loc[clubs.domestic_competition_id == comp, "club_id"],
+                               key=lambda c: -np.mean(Q[ACTIVE & (CLUB == c)])) for comp in LEAGUES}
+        entrants = ranked["GB1"][:11] + ranked["ES1"][:11] + ranked["IT1"][:10]
+        strength = {c: club_strength(c) for c in entrants}
+        cl_rounds_played = 4 if partial else 99
+
+        def cl_game(h, w, rnd_label, date, neutral=False, played=True):
+            nonlocal game_id
+            ha = 0.0 if neutral else 0.13
+            lam_h = np.exp(0.34 + ha + 0.85 * (strength[h][0] - strength[w][1]))
+            lam_a = np.exp(0.34 - ha + 0.85 * (strength[w][0] - strength[h][1]))
+            gh, ga = (int(rng.poisson(lam_h)), int(rng.poisson(lam_a))) if played else (np.nan, np.nan)
+            games.append((game_id, "CL", season, rnd_label, date, h, w, gh, ga, club_name[h], club_name[w],
+                          "international_cup"))
+            game_id += 1
+            return gh, ga
+
+        order_cl = rng.permutation(entrants)
+        groups = [list(order_cl[i * 4:(i + 1) * 4]) for i in range(8)]
+        md_dates = [start + pd.Timedelta(days=7 * r + 3) for r in (5, 7, 10, 12, 15, 17)]
+        rr = _round_robin(4)
+        table = {c: [0, 0] for c in entrants}  # points, goal difference
+        for gi, grp in enumerate(groups):
+            for md, pairs in enumerate(rr):
+                for a, b in pairs:
+                    h, w = grp[a], grp[b]
+                    gh, ga = cl_game(h, w, f"Group {'ABCDEFGH'[gi]}", md_dates[md], played=md < cl_rounds_played)
+                    if md < cl_rounds_played:
+                        table[h][0] += 3 * (gh > ga) + (gh == ga); table[w][0] += 3 * (ga > gh) + (gh == ga)
+                        table[h][1] += gh - ga; table[w][1] += ga - gh
+        if not partial:
+            ranked_groups = [sorted(g, key=lambda c: (-table[c][0], -table[c][1], rng.random())) for g in groups]
+            winners = [g[0] for g in ranked_groups]
+            runners = list(rng.permutation([g[1] for g in ranked_groups]))
+            ties = list(zip(runners, winners))
+            ko_dates = {"last 16": (26, 29), "Quarter-Finals": (32, 33), "Semi-Finals": (35, 36)}
+            for stage, (r1, r2) in ko_dates.items():
+                nxt = []
+                for a, b in ties:
+                    g1 = cl_game(a, b, f"{stage} 1st leg", start + pd.Timedelta(days=7 * r1 + 3))
+                    g2 = cl_game(b, a, f"{stage} 2nd leg", start + pd.Timedelta(days=7 * r2 + 3))
+                    agg_a, agg_b = g1[0] + g2[1], g1[1] + g2[0]
+                    nxt.append(a if agg_a > agg_b or (agg_a == agg_b and rng.random() < 0.5) else b)
+                nxt = list(rng.permutation(nxt))
+                ties = list(zip(nxt[::2], nxt[1::2]))
+            (a, b), = ties
+            cl_game(a, b, "Final", start + pd.Timedelta(days=7 * 38 + 6), neutral=True)
+
         # market valuations: mid-season, plus end of season when the season is complete
         dates = [pd.Timestamp(season, 12, 15)] + ([] if partial else [pd.Timestamp(season + 1, 6, 1)])
         cur = np.where(ACTIVE)[0]
@@ -276,6 +335,14 @@ def make_dataset(seed: int = 7, first_season: int = 2018, n_seasons: int = 8,
 
     clubs_out = clubs.drop(columns=["base"]).assign(last_season=last_season, squad_size=len(SQUAD_TEMPLATE))
     competitions = pd.DataFrame([dict(competition_id=k, name=v[0], type="domestic_league",
-                                      sub_type="first_tier", country_name=v[1]) for k, v in LEAGUES.items()])
+                                      sub_type="first_tier", country_name=v[1]) for k, v in LEAGUES.items()]
+                                + [dict(competition_id="CL", name="uefa-champions-league", type="international_cup",
+                                        sub_type="uefa_champions_league", country_name=None)])
+    tr = pd.DataFrame(transfers, columns=["player_id", "transfer_date", "transfer_season", "from_club_id", "to_club_id"])
+    tr["from_club_name"] = tr.from_club_id.map(club_name)
+    tr["to_club_name"] = tr.to_club_id.map(club_name)
+    tr["market_value_in_eur"] = np.nan
+    tr["transfer_fee"] = np.nan
+    tr["player_name"] = tr.player_id.map(P.set_index("player_id")["name"])
     return dict(competitions=competitions, clubs=clubs_out, games=games, players=P,
-                appearances=appearances, player_valuations=valuations)
+                appearances=appearances, player_valuations=valuations, transfers=tr)

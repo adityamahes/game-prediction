@@ -3,12 +3,13 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore: ["state/**"]
   pull_request:
   workflow_dispatch:
 
 defaults:
   run:
-    shell: bash  # runs with -eo pipefail, so a failing script isn't hidden by `| tee`
+    shell: bash
 
 jobs:
   tests:
@@ -22,41 +23,3 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
-
-  real-data:
-    name: Run all three projects on real data
-    runs-on: ubuntu-latest
-    needs: tests
-    if: github.event_name != 'pull_request'
-    steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - name: Download Transfermarkt data
-        run: python -c "from common.data import download; download()"
-      - name: 1) Match outcome predictor
-        run: |
-          python -m match_predictor.train | tee outputs_match.txt
-          python -m match_predictor.predict --home Arsenal --away Chelsea | tee -a outputs_match.txt
-      - name: 2) Player value analyzer
-        run: |
-          python -m player_value.train | tee outputs_value.txt
-          python -m player_value.analyze | tee -a outputs_value.txt
-      - name: 3) AI player scout (template report unless an API key secret is set)
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m scout --club Arsenal --budget 80m | tee outputs_scout.txt
-      - name: Summary
-        if: always()
-        run: python scripts/ci_summary.py
-      - uses: actions/upload-artifact@v5
-        if: always()
-        with:
-          name: real-data-results
-          path: |
-            outputs/
-            outputs_*.txt

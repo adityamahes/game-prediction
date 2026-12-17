@@ -1,0 +1,67 @@
+name: Learn from new results
+
+# Runs the Champions League learning loop and commits what it learned (state/).
+on:
+  schedule:
+    - cron: "17 */6 * * *"         # every 6 hours
+    - cron: "41 19-23 * * 2,3"     # hourly on Champions League nights (Tue/Wed evenings, UTC)
+    - cron: "7 3 * * 1"            # Monday: full re-tune (backtests) + transfer market model
+  workflow_dispatch:
+    inputs:
+      tune:
+        description: "Re-run the backtests to re-tune the model"
+        type: boolean
+        default: false
+      transfers:
+        description: "Refresh transfer market predictions"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: learn
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Week number (Transfermarkt data is re-downloaded weekly)
+        id: week
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: transfermarkt-${{ steps.week.outputs.week }}
+      - name: Download Transfermarkt data
+        run: python -c "from common.data import download; download()"
+      - name: Re-tune with walk-forward backtests
+        if: github.event.schedule == '7 3 * * 1' || inputs.tune || hashFiles('state/model_config.json') == ''
+        run: python -m ucl.backtest
+      - name: Learn from new results and predict upcoming games
+        run: python -m ucl.learn
+      - name: Transfer market predictions
+        if: github.event.schedule == '7 3 * * 1' || inputs.transfers || hashFiles('state/transfers/value_forecast.csv') == ''
+        continue-on-error: true  # a bonus: never block saving the match predictions
+        run: python -m transfer_market
+      - name: Commit what was learned
+        run: |
+          git config user.name "ucl-learning-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Learning run $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
