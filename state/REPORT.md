@@ -1,6 +1,6 @@
 # Champions League predictions
 
-_Updated 2026-12-17 21:20 UTC. Results through 16 Dec 2026. Model: boosted_trees trained on 4227 games (see [how it works](../README.md))._
+_Updated 2026-12-17 21:43 UTC. Results through 16 Dec 2026. Model: boosted_trees trained on 4227 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
