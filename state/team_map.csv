@@ -9,7 +9,7 @@ espn_id,espn_name,club_id,method,confidence
 4039,AEK Larnaca,2156,results,1.0
 131797,AF Elbasani,50131797,new,0.0
 349,AFC Bournemouth,989,results,1.0
-7853,AGF,50007853,new,0.0
+7853,AGF,678,name,0.9
 994,AIK,272,results,1.0
 172,AJ Auxerre,290,results,1.0
 174,AS Monaco,162,results,1.0
@@ -87,7 +87,7 @@ espn_id,espn_name,club_id,method,confidence
 388,Coventry City,990,name,1.0
 4050,Cremonese,2239,results,1.0
 384,Crystal Palace,873,results,1.0
-532,Debrecen,50000532,new,0.0
+532,Debrecen,84,name,0.9
 21001,Decic,11065,name,0.9
 20856,Degerfors IF,3641,results,1.0
 7878,Dender,9010,results,1.0
@@ -118,7 +118,7 @@ espn_id,espn_name,club_id,method,confidence
 368,Everton,29,results,1.0
 2566,Excelsior,798,results,1.0
 20729,Eyupspor,7160,results,1.0
-909,F.C. København,50000909,new,0.0
+909,F.C. København,190,name,1.0
 12124,FC Astana,22220,name,1.0
 131796,FC Atert Bissen,50131796,new,0.0
 3841,FC Augsburg,167,results,1.0
@@ -147,7 +147,7 @@ espn_id,espn_name,club_id,method,confidence
 153,FC Utrecht,200,results,1.0
 562,FC Vaduz,163,name,1.0
 2727,FC Volendam,724,results,1.0
-484,FCSB,50000484,new,0.0
+484,FCSB,301,name,1.0
 21948,FK Auda,8606,name,1.0
 18283,FK Liepaja,43162,name,1.0
 10414,FK Qarabag,10625,name,1.0
