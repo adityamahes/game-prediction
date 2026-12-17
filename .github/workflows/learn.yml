@@ -19,6 +19,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: learn
@@ -32,6 +34,9 @@ jobs:
   learn:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -57,6 +62,18 @@ jobs:
         if: github.event.schedule == '7 3 * * 1' || inputs.transfers || hashFiles('state/transfers/value_forecast.csv') == ''
         continue-on-error: true  # a bonus: never block saving the match predictions
         run: python -m transfer_market
+      - name: Restore Telegram state (chat id, what was already sent) - kept out of the public repo
+        uses: actions/cache@v4
+        with:
+          path: .notify
+          key: telegram-${{ github.run_id }}
+          restore-keys: telegram-
+      - name: Telegram alerts
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m notify.telegram
       - name: Commit what was learned
         run: |
           git config user.name "ucl-learning-bot"
@@ -65,3 +82,11 @@ jobs:
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -q -m "Learning run $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Build dashboard
+        run: python -m dashboard.build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish dashboard to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

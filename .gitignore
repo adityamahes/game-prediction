@@ -10,3 +10,5 @@ outputs/
 *.part
 .DS_Store
 state/live_fetch_log.json.bak
+site/
+.notify/

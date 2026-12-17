@@ -4,7 +4,7 @@ Predicts every Champions League game, simulates the rest of the season, forecast
 and **learns from every new result**. A scheduled GitHub Action pulls live scores, checks its earlier
 predictions against what happened, retrains, and commits what it learned to this repo.
 
-**→ Latest predictions: [`state/REPORT.md`](state/REPORT.md)** · transfer forecasts: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
+**→ Dashboard: [adityamahes.github.io/premier-league-ml](https://adityamahes.github.io/premier-league-ml/)** · full report: [`state/REPORT.md`](state/REPORT.md) · transfers: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
 
 Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of AI/ML football project ideas.
 
@@ -92,6 +92,18 @@ The two sources number teams differently. ESPN teams are matched to Transfermark
 results**: the same game in both sources has the same date, competition and score. Clubs that haven't played
 in the overlap period are matched by name, and anything unknown starts as a new club. Fixes can go in
 `ucl/team_aliases.csv` (columns `espn_id,club_id`). The mapping is in `state/team_map.csv`.
+
+## Telegram alerts (free)
+
+Get a preview on match days, results with whether the model called them, and a Monday outlook:
+
+1. In Telegram, message **@BotFather**, send `/newbot`, pick a name. It replies with a token.
+2. In this repo: **Settings → Secrets and variables → Actions → New repository secret**, name `TELEGRAM_BOT_TOKEN`,
+   paste the token.
+3. Send your new bot any message (e.g. "hi"). Within a few hours, on the next scheduled run, it replies "Connected!"
+   (or start a run from the Actions tab).
+
+Your chat id and alert history stay in the workflow cache, not in this public repo.
 
 ## Run it yourself
 
