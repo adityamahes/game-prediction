@@ -60,22 +60,38 @@ season it trains only on earlier seasons and predicts that season's games, exact
 - **History:** last 5 or 10 seasons · **Recency:** equal weights, or halving every 3 seasons
 - **Feature groups:** each one is dropped in turn, and any group that makes predictions worse is removed
 
-**Result (5 test seasons, 753 games):**
+**Result (5 test seasons, 753 games):** every model from the literature review, same setup (stage 1), then the
+best three tuned (stage 2):
 
-| | Correct | Log loss |
-|---|---|---|
-| Elo only | 58.3% | 0.908 |
-| **Chosen: ensemble, 10 seasons of European games** | **59.8%** | **0.900** |
-| + calibration from its own mistakes | | 0.897 |
+| Model | Correct | Log loss | RPS |
+|---|---|---|---|
+| **Boosted trees (XGBoost), 10 seasons of European games: chosen** | **59.6%** | **0.898** | **0.189** |
+| Ensemble (logistic + Poisson + boosted trees) | 59.5% | 0.901 | 0.190 |
+| Poisson goals | 59.4% | 0.903 | 0.191 |
+| Dixon-Coles | 59.4% | 0.903 | 0.191 |
+| Stacked blend (weights from earlier seasons) | 59.6% | 0.903 | 0.190 |
+| CatBoost | 58.8% | 0.906 | 0.191 |
+| Ordered logit | 58.8% | 0.911 | 0.192 |
+| Logistic regression | 59.6% | 0.913 | 0.193 |
+| Elo only | 58.4% | 0.917 | 0.195 |
+| k-nearest neighbours | 58.0% | 0.917 | 0.194 |
+| Neural net | 58.6% | 0.927 | 0.196 |
 
 What the search found:
-- **Squad market value and Elo carry most of the signal.** Champions League experience and match stage
-  (knockout, second leg, first-leg score) add a little.
-- **Recent form adds nothing** once Elo is known, and **league strength made predictions worse**, so it was
-  dropped automatically.
-- **More data beats more specific data.** Training on Europa and Conference League games as well beats
-  Champions League games alone, and 10 seasons beat 5.
-- Draws are the hard part: models rarely make a draw the single most likely result, which caps accuracy for everyone.
+- **The models converge.** Ten quite different approaches land within 0.03 log loss of each other, and the top five
+  within 0.005, which is about the noise level for 753 games. This matches the literature: with results and
+  squad values as inputs, about 0.90 log loss / 60% correct is close to the ceiling for the Champions League. (An
+  out-of-sample Dixon-Coles study on the 2025/26 league phase scored 0.897, see docs/RESEARCH.md.)
+- **Squad market value is the most useful extra signal**, then Champions League experience, match stage (knockout,
+  second leg, first-leg score) and Elo. Recent form and pi-ratings add nothing once Elo is known, and league
+  strength makes predictions worse, so it is dropped automatically.
+- **Blending didn't help**: weights learned on earlier seasons didn't carry over, so the stacked blend scored
+  slightly worse than the best single model.
+- **More data beats more specific data**: Europa and Conference League games help, and 10 seasons beat 5.
+- The neural net and kNN, strong in the generic Soccer Prediction Challenges, do worse here: there are only
+  a few thousand European games to learn from.
+- To do clearly better, the models would need information they don't have yet: bookmaker odds, expected goals
+  (xG), or confirmed line-ups and injuries.
 
 Log loss is the main score: it rewards honest probabilities, not just picking the winner. Guessing 1/3 each
 scores 1.099, and lower is better. Full results are in `state/backtest.json`.

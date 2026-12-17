@@ -15,3 +15,11 @@ A short survey done before choosing which models to try, and what each finding b
 
 Metrics follow the literature: **log loss** (main), **RPS** (ranked probability score, the challenge metric) and accuracy.
 Results of the comparison on real data are in `state/backtest.json` and the README.
+
+## Result on Champions League data
+
+Walk-forward over 2021/22-2025/26 (753 games): boosted trees 0.898 log loss (59.6%), ensemble 0.901, Poisson
+and Dixon-Coles 0.903, stacked 0.903, CatBoost 0.906, ordered logit 0.911, Elo only 0.917, kNN 0.917, neural
+net 0.927. The best five are within noise of each other. As in the literature, rating-style features plus
+trees or goal models work best, and deep models don't help on this much data. Pi-ratings added nothing on top of
+a tuned global Elo here. The next real gains need new information (odds, xG, line-ups), not new model families.
