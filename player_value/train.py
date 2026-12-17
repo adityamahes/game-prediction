@@ -27,6 +27,10 @@ from player_value.features import build_player_seasons, design_matrix
 MIN_MINUTES = 270  # ignore players with almost no league minutes
 
 
+def make_model(name: str):
+    return linear_regressor() if name == "ridge_regression" else boosted_regressor()
+
+
 def scores(y_log, pred_log) -> dict:
     y, p = np.expm1(y_log), np.expm1(pred_log)
     return dict(r2_log=r2_score(y_log, pred_log), mae_eur=mean_absolute_error(y, p),
@@ -71,7 +75,7 @@ def main(argv=None):
     print(f"\nBest: {best}. What drives value most (permutation importance):")
     print(importance.head(10).round(3).to_string())
 
-    final = (linear_regressor() if best == "ridge_regression" else boosted_regressor())
+    final = make_model(best)
     final.fit(design_matrix(data, cols), np.log1p(data.value_end_of_season))
     MODELS_DIR.mkdir(exist_ok=True)
     OUTPUTS_DIR.mkdir(exist_ok=True)

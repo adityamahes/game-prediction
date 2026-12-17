@@ -43,9 +43,17 @@ def score_players(league: str = PREMIER_LEAGUE, season: int | None = None, synth
     season = season or int(ps[ps.league_id == league].season.max())
     rows = ps[(ps.league_id == league) & (ps.season == season) & (ps.minutes_share >= min_share)].copy()
     rows = rows[rows.current_value.notna() & rows.age.notna()]
-    rows["model_value"] = np.expm1(bundle["model"].predict(design_matrix(rows, bundle["columns"])))
+    model = bundle["model"]
+    if season <= bundle["trained_through_season"]:
+        # this season was in the training data: refit without it so every estimate is out-of-sample
+        from player_value.train import MIN_MINUTES, make_model
+
+        train = ps[ps.league_id.isin(bundle["leagues"]) & (ps.season != season) & (ps.minutes >= MIN_MINUTES)
+                   & ps.value_end_of_season.notna() & ps.age.notna()]
+        model = make_model(bundle["model_name"]).fit(design_matrix(train, bundle["columns"]),
+                                                     np.log1p(train.value_end_of_season))
+    rows["model_value"] = np.expm1(model.predict(design_matrix(rows, bundle["columns"])))
     rows["value_gap_pct"] = rows.model_value / rows.current_value - 1
-    rows["in_sample"] = season <= bundle["trained_through_season"]
     return rows.sort_values("value_gap_pct", ascending=False)
 
 
@@ -81,6 +89,7 @@ def main(argv=None):
     ap.add_argument("--season", type=int, help="season start year (default: latest)")
     ap.add_argument("--player", help="look up one player by name")
     ap.add_argument("--top", type=int, default=10)
+    ap.add_argument("--min-value", type=float, default=2.0, help="only rank players worth at least this many €m")
     ap.add_argument("--synthetic", action="store_true")
     args = ap.parse_args(argv)
     synthetic = True if args.synthetic else None
@@ -99,14 +108,15 @@ def main(argv=None):
                   f" | gap {r.value_gap_pct:+.0%}")
         return hit
 
+    rows = rows[rows.current_value >= args.min_value * 1e6]
     view = rows.assign(club=rows.current_club_name.map(short_name), age=rows.age.round(0).astype(int),
                        market=rows.current_value.map(fmt_eur), model=rows.model_value.map(fmt_eur),
                        gap=(rows.value_gap_pct * 100).round(0).astype(int).astype(str) + "%")
     cols = ["name", "club", "sub_position", "age", "minutes_share", "ga_p90", "market", "model", "gap"]
     view["minutes_share"] = (view.minutes_share * 100).round(0).astype(int).astype(str) + "%"
     view["ga_p90"] = view.ga_p90.round(2)
-    print(f"\n{len(rows)} regular players in {args.league} {season}/{str(season + 1)[-2:]}"
-          + (" (in-sample: this season was used for training)" if rows.in_sample.any() else ""))
+    print(f"\n{len(rows)} regular players worth €{args.min_value:g}m+ in {args.league} "
+          f"{season}/{str(season + 1)[-2:]} (all estimates are out-of-sample)")
     print(f"\nMost UNDERVALUED (model > market):\n{view.head(args.top)[cols].to_string(index=False)}")
     print(f"\nMost OVERVALUED (model < market):\n{view.tail(args.top).iloc[::-1][cols].to_string(index=False)}")
 

@@ -33,7 +33,7 @@ def _eur(v) -> str:
 def build_payload(club: str, season: int, budget: float, needs: pd.DataFrame, shortlist: pd.DataFrame) -> dict:
     squad = [dict(position=r.position, players=int(r.players), best_player=r.best_player,
                   starter_value=_eur(r.starter_value), starter_avg_age=round(r.starter_age, 1),
-                  starter_value_vs_rest_of_squad=f"{np.expm1(-r.gap_to_squad) if r.gap_to_squad > -5 else 0:+.0%}",
+                  starters_vs_rest_of_squad_position_adjusted=f"{np.expm1(-r.gap_to_squad) if r.gap_to_squad > -5 else 0:+.0%}",
                   league_rank=f"{int(r.league_rank)}/{int(r.league_clubs)}", aging_starters=int(r.aging_starters),
                   expiring_contracts=int(r.expiring_contracts), need_score=round(r.need_score, 2))
              for r in needs.itertuples()]
@@ -95,8 +95,9 @@ def template_report(p: dict) -> str:
     lines += ["", "## Weaknesses"]
     for r in weak:
         why = [f"league rank {r['league_rank']}"]
-        if r["starter_value_vs_rest_of_squad"].startswith("-"):
-            why.append(f"starters valued {r['starter_value_vs_rest_of_squad']} vs the rest of the XI")
+        gap = r["starters_vs_rest_of_squad_position_adjusted"]
+        if gap.startswith("-"):
+            why.append(f"starters {gap.lstrip('-')} below the rest of the XI (adjusted for position)")
         if r["aging_starters"]:
             why.append(f"{r['aging_starters']} starter(s) aged 31+")
         if r["expiring_contracts"]:

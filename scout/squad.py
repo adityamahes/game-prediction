@@ -1,9 +1,9 @@
 """Squad analysis: where is a club strong, and where does it need a signing?
 
 Players are grouped into eight position groups. For each group we look at:
-  quality  market value of the likely starters, compared with the rest of the
-           same squad (a group much weaker than the club's own standard is the
-           weak link) and with the same group at other clubs in the league
+  quality  market value of the likely starters vs the same position at other
+           clubs, and vs the rest of the squad on the same position-adjusted
+           scale (a group well below the club's own standard is the weak link)
   depth    how many senior options there are vs a typical squad
   age      starters aged 31+ need a successor soon
   contract players whose contract ends within a year
@@ -83,9 +83,13 @@ def analyze_squad(club_id: int, players: pd.DataFrame, league_club_ids: list[int
                            for g, v in zip(mine.group, mine.starter_log_value)]
     mine["league_clubs"] = len(league_df.columns) + 1
 
-    # within-squad comparison: how far below the club's own standard is this group?
-    team_level = np.average(mine.starter_log_value, weights=[STARTERS[g] for g in mine.group])
-    mine["gap_to_squad"] = team_level - mine.starter_log_value
+    # within-squad comparison: how far below the club's own standard is this group? Positions are
+    # priced differently (keepers are cheaper than wingers), so compare each group with the league
+    # median for that group first, then with the rest of the squad.
+    league_median = league_df.median(axis=1)
+    mine["vs_league"] = mine.starter_log_value - mine.group.map(league_median).fillna(0)
+    team_level = np.average(mine.vs_league, weights=[STARTERS[g] for g in mine.group])
+    mine["gap_to_squad"] = team_level - mine.vs_league
     mine["need_score"] = (
         1.0 * mine.gap_to_squad.clip(lower=0)
         + 0.6 * mine.depth_short

@@ -63,6 +63,22 @@ def test_match_predictor_beats_baseline_and_predicts():
     assert probs.shape == (1, 3) and abs(probs.sum() - 1) < 1e-6
 
 
+def test_cli_train_then_predict(tmp_path):
+    """Run the scripts the way a user does, so saved models must load in a fresh process."""
+    import subprocess
+
+    from common.data import ROOT
+
+    games = data.load("games", True)
+    gb = games[(games.season == games.season.max()) & (games.competition_id == "GB1")]
+    a, b = sorted(gb.home_club_name.map(data.short_name).unique())[:2]
+    run = lambda *args: subprocess.run([sys.executable, "-m", *args], cwd=ROOT, check=True,
+                                       capture_output=True, text=True).stdout
+    run("match_predictor.train", "--synthetic")
+    out = run("match_predictor.predict", "--synthetic", "--home", a, "--away", b)
+    assert a in out and "%" in out
+
+
 def test_player_value_model():
     from player_value import analyze, train
 

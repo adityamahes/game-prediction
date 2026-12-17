@@ -20,29 +20,8 @@ from sklearn.metrics import accuracy_score, log_loss
 
 from common.data import MODELS_DIR, OUTPUTS_DIR, PREMIER_LEAGUE
 from common.models import BOOSTER_NAME, boosted_classifier, linear_classifier
+from match_predictor.baselines import EloOnly, PriorModel
 from match_predictor.features import FEATURES, RESULT_LABELS, build_features
-
-
-class PriorModel:
-    """Baseline: always predicts the training-set frequency of H / D / A."""
-
-    def fit(self, X, y):
-        self.p = np.bincount(y.astype(int), minlength=3) / len(y)
-        return self
-
-    def predict_proba(self, X):
-        return np.tile(self.p, (len(X), 1))
-
-
-class EloOnly:
-    """Baseline: logistic regression on the Elo difference alone."""
-
-    def fit(self, X, y):
-        self.m = linear_classifier().fit(X[["elo_diff"]], y)
-        return self
-
-    def predict_proba(self, X):
-        return self.m.predict_proba(X[["elo_diff"]])
 
 
 def candidate_models():
@@ -85,6 +64,7 @@ def main(argv=None):
     print("Building features...")
     df = build_features(league=args.league, synthetic=synthetic)
     played = df[df.result.notna()].copy()
+    print(f"  data runs to {played.date.max().date()} (latest played match in the dataset)")
     first = played.season.min()
     test_season = args.test_season or pick_test_season(played)
     val_season = test_season - 1
