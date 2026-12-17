@@ -15,7 +15,7 @@ All three use one free, weekly-updated dataset: [transfermarkt-datasets](https:/
 ## Quick start
 
 ```bash
-git clone <this repo> && cd premier-league-ml
+git clone https://github.com/adityamahes/premier-league-ml.git && cd premier-league-ml
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -27,6 +27,34 @@ make scout CLUB="Arsenal" BUDGET=80m   # project 3
 
 No internet? `make demo` runs everything on a built-in synthetic dataset with the same schema
 (invented clubs and players), and `make test` runs the test suite on it.
+
+## Results on real data
+
+From the GitHub Actions run (`.github/workflows/ci.yml`, job "real data"). The match data in the download
+runs to **24 May 2026**, so models are tested on the 2025/26 season.
+
+**Match predictor**: trained 2013/14-2023/24, picked on 2024/25, tested on all 380 games of 2025/26:
+
+| Model | Accuracy | Log loss | RPS |
+|---|---|---|---|
+| Baseline (class frequencies) | 42.6% | 1.084 | 0.228 |
+| **Elo only** (chosen on validation) | 47.9% | **1.026** | **0.209** |
+| Logistic regression, all features | 47.9% | 1.030 | 0.210 |
+| XGBoost, all features | **48.7%** | 1.032 | 0.210 |
+
+An Elo rating on its own is as good as the full feature set. That's common in football: Elo already
+summarises form and strength, and the extra features mostly add noise with ~4,000 training games.
+
+**Player value**: trained on top-5-league seasons, tested on 2025/26 end-of-season values:
+
+| Model | R² (log value) | Median error | Within ±25% |
+|---|---|---|---|
+| Ridge regression | 0.69 | 43% | 28% |
+| **XGBoost** | **0.76** | **36%** | **34%** |
+
+The biggest drivers are age, share of club minutes, playing in the Premier League and club goal difference.
+The "overvalued" list is mostly young players priced on potential (e.g. 20-year-olds with few minutes) and
+players who've just moved abroad, which the model can't see. That's a known limit, not a bug.
 
 ---
 
@@ -53,8 +81,8 @@ python -m match_predictor.predict --fixtures my_fixtures.csv   # columns: home,a
 which they never saw. It compares a prior-only baseline, Elo only, logistic regression and gradient boosting
 (XGBoost), reporting accuracy, log loss and the ranked probability score (RPS).
 
-Expect around 50-55% accuracy. That is roughly what bookmakers manage: about a quarter of games are draws
-and football is low-scoring and noisy, so nobody gets 80%. Log loss and RPS are the fairer scores because
+Expect roughly 48-53% accuracy depending on the season (bookmakers manage low-to-mid 50s): about a quarter of
+games are draws and football is low-scoring and noisy, so nobody gets 80%. Log loss and RPS are the fairer scores because
 they reward well-calibrated probabilities, not just the right pick. A test checks that the features cannot leak
 the result of the match itself.
 
