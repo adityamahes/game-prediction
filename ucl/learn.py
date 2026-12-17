@@ -6,7 +6,10 @@ every few hours, more often on Champions League nights).
 
 Each run:
  1. pulls new results and fixtures from the live feed;
- 2. scores every earlier prediction whose game has now finished (the ledger);
+ 2. scores every earlier prediction whose game has now finished (the ledger).
+    Finished games of this season with no logged prediction (before the system
+    existed, or a missed run) are replayed as if live: trained only on games
+    before that day, predicted, then scored. These are marked "backfilled";
  3. learns from the new results:
       - Elo ratings update after every game, so a shock result moves the
         ratings straight away (bigger surprises -> bigger updates);
@@ -31,7 +34,7 @@ import pandas as pd
 from ucl import features as F
 from ucl import models as M
 from ucl.backtest import SCOPES, sample_weights
-from ucl.config import ELO_TABLE, LEDGER, MODEL_CONFIG, PREDICTIONS, REPORT, STATE_DIR, UCL
+from ucl.config import ELO_TABLE, LEDGER, MODEL_CONFIG, OOF, PREDICTIONS, REPORT, STATE_DIR, UCL
 from ucl.games import club_names, load_all_games
 from ucl.simulate import EloGoals, simulate_season
 
@@ -75,19 +78,58 @@ def score_ledger(ledger: pd.DataFrame, feats: pd.DataFrame) -> tuple[pd.DataFram
 
 
 def learn_calibration(ledger: pd.DataFrame, prior: dict | None, min_n: int = 30) -> dict | None:
-    """Refit temperature + draw shift on the model's own scored predictions (recent ones count more)."""
+    """Refit temperature + draw shift on the model's own mistakes: its out-of-sample backtest
+    predictions plus every scored live prediction. Live ones count double and recent ones count
+    more (half-life one season), so the correction follows how the model is doing now."""
     s = ledger[ledger.status == "scored"]
-    if len(s) < min_n:
+    parts = []
+    if OOF.exists():
+        o = pd.read_csv(OOF, parse_dates=["date"])
+        o = o[~o.game_id.isin(s.game_id)]
+        parts.append(o.assign(weight=1.0))
+    if len(s):
+        parts.append(s[["game_id", "date", "raw_home", "raw_draw", "raw_away", "result"]].assign(weight=2.0))
+    if not parts or sum(len(x) for x in parts) < min_n:
         return prior
-    raw = s[["raw_home", "raw_draw", "raw_away"]].astype(float).values
-    w = sample_weights(s.date, pd.Timestamp.now(), 1.0)
-    cal = M.fit_calibration(raw, s.result.astype(int).values, w)
-    cal["source"] = f"ledger ({len(s)} live predictions)"
+    d = pd.concat(parts, ignore_index=True)
+    w = d.weight.values * sample_weights(pd.to_datetime(d.date), pd.Timestamp.now(), 1.0)
+    cal = M.fit_calibration(d[["raw_home", "raw_draw", "raw_away"]].astype(float).values, d.result.astype(int).values, w)
+    cal["source"] = f"{len(s)} live + {len(d) - len(s)} backtest predictions"
     return cal
+
+
+def backfill(feats: pd.DataFrame, cfg: dict, season: int, names: dict, ledger: pd.DataFrame) -> pd.DataFrame:
+    """Replay this season's finished Champions League match days as if live: for each match day,
+    train only on games before it, predict it, and log the predictions (scored straight away)."""
+    cl = feats[(feats.competition_id == UCL) & (feats.season == season) & feats.result.notna()]
+    rows = []
+    for day in sorted(cl.date.unique()):
+        day = pd.Timestamp(day)
+        todo = cl[(cl.date == day) & ~cl.game_id.isin(ledger.game_id)]
+        if not len(todo):
+            continue
+        model, elo_model, goals_model, _ = train_final(feats[feats.date < day], cfg, day)
+        raw = model.predict_proba(todo)
+        p = M.apply_calibration(raw, cfg.get("calibration"))
+        pe = elo_model.predict_proba(todo)
+        lh, la = goals_model.expected_goals(todo)
+        rows.append(pd.DataFrame(dict(
+            game_id=todo.game_id.values, date=todo.date.values, round=todo["round"].values,
+            home_club_id=todo.home_club_id.values, away_club_id=todo.away_club_id.values,
+            home=todo.home_club_id.map(names).values, away=todo.away_club_id.map(names).values,
+            p_home=p[:, 0], p_draw=p[:, 1], p_away=p[:, 2], raw_home=raw[:, 0], raw_draw=raw[:, 1], raw_away=raw[:, 2],
+            elo_home=pe[:, 0], elo_draw=pe[:, 1], elo_away=pe[:, 2], xg_home=lh, xg_away=la,
+            model=cfg["model"] + " (backfilled)", first_predicted_at=(day - pd.Timedelta(days=1)).isoformat(),
+            predicted_at=(day - pd.Timedelta(days=1)).isoformat(), status="open")))
+    if rows:
+        ledger = pd.concat([ledger, *rows], ignore_index=True)
+        print(f"  backfilled {sum(len(r) for r in rows)} predictions for this season's finished games")
+    return ledger
 
 
 def train_final(feats: pd.DataFrame, cfg: dict, now: pd.Timestamp):
     season_now = now.year if now.month >= 7 else now.year - 1
+    feats = feats[feats.date < now.normalize() + pd.Timedelta(days=1)]
     rows = feats[feats.competition_id.isin(SCOPES[cfg["scope"]]) & feats.result.notna()
                  & (feats.season >= season_now - cfg["lookback"])]
     w = sample_weights(rows.date, now, cfg.get("half_life"))
@@ -121,6 +163,8 @@ def main(argv=None, getter=None, now: datetime | None = None):
     ap.add_argument("--no-refresh", action="store_true", help="use the cached live feed")
     ap.add_argument("--days", type=int, default=60, help="predict games up to this many days ahead")
     ap.add_argument("--sims", type=int, default=5000)
+    ap.add_argument("--no-backfill", action="store_true",
+                    help="don't replay finished games that have no logged prediction (see backfill())")
     args = ap.parse_args(argv)
     synthetic = True if args.synthetic else None
     now_dt = now or datetime.now(timezone.utc)
@@ -135,7 +179,11 @@ def main(argv=None, getter=None, now: datetime | None = None):
     rating = dict(zip(ratings.club_id, ratings.elo))
 
     # 2. score the ledger
-    ledger, newly = score_ledger(load_ledger(), feats)
+    ledger = load_ledger()
+    if not args.no_backfill:
+        season_now = int(feats[feats.competition_id == UCL].season.max())
+        ledger = backfill(feats, cfg, season_now, names, ledger)
+    ledger, newly = score_ledger(ledger, feats)
     if len(newly):
         print(f"  scored {len(newly)} finished games: {int(newly.correct.sum())} right "
               f"({newly.correct.mean():.0%}), log loss {newly.log_loss.mean():.3f} vs Elo-only {newly.elo_log_loss.mean():.3f}")

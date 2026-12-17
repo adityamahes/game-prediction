@@ -66,9 +66,9 @@ def club_names(synthetic: bool | None = None, team_map: pd.DataFrame | None = No
         for cid, nm in zip(raw[idc], raw[nc]):
             if cid == cid and nm == nm and int(cid) not in names:
                 names[int(cid)] = short_name(nm)
-    if team_map is not None and len(team_map):
+    if team_map is not None and len(team_map):  # ESPN's names are the familiar short ones ("AEK Athens")
         for r in team_map.itertuples():
-            if r.club_id not in names or r.club_id >= NEW_CLUB_OFFSET:
+            if isinstance(r.espn_name, str) and r.espn_name:
                 names[int(r.club_id)] = r.espn_name
     return names
 

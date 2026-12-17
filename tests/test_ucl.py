@@ -116,13 +116,17 @@ def test_backtest_then_learning_loop(state):
     assert table.log_loss.min() <= elo_only
     out = learn.main(["--synthetic", "--sims", "200"])
     preds = out["preds"]
+    # backfill: this season's finished games were replayed as if live and scored immediately
+    backfilled = out["ledger"][out["ledger"].model.astype(str).str.contains("backfilled")]
+    assert len(backfilled) == 64 and (backfilled.status == "scored").all()
+    assert (pd.to_datetime(backfilled.predicted_at) < pd.to_datetime(backfilled.date)).all()
     assert len(preds) > 10
     assert np.allclose(preds[["p_home", "p_draw", "p_away"]].sum(axis=1), 1)
     assert REPORT.exists() and "Upcoming games" in REPORT.read_text()
 
     # pretend the games were played: the next run scores them and learns calibration from them
     led = pd.read_csv(LEDGER)
-    assert (led.status == "open").sum() == len(preds)
+    assert (led.status == "open").sum() == len(preds) and (led.status == "scored").sum() == 64
     import ucl.features as F
     real_build = F.build
 
@@ -142,9 +146,9 @@ def test_backtest_then_learning_loop(state):
     finally:
         learn.F.build = real_build
     led = out2["ledger"]
-    assert (led.status == "scored").sum() == len(preds)
-    assert led.log_loss.notna().sum() == len(preds)
-    assert out2["calibration"]["source"].startswith("ledger")
+    assert (led.status == "scored").sum() == len(preds) + 64
+    assert led.log_loss.notna().sum() == len(preds) + 64
+    assert out2["calibration"]["source"].startswith(f"{len(preds) + 64} live")
     assert "games scored" in REPORT.read_text()
 
 

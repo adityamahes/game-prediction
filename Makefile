@@ -1,30 +1,35 @@
 PY ?= python
-CLUB ?= Arsenal
-BUDGET ?= 80m
+CLUB ?= Real Madrid
+BUDGET ?= 100m
 
-.PHONY: install data match value scout demo test clean
+.PHONY: install data tune learn transfers value scout demo test clean
 
 install:
 	$(PY) -m pip install -r requirements.txt
 
-data:  ## download the Transfermarkt dataset into data/raw
+data:       ## download the Transfermarkt history into data/raw
 	$(PY) -c "from common.data import download; download()"
 
-match:  ## project 1: train + evaluate the match outcome predictor
-	$(PY) -m match_predictor.train
+tune:       ## walk-forward backtests over past Champions League seasons -> picks the best model
+	$(PY) -m ucl.backtest
 
-value:  ## project 2: train the value model, then list over/undervalued players
+learn:      ## pull live results, score past predictions, retrain, predict upcoming games
+	$(PY) -m ucl.learn
+
+transfers:  ## 12-month market value + move forecasts for players at Champions League clubs
+	$(PY) -m transfer_market
+
+value:      ## which players at Champions League clubs look over/undervalued right now
 	$(PY) -m player_value.train
 	$(PY) -m player_value.analyze
 
-scout:  ## project 3: scouting report, e.g. make scout CLUB="Man Utd" BUDGET=120m
+scout:      ## e.g. make scout CLUB="Bayern" BUDGET=80m
 	$(PY) -m scout --club "$(CLUB)" --budget $(BUDGET)
 
-demo:  ## run everything offline on synthetic data
-	$(PY) -m match_predictor.train --synthetic
-	$(PY) -m player_value.train --synthetic
-	$(PY) -m player_value.analyze --synthetic
-	$(PY) -m scout --club Ashbridge --budget 40m --synthetic
+demo:       ## everything offline on synthetic data
+	$(PY) -m ucl.backtest --synthetic --quick
+	$(PY) -m ucl.learn --synthetic
+	$(PY) -m transfer_market --synthetic --min-value 100000
 
 test:
 	$(PY) -m pytest -q

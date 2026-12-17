@@ -33,7 +33,7 @@ import pandas as pd
 
 from ucl import features as F
 from ucl import models as M
-from ucl.config import BACKTEST, EUROPEAN, MODEL_CONFIG, STATE_DIR, UCL
+from ucl.config import BACKTEST, EUROPEAN, MODEL_CONFIG, OOF, STATE_DIR, UCL
 from ucl.games import load_all_games
 
 SCOPES = {"ucl": {"CL"}, "euro": {"CL", "EL", "UCOL", "USC"}, "euro_q": set(EUROPEAN)}
@@ -164,6 +164,10 @@ def main(argv=None, games: pd.DataFrame | None = None):
             by_season[int(s)] = {k: round(v, 4) for k, v in M.metrics(p[mask], y[mask]).items()}
 
     STATE_DIR.mkdir(parents=True, exist_ok=True)
+    oof = feats.set_index("game_id").loc[ids, ["date"]].reset_index()
+    oof[["raw_home", "raw_draw", "raw_away"]] = p
+    oof["result"] = y
+    oof.to_csv(OOF, index=False)
     config = dict(elo=elo, **best, calibration=cal, backtest_metrics=final, tuned_at=pd.Timestamp.now().isoformat(),
                   test_seasons=test_seasons)
     MODEL_CONFIG.write_text(json.dumps(config, indent=1, default=float))

@@ -26,8 +26,8 @@ from ucl.config import NEW_CLUB_OFFSET, TEAM_ALIASES, TEAM_MAP
 STOP = {"fc", "cf", "sc", "ac", "afc", "ssc", "sv", "fk", "sk", "nk", "kv", "as", "ss", "us", "ca", "cd", "ud",
         "rc", "rcd", "sd", "sad", "spa", "club", "de", "del", "la", "le", "les", "calcio", "football", "futbol",
         "futebol", "clube", "the", "and", "of", "1", "bk", "if", "ik", "jk", "pfc", "fsv", "vfl", "vfb", "tsg",
-        "bv", "sl", "gnk", "hnk", "ofk", "cfr", "fcsb", "spor", "kulubu", "kulübü", "jsc", "aś", "s", "a", "d"}
-REPLACE = {"internazionale": "inter", "munich": "munchen", "munchen": "munchen", "milano": "milan",
+        "bv", "sl", "gnk", "hnk", "ofk", "spor", "kulubu", "kulübü", "jsc", "aś", "s", "a", "d"}
+REPLACE = {"internazionale": "inter", "kobenhavn": "copenhagen", "agf": "aarhus", "debreceni": "debrecen", "munich": "munchen", "munchen": "munchen", "milano": "milan",
            "turin": "torino", "lisbon": "lisboa", "prague": "praha", "praag": "praha", "bodoglimt": "bodo glimt",
            "saint": "st", "st.": "st", "psg": "paris st germain", "atletico": "atletico", "atlético": "atletico",
            "athletic": "athletic", "olympique": "olympique", "manchester": "manchester", "utd": "united",
@@ -36,8 +36,11 @@ REPLACE = {"internazionale": "inter", "munich": "munchen", "munchen": "munchen",
 
 @lru_cache(maxsize=None)
 def norm_name(name: str) -> str:
-    s = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode().lower()
-    s = s.replace("&", " and ").replace("/", " ").replace("-", " ").replace("'", "")
+    s = str(name).lower()
+    for a, b in (("ø", "o"), ("æ", "ae"), ("å", "a"), ("ß", "ss"), ("ł", "l"), ("đ", "d"), ("ı", "i"), ("œ", "oe")):
+        s = s.replace(a, b)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    s = s.replace("&", " and ").replace("/", " ").replace("-", " ").replace("'", "").replace(".", "")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
     toks = []
     for t in s.split():

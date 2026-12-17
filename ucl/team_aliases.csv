@@ -1,0 +1,3 @@
+# Manual ESPN -> Transfermarkt team fixes, used when automatic matching gets a club wrong.
+# espn_id,club_id
+espn_id,club_id

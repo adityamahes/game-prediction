@@ -28,6 +28,7 @@ PREDICTIONS = STATE_DIR / "predictions.csv"
 MODEL_CONFIG = STATE_DIR / "model_config.json"
 REPORT = STATE_DIR / "REPORT.md"
 BACKTEST = STATE_DIR / "backtest.json"
+OOF = STATE_DIR / "backtest_predictions.csv"  # out-of-sample backtest predictions, used for calibration
 ELO_TABLE = STATE_DIR / "elo_ratings.csv"
 TEAM_ALIASES = ROOT / "ucl" / "team_aliases.csv"  # manual ESPN -> Transfermarkt fixes
 
