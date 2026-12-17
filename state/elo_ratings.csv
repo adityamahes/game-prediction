@@ -1,0 +1,57 @@
+club_id,elo,league,last_game,club,in_ucl
+131,1934.8,ES1,2026-12-12,FC Barcelona,True
+583,1917.9,FR1,2026-12-12,Paris Saint-Germain,True
+418,1908.7,ES1,2026-12-13,Real Madrid,True
+11,1875.1,GB1,2026-12-13,Arsenal,True
+27,1830.7,L1,2026-12-13,Bayern Munich,True
+281,1797.7,GB1,2026-12-12,Man City,True
+16,1781.2,L1,2026-12-12,Borussia Dortmund,True
+46,1759.0,IT1,2026-12-13,Inter Milan,True
+15,1758.7,L1,2026-12-13,Bayer 04 Leverkusen,False
+405,1752.4,GB1,2026-12-13,Aston Villa,True
+294,1746.6,PO1,2026-12-14,SL Benfica,False
+31,1742.8,GB1,2026-12-12,Liverpool,True
+13,1742.2,ES1,2026-12-13,Atlético de Madrid,True
+720,1736.5,PO1,2026-12-13,FC Porto,True
+1047,1729.9,IT1,2026-12-12,Como 1907,True
+1237,1729.8,GB1,2026-12-13,Brighton,False
+336,1721.5,PO1,2026-12-12,Sporting CP,True
+1148,1714.6,GB1,2026-12-12,Brentford,False
+989,1711.8,GB1,2026-12-13,AFC Bournemouth,False
+60,1710.9,L1,2026-12-13,SC Freiburg,False
+12,1706.4,IT1,2026-12-13,Associazione Sportiva Roma,True
+150,1703.2,ES1,2026-12-12,Real Betis Balompié,True
+3948,1698.2,BE1,2026-12-13,Union Saint-Gilloise,False
+383,1696.0,NL1,2026-12-13,PSV Eindhoven,True
+5,1685.7,IT1,2026-12-13,AC Milan,False
+501,1685.1,NO1,2026-12-13,Fotballklubben Bodø/Glimt,True
+398,1684.9,IT1,2026-12-13,Società Sportiva Lazio S.p.A.,False
+279,1680.0,,2026-12-10,Ferencvaros,False
+141,1673.5,TR1,2026-12-12,Galatasaray,True
+762,1667.3,GB1,2026-12-12,Newcastle,False
+506,1667.0,IT1,2026-12-14,Juventus,False
+610,1666.1,NL1,2026-12-13,Ajax Amsterdam,False
+631,1663.9,GB1,2026-12-12,Chelsea,False
+2282,1662.2,BE1,2026-12-13,Club Brugge KV,True
+1050,1661.8,ES1,2026-12-12,Villarreal CF,True
+162,1659.3,FR1,2026-12-13,AS Monaco,False
+399,1656.8,GB1,2026-12-12,Leeds,False
+964,1653.9,RU1,2026-12-05,AO FK Zenit Sankt-Peterburg,False
+703,1652.2,GB1,2026-12-13,Nott'm Forest,False
+865,1650.9,DK1,2026-12-10,FC Midtjylland,False
+265,1650.9,GR1,2026-12-13,Panathinaikos Athlitikos Omilos,False
+239,1646.7,NO1,2026-12-13,Viking Fotballklubb,True
+36,1643.2,TR1,2026-12-13,Fenerbahce,True
+23826,1630.8,L1,2026-12-12,RB Leipzig,True
+2441,1628.3,GR1,2026-12-16,Athlitiki Enosi Konstantinoupoleos,True
+985,1619.3,GB1,2026-12-13,Man Utd,True
+6195,1612.9,IT1,2026-12-13,SSC Napoli,True
+79,1597.6,L1,2026-12-12,VfB Stuttgart,True
+413,1597.3,A1,2026-12-13,LASK,True
+660,1597.1,UKR1,2026-12-09,FC Shakhtar Donetsk,True
+1082,1592.9,FR1,2026-12-13,LOSC Lille,True
+62,1578.0,TS1,2026-12-08,SK Slavia Prague,True
+826,1574.6,FR1,2026-12-12,RC Lens,True
+234,1506.0,NL1,2026-12-13,Feyenoord Rotterdam,True
+50021922,1442.5,,2026-12-08,Sabah FK,True
+50000521,1376.5,,2026-12-09,Slovan Bratislava,True

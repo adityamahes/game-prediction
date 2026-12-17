@@ -1,0 +1,62 @@
+{
+ "elo": {
+  "k": 20,
+  "k_euro": 1.6,
+  "k_cup": 0.6,
+  "home_adv": 55.0,
+  "regress": 0.1,
+  "new_offset": -60,
+  "unknown_start": 1350.0
+ },
+ "model": "boosted_trees",
+ "scope": "euro_q",
+ "lookback": 5,
+ "half_life": 3.0,
+ "features": [
+  "home_elo",
+  "home_form_resid",
+  "home_gf10",
+  "home_ga10",
+  "home_rest_days",
+  "home_squad_value",
+  "home_cl_games_3y",
+  "home_cl_ppg_3y",
+  "away_elo",
+  "away_form_resid",
+  "away_gf10",
+  "away_ga10",
+  "away_rest_days",
+  "away_squad_value",
+  "away_cl_games_3y",
+  "away_cl_ppg_3y",
+  "elo_diff",
+  "elo_expect",
+  "squad_value_diff",
+  "form_diff",
+  "neutral",
+  "is_knockout",
+  "is_second_leg",
+  "first_leg_gd",
+  "is_ucl",
+  "comp_tier"
+ ],
+ "calibration": {
+  "temperature": 1.0765,
+  "draw_shift": -0.3116,
+  "log_loss_before": 0.89635,
+  "log_loss_after": 0.89129,
+  "n": 378
+ },
+ "backtest_metrics": {
+  "n": 378,
+  "accuracy": 0.5925925925925926,
+  "log_loss": 0.8963474631309509,
+  "rps": 0.19558944972475967,
+  "brier": 0.524224845791639
+ },
+ "tuned_at": "2026-12-17T20:31:58.203634",
+ "test_seasons": [
+  2024,
+  2025
+ ]
+}
