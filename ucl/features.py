@@ -9,6 +9,9 @@ every Spanish rating rises relative to every Dutch one.
 Each feature uses only games played *before* kickoff.
 
   strength     global Elo (home, away, difference, expected score)
+  pi-ratings   Constantinou & Fenton (2013): separate home and away ratings per club, learned
+               from goal-difference errors (the rating behind the 2017 Soccer Prediction
+               Challenge winner); pi_gd is the expected goal difference
   league       average Elo of each club's domestic league (how tough its week-in week-out games are)
   form         Elo-adjusted form: average of (actual - expected) over the last
                10 games, so beating weak teams doesn't count as good form
@@ -29,7 +32,12 @@ from common.data import TOP5_LEAGUES, load
 from ucl.config import EUROPEAN, UCL
 
 DEFAULT_ELO = dict(k=20.0, k_euro=1.25, k_cup=0.6, home_adv=55.0, regress=0.2, new_offset=-120.0,
-                   unknown_start=1350.0)
+                   unknown_start=1350.0, pi_lambda=0.06, pi_gamma=0.5)
+
+
+def _pi_expected(r: float) -> float:
+    """Pi-rating -> expected goal difference (b=10, c=3 as in Constantinou & Fenton 2013)."""
+    return (10 ** (abs(r) / 3) - 1) * (1 if r >= 0 else -1)
 KNOCKOUT_WORDS = ("last 16", "quarter", "semi", "final", "intermediate", "round of 16", "play-off", "playoff",
                   "knockout", "leg", "qualifying")
 QUALIFIERS = {"CLQ", "ELQ", "ECLQ"}
@@ -37,7 +45,8 @@ QUALIFIERS = {"CLQ", "ELQ", "ECLQ"}
 SIDE = ["elo", "league_elo", "form_resid", "gf10", "ga10", "rest_days", "squad_value", "cl_games_3y", "cl_ppg_3y"]
 FEATURES = ([f"home_{f}" for f in SIDE] + [f"away_{f}" for f in SIDE]
             + ["elo_diff", "elo_expect", "squad_value_diff", "form_diff", "neutral", "is_knockout", "is_second_leg",
-               "first_leg_gd", "is_ucl", "comp_tier"])
+               "first_leg_gd", "is_ucl", "comp_tier", "home_pi_home", "away_pi_away", "home_pi_away", "away_pi_home",
+               "pi_gd"])
 FEATURE_GROUPS = {
     "elo": ["home_elo", "away_elo", "elo_diff", "elo_expect"],
     "form": ["home_form_resid", "away_form_resid", "form_diff", "home_gf10", "home_ga10", "away_gf10", "away_ga10"],
@@ -45,6 +54,7 @@ FEATURE_GROUPS = {
     "experience": ["home_cl_games_3y", "away_cl_games_3y", "home_cl_ppg_3y", "away_cl_ppg_3y"],
     "fatigue": ["home_rest_days", "away_rest_days"],
     "league": ["home_league_elo", "away_league_elo"],
+    "pi": ["home_pi_home", "away_pi_away", "home_pi_away", "away_pi_home", "pi_gd"],
     "stage": ["neutral", "is_knockout", "is_second_leg", "first_leg_gd"],
 }
 COMP_TIER = {"CL": 2, "EL": 1, "UCOL": 0, "CLQ": 0.5, "ELQ": -0.5, "ECLQ": -1, "USC": 2}
@@ -77,6 +87,8 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
     g = games[~games.competition_id.isin(skip)].sort_values(["date", "game_id"])
 
     rating: dict[int, float] = {}
+    pi_h: dict[int, float] = defaultdict(float)  # pi-rating when playing at home
+    pi_a: dict[int, float] = defaultdict(float)  # ... and away
     league_of: dict[int, str] = {}
     hist: dict[int, deque] = defaultdict(lambda: deque(maxlen=10))  # (resid, gf, ga)
     last_date: dict[int, pd.Timestamp] = {}
@@ -152,6 +164,11 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
                 row[f"{side}_cl_games_3y"] = n
                 row[f"{side}_cl_ppg_3y"] = sum(r[1] for r in recs) / n if n else np.nan
             row["form_diff"] = row["home_form_resid"] - row["away_form_resid"]
+            row.update(home_pi_home=pi_h[h], away_pi_away=pi_a[a], home_pi_away=pi_a[h], away_pi_home=pi_h[a])
+            if neutral:  # no home side: use each club's average of its home and away ratings
+                row["pi_gd"] = _pi_expected((pi_h[h] + pi_a[h]) / 2) - _pi_expected((pi_h[a] + pi_a[a]) / 2)
+            else:
+                row["pi_gd"] = _pi_expected(pi_h[h]) - _pi_expected(pi_a[a])
             rows.append(row)
 
         if not played:
@@ -165,6 +182,16 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
         k = p["k"] * (p["k_euro"] if comp in EUROPEAN else 1.0 if comp in domestic else p["k_cup"])
         delta = k * mult * (actual - exp_h)
         rating[h], rating[a] = rh + delta, ra - delta
+        # pi-rating update: error between observed and expected goal difference, dampened by log
+        exp_gd = _pi_expected(pi_h[h]) - _pi_expected(pi_a[a])
+        err = (gh - ga) - exp_gd
+        psi = 3 * np.log10(1 + abs(err)) * (1 if err > 0 else -1)
+        lam, gam = p["pi_lambda"], p["pi_gamma"]
+        old_hh, old_aa = pi_h[h], pi_a[a]
+        pi_h[h] += psi * lam
+        pi_a[h] += (pi_h[h] - old_hh) * gam
+        pi_a[a] -= psi * lam
+        pi_h[a] += (pi_a[a] - old_aa) * gam
         hist[h].append((actual - exp_h, gh, ga))
         hist[a].append(((1 - actual) - (1 - exp_h), ga, gh))
         last_date[h] = last_date[a] = date

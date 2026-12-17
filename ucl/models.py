@@ -135,16 +135,208 @@ class Ensemble:
         return self.parts[1].expected_goals(X)
 
 
+RATING_FEATURES = ["elo_diff", "elo_expect", "pi_gd", "home_pi_home", "away_pi_away", "squad_value_diff", "neutral"]
+
+
+class OrderedLogit:
+    """Ordered logistic regression: one latent 'home strength' score, two cut-points split it into
+    away win < draw < home win. An Elo ordered logit was the best model in the 2017 Soccer Prediction
+    Challenge follow-up studies (Robberechts & Davis), beating the ML entries on RPS."""
+
+    def __init__(self, features, l2: float = 1.0):
+        self.features = [f for f in features if f in RATING_FEATURES] or ["elo_diff", "neutral"]
+        self.l2 = l2
+        self.prep = make_pipeline(SimpleImputer(strategy="median"), StandardScaler())
+
+    def fit(self, X, y, w=None):
+        Z = self.prep.fit_transform(X[self.features])
+        yo = 2 - np.asarray(y, int)  # 0 = away win, 1 = draw, 2 = home win
+        w = np.ones(len(yo)) if w is None else np.asarray(w, float)
+        k = Z.shape[1]
+
+        def nll(params):
+            beta, c0, d = params[:k], params[k], params[k + 1]
+            c1 = c0 + np.exp(d)
+            eta = Z @ beta
+            p = self._probs(eta, c0, c1)
+            ll = np.log(np.clip(p[np.arange(len(yo)), yo], 1e-12, 1))
+            return -(w * ll).sum() / w.sum() + self.l2 * (beta @ beta) / len(yo)
+
+        res = minimize(nll, np.r_[np.zeros(k), -0.6, np.log(0.6)], method="L-BFGS-B")
+        self.beta, self.c0, self.c1 = res.x[:k], res.x[k], res.x[k] + np.exp(res.x[k + 1])
+        return self
+
+    @staticmethod
+    def _probs(eta, c0, c1):
+        s = lambda t: 1 / (1 + np.exp(-t))
+        p_away = s(c0 - eta)
+        p_le_draw = s(c1 - eta)
+        return np.stack([p_away, p_le_draw - p_away, 1 - p_le_draw], 1)
+
+    def predict_proba(self, X):
+        p = self._probs(self.prep.transform(X[self.features]) @ self.beta, self.c0, self.c1)
+        return p[:, ::-1]  # back to [home, draw, away]
+
+
+def dixon_coles_probs(lam_h, lam_a, rho: float, max_goals: int = 10) -> np.ndarray:
+    k = np.arange(max_goals + 1)
+    grid = poisson.pmf(k[None, :], lam_h[:, None])[:, :, None] * poisson.pmf(k[None, :], lam_a[:, None])[:, None, :]
+    # Dixon & Coles (1997) correction to the four low scores, where independent Poisson is off
+    grid[:, 0, 0] *= 1 - lam_h * lam_a * rho
+    grid[:, 0, 1] *= 1 + lam_h * rho
+    grid[:, 1, 0] *= 1 + lam_a * rho
+    grid[:, 1, 1] *= 1 - rho
+    grid = np.clip(grid, 0, None)
+    home = np.tril(np.ones((max_goals + 1, max_goals + 1)), -1)
+    p = np.stack([(grid * home).sum((1, 2)), np.trace(grid, axis1=1, axis2=2), (grid * home.T).sum((1, 2))], 1)
+    return p / p.sum(1, keepdims=True)
+
+
+class DixonColes(PoissonGoals):
+    """Poisson goals for each side (from all features), joined with the Dixon-Coles low-score
+    dependence parameter rho fitted by maximum likelihood. Best of the Poisson family for the
+    new Champions League format in a 2025 out-of-sample comparison."""
+
+    def fit(self, X, y, w=None, goals=None):
+        gh, ga = goals
+        self.mh.fit(X[self.features], gh, poissonregressor__sample_weight=w)
+        self.ma.fit(X[self.features], ga, poissonregressor__sample_weight=w)
+        lh, la = self.expected_goals(X)
+        gh, ga = np.asarray(gh, int), np.asarray(ga, int)
+        ww = np.ones(len(gh)) if w is None else np.asarray(w)
+
+        def nll(r):
+            rho = r[0]
+            tau = np.ones(len(gh))
+            tau[(gh == 0) & (ga == 0)] = (1 - lh * la * rho)[(gh == 0) & (ga == 0)]
+            tau[(gh == 0) & (ga == 1)] = (1 + lh * rho)[(gh == 0) & (ga == 1)]
+            tau[(gh == 1) & (ga == 0)] = (1 + la * rho)[(gh == 1) & (ga == 0)]
+            tau[(gh == 1) & (ga == 1)] = 1 - rho
+            return -np.sum(ww * np.log(np.clip(tau, 1e-9, None)))
+
+        self.rho = float(minimize(nll, [0.0], bounds=[(-0.25, 0.25)]).x[0])
+        return self
+
+    def predict_proba(self, X):
+        lh, la = self.expected_goals(X)
+        return dixon_coles_probs(lh, la, self.rho)
+
+
+class CatBoost:
+    """CatBoost on all features; CatBoost on pi-ratings was the strongest win/draw/loss model in
+    Yeung et al. (2023). Falls back to the XGBoost model if catboost isn't installed."""
+
+    def __init__(self, features, seed: int = 0):
+        self.features = features
+        try:
+            from catboost import CatBoostClassifier
+
+            self.m = CatBoostClassifier(iterations=500, depth=4, learning_rate=0.03, l2_leaf_reg=6,
+                                        loss_function="MultiClass", random_seed=seed, verbose=0,
+                                        allow_writing_files=False, thread_count=2)
+        except ImportError:
+            self.m = Booster(features, seed).m
+
+    def fit(self, X, y, w=None):
+        self.m.fit(X[self.features], y, sample_weight=w)
+        return self
+
+    def predict_proba(self, X):
+        return self.m.predict_proba(X[self.features])
+
+
+class KNN:
+    """k-nearest neighbours on rating features: the model that topped the 2017 Soccer Prediction
+    Challenge (Berrar et al.) and did well again in 2023. Probabilities are the outcome shares of
+    the k most similar past games."""
+
+    def __init__(self, features, k: int = 150):
+        self.features = [f for f in features if f in RATING_FEATURES] or ["elo_diff", "neutral"]
+        self.k = k
+        self.m = None
+
+    def fit(self, X, y, w=None):
+        from sklearn.neighbors import KNeighborsClassifier
+
+        self.m = _pipe(KNeighborsClassifier(n_neighbors=min(self.k, max(5, len(X) // 10))))
+        self.m.fit(X[self.features], y)
+        return self
+
+    def predict_proba(self, X):
+        p = self.m.predict_proba(X[self.features])
+        return (p * 0.97 + 0.01)  # never 0%: a draw can always happen
+
+
+class NeuralNet:
+    """Small multi-layer perceptron (two hidden layers, strong weight decay, early stopping).
+    The literature finds deep models don't beat boosted trees on match-level data; this checks."""
+
+    def __init__(self, features, seed: int = 0):
+        from sklearn.neural_network import MLPClassifier
+
+        self.features = features
+        self.m = _pipe(MLPClassifier(hidden_layer_sizes=(32, 16), alpha=0.05, learning_rate_init=0.003,
+                                     early_stopping=True, validation_fraction=0.15, max_iter=400,
+                                     random_state=seed))
+
+    def fit(self, X, y, w=None):
+        self.m.fit(X[self.features], y)
+        return self
+
+    def predict_proba(self, X):
+        return self.m.predict_proba(X[self.features])
+
+
+class Stacked:
+    """Weighted blend of several models, with weights learned from their earlier out-of-sample
+    predictions (see backtest.py)."""
+
+    def __init__(self, features, parts: list[str], weights: list[float]):
+        self.names, self.weights = parts, np.asarray(weights, float) / np.sum(weights)
+        self.parts = [MODELS[n](features) for n in parts]
+
+    def fit(self, X, y, w=None, goals=None):
+        for m in self.parts:
+            fit(m, X, y, w, goals)
+        return self
+
+    def predict_proba(self, X):
+        return np.tensordot(self.weights, np.stack([m.predict_proba(X) for m in self.parts]), axes=1)
+
+    def expected_goals(self, X):
+        for m in self.parts:
+            if hasattr(m, "expected_goals"):
+                return m.expected_goals(X)
+        raise AttributeError("no goals model in the blend")
+
+
+def blend_weights(prob_list: list[np.ndarray], y: np.ndarray) -> np.ndarray:
+    """Convex weights minimising log loss of the blended probabilities."""
+    P = np.stack(prob_list)
+    y = np.asarray(y, int)
+
+    def loss(z):
+        wts = np.exp(z) / np.exp(z).sum()
+        p = np.tensordot(wts, P, axes=1)
+        return -np.mean(np.log(np.clip(p[np.arange(len(y)), y], 1e-12, 1)))
+
+    z = minimize(loss, np.zeros(len(prob_list)), method="Nelder-Mead", options=dict(maxiter=2000)).x
+    return np.exp(z) / np.exp(z).sum()
+
+
 MODELS = {"elo_only": EloLogit, "logistic": Logistic, "boosted_trees": Booster, "poisson_goals": PoissonGoals,
-          "ensemble": Ensemble}
+          "ensemble": Ensemble, "ordered_logit": OrderedLogit, "dixon_coles": DixonColes, "catboost": CatBoost,
+          "knn": KNN, "neural_net": NeuralNet}
 
 
-def make(name: str, features):
+def make(name: str, features, stack: dict | None = None):
+    if name == "stacked":
+        return Stacked(features, stack["parts"], stack["weights"])
     return MODELS[name](features)
 
 
 def fit(model, X, y, w=None, goals=None):
-    if isinstance(model, (PoissonGoals, Ensemble)):
+    if isinstance(model, (PoissonGoals, Ensemble, Stacked)):
         return model.fit(X, y, w, goals=goals)
     return model.fit(X, y, w)
 

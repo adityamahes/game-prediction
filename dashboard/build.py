@@ -87,7 +87,7 @@ footer{color:var(--muted);font-size:12px;margin-top:40px}a{color:var(--accent)}
 <h1>⚽ Champions League predictions</h1><div class="sub" id="updated"></div>
 <div id="app"></div>
 <footer>A model that learns from every result: it predicts before kickoff, checks itself afterwards and retrains.
-Learning project, not betting advice. <a href="https://github.com/adityamahes/premier-league-ml">How it works</a></footer>
+Learning project, not betting advice. <a href="https://github.com/adityamahes/uefa-champions-league">How it works</a></footer>
 </main>
 <script>
 const D = __DATA__;

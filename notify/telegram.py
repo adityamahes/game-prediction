@@ -29,7 +29,7 @@ from common.data import ROOT
 from ucl.config import STATE_DIR
 
 STORE = Path(os.environ.get("NOTIFY_DIR", ROOT / ".notify")) / "telegram.json"
-DASHBOARD = "https://adityamahes.github.io/premier-league-ml/"
+DASHBOARD = "https://adityamahes.github.io/uefa-champions-league/"
 
 
 def api(token: str, method: str, **params) -> dict:

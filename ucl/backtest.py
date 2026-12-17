@@ -60,7 +60,7 @@ def walk_forward(feats: pd.DataFrame, cfg: dict, test_seasons: list[int], featur
         if len(train) < 100 or not len(test):
             continue
         w = sample_weights(train.date, pd.Timestamp(s, 7, 1), cfg["half_life"])
-        model = M.make(cfg["model"], features)
+        model = M.make(cfg["model"], features, cfg.get("stack"))
         M.fit(model, train, train.result.astype(int), w, goals=(train.home_club_goals, train.away_club_goals))
         probs.append(model.predict_proba(test))
         ys.append(test.result.astype(int).values)
@@ -111,43 +111,104 @@ def main(argv=None, games: pd.DataFrame | None = None):
     test_seasons = sorted(complete)[-args.folds:]
     print(f"Walk-forward test seasons: {test_seasons} ({int(counts[test_seasons].sum())} Champions League games)")
 
-    elo = tune_elo(games, synthetic, pd.Timestamp(test_seasons[0], 7, 1))
+    elo = tune_elo(games, synthetic, pd.Timestamp(test_seasons[0] - 2, 7, 1))
     feats, _ = F.build(games, elo, synthetic)
 
-    grid = dict(model=list(M.MODELS), scope=list(SCOPES), lookback=[5, 10], half_life=[None, 3.0])
+    stage1_seasons = sorted(complete)[-(args.folds + 2):]  # two extra seasons to learn blend weights from
+    models = list(M.MODELS)
     if args.quick:
-        grid = dict(model=["elo_only", "logistic", "poisson_goals"], scope=["ucl", "euro"], lookback=[5], half_life=[None, 3.0])
-    results = []
-    for combo in itertools.product(*grid.values()):
-        cfg = dict(zip(grid.keys(), combo))
-        p, y, _ = walk_forward(feats, cfg, test_seasons)
-        if p is None:
-            continue
-        results.append({**cfg, **M.metrics(p, y)})
-    table = pd.DataFrame(results).sort_values("log_loss")
-    print(f"\nTop setups out of {len(table)} (pooled over {table.n.iloc[0]} games):")
-    print(table.head(12).round(4).to_string(index=False))
-    best = table.iloc[0][list(grid)].to_dict()
-    best["half_life"] = None if pd.isna(best["half_life"]) else float(best["half_life"])
-    best["lookback"] = int(best["lookback"])
-    base = table[table.model == "elo_only"].iloc[0]
+        models = ["elo_only", "logistic", "ordered_logit", "dixon_coles", "knn"]
+    base_cfg = dict(scope="euro", lookback=10, half_life=None)
+    in_test = lambda ids: np.isin(ids, feats[feats.season.isin(test_seasons)].game_id.values)
 
-    # feature ablation: which groups of factors actually help?
+    def run_stage1(features):
+        oof, rows = {}, []
+        for name in models:
+            p, y, ids = walk_forward(feats, {**base_cfg, "model": name}, stage1_seasons, features)
+            if p is None:
+                continue
+            oof[name] = (p, y, ids)
+            m = in_test(ids)
+            rows.append({**base_cfg, "model": name, "stage": 1, **M.metrics(p[m], y[m])})
+        return oof, rows
+
+    # ---- stage 1: every model, same setup
+    print(f"\nStage 1: {len(models)} models, scope=euro, last 10 seasons")
+    oof, results = run_stage1(F.FEATURES)
+    stage1 = pd.DataFrame(results).sort_values("log_loss")
+    print(stage1[["model", "accuracy", "log_loss", "rps"]].round(4).to_string(index=False))
+    base = stage1[stage1.model == "elo_only"].iloc[0]
+    singles = stage1[~stage1.model.isin(["elo_only"])]
+    best_single = singles.iloc[0].model
+
+    # ---- feature ablation on the best single model
     ablation = {}
-    if best["model"] != "elo_only":
-        p_full, y_full, _ = walk_forward(feats, best, test_seasons)
+    if best_single:
+        cfg = {**base_cfg, "model": best_single}
+        p_full, y_full, ids_full = walk_forward(feats, cfg, test_seasons)
         full = M.metrics(p_full, y_full)["log_loss"]
         for group, cols in F.FEATURE_GROUPS.items():
             keep = [f for f in F.FEATURES if f not in cols]
-            p, y, _ = walk_forward(feats, best, test_seasons, keep)
+            p, y, _ = walk_forward(feats, cfg, test_seasons, keep)
             ablation[group] = round(M.metrics(p, y)["log_loss"] - full, 5)  # > 0: the group helps
-        print("\nLog loss change when a feature group is removed (positive = the group helps):")
+        print(f"\nLog loss change when a feature group is removed from {best_single} (positive = it helps):")
         print("  " + ", ".join(f"{k} {v:+.4f}" for k, v in sorted(ablation.items(), key=lambda kv: -kv[1])))
     harmful = [g for g, d in ablation.items() if d < -0.002]
     features = [f for f in F.FEATURES if not any(f in F.FEATURE_GROUPS[g] for g in harmful)]
-    best["features"] = features
+    if harmful:  # rerun stage 1 without the harmful groups so everything below uses the same features
+        oof, results = run_stage1(features)
 
-    p, y, ids = walk_forward(feats, best, test_seasons)
+    # ---- stacked ensemble: blend weights for season S learned only from predictions for seasons before S
+    season_of = feats.set_index("game_id").season
+    parts = [n for n in oof if n not in ("elo_only", "ensemble")]
+    ids0 = oof[parts[0]][2]
+    P = {n: pd.DataFrame(oof[n][0], index=oof[n][2]).loc[ids0].values for n in parts}
+    y0 = oof[parts[0]][1]
+    seasons0 = season_of.loc[ids0].values
+    blended = np.zeros((len(ids0), 3))
+    for s in test_seasons:
+        prior, cur = seasons0 < s, seasons0 == s
+        wts = (M.blend_weights([P[n][prior] for n in parts], y0[prior]) if prior.sum() >= 100
+               else np.ones(len(parts)) / len(parts))
+        blended[cur] = np.tensordot(wts, np.stack([P[n][cur] for n in parts]), axes=1)
+    final_w = M.blend_weights([P[n] for n in parts], y0)
+    m = in_test(ids0)
+    stack = dict(parts=parts, weights=[round(float(x), 4) for x in final_w])
+    results.append({**base_cfg, "model": "stacked", "stage": 1, **M.metrics(blended[m], y0[m])})
+    print("\nStacked blend weights (learned on all backtest seasons, for live use): "
+          + ", ".join(f"{n} {w:.2f}" for n, w in zip(parts, final_w) if w >= 0.01))
+
+    # ---- stage 2: search scope / history / recency for the 3 best single models
+    top = [n for n in pd.DataFrame(results).query("model not in ['elo_only', 'stacked']")
+           .sort_values("log_loss").model.head(2 if args.quick else 3)]
+    grid = dict(scope=list(SCOPES), lookback=[5, 10], half_life=[None, 3.0])
+    if args.quick:
+        grid = dict(scope=["ucl", "euro"], lookback=[5], half_life=[None, 3.0])
+    print(f"\nStage 2: tuning scope / history / recency for {', '.join(top)}")
+    for name in top:
+        for combo in itertools.product(*grid.values()):
+            cfg = {**dict(zip(grid.keys(), combo)), "model": name}
+            if cfg["scope"] == "euro" and cfg["lookback"] == 10 and cfg["half_life"] is None:
+                continue
+            p, y, _ = walk_forward(feats, cfg, test_seasons, features)
+            if p is not None:
+                results.append({**cfg, "stage": 2, **M.metrics(p, y)})
+
+    table = pd.DataFrame(results).sort_values("log_loss")
+    print(f"\nBest setups out of {len(table)} (pooled over {int(table.n.iloc[0])} games):")
+    print(table.head(12)[["model", "scope", "lookback", "half_life", "accuracy", "log_loss", "rps"]].round(4)
+          .to_string(index=False))
+    best = table.iloc[0][["model", "scope", "lookback", "half_life"]].to_dict()
+    best["half_life"] = None if pd.isna(best["half_life"]) else float(best["half_life"])
+    best["lookback"] = int(best["lookback"])
+    best["features"] = features
+    if best["model"] == "stacked":
+        best["stack"] = stack
+
+    if best["model"] == "stacked":  # honest numbers: each season blended with weights from earlier seasons only
+        p, y, ids = blended[m], y0[m], ids0[m]
+    else:
+        p, y, ids = walk_forward(feats, best, test_seasons)
     final = M.metrics(p, y)
     cal = M.fit_calibration(p, y)
     print(f"\nChosen: {best['model']}, scope={best['scope']}, last {best['lookback']} seasons, "
@@ -172,6 +233,7 @@ def main(argv=None, games: pd.DataFrame | None = None):
                   test_seasons=test_seasons)
     MODEL_CONFIG.write_text(json.dumps(config, indent=1, default=float))
     BACKTEST.write_text(json.dumps(dict(results=table.round(5).to_dict("records"), ablation=ablation, chosen=best,
+                                        stage1=stage1.round(5).to_dict("records"), stack=stack,
                                         by_season=by_season, elo_only={k: (round(v, 5) if isinstance(v, float) else v) for k, v in base.to_dict().items()},
                                         seconds=round(time.time() - t0)), indent=1, default=float))
     print(f"Saved {MODEL_CONFIG.name} and {BACKTEST.name} ({time.time() - t0:.0f}s)")

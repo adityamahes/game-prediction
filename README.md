@@ -4,7 +4,7 @@ Predicts every Champions League game, simulates the rest of the season, forecast
 and **learns from every new result**. A scheduled GitHub Action pulls live scores, checks its earlier
 predictions against what happened, retrains, and commits what it learned to this repo.
 
-**→ Dashboard: [adityamahes.github.io/premier-league-ml](https://adityamahes.github.io/premier-league-ml/)** · full report: [`state/REPORT.md`](state/REPORT.md) · transfers: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
+**→ Dashboard: [adityamahes.github.io/uefa-champions-league](https://adityamahes.github.io/uefa-champions-league/)** · full report: [`state/REPORT.md`](state/REPORT.md) · transfers: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
 
 Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of AI/ML football project ideas.
 
@@ -52,7 +52,10 @@ run, are **backfilled**: replayed using only data from before that day, then sco
 season it trains only on earlier seasons and predicts that season's games, exactly as if live. It searches:
 
 - **Elo settings:** K factor, home advantage, weight of European games, summer regression, promoted-club penalty
-- **Models:** Elo only · logistic regression · boosted trees (XGBoost) · Poisson goals model · an ensemble of the last three
+- **Models** (chosen after a literature review, see [docs/RESEARCH.md](docs/RESEARCH.md)): Elo only · ordered logit · logistic
+  regression · boosted trees (XGBoost) · CatBoost · Poisson goals · Dixon-Coles · k-nearest neighbours · neural net ·
+  simple ensemble · stacked blend with weights learned from earlier seasons
+- **Ratings as features:** Elo and pi-ratings (separate home/away strength learned from goal differences)
 - **Training scope:** Champions League only · plus Europa/Conference League · plus all qualifiers
 - **History:** last 5 or 10 seasons · **Recency:** equal weights, or halving every 3 seasons
 - **Feature groups:** each one is dropped in turn, and any group that makes predictions worse is removed
@@ -108,7 +111,7 @@ Your chat id and alert history stay in the workflow cache, not in this public re
 ## Run it yourself
 
 ```bash
-git clone https://github.com/adityamahes/premier-league-ml.git && cd premier-league-ml
+git clone https://github.com/adityamahes/uefa-champions-league.git && cd uefa-champions-league
 pip install -r requirements.txt
 make data        # Transfermarkt history
 make tune        # walk-forward backtests -> state/model_config.json (a few minutes)

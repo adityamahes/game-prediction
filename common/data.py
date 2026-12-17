@@ -48,7 +48,7 @@ def download(tables: list[str] | None = None, force: bool = False) -> None:
             continue
         url = f"{BASE_URL}/{table}.csv.gz"
         print(f"  downloading {url}")
-        req = urllib.request.Request(url, headers={"User-Agent": "premier-league-ml/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "uefa-champions-league/1.0"})
         tmp = dest.with_suffix(".part")
         with urllib.request.urlopen(req, timeout=120) as resp, open(tmp, "wb") as fh:
             shutil.copyfileobj(resp, fh)
