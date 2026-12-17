@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Champions League: what the model expects</title>
+<meta name="description" content="Win, draw and loss chances for every upcoming Champions League game, from a model that checks itself after every result.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:#c9c9c4;color:#151514;margin:0}
+html,body{overflow-x:clip}
+:root{--ground:#c9c9c4;--ink:#151514;--mute:#55554f;--faint:#9a9a95;--line:#b1b1ac;--warm:#ff4a1c;
+ --wide:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+body{font:15px/1.5 var(--ui);letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.wide{font-family:var(--wide);font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.02em}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* readout strip */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.lamp{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.lamp b{flex:none;font:600 11px/1 var(--mono);letter-spacing:.2em;padding:6px 9px;border:1.5px solid var(--faint);color:var(--faint);border-radius:3px}
+.lamp.on b{background:var(--warm);border-color:var(--warm);color:#fff;box-shadow:0 0 0 4px rgba(255,74,28,.18),0 0 24px rgba(255,74,28,.55)}
+.strip .mono{font-size:12px;color:var(--mute)}
+
+/* front layer: the next game */
+.next{padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(24px,4vw,48px)}
+.next .when{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:18px}
+.next .when .mono{font-size:13px}
+.next h1{margin:0;font-weight:850;line-height:.9}
+.next h1 span{display:block}
+.next h1 .v{font:400 clamp(13px,1.5vw,17px)/1 var(--mono);letter-spacing:.14em;color:var(--mute);margin:.7em 0 .55em;text-transform:lowercase}
+.next .call{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-top:30px}
+.next .call p{margin:0;max-width:34ch;font-size:16px}
+.next .call p strong{font-weight:650}
+
+/* balances */
+.bal{display:inline-flex;flex-direction:column;align-items:center}
+.bal .beam{display:flex;align-items:flex-end;gap:var(--gap,10px);padding:0 4px 3px;border-bottom:2px solid var(--ink);transform-origin:50% 100%}
+.bal .pile{display:grid;grid-template-rows:repeat(5,var(--dot,5px));grid-auto-flow:column;grid-auto-columns:var(--dot,5px);gap:2px}
+.bal .pile i{border-radius:50%;background:var(--c,var(--faint))}
+.bal .fulcrum{width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:9px solid var(--ink);margin-top:-1px}
+.bal .nums{display:flex;justify-content:space-between;width:100%;margin-top:6px;font:12px/1 var(--mono);color:var(--mute);gap:10px}
+.bal .nums .pick{color:var(--ink);font-weight:600}
+.big .bal{--dot:clamp(7px,1vw,11px);--gap:clamp(12px,1.6vw,22px)}
+.big .bal .pile{gap:3px}
+.big .bal .nums{font-size:14px}
+
+/* the rest of the week, and the week after */
+section.week{padding:clamp(28px,5vw,56px) 0;border-top:1px solid var(--line)}
+.week h2{margin:0 0 4px;font-weight:800;font-size:clamp(22px,3.4vw,40px);line-height:1}
+.week .sub{color:var(--mute);margin:0 0 10px}
+.day{margin:26px 0 6px}
+.game{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(10px,2vw,28px);padding:14px 0;border-top:1px solid var(--line)}
+.game .t{font-weight:780;font-size:clamp(14px,1.9vw,22px);line-height:1.02;overflow-wrap:anywhere}
+.game .t.h{text-align:right}
+.game .t small{display:block;font:12px/1.4 var(--mono);text-transform:none;letter-spacing:0;color:var(--mute);margin-top:5px}
+.game .t:not(.fav){color:var(--mute)}
+.week.back .game{padding:9px 0}
+.week.back .game .t{font-size:clamp(12px,1.3vw,15px);font-weight:700}
+.week.back h2{color:var(--mute)}
+.week.back .bal{--dot:3px;--gap:7px}
+.week.back .bal .pile{gap:1px}
+
+/* the crowd */
+.crowd{position:relative;height:360svh;border-top:1px solid var(--line)}
+.crowd .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.crowd canvas{position:absolute;inset:0;width:100%;height:100%}
+.crowd .copy{position:absolute;left:0;right:0;top:clamp(20px,5vh,56px)}
+.crowd .copy h2{margin:8px 0 0;font-weight:850;font-size:clamp(26px,4.6vw,60px);line-height:.95;max-width:15ch}
+.crowd .copy p{margin:12px 0 0;color:var(--mute);max-width:44ch;font-size:14px}
+.crowd .names{position:absolute;inset:0;pointer-events:none}
+.crowd .nm{position:absolute;transform:translateX(-50%);text-align:center;opacity:0;padding:0 2px}
+.crowd .nm b{display:block;font:800 clamp(8px,1vw,12px)/1.05 var(--wide);font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.01em;overflow-wrap:anywhere}
+.crowd .nm span{display:block;font:600 clamp(12px,1.6vw,20px)/1.3 var(--mono)}
+.crowd .nm em{display:block;font:10px/1.3 var(--mono);font-style:normal;color:var(--mute)}
+.crowd .nm.lead span{color:var(--warm)}
+.crowd .verdict{position:absolute;left:0;right:0;bottom:clamp(14px,3vh,36px);opacity:0}
+.crowd .verdict p{margin:0;font-size:clamp(14px,1.6vw,18px);max-width:52ch}
+
+/* record */
+section.rec{padding:clamp(40px,7vw,96px) 0;border-top:1px solid var(--line)}
+.rec .score{font-weight:850;font-size:clamp(46px,10.5vw,148px);line-height:.88;margin:12px 0 18px}
+.rec .score small{display:block;font-size:.26em;color:var(--mute);letter-spacing:-.01em;margin-top:.3em}
+.ticks{display:flex;flex-wrap:wrap;gap:18px 24px;margin:24px 0 30px}
+.ticks .md{display:grid;grid-template-columns:repeat(9,11px);gap:3px;align-content:start}
+.ticks .md i{width:11px;height:11px;border:1.5px solid var(--ink);border-radius:2px}
+.ticks .md i.ok{background:var(--ink)}
+.ticks .md span{grid-column:1/-1;font:10px/1 var(--mono);letter-spacing:.12em;color:var(--mute);margin-bottom:5px}
+.rec .note{color:var(--mute);max-width:64ch}
+.rec ol{list-style:none;margin:10px 0 0;padding:0;max-width:640px}
+.rec li{padding:11px 0;border-top:1px solid var(--line)}
+.rec li .mono{color:var(--mute);font-size:12px}
+
+/* transfers */
+section.mkt{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
+.mkt h2{margin:8px 0 6px;font-weight:800;font-size:clamp(22px,3.4vw,40px);line-height:1}
+.mkt .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;margin-top:22px}
+.mkt table{width:100%;border-collapse:collapse;font-size:14px}
+.mkt td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
+.mkt td.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
+.mkt td small{display:block;color:var(--mute);font-size:12px}
+footer{padding-top:36px;padding-bottom:60px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.js [data-reveal]{opacity:0;transform:translate3d(0,18px,0);transition:opacity .7s var(--out),transform .7s var(--out);transition-delay:calc(var(--i,0)*60ms)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+@media (max-width:720px){
+ .strip #clock{display:none}
+ .next .call{grid-template-columns:1fr;justify-items:center}
+ .next .call p{justify-self:start}
+ .game{grid-template-columns:1fr 1fr;grid-template-areas:"h a" "b b";row-gap:12px}
+ .game .t.h{grid-area:h;text-align:left}.game .t.a{grid-area:a;text-align:right}.game .bal{grid-area:b;justify-self:center}
+}
+@media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<header class="wrap">
+ <div class="strip">
+  <span class="lamp" id="lamp"><b>ON AIR</b><span class="mono" id="lampText"></span></span>
+  <span class="mono" id="clock"></span>
+ </div>
+</header>
+<main id="app"></main>
+<footer class="wrap"><p>Every prediction is logged before kickoff and checked after the final whistle, and the model retrains on each new result.
+Probabilities, not promises. <a id="repo" href="#">Code and method</a>.</p><p class="mono" id="stamp"></p></footer>
+<script>
+const D = __DATA__;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = x => Math.round(x * 100);
+const eur = v => v >= 1e6 ? '€' + (v / 1e6).toFixed(v >= 1e8 ? 0 : 1) + 'm' : '€' + Math.round(v / 1e3) + 'k';
+const fmtDay = (iso, opts) => new Date(iso).toLocaleDateString(undefined, opts || {weekday: 'long', day: 'numeric', month: 'long'});
+const fmtTime = iso => new Date(iso).toLocaleTimeString(undefined, {hour: '2-digit', minute: '2-digit'});
+$('#repo').href = D.repo;
+$('#stamp').textContent = 'Model last run ' + new Date(D.updated).toLocaleString(undefined, {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
+
+/* a balance: 100 dots, one per percent, in three piles on a beam that tips toward the heavier side */
+function balance(g, warm) {
+  const n = [pct(g.h), pct(g.d)]; n.push(100 - n[0] - n[1]);
+  const p = [g.h, g.d, g.a], pick = p.indexOf(Math.max(...p));
+  const tilt = ((g.a - g.h) * 9).toFixed(2);
+  const piles = n.map((k, i) => {
+    const c = i === pick ? (warm ? 'var(--warm)' : 'var(--ink)') : (i === 1 ? 'var(--line)' : 'var(--faint)');
+    return `<span class="pile" style="--c:${c}">${'<i></i>'.repeat(Math.max(0, k))}</span>`;
+  }).join('');
+  const nums = n.map((k, i) => `<span class="${i === pick ? 'pick' : ''}">${i === 1 ? 'draw ' : ''}${k}%</span>`).join('');
+  return `<span class="bal" role="img" aria-label="${esc(g.home)} ${n[0]} percent, draw ${n[1]} percent, ${esc(g.away)} ${n[2]} percent">
+    <span class="beam" style="transform:rotate(${tilt}deg)">${piles}</span><span class="fulcrum"></span>
+    <span class="nums" aria-hidden="true">${nums}</span></span>`;
+}
+/* long club names get smaller so the wide face never runs off the screen */
+const fit = (name, base) => `font-size:calc(${base} * ${Math.min(1, 10 / Math.max(name.length, 1)).toFixed(3)})`;
+
+let html = '';
+const weeks = D.weeks || [];
+const first = weeks[0] && weeks[0].games[0];
+if (first) {
+  const homeFav = first.h >= first.a, fav = homeFav ? first.home : first.away, favP = Math.max(first.h, first.a);
+  html += `<section class="wrap next big">
+    <div class="when"><span class="label">Next kickoff · ${esc(weeks[0].label)}</span>
+      <span class="mono">${first.kickoff ? fmtDay(first.kickoff) + ', ' + fmtTime(first.kickoff) + ' your time' : esc(first.date)}</span></div>
+    <h1 class="wide"><span style="${fit(first.home, 'clamp(44px,13vw,140px)')}">${esc(first.home)}</span><span class="v">versus</span><span style="${fit(first.away, 'clamp(44px,13vw,140px)')}">${esc(first.away)}</span></h1>
+    <div class="call"><p>The model leans to <strong>${esc(fav)}</strong>, ${pct(favP)} in 100.
+      Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}.</p>${balance(first, true)}</div>
+  </section>`;
+}
+weeks.forEach((w, wi) => {
+  const games = wi === 0 ? w.games.slice(1) : w.games;
+  if (!games.length) return;
+  const days = {};
+  games.forEach(g => (days[g.date] = days[g.date] || []).push(g));
+  html += `<section class="week ${wi > 0 ? 'back' : ''}"><div class="wrap">
+    <h2 class="wide">${esc(w.label)}${wi === 0 ? ', the other games' : ''}</h2>
+    <p class="sub">${wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent.' : 'Further off: these will move as the results of the week before come in.'}</p>`;
+  Object.entries(days).forEach(([d, gs]) => {
+    html += `<div class="day label">${fmtDay(d + 'T12:00:00Z')}</div>`;
+    gs.forEach((g, i) => {
+      const hf = g.h >= g.a, t = g.kickoff ? fmtTime(g.kickoff) : '';
+      html += `<div class="game" data-reveal style="--i:${i % 6}">
+        <div class="t h wide ${hf ? 'fav' : ''}">${esc(g.home)}<small>${t}${g.live ? ' · <b style="color:var(--warm)">live now</b>' : ''}</small></div>
+        ${balance(g, false)}
+        <div class="t a wide ${hf ? '' : 'fav'}">${esc(g.away)}<small>likely ${esc(g.score)}</small></div></div>`;
+    });
+  });
+  html += `</div></section>`;
+});
+
+if (D.crowd) {
+  const c = D.crowd, lead = c.clubs[0];
+  html += `<section class="crowd" id="crowd" aria-label="Who wins the Champions League: season simulation">
+    <div class="pin"><canvas aria-hidden="true"></canvas>
+      <div class="copy wrap"><span class="label">The rest of the season, simulated 5,000 times</span>
+        <h2 class="wide">One dot, one ending in every thousand</h2>
+        <p>The remaining league games use the model's own odds. The knockout bracket is seeded without the real draw, so read these as rough.</p></div>
+      <div class="names" aria-hidden="true"></div>
+      <div class="verdict wrap"><p><strong>${esc(lead.club)}</strong> lift it in ${Math.round(lead.win * 1000)} of every 1,000.
+        <span class="restline"></span></p></div>
+      <table class="sr"><caption>Chance of winning the Champions League</caption>
+        ${c.clubs.map(r => `<tr><th>${esc(r.club)}</th><td>${pct(r.win)}%</td></tr>`).join('')}<tr><th>Everyone else</th><td>${pct(c.rest)}%</td></tr></table>
+    </div></section>`;
+}
+
+if (D.record) {
+  const r = D.record, byMd = [];
+  let prev = null;
+  r.games.forEach(g => { const d = new Date(g.d); if (!prev || d - prev > 4 * 864e5) byMd.push([]); prev = d; byMd[byMd.length - 1].push(g); });
+  html += `<section class="rec"><div class="wrap">
+    <span class="label">This season so far</span>
+    <div class="score wide" data-reveal>${r.right} of ${r.n}<small>results called right</small></div>
+    <div class="ticks" role="img" aria-label="${r.right} of ${r.n} results called right; filled squares are correct calls">${byMd.map((m, i) =>
+      `<div class="md" data-reveal style="--i:${i}"><span>MD${i + 1}</span>${m.map(g => `<i class="${g.ok ? 'ok' : ''}" title="${esc(g.t)} · gave it ${pct(g.p)}%"></i>`).join('')}</div>`).join('')}</div>
+    <p class="note">${r.live ? '' : 'These games were played before the system went live, so each one was replayed using only what was known before its kickoff. Live calls start with the next matchday. '}
+      Its probabilities score ${r.log_loss} on log loss${r.elo_log_loss ? `; a plain Elo rating scores ${r.elo_log_loss}` : ''} (lower is better).
+      ${D.backtest ? `Over the five seasons before this one it called ${(D.backtest.accuracy * 100).toFixed(1)}% of ${D.backtest.n} games right.` : ''}</p>
+    <span class="label" style="display:block;margin-top:34px">Where it was most wrong</span>
+    <ol>${r.misses.map(m => `<li><b>${esc(m.home)} ${esc(m.score)} ${esc(m.away)}</b><br><span class="mono">${fmtDay(m.d + 'T12:00:00Z', {day: 'numeric', month: 'short'})} · it gave that result ${Math.max(1, pct(m.p))}%</span></li>`).join('')}</ol>
+  </div></section>`;
+}
+
+if (D.risers) {
+  const who = p => `<td><b>${esc(p.name)}</b><small>${esc(p.club)}, ${Math.round(p.age)}</small></td>`;
+  html += `<section class="mkt"><div class="wrap"><span class="label">Transfer market${D.transfer_date ? ', from values on ' + fmtDay(D.transfer_date + 'T12:00:00Z', {day: 'numeric', month: 'long', year: 'numeric'}) : ''}</span>
+    <h2 class="wide">Who gets dearer, who leaves</h2>
+    <div class="cols"><table><tr><td class="label">June value → a year later</td><td></td></tr>${D.risers.map(p => `<tr>${who(p)}<td class="n">${eur(p.value)} → ${eur(p.pred_value)}</td></tr>`).join('')}</table>
+    <table><tr><td class="label">Chance of changing club within a year</td><td></td></tr>${D.movers.map(p => `<tr>${who(p)}<td class="n">${pct(p.p_move)}%</td></tr>`).join('')}</table></div>
+  </div></section>`;
+}
+$('#app').innerHTML = html;
+
+/* lamp and clock */
+const kicks = weeks.flatMap(w => w.games).filter(g => g.kickoff);
+const anyLive = kicks.some(g => g.live);
+function tick() {
+  const now = new Date();
+  $('#clock').textContent = now.toLocaleTimeString(undefined, {hour: '2-digit', minute: '2-digit', second: '2-digit'});
+  const lamp = $('#lamp');
+  if (anyLive) { lamp.classList.add('on'); $('#lampText').textContent = 'a Champions League game is on'; return; }
+  const nxt = kicks.map(g => new Date(g.kickoff)).filter(d => d > now).sort((a, b) => a - b)[0];
+  if (!nxt) { $('#lampText').textContent = 'no games scheduled'; return; }
+  const s = (nxt - now) / 1000, d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+  $('#lampText').textContent = `next kickoff in ${d ? d + 'd ' : ''}${h}h ${String(m).padStart(2, '0')}m`;
+}
+tick(); setInterval(tick, 1000);
+
+/* reveals */
+(() => {
+  const els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('is-in')); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+  els.forEach(e => io.observe(e));
+  setTimeout(() => els.forEach(e => e.classList.add('is-in')), 2500);
+})();
+
+/* the crowd: 1,000 simulated seasons sort themselves into the clubs that win them.
+   0.00-0.10  the crowd stands scattered
+   0.10-0.85  each dot walks to its club's column (staggered)
+   0.62-0.78  names and shares appear
+   0.72-0.80  the verdict line
+   0.80-1.00  hold */
+(() => {
+  const sec = $('#crowd'); if (!sec) return;
+  const cv = sec.querySelector('canvas'), ctx = cv.getContext('2d'), names = sec.querySelector('.names'), verdict = sec.querySelector('.verdict');
+  const short = {'Paris Saint-Germain': 'PSG', 'Borussia Dortmund': 'Dortmund', 'Manchester City': 'Man City', 'Bayern Munich': 'Bayern',
+                 'Internazionale': 'Inter', 'Atlético Madrid': 'Atlético', 'Real Madrid': 'Real Madrid', 'Bayer Leverkusen': 'Leverkusen'};
+  let cols = [];
+  const narrow = () => cv.clientWidth < 640;
+  function makeCols() {
+    const k = narrow() ? 5 : 8;
+    cols = D.crowd.clubs.slice(0, k).map(c => ({...c, n: Math.round(c.win * 1000)}));
+    cols.push({club: 'Everyone else', n: Math.max(0, 1000 - cols.reduce((s, c) => s + c.n, 0)), rest: true});
+  }
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), range = (v, a, b) => clamp((v - a) / (b - a));
+  const ease = t => 1 - (1 - t) ** 3;
+  let dots = [], W = 0, H = 0, dpr = 1, last = -1, labels = [];
+  function layout() {
+    let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    dpr = Math.min(2, devicePixelRatio || 1);
+    W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr;
+    makeCols();
+    const pad = Math.max(16, (W - 1240) / 2 + Math.min(48, W * 0.04)), colW = (W - pad * 2) / cols.length, per = narrow() ? 8 : 10;
+    const cell = Math.min(colW * 0.86 / per, 9), r = cell * 0.36;
+    const base = H - Math.max(118, H * 0.2);
+    names.innerHTML = ''; dots = [];
+    cols.forEach((c, ci) => {
+      const cx = pad + colW * (ci + 0.5), x0 = cx - per * cell / 2;
+      for (let k = 0; k < c.n; k++) {
+        dots.push({sx: pad + rnd() * (W - 2 * pad), sy: H * 0.36 + rnd() * H * 0.42,
+                   tx: x0 + (k % per) * cell + cell / 2, ty: base - Math.floor(k / per) * cell - cell / 2,
+                   d: rnd() * 0.3, lead: ci === 0, rest: !!c.rest, r});
+      }
+      const nm = document.createElement('div');
+      nm.className = 'nm' + (ci === 0 ? ' lead' : '');
+      nm.style.left = cx + 'px'; nm.style.top = (base + 10) + 'px'; nm.style.width = colW + 'px';
+      const nmText = narrow() ? (short[c.club] || c.club) : c.club;
+      nm.innerHTML = `<span>${Math.round(c.n / 10)}%</span><b>${esc(nmText)}</b>${c.rest || narrow() ? '' : `<em>Elo ${c.elo}</em>`}`;
+      names.appendChild(nm);
+    });
+    labels = [...names.children];
+    const rest = cols[cols.length - 1], others = D.crowd.clubs.length + D.crowd.rest_n - (cols.length - 1);
+    sec.querySelector('.restline').textContent = `The ${others} clubs not shown win ${rest.n} between them.`;
+    last = -1;
+  }
+  function draw(p) {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    for (const o of dots) {
+      const t = ease(range(p, 0.1 + o.d, 0.55 + o.d));
+      ctx.fillStyle = o.lead && t > 0.98 ? '#ff4a1c' : (o.rest ? '#8f8f8a' : '#151514');
+      ctx.beginPath(); ctx.arc(o.sx + (o.tx - o.sx) * t, o.sy + (o.ty - o.sy) * t, o.r, 0, 6.2832); ctx.fill();
+    }
+    const lab = range(p, 0.62, 0.78);
+    labels.forEach(n => n.style.opacity = lab);
+    verdict.style.opacity = range(p, 0.72, 0.8);
+  }
+  function frame() {
+    const rect = sec.getBoundingClientRect(), vh = innerHeight;
+    if (rect.bottom > 0 && rect.top < vh) {
+      const p = clamp(-rect.top / Math.max(1, rect.height - vh));
+      if (Math.abs(p - last) > 0.0004) { last = p; draw(p); }
+    }
+    requestAnimationFrame(frame);
+  }
+  layout(); addEventListener('resize', layout);
+  requestAnimationFrame(frame);
+})();
+</script></body></html>
