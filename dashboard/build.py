@@ -190,7 +190,7 @@ def league(comp: str, lineups: dict) -> dict | None:
                                seasons=len(cfg.get("test_seasons") or []))
         out["specs"] = dict(
             games=specs.match_model(cfg, run.get("trained_on"), f"{info['name']} games only (the ratings use every "
-                                    "competition)", cfg.get("backtest"), None),
+                                    "competition)", cfg.get("backtest"), _json(STATE_DIR / "model_config.json").get("elo")),
             outlook=specs.league_outlook(sims, info), record=specs.record(info["name"]), lineups=specs.lineups())
     return out
 

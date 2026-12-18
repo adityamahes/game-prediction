@@ -116,7 +116,8 @@ def match_model(cfg: dict, trained_on: int | None, scope_text: str, backtest_row
                         accuracy=_clean(bt.get("accuracy")), log_loss=_clean(bt.get("log_loss")), rps=_clean(bt.get("rps"))),
     )
     if backtest_rows:
-        d["compared"] = [dict(model=r["model"], log_loss=_clean(r.get("log_loss")), accuracy=_clean(r.get("accuracy")))
+        d["compared"] = [dict(model=r["model"], log_loss=_clean(r.get("log_loss")), accuracy=_clean(r.get("accuracy")),
+                              lookback=r.get("lookback"), half_life=_clean(r.get("half_life")))
                          for r in backtest_rows][:8]
     if elo:
         d["elo"] = {k: _clean(v) for k, v in elo.items()}
