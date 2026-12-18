@@ -34,6 +34,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .next .when .mono{font-size:13px}
 .next h1{margin:0;font-weight:850;line-height:.9}
 .next h1 span{display:block}
+.next h1 .nm{white-space:nowrap;font-size:clamp(44px,13vw,140px)}
 .next h1 .v{font:400 clamp(13px,1.5vw,17px)/1 var(--mono);letter-spacing:.14em;color:var(--mute);margin:.7em 0 .55em;text-transform:lowercase}
 .next .call{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-top:30px}
 .next .call p{margin:0;max-width:34ch;font-size:16px}
@@ -153,8 +154,6 @@ function balance(g, warm) {
     <span class="beam" style="transform:rotate(${tilt}deg)">${piles}</span><span class="fulcrum"></span>
     <span class="nums" aria-hidden="true">${nums}</span></span>`;
 }
-/* long club names get smaller so the wide face never runs off the screen */
-const fit = (name, base) => `font-size:calc(${base} * ${Math.min(1, 10 / Math.max(name.length, 1)).toFixed(3)})`;
 
 let html = '';
 const weeks = D.weeks || [];
@@ -164,7 +163,7 @@ if (first) {
   html += `<section class="wrap next big">
     <div class="when"><span class="label">Next kickoff · ${esc(weeks[0].label)}</span>
       <span class="mono">${first.kickoff ? fmtDay(first.kickoff) + ', ' + fmtTime(first.kickoff) + ' your time' : esc(first.date)}</span></div>
-    <h1 class="wide"><span style="${fit(first.home, 'clamp(44px,13vw,140px)')}">${esc(first.home)}</span><span class="v">versus</span><span style="${fit(first.away, 'clamp(44px,13vw,140px)')}">${esc(first.away)}</span></h1>
+    <h1 class="wide"><span class="nm">${esc(first.home)}</span><span class="v">versus</span><span class="nm">${esc(first.away)}</span></h1>
     <div class="call"><p>The model leans to <strong>${esc(fav)}</strong>, ${pct(favP)} in 100.
       Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}.</p>${balance(first, true)}</div>
   </section>`;
@@ -232,6 +231,18 @@ if (D.risers) {
 }
 $('#app').innerHTML = html;
 
+/* long club names shrink until they fit on one line; measured after the wide face has loaded */
+function fitNames() {
+  document.querySelectorAll('.next h1 .nm').forEach(el => {
+    el.style.fontSize = '';
+    const room = el.parentElement.clientWidth, need = el.scrollWidth;
+    if (need > room) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * room / need * 0.98) + 'px';
+  });
+}
+fitNames();
+if (document.fonts) document.fonts.ready.then(fitNames);
+addEventListener('resize', fitNames);
+
 /* lamp and clock */
 const kicks = weeks.flatMap(w => w.games).filter(g => g.kickoff);
 const anyLive = kicks.some(g => g.live);
@@ -296,8 +307,7 @@ tick(); setInterval(tick, 1000);
       const nm = document.createElement('div');
       nm.className = 'nm' + (ci === 0 ? ' lead' : '');
       nm.style.left = cx + 'px'; nm.style.top = (base + 10) + 'px'; nm.style.width = colW + 'px';
-      const nmText = narrow() ? (short[c.club] || c.club) : c.club;
-      nm.innerHTML = `<span>${Math.round(c.n / 10)}%</span><b>${esc(nmText)}</b>${c.rest || narrow() ? '' : `<em>Elo ${c.elo}</em>`}`;
+      nm.innerHTML = `<span>${Math.round(c.n / 10)}%</span><b>${esc(short[c.club] || c.club)}</b>${c.rest || narrow() ? '' : `<em>Elo ${c.elo}</em>`}`;
       names.appendChild(nm);
     });
     labels = [...names.children];
