@@ -1,72 +1,72 @@
 # Champions League predictions
 
-_Updated 2026-12-18 05:23 UTC. Results through 17 Dec 2026. Model: boosted_trees trained on 4245 games (see [how it works](../README.md))._
+_Updated 2026-12-18 12:05 UTC. Results through 17 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
 | Date | Home | Away | Home win | Draw | Away win | Likely score | xG |
 |---|---|---|---|---|---|---|---|
-| Tue 19 Jan | Bodo/Glimt | Atlético Madrid | 24% | 15% | **61%** | 1-1 | 1.3-1.8 |
-| Tue 19 Jan | Galatasaray | Feyenoord Rotterdam | **69%** | 15% | 16% | 1-1 | 2.0-1.1 |
-| Tue 19 Jan | AEK Athens | AS Roma | 30% | 18% | **52%** | 1-1 | 1.4-1.6 |
-| Tue 19 Jan | Lille | Slovan Bratislava | **78%** | 12% | 10% | 2-0 | 2.4-0.7 |
-| Tue 19 Jan | Internazionale | Liverpool | **49%** | 10% | 41% | 1-1 | 1.8-1.4 |
-| Tue 19 Jan | VfB Stuttgart | Club Brugge | **46%** | 19% | 35% | 1-1 | 1.5-1.5 |
-| Tue 19 Jan | Real Madrid | LASK Linz | **84%** | 9% | 7% | 3-0 | 3.2-0.8 |
-| Tue 19 Jan | Aston Villa | Borussia Dortmund | **47%** | 14% | 40% | 1-1 | 1.6-1.4 |
-| Tue 19 Jan | FC Porto | Slavia Prague | **73%** | 14% | 13% | 2-0 | 2.3-0.9 |
-| Wed 20 Jan | Sabah FK | Napoli | 19% | 14% | **68%** | 0-2 | 0.8-2.2 |
-| Wed 20 Jan | Fenerbahce | Villarreal | **47%** | 21% | 32% | 1-1 | 1.7-1.3 |
-| Wed 20 Jan | Viking FK | PSV Eindhoven | 31% | 25% | **44%** | 1-1 | 1.4-1.9 |
-| Wed 20 Jan | Como | Paris Saint-Germain | 23% | 14% | **63%** | 1-2 | 1.2-2.0 |
-| Wed 20 Jan | Real Betis | Arsenal | 20% | 12% | **68%** | 1-2 | 1.1-2.0 |
-| Wed 20 Jan | RB Leipzig | Shakhtar Donetsk | **70%** | 17% | 13% | 1-1 | 1.9-1.1 |
-| Wed 20 Jan | Lens | Manchester City | 16% | 10% | **74%** | 0-2 | 1.0-2.2 |
-| Wed 20 Jan | Sporting CP | Barcelona | 24% | 12% | **64%** | 1-2 | 1.2-2.2 |
-| Wed 20 Jan | Manchester United | Bayern Munich | 30% | 13% | **57%** | 1-2 | 1.1-2.1 |
-| Wed 27 Jan | Slovan Bratislava | Internazionale | 14% | 12% | **75%** | 0-3 | 0.6-3.2 |
-| Wed 27 Jan | Shakhtar Donetsk | Real Madrid | 15% | 10% | **75%** | 0-2 | 0.9-2.7 |
-| Wed 27 Jan | Napoli | Viking FK | **72%** | 11% | 17% | 1-1 | 2.0-1.1 |
-| Wed 27 Jan | Feyenoord Rotterdam | RB Leipzig | 26% | 19% | **55%** | 1-1 | 1.4-1.6 |
-| Wed 27 Jan | Club Brugge | Bodo/Glimt | **61%** | 17% | 22% | 1-1 | 1.8-1.2 |
-| Wed 27 Jan | Barcelona | Como | **78%** | 12% | 10% | 2-0 | 2.9-0.9 |
-| Wed 27 Jan | Borussia Dortmund | AEK Athens | **83%** | 8% | 9% | 2-0 | 2.5-0.9 |
-| Wed 27 Jan | Paris Saint-Germain | Galatasaray | **79%** | 11% | 10% | 2-0 | 2.8-0.9 |
-| Wed 27 Jan | Arsenal | Sabah FK | **92%** | 3% | 4% | 4-0 | 4.6-0.5 |
-| Wed 27 Jan | AS Roma | Lille | **66%** | 15% | 19% | 2-1 | 2.1-1.0 |
-| Wed 27 Jan | Bayern Munich | Real Betis | **76%** | 10% | 14% | 2-0 | 2.4-0.9 |
-| Wed 27 Jan | Villarreal | Manchester United | **40%** | 24% | 37% | 1-1 | 1.6-1.3 |
-| Wed 27 Jan | PSV Eindhoven | VfB Stuttgart | **50%** | 24% | 26% | 1-1 | 2.0-1.1 |
-| Wed 27 Jan | Slavia Prague | Aston Villa | 22% | 13% | **66%** | 1-1 | 1.1-2.0 |
-| Wed 27 Jan | Manchester City | Sporting CP | **66%** | 11% | 23% | 2-1 | 2.0-1.1 |
-| Wed 27 Jan | Liverpool | Lens | **83%** | 8% | 9% | 2-0 | 2.5-0.9 |
-| Wed 27 Jan | LASK Linz | FC Porto | 28% | 19% | **53%** | 1-1 | 1.4-1.5 |
-| Wed 27 Jan | Atlético Madrid | Fenerbahce | **65%** | 17% | 18% | 2-1 | 2.2-1.0 |
+| Tue 19 Jan | Bodo/Glimt | Atlético Madrid | 23% | 17% | **60%** | 1-2 | 1.2-2.2 |
+| Tue 19 Jan | Galatasaray | Feyenoord Rotterdam | **56%** | 18% | 26% | 2-1 | 2.1-1.3 |
+| Tue 19 Jan | AEK Athens | AS Roma | 30% | 18% | **52%** | 1-1 | 1.4-2.0 |
+| Tue 19 Jan | Lille | Slovan Bratislava | **75%** | 13% | 12% | 2-0 | 2.5-0.8 |
+| Tue 19 Jan | Internazionale | Liverpool | **41%** | 19% | 40% | 1-1 | 1.7-1.6 |
+| Tue 19 Jan | VfB Stuttgart | Club Brugge | 38% | 20% | **42%** | 1-1 | 1.5-1.5 |
+| Tue 19 Jan | Real Madrid | LASK Linz | **94%** | 4% | 2% | 4-0 | 4.7-0.7 |
+| Tue 19 Jan | Aston Villa | Borussia Dortmund | **48%** | 19% | 33% | 1-1 | 1.8-1.5 |
+| Tue 19 Jan | FC Porto | Slavia Prague | **75%** | 13% | 12% | 2-0 | 2.7-0.9 |
+| Wed 20 Jan | Sabah FK | Napoli | 18% | 16% | **67%** | 1-2 | 1.0-2.3 |
+| Wed 20 Jan | Fenerbahce | Villarreal | **48%** | 19% | 33% | 1-1 | 1.8-1.5 |
+| Wed 20 Jan | Viking FK | PSV Eindhoven | 26% | 16% | **59%** | 1-2 | 1.6-2.5 |
+| Wed 20 Jan | Como | Paris Saint-Germain | 26% | 17% | **57%** | 1-2 | 1.4-2.2 |
+| Wed 20 Jan | Real Betis | Arsenal | 18% | 15% | **66%** | 1-2 | 1.1-2.4 |
+| Wed 20 Jan | RB Leipzig | Shakhtar Donetsk | **58%** | 17% | 25% | 2-1 | 2.2-1.3 |
+| Wed 20 Jan | Lens | Manchester City | 13% | 13% | **74%** | 0-2 | 1.0-2.7 |
+| Wed 20 Jan | Sporting CP | Barcelona | 18% | 15% | **67%** | 1-2 | 1.2-2.5 |
+| Wed 20 Jan | Manchester United | Bayern Munich | 21% | 17% | **62%** | 1-2 | 1.1-2.2 |
+| Wed 27 Jan | Slovan Bratislava | Internazionale | 5% | 8% | **87%** | 0-3 | 0.7-3.4 |
+| Wed 27 Jan | Shakhtar Donetsk | Real Madrid | 10% | 11% | **79%** | 0-2 | 0.9-3.0 |
+| Wed 27 Jan | Napoli | Viking FK | **66%** | 16% | 18% | 2-1 | 2.3-1.1 |
+| Wed 27 Jan | Feyenoord Rotterdam | RB Leipzig | 29% | 19% | **53%** | 1-1 | 1.3-1.9 |
+| Wed 27 Jan | Club Brugge | Bodo/Glimt | **52%** | 19% | 29% | 1-1 | 1.9-1.3 |
+| Wed 27 Jan | Barcelona | Como | **86%** | 7% | 7% | 3-1 | 3.9-1.0 |
+| Wed 27 Jan | Borussia Dortmund | AEK Athens | **79%** | 11% | 10% | 2-0 | 3.0-0.9 |
+| Wed 27 Jan | Paris Saint-Germain | Galatasaray | **74%** | 13% | 13% | 2-1 | 2.8-1.0 |
+| Wed 27 Jan | Arsenal | Sabah FK | **95%** | 3% | 2% | 4-0 | 4.6-0.6 |
+| Wed 27 Jan | AS Roma | Lille | **68%** | 15% | 16% | 2-0 | 2.3-1.0 |
+| Wed 27 Jan | Bayern Munich | Real Betis | **71%** | 15% | 15% | 2-0 | 2.4-0.9 |
+| Wed 27 Jan | Villarreal | Manchester United | **50%** | 19% | 32% | 1-1 | 1.8-1.4 |
+| Wed 27 Jan | PSV Eindhoven | VfB Stuttgart | **62%** | 16% | 22% | 2-1 | 2.4-1.3 |
+| Wed 27 Jan | Slavia Prague | Aston Villa | 15% | 15% | **70%** | 0-2 | 0.9-2.4 |
+| Wed 27 Jan | Manchester City | Sporting CP | **64%** | 16% | 20% | 2-1 | 2.3-1.2 |
+| Wed 27 Jan | Liverpool | Lens | **75%** | 13% | 12% | 2-0 | 2.7-0.9 |
+| Wed 27 Jan | LASK Linz | FC Porto | 25% | 18% | **57%** | 1-2 | 1.3-2.1 |
+| Wed 27 Jan | Atlético Madrid | Fenerbahce | **64%** | 16% | 20% | 2-1 | 2.4-1.2 |
 
 ## Season outlook (simulated 5,000 times)
 
 | Club | Pts (P) | Top 8 | Play-off | Out | Quarter-final | Final | **Win** |
 |---|---|---|---|---|---|---|---|
-| Barcelona | 15 (6) | 100% | 0% | 0% | 86% | 46% | **26%** |
-| Real Madrid | 18 (6) | 100% | 0% | 0% | 82% | 41% | **26%** |
-| Paris Saint-Germain | 14 (6) | 98% | 2% | 0% | 85% | 38% | **20%** |
-| Arsenal | 11 (6) | 81% | 19% | 0% | 75% | 23% | **12%** |
-| Borussia Dortmund | 13 (6) | 84% | 16% | 0% | 59% | 10% | **3%** |
-| Manchester City | 10 (6) | 44% | 56% | 0% | 48% | 8% | **3%** |
-| Bayern Munich | 8 (6) | 12% | 82% | 6% | 34% | 6% | **2%** |
-| Como | 13 (6) | 45% | 55% | 0% | 43% | 5% | **2%** |
-| Internazionale | 9 (6) | 34% | 65% | 1% | 35% | 4% | **1%** |
-| Liverpool | 12 (6) | 76% | 24% | 0% | 47% | 4% | **1%** |
-| Aston Villa | 10 (6) | 30% | 69% | 0% | 34% | 4% | **1%** |
-| FC Porto | 9 (6) | 18% | 77% | 4% | 26% | 3% | **1%** |
-| Real Betis | 13 (6) | 32% | 68% | 0% | 26% | 2% | **1%** |
-| Atlético Madrid | 8 (6) | 4% | 85% | 11% | 19% | 2% | **0%** |
-| Sporting CP | 11 (6) | 13% | 87% | 0% | 20% | 2% | **0%** |
-| AS Roma | 6 (6) | 0% | 63% | 37% | 9% | 1% | **0%** |
-| Galatasaray | 10 (6) | 6% | 91% | 3% | 13% | 1% | **0%** |
-| Club Brugge | 9 (6) | 11% | 79% | 10% | 11% | 1% | **0%** |
-| Villarreal | 9 (6) | 6% | 76% | 19% | 10% | 0% | **0%** |
-| PSV Eindhoven | 5 (6) | 0% | 32% | 68% | 4% | 0% | **0%** |
+| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 43% | **27%** |
+| Barcelona | 15 (6) | 100% | 0% | 0% | 85% | 45% | **24%** |
+| Paris Saint-Germain | 14 (6) | 97% | 3% | 0% | 84% | 38% | **20%** |
+| Arsenal | 11 (6) | 81% | 19% | 0% | 71% | 21% | **11%** |
+| Borussia Dortmund | 13 (6) | 87% | 13% | 0% | 60% | 10% | **3%** |
+| Manchester City | 10 (6) | 52% | 48% | 0% | 50% | 8% | **3%** |
+| Bayern Munich | 8 (6) | 11% | 84% | 5% | 34% | 7% | **2%** |
+| Liverpool | 12 (6) | 79% | 21% | 0% | 50% | 5% | **2%** |
+| Como | 13 (6) | 37% | 63% | 0% | 40% | 4% | **1%** |
+| Aston Villa | 10 (6) | 37% | 63% | 0% | 38% | 4% | **1%** |
+| Internazionale | 9 (6) | 29% | 70% | 1% | 32% | 4% | **1%** |
+| FC Porto | 9 (6) | 25% | 73% | 2% | 29% | 3% | **1%** |
+| Real Betis | 13 (6) | 29% | 71% | 0% | 26% | 2% | **1%** |
+| Sporting CP | 11 (6) | 9% | 91% | 0% | 19% | 2% | **1%** |
+| Atlético Madrid | 8 (6) | 3% | 88% | 9% | 19% | 2% | **0%** |
+| Galatasaray | 10 (6) | 6% | 92% | 2% | 13% | 1% | **0%** |
+| AS Roma | 6 (6) | 0% | 71% | 29% | 9% | 1% | **0%** |
+| Villarreal | 9 (6) | 5% | 77% | 17% | 10% | 1% | **0%** |
+| Bodo/Glimt | 7 (6) | 0% | 29% | 71% | 3% | 0% | **0%** |
+| Club Brugge | 9 (6) | 10% | 80% | 10% | 11% | 0% | **0%** |
 
 _Knockout bracket is approximate (seeded path, no draw randomness)._
 
@@ -108,8 +108,8 @@ Latest results vs predictions:
 
 ## What it has learned
 
-- Calibration from 108 live + 753 backtest predictions: temperature 1.065 (more spread-out probabilities), draw shift -0.193; log loss 0.90043 -> 0.89855
-- Backtest (2021, 2022, 2023, 2024, 2025): 59.6% correct, log loss 0.898 on 753 games
+- Calibration from 108 live + 753 backtest predictions: temperature 1.083 (more spread-out probabilities), draw shift -0.227; log loss 0.90121 -> 0.89858
+- Backtest (2021, 2022, 2023, 2024, 2025): 59.4% correct, log loss 0.899 on 753 games
 - Elo: K=28, home advantage 75 points, European games weigh x1.6, 10% pulled back to league average each summer
 
 ## Strongest clubs in this season's Champions League (Elo)

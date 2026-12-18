@@ -1,8 +1,8 @@
 {
- "model": "boosted_trees",
- "trained_on": 4245,
- "scope": "euro",
+ "model": "poisson_goals",
+ "trained_on": 1480,
+ "scope": "ucl",
  "lookback": 10,
- "updated": "2026-12-18T05:23:35.412136",
+ "updated": "2026-12-18T12:05:11.357988",
  "sims": 5000
 }
