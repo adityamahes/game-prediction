@@ -360,7 +360,7 @@ def build(games: pd.DataFrame, params: dict | None = None, synthetic: bool | Non
         feats = feats.merge(r, on=["game_id", f"{side}_club_id"], how="left")
     if not synthetic:
         ef = espn_lineup_features()
-        for side in ("home", "away"):
+        for side in ("home", "away") if {"side", "game_id"} <= set(ef.columns) else ():
             e = ef[ef.side == side].drop(columns="side").set_index("game_id")
             for c in ("xi_value", "xi_vs_usual", "regulars_missing"):
                 col = f"{side}_{c}"

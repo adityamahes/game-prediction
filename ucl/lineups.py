@@ -351,4 +351,5 @@ def projected_xis(cache: dict | None = None, values: dict | None = None) -> pd.D
             if side:
                 rows.append(dict(game_id=-k, side=side, xi_value=st["xi_value"], xi_vs_usual=st["xi_vs_usual"],
                                  regulars_missing=st["regulars_missing"]))
-    return pd.DataFrame(rows).drop_duplicates(["game_id", "side"], keep="last")
+    cols = ["game_id", "side", "xi_value", "xi_vs_usual", "regulars_missing"]
+    return pd.DataFrame(rows, columns=cols).drop_duplicates(["game_id", "side"], keep="last")
