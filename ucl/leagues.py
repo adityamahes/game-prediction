@@ -129,11 +129,10 @@ def _predict(rows, model, elo, gm, cal, names, cfg, when: str):
 
 def blocks(dates) -> list[pd.Timestamp]:
     """Start dates of match weeks (games less than 3 days apart belong together)."""
-    out, last = [], None
+    out = []
     for d in sorted(pd.to_datetime(pd.Series(dates).unique())):
-        if last is None or (d - last).days > 3:
+        if not out or (d - out[-1]).days > 3:  # at most four days per block, so the model is refit at least weekly
             out.append(d)
-        last = d
     return out
 
 
