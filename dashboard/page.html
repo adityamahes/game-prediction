@@ -296,19 +296,25 @@ function teamInfo(t, g, open) {
   core += row('Plays', home ? `<b>Home</b>${t.venue ? ' · ' + esc(t.venue) : ''}` : '<b>Away</b>');
   const st = t.standing, lg = t.league;
   let standing = '';
-  if (st && st.rank) standing = `<b>${ord(st.rank)}</b>${st.of ? ' of ' + st.of : ''}${st.pts != null ? ' · ' + st.pts + ' pts' : ''}`;
+  if (st && st.rank) {
+    const wdl = (t.espn_record || '').split('-'), ss = t.stats || {};
+    standing = `<b>${ord(st.rank)}</b>${st.of ? ' of ' + st.of : ''}${st.pts != null ? ' · ' + st.pts + ' pts' : ''}`
+      + (wdl.length === 3 ? ` · ${wdl[0]}W ${wdl[1]}D ${wdl[2]}L` : '')
+      + (ss['Total Goals'] != null && ss['Goals Against'] != null ? ` · ${ss['Total Goals']}–${ss['Goals Against']}` : '');
+  }
   else if (lg && g.compKey !== 'champions-league') standing = `<b>${ord(lg.pos)}</b> of ${lg.of} · ${lg.pts} pts`;
   core += row('Table', standing);
   if (lg && g.compKey === 'champions-league') core += row('League', `${ord(lg.pos)} in ${esc(lg.name)} · ${lg.pts} pts`);
   if (t.form && t.form.length) core += row('Form', chips(t.form) + '<span class="hint">all comps, latest right</span>');
   more += row(home ? 'At home' : 'Away', rec(t.rec) ? rec(t.rec) + ' <span class="hint">this season</span>' : '');
   if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${t.l10.cs} clean sheets · ${t.l10.btts} both scored · ${t.l10.o25} over 2.5`);
-  const sc = [t.goals ? `${esc(t.goals.name)} ${t.goals.n ?? ''} goals` : '', t.assists ? `${esc(t.assists.name)} ${t.assists.n ?? ''} assists` : ''].filter(Boolean).join(' · ');
-  more += row('Top', sc);
+  const pl = (n, w) => n == null ? '' : `${n} ${w}${n === 1 ? '' : 's'}`;
+  const sc = [t.goals ? `${esc(t.goals.name)} ${pl(t.goals.n, 'goal')}` : '', t.assists ? `${esc(t.assists.name)} ${pl(t.assists.n, 'assist')}` : ''].filter(Boolean).join(' · ');
+  more += row('Top in comp', sc);
   const strength = [t.elo ? `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} in Europe)` : ''}` : '', t.value ? `squad ${bn(t.value)}` : ''].filter(Boolean).join(' · ');
   more += row('Strength', strength);
   let sched = '';
-  if (t.last_date && g.date) { const days = Math.round((new Date(g.date) - new Date(t.last_date)) / 864e5); sched = `${days} days' rest`; }
+  if (t.last_date && g.date) { const days = Math.round((new Date(g.date) - new Date(t.last_date)) / 864e5); if (days <= 21) sched = `${days} days' rest`; }
   if (t.next) sched += `${sched ? ' · ' : ''}next ${t.next.ha === 'H' ? 'v' : '@'} ${esc(t.next.opp)}, ${wday(t.next.d)}`;
   more += row('Schedule', sched);
   if (t.xi) {

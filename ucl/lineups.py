@@ -226,6 +226,8 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
             d = get(f"{live.BASE}/{e.slug}/summary?event={eid}")
             if d and "error" not in d:
                 pre = parse_prematch(d)
+                if pre.get("teams"):  # the standings list every club; keep the two playing
+                    pre["teams"] = {k: v for k, v in pre["teams"].items() if k in (str(e.home_espn_id), str(e.away_espn_id))}
                 if pre:
                     g["pre"] = pre
                 elif not sample_shown:

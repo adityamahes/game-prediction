@@ -65,7 +65,7 @@ def team_info(tid, side: str, club_id, date: str, lineups: dict, gc: dict, facts
         out["value"] = t["squad_value"]
     pre = gc.get("pre") or {}
     pt = (pre.get("teams") or {}).get(str(tid), {}) if tid else {}
-    for k in ("standing", "goals", "assists", "form", "record"):
+    for k in ("standing", "goals", "assists", "form", "record", "stats"):
         if pt.get(k):
             out["espn_" + k if k in ("form", "record") else k] = pt[k]
     if side == "home" and pre.get("venue"):

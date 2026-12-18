@@ -110,8 +110,8 @@ def refresh(now: datetime | None = None, getter=http_get, start: str | None = No
             horizon = now + timedelta(days=75)
         elif slug in FULL_SEASON_SLUGS:  # the whole fixture list, so the league table can be simulated
             horizon = datetime(now.year + (now.month >= 7), 5, 31, tzinfo=timezone.utc)
-        else:
-            horizon = now
+        else:  # the next six weeks, so every club's fixture list (rest days, next game) is known
+            horizon = now + timedelta(days=45)
         for y, m in months_between(start, horizon):
             key = f"{y}{m:02d}"
             month_end = datetime(y, m, calendar.monthrange(y, m)[1], tzinfo=timezone.utc)

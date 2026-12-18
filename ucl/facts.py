@@ -73,7 +73,8 @@ def club_facts(games: pd.DataFrame, played: pd.DataFrame, club: int, when: pd.Ti
                                     opp=names.get(r.away_club_id if home else r.home_club_id, "?"),
                                     ha="H" if home else "A", comp=COMP_NAMES.get(r.competition_id, r.competition_id),
                                     d=str(pd.Timestamp(r.date).date())))
-        out["last_date"] = str(pd.Timestamp(mine.date.iloc[-1]).date())
+        before = games[((games.home_club_id == club) | (games.away_club_id == club)) & (games.date < when.normalize())]
+        out["last_date"] = str(pd.Timestamp(before.date.max()).date())  # played or still to be played
         s0 = season_start(when)
         season = mine[mine.date >= s0]
         out["home"] = _record(season[season.home_club_id == club], club)
