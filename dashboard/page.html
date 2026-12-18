@@ -307,8 +307,8 @@ function teamInfo(t, g, open) {
   if (lg && g.compKey === 'champions-league') core += row('League', `${ord(lg.pos)} in ${esc(lg.name)} · ${lg.pts} pts`);
   if (t.form && t.form.length) core += row('Form', chips(t.form) + '<span class="hint">all comps, latest right</span>');
   more += row(home ? 'At home' : 'Away', rec(t.rec) ? rec(t.rec) + ' <span class="hint">this season</span>' : '');
-  if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${t.l10.cs} clean sheets · ${t.l10.btts} both scored · ${t.l10.o25} over 2.5`);
   const pl = (n, w) => n == null ? '' : `${n} ${w}${n === 1 ? '' : 's'}`;
+  if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${pl(t.l10.cs, 'clean sheet')} · ${t.l10.btts} both scored · ${t.l10.o25} over 2.5`);
   const sc = [t.goals ? `${esc(t.goals.name)} ${pl(t.goals.n, 'goal')}` : '', t.assists ? `${esc(t.assists.name)} ${pl(t.assists.n, 'assist')}` : ''].filter(Boolean).join(' · ');
   more += row('Top in comp', sc);
   const strength = [t.elo ? `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} in Europe)` : ''}` : '', t.value ? `squad ${bn(t.value)}` : ''].filter(Boolean).join(' · ');
