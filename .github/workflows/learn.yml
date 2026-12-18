@@ -4,7 +4,7 @@ name: Learn from new results
 on:
   schedule:
     - cron: "17 */6 * * *"         # every 6 hours
-    - cron: "41 19-23 * * 2,3"     # hourly on Champions League nights (Tue/Wed evenings, UTC)
+    - cron: "41 11-23 * * *"       # hourly while games are played (line-ups appear about an hour before kickoff)
     - cron: "7 3 * * 1"            # Monday: full re-tune (backtests) + transfer market model
   workflow_dispatch:
     inputs:
@@ -58,6 +58,10 @@ jobs:
         run: python -m ucl.backtest
       - name: Learn from new results and predict upcoming games
         run: python -m ucl.learn
+      - name: Re-tune the Premier League and La Liga models
+        if: github.event.schedule == '7 3 * * 1' || inputs.tune
+        continue-on-error: true
+        run: python -m ucl.leagues --tune
       - name: Transfer market predictions
         if: github.event.schedule == '7 3 * * 1' || inputs.transfers || hashFiles('state/transfers/value_forecast.csv') == ''
         continue-on-error: true  # a bonus: never block saving the match predictions

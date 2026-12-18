@@ -24,6 +24,7 @@ from ucl.config import ESPN_LEAGUES, LIVE_EVENTS, STATE_DIR
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 LIVE_START = "2026-03"  # overlaps the Transfermarkt data, so teams can be matched by their results
 EUROPEAN_SLUGS = [s for s in ESPN_LEAGUES if s.startswith("uefa")]
+FULL_SEASON_SLUGS = ["eng.1", "esp.1"]  # leagues shown on the dashboard
 COLUMNS = ["event_id", "slug", "competition_id", "date", "state", "stage", "neutral", "home_espn_id", "home_name",
            "away_espn_id", "away_name", "home_goals", "away_goals", "fetched_at"]
 
@@ -105,7 +106,12 @@ def refresh(now: datetime | None = None, getter=http_get, start: str | None = No
     recent = now - timedelta(days=40)
     new_rows, stats = [], {"requests": 0, "events": 0, "failed": []}
     for slug in ESPN_LEAGUES:
-        horizon = now + timedelta(days=75) if slug in EUROPEAN_SLUGS else now
+        if slug in EUROPEAN_SLUGS:
+            horizon = now + timedelta(days=75)
+        elif slug in FULL_SEASON_SLUGS:  # the whole fixture list, so the league table can be simulated
+            horizon = datetime(now.year + (now.month >= 7), 5, 31, tzinfo=timezone.utc)
+        else:
+            horizon = now
         for y, m in months_between(start, horizon):
             key = f"{y}{m:02d}"
             month_end = datetime(y, m, calendar.monthrange(y, m)[1], tzinfo=timezone.utc)

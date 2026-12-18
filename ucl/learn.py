@@ -32,6 +32,7 @@ import numpy as np
 import pandas as pd
 
 from ucl import features as F
+from ucl import leagues
 from ucl import models as M
 from ucl.backtest import SCOPES, sample_weights
 from ucl.config import ELO_TABLE, LEDGER, MODEL_CONFIG, OOF, PREDICTIONS, REPORT, STATE_DIR, UCL
@@ -175,7 +176,9 @@ def main(argv=None, getter=None, now: datetime | None = None):
     games, tmap = load_all_games(synthetic, refresh=not (args.no_refresh or synthetic), getter=getter, now=now_dt)
     names = club_names(synthetic, tmap)
     cfg = load_config()
-    feats, ratings = F.build(games, cfg["elo"], synthetic)
+    if synthetic:
+        games = leagues.hide_recent_results(games)
+    feats, ratings = leagues.league_features(games, cfg["elo"], synthetic)
     rating = dict(zip(ratings.club_id, ratings.elo))
 
     # 2. score the ledger
@@ -191,6 +194,8 @@ def main(argv=None, getter=None, now: datetime | None = None):
     # 3. learn
     model, elo_model, goals_model, n_train = train_final(feats, cfg, now_ts)
     cal = learn_calibration(ledger, cfg.get("calibration"))
+    (STATE_DIR / "run.json").write_text(json.dumps(dict(model=cfg["model"], trained_on=n_train, scope=cfg["scope"],
+                                                        lookback=cfg["lookback"], updated=now_ts.isoformat(), sims=args.sims), indent=1))
     print(f"  retrained {cfg['model']} on {n_train} games (scope {cfg['scope']}, last {cfg['lookback']} seasons); "
           f"calibration: {('T=%.3f draw%+.3f' % (cal['temperature'], cal['draw_shift'])) if cal else 'none'}")
 
@@ -249,6 +254,19 @@ def main(argv=None, getter=None, now: datetime | None = None):
         print(f"  (season simulation skipped: {exc})")
 
     write_report(now_ts, games, preds, ledger, cal, cfg, sim, elo_tab, n_train)
+
+    # 6. the domestic leagues shown on the dashboard, on the same ratings
+    leagues.run_all(feats, games, names, now_ts, sims=args.sims, synthetic=bool(synthetic))
+
+    # 7. line-ups and well-known players for the games the dashboard shows
+    if not synthetic and not args.no_refresh:
+        try:
+            from ucl import lineups
+            frames = [preds] + [pd.read_csv(leagues.league_dir(c) / "predictions.csv")
+                                for c in leagues.LEAGUES if (leagues.league_dir(c) / "predictions.csv").exists()]
+            lineups.update(lineups.shown_games(frames), now=now_dt)
+        except Exception as exc:  # a bonus: never let it break the run
+            print(f"  (line-ups skipped: {exc!r})")
     print(f"  wrote {REPORT.relative_to(STATE_DIR.parent) if STATE_DIR.parent in REPORT.parents else REPORT}")
     return dict(preds=preds, ledger=ledger, sim=sim, calibration=cal)
 
