@@ -1,0 +1,8 @@
+{
+ "model": "boosted_trees",
+ "trained_on": 4245,
+ "scope": "euro",
+ "lookback": 10,
+ "updated": "2026-12-18T03:19:12.466883",
+ "sims": 5000
+}
