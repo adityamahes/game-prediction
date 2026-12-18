@@ -258,15 +258,21 @@ def main(argv=None, getter=None, now: datetime | None = None):
     # 6. the domestic leagues shown on the dashboard, on the same ratings
     leagues.run_all(feats, games, names, now_ts, sims=args.sims, synthetic=bool(synthetic))
 
-    # 7. line-ups and well-known players for the games the dashboard shows
-    if not synthetic and not args.no_refresh:
+    # 7. team sheets for the games the dashboard shows: line-ups, form, records, head-to-head
+    from ucl import facts, lineups
+    frames = [preds] + [pd.read_csv(leagues.league_dir(c) / "predictions.csv")
+                        for c in leagues.LEAGUES if (leagues.league_dir(c) / "predictions.csv").exists()]
+    shown = lineups.shown_games(frames)
+    if len(shown) and not synthetic and not args.no_refresh:
         try:
-            from ucl import lineups
-            frames = [preds] + [pd.read_csv(leagues.league_dir(c) / "predictions.csv")
-                                for c in leagues.LEAGUES if (leagues.league_dir(c) / "predictions.csv").exists()]
-            lineups.update(lineups.shown_games(frames), now=now_dt)
+            lineups.update(shown, now=now_dt)
         except Exception as exc:  # a bonus: never let it break the run
             print(f"  (line-ups skipped: {exc!r})")
+    if len(shown):
+        try:
+            facts.build(games, ratings, names, shown, now_ts)
+        except Exception as exc:
+            print(f"  (team sheets skipped: {exc!r})")
     print(f"  wrote {REPORT.relative_to(STATE_DIR.parent) if STATE_DIR.parent in REPORT.parents else REPORT}")
     return dict(preds=preds, ledger=ledger, sim=sim, calibration=cal)
 

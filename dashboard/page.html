@@ -61,7 +61,6 @@ h2 .dev{position:relative;top:-.15em}
 .next .call p strong{font-weight:650}
 .next .teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px 48px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
 .next .teams .ti{font-size:14px}
-.next .teams .ti .xi{font-size:14px}
 .next .teams h3{margin:0 0 8px;font-size:15px;font-weight:800}
 
 /* balances */
@@ -90,8 +89,30 @@ h2 .dev{position:relative;top:-.15em}
 .ti summary::-webkit-details-marker{display:none}
 .ti summary::after{content:" +";font-family:var(--mono)}
 .ti details[open] summary::after{content:""}
-.ti .xi{margin:3px 0 6px;color:var(--ink);font-size:12.5px}
-.ti .xi span+span::before{content:" · ";color:var(--faint)}
+
+
+/* team sheet */
+.sheet{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 10px;margin:0;font-size:12.5px;line-height:1.4;text-align:left}
+.sheet dt{font:10px/1.9 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.sheet dd{margin:0;color:var(--ink);min-width:0}
+.sheet dd b{font-weight:650}
+.sheet .hint{font:10px var(--mono);color:var(--mute);margin-left:6px}
+.game .sheet .hint{display:none}
+.sheet .sub{display:block;font:10.5px/1.5 var(--mono);color:var(--mute)}
+.sheet .sub .conf{color:var(--warm);font-weight:600}
+.sheet .xi span+span::before{content:" · ";color:var(--faint)}
+.form{display:inline-flex;gap:3px;vertical-align:-2px}
+.form i{font:600 9.5px/15px var(--mono);font-style:normal;width:15px;height:15px;text-align:center;border-radius:2px;border:1.25px solid var(--ink)}
+.form i.W{background:var(--ink);color:var(--ground)}
+.form i.D{background:var(--line);border-color:var(--faint);color:var(--ink)}
+.form i.L{color:var(--ink)}
+.ti details.more{margin-top:4px}
+.ti details.more>summary{list-style:none;cursor:pointer;font:10px/1.9 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.ti details.more>summary::-webkit-details-marker{display:none}
+.ti details.more>summary::after{content:" +"}
+.ti details.more[open]>summary{display:none}
+.mk{margin-top:7px;font:11px/1.45 var(--mono);color:var(--mute);text-align:center;max-width:220px}
+.hmid{margin-top:8px}.hmid .mk{text-align:left;max-width:none}
 
 /* the rest of the week, and the week after */
 section.week{padding:clamp(28px,5vw,56px) 0;border-top:1px solid var(--line)}
@@ -119,8 +140,6 @@ section.week{padding:clamp(28px,5vw,56px) 0;border-top:1px solid var(--line)}
  .side.a .ti{text-align:left;border-left:1px solid var(--line);padding-left:16px}
  .side .ti{margin-top:0}
  .side .ti:empty{border:0}
- .ti summary{pointer-events:none}
- .ti summary::after{content:""}
 }
 
 /* the crowd */
@@ -212,7 +231,7 @@ dialog.note::backdrop{background:rgba(21,21,20,.45)}
  .tabs .l{display:none}.tabs .s{display:inline}
  .lamp .mono{display:none}
  .next .call{grid-template-columns:1fr;justify-items:center}
- .next .call p{justify-self:start}
+ .next .call>div{justify-self:start}
  .game{grid-template-columns:1fr 1fr;grid-template-areas:"h a" "b b";row-gap:12px}
  .side.h{grid-area:h;text-align:left}.side.a{grid-area:a;text-align:right}.game .mid{grid-area:b}
 }
@@ -261,31 +280,71 @@ function balance(g, warm) {
 const link = g => g.url ? `<a class="mp" href="${esc(g.url)}" target="_blank" rel="noopener">match page ↗</a>` : '';
 
 /* the club's XI (confirmed, or from its last game) and the players most people would know */
-function teamInfo(t, open) {
+const ord = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 - 20) % 10] || ['th', 'st', 'nd', 'rd'][n % 100] || 'th');
+const bn = v => v >= 1e9 ? '€' + (v / 1e9).toFixed(2) + 'bn' : eur(v);
+const dshort = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined, {day: 'numeric', month: 'short'});
+const wday = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined, {weekday: 'short', day: 'numeric', month: 'short'});
+const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
+const chips = f => `<span class="form">${f.map(x => `<i class="${x.r}" title="${esc(`${x.ha === 'H' ? 'v' : '@'} ${x.opp} ${x.s} · ${x.comp} · ${dshort(x.d)}`)}">${x.r}</i>`).join('')}</span>`;
+const rec = r => r && r.p ? `${r.w}W ${r.d}D ${r.l}L · ${r.gf}–${r.ga}` : '';
+
+/* the team sheet: where, standing, form, home/away record, goals, scorers, strength, schedule, XI, names */
+function teamInfo(t, g, open) {
   if (!t) return '<div class="ti"></div>';
-  let h = '<div class="ti">';
+  const home = t.ha === 'home';
+  let core = '', more = '';
+  core += row('Plays', home ? `<b>Home</b>${t.venue ? ' · ' + esc(t.venue) : ''}` : '<b>Away</b>');
+  const st = t.standing, lg = t.league;
+  let standing = '';
+  if (st && st.rank) standing = `<b>${ord(st.rank)}</b>${st.of ? ' of ' + st.of : ''}${st.pts != null ? ' · ' + st.pts + ' pts' : ''}`;
+  else if (lg && g.compKey !== 'champions-league') standing = `<b>${ord(lg.pos)}</b> of ${lg.of} · ${lg.pts} pts`;
+  core += row('Table', standing);
+  if (lg && g.compKey === 'champions-league') core += row('League', `${ord(lg.pos)} in ${esc(lg.name)} · ${lg.pts} pts`);
+  if (t.form && t.form.length) core += row('Form', chips(t.form) + '<span class="hint">all comps, latest right</span>');
+  more += row(home ? 'At home' : 'Away', rec(t.rec) ? rec(t.rec) + ' <span class="hint">this season</span>' : '');
+  if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${t.l10.cs} clean sheets · ${t.l10.btts} both scored · ${t.l10.o25} over 2.5`);
+  const sc = [t.goals ? `${esc(t.goals.name)} ${t.goals.n ?? ''} goals` : '', t.assists ? `${esc(t.assists.name)} ${t.assists.n ?? ''} assists` : ''].filter(Boolean).join(' · ');
+  more += row('Top', sc);
+  const strength = [t.elo ? `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} in Europe)` : ''}` : '', t.value ? `squad ${bn(t.value)}` : ''].filter(Boolean).join(' · ');
+  more += row('Strength', strength);
+  let sched = '';
+  if (t.last_date && g.date) { const days = Math.round((new Date(g.date) - new Date(t.last_date)) / 864e5); sched = `${days} days' rest`; }
+  if (t.next) sched += `${sched ? ' · ' : ''}next ${t.next.ha === 'H' ? 'v' : '@'} ${esc(t.next.opp)}, ${wday(t.next.d)}`;
+  more += row('Schedule', sched);
   if (t.xi) {
     const x = t.xi;
-    const lbl = x.kind === 'confirmed' ? `<span class="lbl conf">Starting XI${x.formation ? ' · ' + esc(x.formation) : ''}</span>`
-      : `<span class="lbl">Last XI${x.score ? ' · ' + esc(x.score.replace('-', '–')) : ''}${x.vs ? ' v ' + esc(x.vs) : ''}</span>`;
-    h += `<details class="xid"${open ? ' open' : ''}><summary>${lbl}</summary><div class="xi">${x.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></details>`;
+    const lbl = x.kind === 'confirmed' ? `<b class="conf">Starting XI</b>${x.formation ? ' ' + esc(x.formation) : ''}`
+      : `Last XI${x.formation ? ' ' + esc(x.formation) : ''}${x.score ? ' · ' + esc(x.score.replace('-', '–')) : ''}${x.vs ? ' v ' + esc(x.vs) : ''}`;
+    more += `<dt>XI</dt><dd><span class="sub">${lbl}</span><span class="xi">${x.players.map(p => `<span>${esc(p)}</span>`).join('')}</span></dd>`;
   }
-  if (t.known && t.known.length) h += `<div class="k"><span class="lbl">Names you'd know</span><br>${t.known.map(k => `<b title="${eur(k.value)}">${esc(k.name)}</b>`).join(', ')}</div>`;
-  return h + '</div>';
+  if (t.known && t.known.length) more += row('Known', t.known.map(k => `<b title="${eur(k.value)}">${esc(k.name)}</b>`).join(', '));
+  return `<div class="ti"><dl class="sheet">${core}</dl>${more ? `<details class="more"${open ? ' open' : ''}><summary>Team sheet</summary><dl class="sheet">${more}</dl></details>` : ''}</div>`;
+}
+
+/* between the two sheets: the market, the head-to-head and the match page */
+function midInfo(g) {
+  let h = '';
+  if (g.odds) h += `<div class="mk" title="${esc(g.odds.provider || 'bookmakers')}, margin removed">Bookmakers ${pct(g.odds.h)} · ${pct(g.odds.d)} · ${pct(g.odds.a)}</div>`;
+  const hh = g.h2h;
+  if (hh && hh.n) {
+    const r = hh.rec, last = hh.last[0];
+    h += `<div class="mk" title="${esc(hh.last.map(m => `${dshort(m.d)} ${new Date(m.d).getFullYear()} · ${m.home} ${m.s} ${m.away} (${m.comp})`).join('\n'))}">H2H since ${hh.since}: ${esc(g.home)} ${r.w}W ${r.d}D ${r.l}L<br>last: ${esc(last.home)} ${esc(last.s.replace('-', '–'))} ${esc(last.away)}, ${new Date(last.d).getFullYear()}</div>`;
+  } else if (hh) h += `<div class="mk">First meeting since ${hh.since}</div>`;
+  return h + link(g);
 }
 
 function heroHTML(c, first, label) {
   const homeFav = first.h >= first.a, fav = homeFav ? first.home : first.away, favP = Math.max(first.h, first.a);
   const sp = c.specs || {};
   const teams = (first.hi || first.ai) ? `<div class="teams">
-      <div><h3 class="wide">${esc(first.home)}</h3>${teamInfo(first.hi, true)}</div>
-      <div><h3 class="wide">${esc(first.away)}</h3>${teamInfo(first.ai, true)}</div></div>` : '';
+      <div><h3 class="wide">${esc(first.home)}</h3>${teamInfo(first.hi, first, true)}</div>
+      <div><h3 class="wide">${esc(first.away)}</h3>${teamInfo(first.ai, first, true)}</div></div>` : '';
   return `<section class="wrap next big">
     <div class="when"><span class="label">Next kickoff · ${esc(label)}</span>
       <span class="mono">${first.kickoff ? fmtDay(first.kickoff) + ', ' + fmtTime(first.kickoff) + ' your time' : esc(first.date)}</span>${devBtn(sp.games, 'match model')}</div>
     <h1 class="wide"><span class="nm">${esc(first.home)}</span><span class="v">versus</span><span class="nm">${esc(first.away)}</span></h1>
-    <div class="call"><p>The model leans to <strong>${esc(fav)}</strong>, ${pct(favP)} in 100.
-      Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}. ${first.url ? `<br><a class="mp" href="${esc(first.url)}" target="_blank" rel="noopener">match page ↗</a>` : ''}</p>
+    <div class="call"><div><p>The model leans to <strong>${esc(fav)}</strong>, ${pct(favP)} in 100.
+      Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}.${first.odds ? ` Bookmakers make it ${pct(first.odds.h)} · ${pct(first.odds.d)} · ${pct(first.odds.a)}.` : ''}</p><div class="hmid">${midInfo({...first, odds: null})}</div></div>
       ${balance(first, true)}</div>${teams}
   </section>`;
 }
@@ -303,9 +362,9 @@ function weekHTML(c, w, wi) {
     gs.forEach((g, i) => {
       const hf = g.h >= g.a, t = g.kickoff ? fmtTime(g.kickoff) : '';
       h += `<div class="game" data-reveal style="--i:${i % 6}">
-        <div class="side h ${hf ? 'fav' : ''}"><div class="nm wide">${esc(g.home)}<small>${t}${g.live ? ' · <b style="color:var(--warm)">live now</b>' : ''}</small></div>${teamInfo(g.hi)}</div>
-        <div class="mid">${balance(g, false)}${link(g)}</div>
-        <div class="side a ${hf ? '' : 'fav'}"><div class="nm wide">${esc(g.away)}<small>likely ${esc(g.score)}</small></div>${teamInfo(g.ai)}</div></div>`;
+        <div class="side h ${hf ? 'fav' : ''}"><div class="nm wide">${esc(g.home)}<small>${t}${g.live ? ' · <b style="color:var(--warm)">live now</b>' : ''}</small></div>${teamInfo(g.hi, g)}</div>
+        <div class="mid">${balance(g, false)}${midInfo(g)}</div>
+        <div class="side a ${hf ? '' : 'fav'}"><div class="nm wide">${esc(g.away)}<small>likely ${esc(g.score)}</small></div>${teamInfo(g.ai, g)}</div></div>`;
     });
   });
   return h + '</div></section>';
@@ -369,6 +428,7 @@ const comps = D.comps || [];
 const tabs = $('#tabs'), track = $('#track');
 comps.forEach((c, i) => {
   const ws = c.weeks || [];
+  ws.forEach(w => w.games.forEach(g => g.compKey = c.key));
   const first = ws[0] && ws[0].games[0];
   let h = '';
   if (first) h += heroHTML(c, first, ws[0].label);
@@ -387,7 +447,7 @@ comps.forEach((c, i) => {
 
 /* XI lists: open where there is room beside the names */
 const wideMQ = matchMedia('(min-width:1180px)');
-function syncXI() { $$('.game .xid').forEach(d => d.open = wideMQ.matches); }
+function syncXI() { $$('.game details.more').forEach(d => d.open = wideMQ.matches); }
 syncXI(); wideMQ.addEventListener('change', syncXI);
 
 /* long club names in the headline shrink until they fit on one line */
@@ -496,12 +556,21 @@ function makeCrowd(sec, data) {
     const narrow = W < 640, k = Math.min(data.clubs.length, narrow ? 5 : 8);
     const cols = data.clubs.slice(0, k).map(c => ({...c, n: Math.round(c.win * 1000)}));
     cols.push({club: 'Everyone else', n: Math.max(0, 1000 - cols.reduce((s, c) => s + c.n, 0)), rest: true});
-    const pad = Math.max(16, (W - 1240) / 2 + Math.min(48, W * 0.04)), colW = (W - pad * 2) / cols.length, per = narrow ? 8 : 10;
-    const cell = Math.min(colW * 0.86 / per, 9), r = cell * 0.36, base = H - Math.max(118, H * 0.2);
+    const pad = Math.max(16, (W - 1240) / 2 + Math.min(48, W * 0.04)), colW = (W - pad * 2) / cols.length;
+    const copy = sec.querySelector('.copy'), top = copy.offsetTop + copy.offsetHeight + 20;
+    const base = H - Math.max(118, H * 0.2), avail = Math.max(60, base - top);
+    /* the tallest column must stay below the heading: pick dots per row so it fits */
+    const maxN = Math.max(...cols.map(c => c.n));
+    let per = 6, cell = 0;
+    for (let q = 6; q <= 60; q++) {
+      const cq = Math.min(9, colW * 0.86 / q, avail / Math.ceil(maxN / q));
+      if (cq > cell + 0.01) { cell = cq; per = q; }
+    }
+    const r = cell * 0.36;
     names.innerHTML = ''; st.dots = [];
     cols.forEach((c, ci) => {
       const cx = pad + colW * (ci + 0.5), x0 = cx - per * cell / 2;
-      for (let j = 0; j < c.n; j++) st.dots.push({sx: pad + rnd() * (W - 2 * pad), sy: H * 0.36 + rnd() * H * 0.42,
+      for (let j = 0; j < c.n; j++) st.dots.push({sx: pad + rnd() * (W - 2 * pad), sy: top + rnd() * (base - top - 6),
         tx: x0 + (j % per) * cell + cell / 2, ty: base - Math.floor(j / per) * cell - cell / 2, d: rnd() * 0.3, lead: ci === 0, rest: !!c.rest, r});
       const nm = document.createElement('div');
       nm.className = 'nm' + (ci === 0 ? ' lead' : '');

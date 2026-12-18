@@ -52,6 +52,88 @@ def parse_summary(d: dict) -> dict[str, dict]:
     return out
 
 
+def _american(x) -> float | None:
+    try:
+        x = float(str(x).replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+    if x == 0:
+        return None
+    return 100 / (x + 100) if x > 0 else -x / (-x + 100)
+
+
+def _stat(stats, *names):
+    for s in stats or []:
+        if s.get("name") in names or s.get("type") in names or s.get("abbreviation") in names:
+            return s.get("value", s.get("displayValue"))
+    return None
+
+
+def parse_prematch(d: dict) -> dict:
+    """Venue, bookmaker odds, standings, form, top scorers and team stats from a match summary."""
+    out: dict = {}
+    v = (d.get("gameInfo") or {}).get("venue") or {}
+    if v.get("fullName"):
+        out["venue"] = v["fullName"]
+        city = (v.get("address") or {}).get("city")
+        if city:
+            out["city"] = city
+    for pc in d.get("pickcenter") or d.get("odds") or []:
+        h = _american((pc.get("homeTeamOdds") or {}).get("moneyLine"))
+        a = _american((pc.get("awayTeamOdds") or {}).get("moneyLine"))
+        x = _american((pc.get("drawOdds") or {}).get("moneyLine"))
+        if h and a and x:
+            tot = h + a + x  # strip the bookmaker's margin
+            out["odds"] = dict(provider=(pc.get("provider") or {}).get("name", ""), h=round(h / tot, 3),
+                               d=round(x / tot, 3), a=round(a / tot, 3), ou=pc.get("overUnder"))
+            break
+    teams: dict = {}
+    try:
+        comp = d["header"]["competitions"][0]
+        for c in comp.get("competitors", []):
+            tid = str(c.get("id") or (c.get("team") or {}).get("id", ""))
+            t = teams.setdefault(tid, {})
+            if c.get("form"):
+                t["form"] = c["form"]
+            rec = c.get("record")
+            if isinstance(rec, list) and rec:
+                t["record"] = rec[0].get("summary") or rec[0].get("displayValue")
+    except (KeyError, IndexError, TypeError):
+        pass
+    try:
+        for grp in (d.get("standings") or {}).get("groups", []):
+            entries = (grp.get("standings") or {}).get("entries", [])
+            for e in entries:
+                tid = str(e.get("id") or (e.get("team") if isinstance(e.get("team"), dict) else {}).get("id", "") or "")
+                if not tid:
+                    continue
+                st = e.get("stats", [])
+                rank, pts = _stat(st, "rank"), _stat(st, "points")
+                if rank is not None:
+                    teams.setdefault(tid, {})["standing"] = dict(
+                        rank=int(float(rank)), pts=int(float(pts)) if pts is not None else None, of=len(entries),
+                        group=grp.get("header") or grp.get("name") or "")
+    except (AttributeError, TypeError, ValueError):
+        pass
+    for side in d.get("leaders") or []:
+        tid = str((side.get("team") or {}).get("id", ""))
+        for cat in side.get("leaders") or []:
+            key = {"goalsLeaders": "goals", "assistsLeaders": "assists"}.get(cat.get("name"))
+            top = (cat.get("leaders") or [None])[0]
+            if key and top and (top.get("athlete") or {}).get("displayName"):
+                m = re.search(r"(Goals|Assists):\s*(\d+)", top.get("displayValue", ""))
+                teams.setdefault(tid, {})[key] = dict(name=top["athlete"]["displayName"],
+                                                      n=int(m.group(2)) if m else top.get("value"))
+    for side in (d.get("boxscore") or {}).get("teams") or []:
+        tid = str((side.get("team") or {}).get("id", ""))
+        st = {s.get("label") or s.get("name"): s.get("displayValue") for s in side.get("statistics") or []}
+        if st:
+            teams.setdefault(tid, {})["stats"] = st
+    if teams:
+        out["teams"] = teams
+    return out
+
+
 def parse_roster(d: dict) -> list[str]:
     athletes = d.get("athletes") or []
     if athletes and isinstance(athletes[0], dict) and "items" in athletes[0]:  # grouped by position
@@ -126,6 +208,7 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
         return getter(url)
 
     done = ev[ev.state == "post"].sort_values("when")
+    sample_shown = False
     for gid in games.game_id:
         eid = -int(gid)
         if eid <= 0 or eid not in by_id.index:
@@ -134,11 +217,25 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
         kick = e.when.to_pydatetime()
         g = gcache.setdefault(str(eid), {})
         g.update(slug=e.slug, home=str(e.home_espn_id), away=str(e.away_espn_id), kickoff=kick.isoformat())
-        # confirmed line-ups: from 3 hours before kickoff until the game is over
-        if kick - timedelta(hours=3) <= now <= kick + timedelta(hours=3) and not g.get("confirmed"):
-            xi = parse_summary(get(f"{live.BASE}/{e.slug}/summary?event={eid}"))
-            if xi:
-                g["confirmed"] = xi
+        # the match summary: venue, odds, standings, scorers; refreshed every 6 hours, every run on match day,
+        # and it carries the confirmed line-ups once they are out (about an hour before kickoff)
+        fetched = g.get("pre_at")
+        due = (not fetched or now - datetime.fromisoformat(fetched) > timedelta(hours=6)
+               or (kick - timedelta(hours=24) <= now <= kick + timedelta(hours=3)))
+        if due and not g.get("confirmed"):
+            d = get(f"{live.BASE}/{e.slug}/summary?event={eid}")
+            if d and "error" not in d:
+                pre = parse_prematch(d)
+                if pre:
+                    g["pre"] = pre
+                elif not sample_shown:
+                    sample_shown = True
+                    print("  (match summary had none of the expected fields; keys: " + ", ".join(list(d)[:20]) + ")")
+                g["pre_at"] = now.isoformat()
+                if kick - timedelta(hours=3) <= now:
+                    xi = parse_summary(d)
+                    if xi:
+                        g["confirmed"] = xi
         for tid in (str(e.home_espn_id), str(e.away_espn_id)):
             t = teams.setdefault(tid, {})
             mine = done[(done.home_espn_id.astype(str) == tid) | (done.away_espn_id.astype(str) == tid)]
@@ -151,7 +248,8 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
                              last_vs=last.away_name if home else last.home_name,
                              last_score=f"{int(last.home_goals)}-{int(last.away_goals)}" if home
                              else f"{int(last.away_goals)}-{int(last.home_goals)}")
-            stale = not t.get("roster_at") or now - datetime.fromisoformat(t["roster_at"]) > timedelta(days=7)
+            stale = (not t.get("roster_at") or now - datetime.fromisoformat(t["roster_at"]) > timedelta(days=7)
+                     or "squad_value" not in t)
             if stale:
                 squad = parse_roster(get(f"{live.BASE}/{e.slug}/teams/{tid}/roster"))
                 if values is None:
@@ -161,11 +259,15 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
                         print(f"  (no Transfermarkt values for line-ups: {exc})")
                         values = {}
                 names = squad or [p["name"] for p in (t.get("last_xi") or {}).get("starters", [])]
-                t.update(known=known(names, values), squad_size=len(squad), roster_at=now.isoformat())
+                vals = [values.get(norm(n)) for n in names]
+                vals = [v for v in vals if v]
+                t.update(known=known(names, values), squad_size=len(squad), roster_at=now.isoformat(),
+                         squad_value=float(sum(vals)), squad_valued=len(vals))
     keep = {str(-int(g)) for g in games.game_id}
     cache["games"] = {k: v for k, v in gcache.items() if k in keep}
     cache["updated"] = now.isoformat()
     CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
     print(f"  line-ups: {n_req} requests, {sum(1 for t in teams.values() if t.get('last_xi'))} teams with a recent XI, "
-          f"{sum(1 for g in cache['games'].values() if g.get('confirmed'))} games with confirmed XIs")
+          f"{sum(1 for g in cache['games'].values() if g.get('confirmed'))} games with confirmed XIs, "
+          f"{sum(1 for g in cache['games'].values() if g.get('pre'))} with match info")
     return cache

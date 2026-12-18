@@ -47,12 +47,12 @@ def _num(x, nd=3):
     return None if math.isnan(x) else round(x, nd)
 
 
-def team_info(tid, lineups: dict, confirmed: dict | None) -> dict | None:
-    if not tid:
-        return None
-    t = lineups.get("teams", {}).get(str(tid), {})
-    out = {}
-    xi = (confirmed or {}).get(str(tid))
+def team_info(tid, side: str, club_id, date: str, lineups: dict, gc: dict, facts: dict) -> dict | None:
+    """Everything shown beside a club: where it plays, standing, form, record at home or away,
+    goal trends, scorers, strength, rest, next game, XI and best-known players."""
+    out = {"ha": side}
+    t = lineups.get("teams", {}).get(str(tid), {}) if tid else {}
+    xi = (gc.get("confirmed") or {}).get(str(tid)) if tid else None
     if xi:
         out["xi"] = dict(kind="confirmed", formation=xi.get("formation"), players=[p["short"] for p in xi["starters"]])
     elif t.get("last_xi"):
@@ -61,15 +61,31 @@ def team_info(tid, lineups: dict, confirmed: dict | None) -> dict | None:
                          vs=t.get("last_vs"), score=t.get("last_score"), date=t.get("last_date"))
     if t.get("known"):
         out["known"] = [dict(name=k["name"], value=k["value"]) for k in t["known"]]
-    return out or None
+    if t.get("squad_value"):
+        out["value"] = t["squad_value"]
+    pre = gc.get("pre") or {}
+    pt = (pre.get("teams") or {}).get(str(tid), {}) if tid else {}
+    for k in ("standing", "goals", "assists", "form", "record"):
+        if pt.get(k):
+            out["espn_" + k if k in ("form", "record") else k] = pt[k]
+    if side == "home" and pre.get("venue"):
+        out["venue"] = pre["venue"] + (f", {pre['city']}" if pre.get("city") else "")
+    f = (facts.get("clubs") or {}).get(f"{int(club_id)}@{date}") if club_id is not None else None
+    if f:
+        for k in ("form", "l10", "league", "next", "elo", "elo_rank", "elo_of", "last_date", "season"):
+            if f.get(k) is not None:
+                out[k] = f[k]
+        out["rec"] = f.get(side)
+    return out if len(out) > 1 else None
 
 
-def weeks(preds: pd.DataFrame, label_for, lineups: dict) -> list[dict]:
+def weeks(preds: pd.DataFrame, label_for, lineups: dict, facts: dict | None = None) -> list[dict]:
     """The next two rounds of upcoming games (a round ends when a club would play twice)."""
     if not len(preds):
         return []
     groups = [list(g.itertuples()) for g in rounds(preds)]
     games_cache = lineups.get("games", {})
+    facts = facts or {}
     out = []
     for i, g in enumerate(groups[:2]):
         rows = []
@@ -83,8 +99,9 @@ def weeks(preds: pd.DataFrame, label_for, lineups: dict) -> list[dict]:
                 score=getattr(r, "likely_score", ""),
                 xg=[_num(getattr(r, "xg_home", 0), 1), _num(getattr(r, "xg_away", 0), 1)],
                 live=bool(getattr(r, "live", False)), url=GAME_URL.format(eid) if eid else None,
-                hi=team_info(gc.get("home"), lineups, gc.get("confirmed")),
-                ai=team_info(gc.get("away"), lineups, gc.get("confirmed"))))
+                hi=team_info(gc.get("home"), "home", getattr(r, "home_club_id", None), str(r.date)[:10], lineups, gc, facts),
+                ai=team_info(gc.get("away"), "away", getattr(r, "away_club_id", None), str(r.date)[:10], lineups, gc, facts),
+                odds=(gc.get("pre") or {}).get("odds"), h2h=(facts.get("games") or {}).get(str(int(r.game_id)))))
         out.append(dict(label=label_for(g[0], i), games=rows))
     return out
 
@@ -119,7 +136,7 @@ def crowd(sim: pd.DataFrame, col: str) -> dict | None:
                 rest=round(float(top.iloc[k:][col].sum()), 4), rest_n=int(len(top) - k))
 
 
-def ucl(lineups: dict) -> dict:
+def ucl(lineups: dict, facts: dict) -> dict:
     preds = _csv(STATE_DIR / "predictions.csv")
     sim = _csv(STATE_DIR / "season_simulation.csv")
     ledger = _csv(STATE_DIR / "ledger.csv")
@@ -144,7 +161,7 @@ def ucl(lineups: dict) -> dict:
 
     sims = run.get("sims", 5000)
     out = dict(key="champions-league", name="Champions League", unit="MD", sims=sims,
-               weeks=weeks(preds, label, lineups), record=record(ledger), crowd=crowd(sim, "win"),
+               weeks=weeks(preds, label, lineups, facts), record=record(ledger), crowd=crowd(sim, "win"),
                crowd_text=dict(title="One dot, one ending in every thousand", verb="lift it",
                                note="The remaining league games use the model's own odds. The knockout bracket is seeded "
                                     "without the real draw, so read these as rough."))
@@ -160,7 +177,7 @@ def ucl(lineups: dict) -> dict:
     return out
 
 
-def league(comp: str, lineups: dict) -> dict | None:
+def league(comp: str, lineups: dict, facts: dict) -> dict | None:
     info = LEAGUES[comp]
     d = STATE_DIR / "leagues" / comp
     if not d.exists():
@@ -174,7 +191,7 @@ def league(comp: str, lineups: dict) -> dict | None:
     played_rounds = int(round(tab.played.median())) if len(tab) else 0
     sims = run.get("sims", 5000)
     out = dict(key=info["key"], name=info["name"], unit="MW", sims=sims,
-               weeks=weeks(preds, lambda r, i: f"Matchweek {played_rounds + i + 1}", lineups),
+               weeks=weeks(preds, lambda r, i: f"Matchweek {played_rounds + i + 1}", lineups, facts),
                record=record(ledger), crowd=crowd(sim, "title"),
                crowd_text=dict(title="One dot, one champion in every thousand", verb="win the league",
                                note=f"All {run.get('remaining', 'the')} fixtures left are played out, goals drawn around the "
@@ -197,7 +214,8 @@ def league(comp: str, lineups: dict) -> dict | None:
 
 def collect() -> dict:
     lineups = _json(STATE_DIR / "lineups.json")
-    comps = [c for c in [ucl(lineups)] + [league(c, lineups) for c in LEAGUES] if c]
+    facts = _json(STATE_DIR / "facts.json")
+    comps = [c for c in [ucl(lineups, facts)] + [league(c, lineups, facts) for c in LEAGUES] if c]
     out = {"updated": pd.Timestamp.now(tz="UTC").isoformat(), "repo": REPO, "comps": comps}
     tf = _csv(STATE_DIR / "transfers" / "value_forecast.csv")
     if len(tf):
