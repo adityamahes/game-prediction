@@ -24,6 +24,7 @@ from common.data import ROOT
 from dashboard import specs
 from ucl.config import STATE_DIR
 from ucl.leagues import LEAGUES
+from ucl.lineups import rounds
 
 SITE = ROOT / "site"
 REPO = "https://github.com/adityamahes/uefa-champions-league"
@@ -64,20 +65,10 @@ def team_info(tid, lineups: dict, confirmed: dict | None) -> dict | None:
 
 
 def weeks(preds: pd.DataFrame, label_for, lineups: dict) -> list[dict]:
-    """Upcoming games in match weeks (games less than 3 days apart belong together)."""
+    """The next two rounds of upcoming games (a round ends when a club would play twice)."""
     if not len(preds):
         return []
-    preds = preds.sort_values([c for c in ("date", "kickoff") if c in preds])
-    groups, cur, start = [], [], None
-    for r in preds.itertuples():
-        d = pd.Timestamp(r.date)
-        if start is None or (d - start).days > 3:
-            if cur:
-                groups.append(cur)
-            cur, start = [], d
-        cur.append(r)
-    if cur:
-        groups.append(cur)
+    groups = [list(g.itertuples()) for g in rounds(preds)]
     games_cache = lineups.get("games", {})
     out = []
     for i, g in enumerate(groups[:2]):

@@ -77,22 +77,32 @@ def known(names: list[str], values: dict[str, float], k: int = 3) -> list[dict]:
     return sorted(out, key=lambda x: -x["value"])[:k]
 
 
+def rounds(df: pd.DataFrame) -> list[pd.DataFrame]:
+    """Split fixtures (in date order) into rounds: a new round starts when a club would play twice,
+    or after a gap of more than 4 days."""
+    if df is None or not len(df):
+        return []
+    df = df.sort_values([c for c in ("date", "kickoff") if c in df])
+    out, cur, seen, start = [], [], set(), None
+    for i, r in zip(df.index, df.itertuples()):
+        d = pd.Timestamp(r.date)
+        clash = r.home_club_id in seen or r.away_club_id in seen
+        if cur and (clash or (d - start).days > 4):
+            out.append(df.loc[cur])
+            cur, seen = [], set()
+        if not cur:
+            start = d
+        cur.append(i)
+        seen |= {r.home_club_id, r.away_club_id}
+    if cur:
+        out.append(df.loc[cur])
+    return out
+
+
 def shown_games(frames: list[pd.DataFrame], weeks: int = 2) -> pd.DataFrame:
-    """The games the dashboard shows: the next ``weeks`` match weeks of each competition."""
-    out = []
-    for f in frames:
-        if f is None or not len(f):
-            continue
-        f = f.sort_values("date")
-        d = pd.to_datetime(f.date)
-        starts, last = [], None
-        for x in sorted(d.unique()):
-            if last is None or (x - last).days > 3:
-                starts.append(x)
-            last = x
-        cut = starts[weeks] if len(starts) > weeks else pd.Timestamp.max
-        out.append(f[d < cut])
-    return pd.concat(out) if out else pd.DataFrame()
+    """The games the dashboard shows: the next ``weeks`` rounds of each competition."""
+    parts = [g for f in frames for g in rounds(f)[:weeks]]
+    return pd.concat(parts) if parts else pd.DataFrame()
 
 
 def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_get, synthetic=None, pause=0.15) -> dict:
