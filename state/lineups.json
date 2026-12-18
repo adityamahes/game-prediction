@@ -2233,22 +2233,22 @@
    "injured": []
   },
   "110": {
-   "last_event": 401874766,
+   "last_event": 401874996,
    "last_xi": {
     "formation": "3-5-2",
     "starters": [
      {
-      "name": "Josep Martínez",
-      "short": "Martínez",
+      "name": "Ivan Provedel",
+      "short": "Provedel",
       "pos": "G",
-      "jersey": "1",
+      "jersey": "49",
       "place": 1
      },
      {
-      "name": "Andy Diouf",
-      "short": "Diouf",
+      "name": "Djed Spence",
+      "short": "Spence",
       "pos": "RM",
-      "jersey": "17",
+      "jersey": "99",
       "place": 2
      },
      {
@@ -2259,17 +2259,17 @@
       "place": 3
      },
      {
-      "name": "Manuel Akanji",
-      "short": "Akanji",
+      "name": "Yann Bisseck",
+      "short": "Bisseck",
       "pos": "CD-L",
-      "jersey": "25",
+      "jersey": "31",
       "place": 4
      },
      {
-      "name": "John Stones",
-      "short": "Stones",
+      "name": "Manuel Akanji",
+      "short": "Akanji",
       "pos": "CD",
-      "jersey": "6",
+      "jersey": "25",
       "place": 5
      },
      {
@@ -2287,10 +2287,10 @@
       "place": 7
      },
      {
-      "name": "Petar Sucic",
-      "short": "Sucic",
+      "name": "Henrikh Mkhitaryan",
+      "short": "Mkhitaryan",
       "pos": "CM-L",
-      "jersey": "8",
+      "jersey": "22",
       "place": 8
      },
      {
@@ -2316,9 +2316,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Torino",
-   "last_score": "3-3",
+   "last_date": "2026-12-18",
+   "last_vs": "Lecce",
+   "last_score": "5-1",
    "known": [
     {
      "name": "Lautaro Martínez",
@@ -2503,6 +2503,23 @@
       "Benjamin Pavard",
       "Nicolò Barella",
       "Petar Sucic",
+      "Lautaro Martínez",
+      "Pio Esposito",
+      "Aleksandar Stankovic"
+     ]
+    },
+    {
+     "event": 401874996,
+     "date": "2026-12-18",
+     "players": [
+      "Ivan Provedel",
+      "Djed Spence",
+      "Federico Dimarco",
+      "Yann Bisseck",
+      "Manuel Akanji",
+      "Benjamin Pavard",
+      "Nicolò Barella",
+      "Henrikh Mkhitaryan",
       "Lautaro Martínez",
       "Pio Esposito",
       "Aleksandar Stankovic"
@@ -5792,15 +5809,15 @@
    "injured": []
   },
   "132": {
-   "last_event": 401884707,
+   "last_event": 401884700,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
      {
-      "name": "Sven Ulreich",
-      "short": "Ulreich",
+      "name": "Jonas Urbig",
+      "short": "Urbig",
       "pos": "G",
-      "jersey": "26",
+      "jersey": "40",
       "place": 1
      },
      {
@@ -5811,17 +5828,17 @@
       "place": 2
      },
      {
-      "name": "Hiroki Ito",
-      "short": "Ito",
+      "name": "Alphonso Davies",
+      "short": "Davies",
       "pos": "LB",
-      "jersey": "21",
+      "jersey": "19",
       "place": 3
      },
      {
-      "name": "Aleksandar Pavlovic",
-      "short": "Pavlovic",
+      "name": "Nathaniel Brown",
+      "short": "Brown",
       "pos": "LM",
-      "jersey": "45",
+      "jersey": "11",
       "place": 4
      },
      {
@@ -5832,17 +5849,17 @@
       "place": 5
      },
      {
-      "name": "Jonathan Tah",
-      "short": "Tah",
+      "name": "Kim Min-Jae",
+      "short": "Min-Jae",
       "pos": "CD-L",
-      "jersey": "4",
+      "jersey": "3",
       "place": 6
      },
      {
-      "name": "Lennart Karl",
-      "short": "Karl",
+      "name": "Michael Olise",
+      "short": "Olise",
       "pos": "AM-R",
-      "jersey": "42",
+      "jersey": "17",
       "place": 7
      },
      {
@@ -5853,17 +5870,17 @@
       "place": 8
      },
      {
-      "name": "Noah Codjo-Evora",
-      "short": "Codjo-Evora",
+      "name": "Serge Gnabry",
+      "short": "Gnabry",
       "pos": "F",
-      "jersey": "36",
+      "jersey": "7",
       "place": 9
      },
      {
-      "name": "Nathaniel Brown",
-      "short": "Brown",
+      "name": "Lennart Karl",
+      "short": "Karl",
       "pos": "AM",
-      "jersey": "11",
+      "jersey": "42",
       "place": 10
      },
      {
@@ -5875,9 +5892,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "TSG Hoffenheim",
-   "last_score": "1-3",
+   "last_date": "2026-12-18",
+   "last_vs": "Werder Bremen",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Michael Olise",
@@ -6064,6 +6081,23 @@
       "Tom Bischof",
       "Noah Codjo-Evora",
       "Nathaniel Brown",
+      "Luis Díaz"
+     ]
+    },
+    {
+     "event": 401884700,
+     "date": "2026-12-18",
+     "players": [
+      "Jonas Urbig",
+      "Josip Stanisic",
+      "Alphonso Davies",
+      "Nathaniel Brown",
+      "Dayot Upamecano",
+      "Kim Min-Jae",
+      "Michael Olise",
+      "Tom Bischof",
+      "Serge Gnabry",
+      "Lennart Karl",
       "Luis Díaz"
      ]
     }
@@ -20681,7 +20715,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401878740": {
    "slug": "eng.1",
@@ -20749,7 +20783,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401879199": {
    "slug": "eng.1",
@@ -20817,7 +20851,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401879201": {
    "slug": "eng.1",
@@ -20885,7 +20919,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401879203": {
    "slug": "eng.1",
@@ -20953,7 +20987,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401879198": {
    "slug": "eng.1",
@@ -22041,7 +22075,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401882757": {
    "slug": "esp.1",
@@ -22109,7 +22143,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401882760": {
    "slug": "esp.1",
@@ -22177,7 +22211,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401882762": {
    "slug": "esp.1",
@@ -22245,7 +22279,7 @@
      }
     }
    },
-   "pre_at": "2026-12-18T21:19:23.628940+00:00"
+   "pre_at": "2026-12-18T21:59:50.007404+00:00"
   },
   "401882759": {
    "slug": "esp.1",
@@ -23336,5 +23370,5 @@
    "pre_at": "2026-12-18T21:19:23.628940+00:00"
   }
  },
- "updated": "2026-12-18T21:19:23.628940+00:00"
+ "updated": "2026-12-18T21:59:50.007404+00:00"
 }
