@@ -1,0 +1,667 @@
+{
+ "CL": {
+  "name": "Champions League",
+  "validation": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "test": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "chosen": {
+   "features": [
+    "home_elo",
+    "home_league_elo",
+    "home_form_resid",
+    "home_gf10",
+    "home_ga10",
+    "home_rest_days",
+    "home_squad_value",
+    "home_cl_games_3y",
+    "home_cl_ppg_3y",
+    "home_ppg5",
+    "home_cs10",
+    "home_dom_ppg",
+    "home_dom_rank",
+    "home_xi_value",
+    "home_xi_vs_usual",
+    "home_regulars_missing",
+    "away_elo",
+    "away_league_elo",
+    "away_form_resid",
+    "away_gf10",
+    "away_ga10",
+    "away_rest_days",
+    "away_squad_value",
+    "away_cl_games_3y",
+    "away_cl_ppg_3y",
+    "away_ppg5",
+    "away_cs10",
+    "away_dom_ppg",
+    "away_dom_rank",
+    "away_xi_value",
+    "away_xi_vs_usual",
+    "away_regulars_missing",
+    "elo_diff",
+    "elo_expect",
+    "squad_value_diff",
+    "form_diff",
+    "neutral",
+    "is_knockout",
+    "is_second_leg",
+    "first_leg_gd",
+    "is_ucl",
+    "comp_tier",
+    "home_pi_home",
+    "away_pi_away",
+    "home_pi_away",
+    "away_pi_home",
+    "pi_gd",
+    "home_venue_ppg",
+    "away_venue_ppg",
+    "h2h_n",
+    "h2h_ppg",
+    "h2h_gd",
+    "xi_value_diff"
+   ],
+   "half_life": null,
+   "params": {
+    "alpha": 0.3
+   },
+   "stack": null,
+   "model": "dixon_coles",
+   "scope": "euro",
+   "lookback": 10
+  },
+  "val_log_loss": 0.90591,
+  "test_new": {
+   "n": 753,
+   "accuracy": 0.59628,
+   "log_loss": 0.90016,
+   "rps": 0.18964,
+   "brier": 0.52605
+  },
+  "test_current": {
+   "n": 753,
+   "accuracy": 0.58831,
+   "log_loss": 0.89847,
+   "rps": 0.18892,
+   "brier": 0.52488
+  },
+  "current": {
+   "model": "poisson_goals",
+   "scope": "ucl",
+   "lookback": 10,
+   "half_life": null,
+   "params": null
+  },
+  "adopted": false,
+  "minutes": 3.6,
+  "top": [
+   {
+    "log_loss": 0.90591,
+    "model": "dixon_coles",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.90608,
+    "model": "poisson_goals",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.90643,
+    "model": "dixon_coles",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": 2.0,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.90644,
+    "model": "dixon_coles",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": null
+   },
+   {
+    "log_loss": 0.90644,
+    "model": "dixon_coles",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 1.0
+    }
+   },
+   {
+    "log_loss": 0.90654,
+    "model": "dixon_coles",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": 2.0,
+    "params": {
+     "alpha": 1.0
+    }
+   },
+   {
+    "log_loss": 0.90663,
+    "model": "poisson_goals",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": 2.0,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.90688,
+    "model": "poisson_goals",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": null
+   },
+   {
+    "log_loss": 0.90688,
+    "model": "poisson_goals",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 1.0
+    }
+   },
+   {
+    "log_loss": 0.90698,
+    "model": "poisson_goals",
+    "scope": "euro",
+    "lookback": 10,
+    "half_life": 2.0,
+    "params": {
+     "alpha": 1.0
+    }
+   }
+  ]
+ },
+ "GB1": {
+  "name": "Premier League",
+  "validation": [
+   2020,
+   2021,
+   2022
+  ],
+  "test": [
+   2023,
+   2024,
+   2025
+  ],
+  "chosen": {
+   "features": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "elo_expect",
+    "home_form_resid",
+    "away_form_resid",
+    "form_diff",
+    "home_gf10",
+    "home_ga10",
+    "away_gf10",
+    "away_ga10",
+    "home_squad_value",
+    "away_squad_value",
+    "squad_value_diff",
+    "home_rest_days",
+    "away_rest_days",
+    "home_pi_home",
+    "away_pi_away",
+    "home_pi_away",
+    "away_pi_home",
+    "pi_gd",
+    "home_league_elo",
+    "away_league_elo",
+    "home_ppg5",
+    "away_ppg5",
+    "home_cs10",
+    "away_cs10",
+    "home_venue_ppg",
+    "away_venue_ppg",
+    "home_dom_ppg",
+    "away_dom_ppg",
+    "home_dom_rank",
+    "away_dom_rank",
+    "h2h_n",
+    "h2h_ppg",
+    "h2h_gd",
+    "home_xi_value",
+    "away_xi_value",
+    "xi_value_diff",
+    "home_xi_vs_usual",
+    "away_xi_vs_usual",
+    "home_regulars_missing",
+    "away_regulars_missing"
+   ],
+   "half_life": null,
+   "params": {
+    "alpha": 0.1
+   },
+   "stack": null,
+   "model": "dixon_coles",
+   "scope": "top5",
+   "lookback": 10
+  },
+  "val_log_loss": 0.98045,
+  "test_new": {
+   "n": 1140,
+   "accuracy": 0.5307,
+   "log_loss": 0.97689,
+   "rps": 0.19926,
+   "brier": 0.58192
+  },
+  "test_current": {
+   "n": 1140,
+   "accuracy": 0.52281,
+   "log_loss": 0.97869,
+   "rps": 0.19952,
+   "brier": 0.58301
+  },
+  "current": {
+   "model": "dixon_coles",
+   "scope": "own",
+   "lookback": 8,
+   "half_life": 3.0,
+   "params": null
+  },
+  "adopted": true,
+  "minutes": 3.8,
+  "top": [
+   {
+    "log_loss": 0.98045,
+    "model": "dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.1
+    }
+   },
+   {
+    "log_loss": 0.9808,
+    "model": "dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.98103,
+    "model": "poisson_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.1
+    }
+   },
+   {
+    "log_loss": 0.98135,
+    "model": "poisson_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 0.3
+    }
+   },
+   {
+    "log_loss": 0.98226,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
+    }
+   },
+   {
+    "log_loss": 0.9823,
+    "model": "dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": null
+   },
+   {
+    "log_loss": 0.9823,
+    "model": "dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "alpha": 1.0
+    }
+   },
+   {
+    "log_loss": 0.98243,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.2
+     }
+    }
+   },
+   {
+    "log_loss": 0.98258,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 1.0
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
+    }
+   },
+   {
+    "log_loss": 0.98275,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": null
+   }
+  ]
+ },
+ "ES1": {
+  "name": "La Liga",
+  "validation": [
+   2020,
+   2021,
+   2022
+  ],
+  "test": [
+   2023,
+   2024,
+   2025
+  ],
+  "chosen": {
+   "features": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "elo_expect",
+    "home_form_resid",
+    "away_form_resid",
+    "form_diff",
+    "home_gf10",
+    "home_ga10",
+    "away_gf10",
+    "away_ga10",
+    "home_squad_value",
+    "away_squad_value",
+    "squad_value_diff",
+    "home_rest_days",
+    "away_rest_days",
+    "home_pi_home",
+    "away_pi_away",
+    "home_pi_away",
+    "away_pi_home",
+    "pi_gd",
+    "home_league_elo",
+    "away_league_elo",
+    "home_ppg5",
+    "away_ppg5",
+    "home_cs10",
+    "away_cs10",
+    "home_venue_ppg",
+    "away_venue_ppg",
+    "home_dom_ppg",
+    "away_dom_ppg",
+    "home_dom_rank",
+    "away_dom_rank",
+    "h2h_n",
+    "h2h_ppg",
+    "h2h_gd",
+    "home_xi_value",
+    "away_xi_value",
+    "xi_value_diff",
+    "home_xi_vs_usual",
+    "away_xi_vs_usual",
+    "home_regulars_missing",
+    "away_regulars_missing"
+   ],
+   "half_life": null,
+   "params": {
+    "poisson": {
+     "alpha": 0.3
+    },
+    "booster": {
+     "max_depth": 2
+    },
+    "logistic": {
+     "C": 0.2
+    }
+   },
+   "stack": null,
+   "model": "ensemble",
+   "scope": "top5",
+   "lookback": 10
+  },
+  "val_log_loss": 0.99197,
+  "test_new": {
+   "n": 1140,
+   "accuracy": 0.52719,
+   "log_loss": 0.96747,
+   "rps": 0.19309,
+   "brier": 0.57497
+  },
+  "test_current": {
+   "n": 1140,
+   "accuracy": 0.52544,
+   "log_loss": 0.97126,
+   "rps": 0.19431,
+   "brier": 0.57781
+  },
+  "current": {
+   "model": "ensemble",
+   "scope": "own",
+   "lookback": 8,
+   "half_life": 3.0,
+   "params": null
+  },
+  "adopted": true,
+  "minutes": 4.8,
+  "top": [
+   {
+    "log_loss": 0.99197,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.2
+     }
+    }
+   },
+   {
+    "log_loss": 0.99199,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
+    }
+   },
+   {
+    "log_loss": 0.992,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": null
+   },
+   {
+    "log_loss": 0.992,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 1.0
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.2
+     }
+    }
+   },
+   {
+    "log_loss": 0.99203,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 1.0
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
+    }
+   },
+   {
+    "log_loss": 0.99229,
+    "model": "boosted_dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.99231,
+    "model": "boosted_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.99241,
+    "model": "boosted_dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 200,
+     "learning_rate": 0.03,
+     "min_child_weight": 80
+    }
+   },
+   {
+    "log_loss": 0.99246,
+    "model": "boosted_dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 80
+    }
+   },
+   {
+    "log_loss": 0.99246,
+    "model": "boosted_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 80
+    }
+   }
+  ]
+ }
+}
