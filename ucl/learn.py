@@ -178,6 +178,16 @@ def main(argv=None, getter=None, now: datetime | None = None):
     cfg = load_config()
     if synthetic:
         games = leagues.hide_recent_results(games)
+    # line-ups first (XIs, injuries), so this run's predictions already use them
+    from ucl import facts, lineups
+    if not synthetic and not args.no_refresh:
+        try:
+            today = now_ts.normalize()
+            ahead = [games[(games.competition_id == c) & (games.status != "post") & (games.date >= today)]
+                     for c in ["CL", *leagues.LEAGUES]]
+            lineups.update(lineups.shown_games(ahead), now=now_dt)
+        except Exception as exc:  # a bonus: never let it break the run
+            print(f"  (line-ups skipped: {exc!r})")
     feats, ratings = leagues.league_features(games, cfg["elo"], synthetic)
     rating = dict(zip(ratings.club_id, ratings.elo))
 
@@ -258,16 +268,10 @@ def main(argv=None, getter=None, now: datetime | None = None):
     # 6. the domestic leagues shown on the dashboard, on the same ratings
     leagues.run_all(feats, games, names, now_ts, sims=args.sims, synthetic=bool(synthetic))
 
-    # 7. team sheets for the games the dashboard shows: line-ups, form, records, head-to-head
-    from ucl import facts, lineups
+    # 7. team sheets for the games the dashboard shows: form, records, head-to-head
     frames = [preds] + [pd.read_csv(leagues.league_dir(c) / "predictions.csv")
                         for c in leagues.LEAGUES if (leagues.league_dir(c) / "predictions.csv").exists()]
     shown = lineups.shown_games(frames)
-    if len(shown) and not synthetic and not args.no_refresh:
-        try:
-            lineups.update(shown, now=now_dt)
-        except Exception as exc:  # a bonus: never let it break the run
-            print(f"  (line-ups skipped: {exc!r})")
     if len(shown):
         try:
             facts.build(games, ratings, names, shown, now_ts)

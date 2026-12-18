@@ -31,7 +31,8 @@ LEAGUES = {
     "ES1": dict(key="la-liga", name="La Liga", slug="esp.1", europe=4, relegated=3),
 }
 # The Champions League features that mean nothing in a league game (stage, European record) are left out
-LEAGUE_FEATURES = [f for g in ("elo", "form", "squad_value", "fatigue", "pi") for f in F.FEATURE_GROUPS[g]]
+LEAGUE_FEATURES = [f for g in ("elo", "form", "squad_value", "fatigue", "pi", "league", "team_sheet", "h2h", "lineup")
+                   for f in F.FEATURE_GROUPS[g]]
 CANDIDATES = ["elo_only", "logistic", "poisson_goals", "dixon_coles", "boosted_trees", "ensemble"]
 DEFAULT = dict(model="poisson_goals", lookback=8, half_life=None, features=LEAGUE_FEATURES, calibration=None)
 LEDGER_COLS = ["game_id", "date", "kickoff", "round", "home_club_id", "away_club_id", "home", "away",
@@ -105,10 +106,27 @@ def tune(feats: pd.DataFrame, comp: str, folds: int = 3, models=None, verbose: b
                test_seasons=seasons, backtest_metrics={k: float(best[k]) for k in ("n", "accuracy", "log_loss", "rps")},
                backtest=table.round(4).replace({np.nan: None}).to_dict("records"),
                tuned_at=datetime.now(timezone.utc).isoformat(timespec="minutes"))
+    # what each group of inputs adds to the chosen model (> 0: it helps)
+    def loss(features):
+        c = dict(cfg, features=features)
+        P, Y = [], []
+        for s_ in seasons:
+            test = feats[(feats.competition_id == comp) & (feats.season == s_) & feats.result.notna()]
+            m, *_ = _train(feats, comp, c, pd.Timestamp(s_, 7, 1), s_ - c["lookback"])
+            P.append(m.predict_proba(test)); Y.append(test.result.astype(int).values)
+        return M.metrics(np.vstack(P), np.concatenate(Y))["log_loss"]
+    full = float(best.log_loss)
+    abl = {}
+    for g in ("league", "team_sheet", "h2h", "lineup", "form"):
+        abl[g] = round(loss([f for f in LEAGUE_FEATURES if f not in F.FEATURE_GROUPS[g]]) - full, 5)
+    old = [f for g in ("elo", "form", "squad_value", "fatigue", "pi") for f in F.FEATURE_GROUPS[g]]
+    abl["all new inputs"] = round(loss(old) - full, 5)
+    cfg["ablation"] = abl
     (league_dir(comp) / "model_config.json").write_text(json.dumps(cfg, indent=1, default=float))
     if verbose:
         print(f"  {LEAGUES[comp]['name']}: tested on {seasons} ({int(best.n)} games)")
         print(table[["model", "lookback", "half_life", "accuracy", "log_loss", "rps"]].head(8).round(4).to_string(index=False))
+        print("  inputs (log loss saved by each group, > 0 helps): " + ", ".join(f"{k} {v:+.4f}" for k, v in abl.items()))
     return cfg
 
 
@@ -221,7 +239,9 @@ def simulate(feats, comp, season, gm, names, tab, n=5000, seed=0) -> pd.DataFram
 # ------------------------------------------------------------------ the run
 def run_league(feats, games, comp, names, now: pd.Timestamp, days=45, sims=5000, synthetic=False) -> dict:
     info, d = LEAGUES[comp], league_dir(comp)
-    cfg = load_config(comp) or tune(feats, comp)
+    cfg = load_config(comp)
+    if cfg is None or set(cfg.get("features", [])) != set(LEAGUE_FEATURES):  # new inputs: pick the model again
+        cfg = tune(feats, comp)
     season = season_now(feats, comp)
     lp = d / "ledger.csv"
     ledger = pd.read_csv(lp, parse_dates=["date"]) if lp.exists() else pd.DataFrame(columns=LEDGER_COLS)

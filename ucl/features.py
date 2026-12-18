@@ -20,6 +20,12 @@ Each feature uses only games played *before* kickoff.
   experience   Champions League games and points per game in the last 3 seasons
   fatigue      days since the previous game in any competition
   stage        knockout?, second leg?, first-leg goal difference, neutral venue (final)
+  team sheet   points per game over the last 5, clean-sheet rate, the home side's record at home and
+               the away side's away (last 10 each), domestic league points per game and table position
+  h2h          meetings in the last 8 years: how many, points per game and goal difference for the home side
+  lineup       the XI that starts: its market value, how it compares with the club's usual XI, and how
+               many of the club's regulars (most-used 11 over the last 10 games) are missing from it,
+               which is how injuries, suspensions and rotation show up
 """
 from __future__ import annotations
 
@@ -42,11 +48,12 @@ KNOCKOUT_WORDS = ("last 16", "quarter", "semi", "final", "intermediate", "round 
                   "knockout", "leg", "qualifying")
 QUALIFIERS = {"CLQ", "ELQ", "ECLQ"}
 
-SIDE = ["elo", "league_elo", "form_resid", "gf10", "ga10", "rest_days", "squad_value", "cl_games_3y", "cl_ppg_3y"]
+SIDE = ["elo", "league_elo", "form_resid", "gf10", "ga10", "rest_days", "squad_value", "cl_games_3y", "cl_ppg_3y",
+        "ppg5", "cs10", "dom_ppg", "dom_rank", "xi_value", "xi_vs_usual", "regulars_missing"]
 FEATURES = ([f"home_{f}" for f in SIDE] + [f"away_{f}" for f in SIDE]
             + ["elo_diff", "elo_expect", "squad_value_diff", "form_diff", "neutral", "is_knockout", "is_second_leg",
                "first_leg_gd", "is_ucl", "comp_tier", "home_pi_home", "away_pi_away", "home_pi_away", "away_pi_home",
-               "pi_gd"])
+               "pi_gd", "home_venue_ppg", "away_venue_ppg", "h2h_n", "h2h_ppg", "h2h_gd", "xi_value_diff"])
 FEATURE_GROUPS = {
     "elo": ["home_elo", "away_elo", "elo_diff", "elo_expect"],
     "form": ["home_form_resid", "away_form_resid", "form_diff", "home_gf10", "home_ga10", "away_gf10", "away_ga10"],
@@ -56,7 +63,14 @@ FEATURE_GROUPS = {
     "league": ["home_league_elo", "away_league_elo"],
     "pi": ["home_pi_home", "away_pi_away", "home_pi_away", "away_pi_home", "pi_gd"],
     "stage": ["neutral", "is_knockout", "is_second_leg", "first_leg_gd"],
+    "team_sheet": ["home_ppg5", "away_ppg5", "home_cs10", "away_cs10", "home_venue_ppg", "away_venue_ppg",
+                   "home_dom_ppg", "away_dom_ppg", "home_dom_rank", "away_dom_rank"],
+    "h2h": ["h2h_n", "h2h_ppg", "h2h_gd"],
+    "lineup": ["home_xi_value", "away_xi_value", "xi_value_diff", "home_xi_vs_usual", "away_xi_vs_usual",
+               "home_regulars_missing", "away_regulars_missing"],
 }
+# asked for explicitly: kept in every model even when the ablation says a group adds nothing
+REQUIRED_GROUPS = {"form", "league", "team_sheet", "h2h", "lineup"}
 COMP_TIER = {"CL": 2, "EL": 1, "UCOL": 0, "CLQ": 0.5, "ELQ": -0.5, "ECLQ": -1, "USC": 2}
 
 
@@ -94,6 +108,11 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
     last_date: dict[int, pd.Timestamp] = {}
     cl_record: dict[tuple[int, int], list[float]] = defaultdict(lambda: [0, 0.0])  # (club, season) -> games, points
     ko_meetings: dict[tuple, tuple] = {}
+    pts5: dict[int, deque] = defaultdict(lambda: deque(maxlen=5))
+    venue = {"home": defaultdict(lambda: deque(maxlen=10)), "away": defaultdict(lambda: deque(maxlen=10))}
+    meetings: dict[frozenset, deque] = defaultdict(lambda: deque(maxlen=6))  # (date, home, gh, ga)
+    dom: dict[tuple, list] = defaultdict(lambda: [0, 0, 0])  # (club, football year) -> games, points, gd
+    dom_clubs: dict[tuple, set] = defaultdict(set)  # (league, football year) -> clubs
     rows, brier, n_brier = [], 0.0, 0
     current_season = None
     warm = [False]  # promoted-club offset only applies after the first year of data
@@ -159,11 +178,34 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
                 row[f"{side}_gf10"] = np.mean([x[1] for x in hh]) if hh else np.nan
                 row[f"{side}_ga10"] = np.mean([x[2] for x in hh]) if hh else np.nan
                 row[f"{side}_rest_days"] = min((date - last_date[c]).days, 21) if c in last_date else np.nan
+                p5 = pts5[c]
+                row[f"{side}_ppg5"] = np.mean(p5) if len(p5) >= 3 else np.nan
+                row[f"{side}_cs10"] = np.mean([x[2] == 0 for x in hh]) if len(hh) >= 5 else np.nan
+                lg, rec = league_of.get(c), dom[(c, football_year)]
+                if lg and rec[0] >= 3:
+                    row[f"{side}_dom_ppg"] = rec[1] / rec[0]
+                    others = [(dom[(o, football_year)][1] / dom[(o, football_year)][0], dom[(o, football_year)][2])
+                              for o in dom_clubs[(lg, football_year)] if o != c and dom[(o, football_year)][0] >= 3]
+                    me = (rec[1] / rec[0], rec[2])
+                    row[f"{side}_dom_rank"] = (sum(me > o for o in others) / len(others)) if others else np.nan
+                else:
+                    row[f"{side}_dom_ppg"] = row[f"{side}_dom_rank"] = np.nan
                 recs = [cl_record[(c, s)] for s in (season - 1, season - 2, season - 3)]
                 n = sum(r[0] for r in recs)
                 row[f"{side}_cl_games_3y"] = n
                 row[f"{side}_cl_ppg_3y"] = sum(r[1] for r in recs) / n if n else np.nan
             row["form_diff"] = row["home_form_resid"] - row["away_form_resid"]
+            vh, va = venue["home"][h], venue["away"][a]
+            row["home_venue_ppg"] = np.mean(vh) if len(vh) >= 3 and not neutral else np.nan
+            row["away_venue_ppg"] = np.mean(va) if len(va) >= 3 and not neutral else np.nan
+            mt = [m for m in meetings[frozenset((h, a))] if (date - m[0]).days <= 8 * 365]
+            row["h2h_n"] = len(mt)
+            if mt:
+                gds = [(m[2] - m[3]) if m[1] == h else (m[3] - m[2]) for m in mt]
+                row["h2h_ppg"] = np.mean([3 * (x > 0) + (x == 0) for x in gds])
+                row["h2h_gd"] = float(np.mean(gds))
+            else:
+                row["h2h_ppg"] = row["h2h_gd"] = np.nan
             row.update(home_pi_home=pi_h[h], away_pi_away=pi_a[a], home_pi_away=pi_a[h], away_pi_home=pi_h[a])
             if neutral:  # no home side: use each club's average of its home and away ratings
                 row["pi_gd"] = _pi_expected((pi_h[h] + pi_a[h]) / 2) - _pi_expected((pi_h[a] + pi_a[a]) / 2)
@@ -195,6 +237,16 @@ def run(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None 
         hist[h].append((actual - exp_h, gh, ga))
         hist[a].append(((1 - actual) - (1 - exp_h), ga, gh))
         last_date[h] = last_date[a] = date
+        ph, pa = 3 * (gh > ga) + (gh == ga), 3 * (ga > gh) + (gh == ga)
+        pts5[h].append(ph); pts5[a].append(pa)
+        if not neutral:
+            venue["home"][h].append(ph); venue["away"][a].append(pa)
+        meetings[frozenset((h, a))].append((date, h, gh, ga))
+        if comp in domestic:
+            for c, pts, d in ((h, ph, gh - ga), (a, pa, ga - gh)):
+                r = dom[(c, football_year)]
+                r[0] += 1; r[1] += pts; r[2] += d
+                dom_clubs[(comp, football_year)].add(c)
         if comp == UCL:
             for c, pts in ((h, 3 * (gh > ga) + (gh == ga)), (a, 3 * (ga > gh) + (gh == ga))):
                 cl_record[(c, season)][0] += 1
@@ -231,6 +283,63 @@ def squad_values(club_ids: set[int], synthetic: bool | None = None) -> pd.DataFr
     return lv[["club_id", "date", "squad_value"]].dropna()
 
 
+def xi_stats(entries: list[tuple]) -> list[dict]:
+    """entries: (key, date, players, values) for one club in date order, where players is the XI (ids or
+    names) and values their market values. Returns per entry: XI value, value against the usual XI
+    (mean of the previous 5) and how many regulars (the 11 most used over the previous 10) are missing."""
+    out, past = [], deque(maxlen=10)
+    for key, date, players, values in entries:
+        known = [v for v in values if v and v == v]
+        xi_value = np.log1p(np.sum(known) * 11 / len(known)) if len(known) >= 8 else np.nan
+        prev = [x for x in list(past)[-5:] if x[1] == x[1]]
+        usual = np.mean([x[1] for x in prev]) if len(prev) >= 3 else np.nan
+        missing = np.nan
+        if len(past) >= 5:
+            counts = defaultdict(int)
+            for xi, _ in past:
+                for pl in xi:
+                    counts[pl] += 1
+            regulars = sorted(counts, key=lambda pl: -counts[pl])[:11]
+            missing = float(sum(pl not in set(players) for pl in regulars))
+        out.append(dict(key=key, date=date, xi_value=xi_value, xi_vs_usual=xi_value - usual, regulars_missing=missing))
+        past.append((list(players), xi_value))
+    return out
+
+
+def lineup_features(club_ids: set[int], synthetic: bool | None = None) -> pd.DataFrame:
+    """Per club and game (Transfermarkt era): the XI is the 11 players with the most minutes."""
+    try:
+        apps = load("appearances", synthetic)[["game_id", "player_id", "player_club_id", "date", "minutes_played"]]
+        vals = load("player_valuations", synthetic)[["player_id", "date", "market_value_in_eur"]]
+    except Exception as exc:
+        print(f"  (line-up features skipped: {exc})")
+        return pd.DataFrame(columns=["club_id", "game_id", "xi_value", "xi_vs_usual", "regulars_missing"])
+    apps = apps[apps.player_club_id.isin(club_ids)].dropna(subset=["date"]).sort_values("date")
+    m = pd.merge_asof(apps, vals.dropna().sort_values("date"), on="date", by="player_id", direction="backward")
+    m = m.sort_values(["player_club_id", "date", "game_id", "minutes_played"], ascending=[True, True, True, False])
+    m = m[m.groupby(["player_club_id", "game_id"]).cumcount() < 11]
+    out = []
+    for club, g in m.groupby("player_club_id", sort=False):
+        entries = [(gid, d, list(x.player_id), list(x.market_value_in_eur))
+                   for (gid, d), x in g.groupby(["game_id", "date"], sort=False)]
+        entries.sort(key=lambda e: e[1])
+        for r in xi_stats(entries):
+            out.append(dict(club_id=club, game_id=r["key"], xi_value=r["xi_value"], xi_vs_usual=r["xi_vs_usual"],
+                            regulars_missing=r["regulars_missing"]))
+    return pd.DataFrame(out)
+
+
+def espn_lineup_features() -> pd.DataFrame:
+    """Live-feed games (game_id = -ESPN event id): XIs kept in state/lineups.json, plus each upcoming
+    game's confirmed XI or, before it is out, the club's last XI without its injured players."""
+    try:
+        from ucl.lineups import projected_xis
+        return projected_xis()
+    except Exception as exc:
+        print(f"  (live line-up features skipped: {exc!r})")
+        return pd.DataFrame(columns=["game_id", "side", "xi_value", "xi_vs_usual", "regulars_missing"])
+
+
 def build(games: pd.DataFrame, params: dict | None = None, synthetic: bool | None = None,
           feature_comps: set[str] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     feats, ratings = run(games, params, synthetic, feature_comps)
@@ -244,6 +353,20 @@ def build(games: pd.DataFrame, params: dict | None = None, synthetic: bool | Non
         feats = pd.merge_asof(feats, right, on="date", by=f"{side}_club_id", direction="backward",
                               allow_exact_matches=False)
     feats["squad_value_diff"] = feats.home_squad_value - feats.away_squad_value
+    lf = lineup_features(clubs, synthetic)
+    for side in ("home", "away"):
+        r = lf.rename(columns={"club_id": f"{side}_club_id", **{c: f"{side}_{c}" for c in
+                                                                ("xi_value", "xi_vs_usual", "regulars_missing")}})
+        feats = feats.merge(r, on=["game_id", f"{side}_club_id"], how="left")
+    if not synthetic:
+        ef = espn_lineup_features()
+        for side in ("home", "away"):
+            e = ef[ef.side == side].drop(columns="side").set_index("game_id")
+            for c in ("xi_value", "xi_vs_usual", "regulars_missing"):
+                col = f"{side}_{c}"
+                fill = feats.game_id.map(e[c]) if len(e) else np.nan
+                feats[col] = feats[col].where(feats[col].notna(), fill)
+    feats["xi_value_diff"] = feats.home_xi_value - feats.away_xi_value
     played = (feats.status == "post") & feats.home_club_goals.notna()
     feats["result"] = np.where(feats.home_club_goals > feats.away_club_goals, 0,
                                np.where(feats.home_club_goals == feats.away_club_goals, 1, 2)).astype(float)

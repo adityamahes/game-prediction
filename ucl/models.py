@@ -68,12 +68,19 @@ class Booster:
             self.m = HistGradientBoostingClassifier(learning_rate=0.03, max_iter=200, max_depth=2,
                                                     min_samples_leaf=40, l2_regularization=5.0, random_state=seed)
 
+    def _x(self, X):
+        # a column with no values at all in training (e.g. line-ups before they were recorded) is set to
+        # zero, which the trees then ignore; some tree libraries refuse all-missing columns
+        X = X[self.features].astype(float)
+        return X.fillna({c: 0.0 for c in self.empty}) if self.empty else X
+
     def fit(self, X, y, w=None):
-        self.m.fit(X[self.features], y, sample_weight=w)
+        self.empty = [c for c in self.features if X[c].isna().all()]
+        self.m.fit(self._x(X), y, sample_weight=w)
         return self
 
     def predict_proba(self, X):
-        return self.m.predict_proba(X[self.features])
+        return self.m.predict_proba(self._x(X))
 
 
 def outcome_probs(lam_h, lam_a, draw_boost: float = 0.0, max_goals: int = 10) -> np.ndarray:
@@ -237,12 +244,19 @@ class CatBoost:
         except ImportError:
             self.m = Booster(features, seed).m
 
+    def _x(self, X):
+        # a column with no values at all in training (e.g. line-ups before they were recorded) is set to
+        # zero, which the trees then ignore; some tree libraries refuse all-missing columns
+        X = X[self.features].astype(float)
+        return X.fillna({c: 0.0 for c in self.empty}) if self.empty else X
+
     def fit(self, X, y, w=None):
-        self.m.fit(X[self.features], y, sample_weight=w)
+        self.empty = [c for c in self.features if X[c].isna().all()]
+        self.m.fit(self._x(X), y, sample_weight=w)
         return self
 
     def predict_proba(self, X):
-        return self.m.predict_proba(X[self.features])
+        return self.m.predict_proba(self._x(X))
 
 
 class KNN:

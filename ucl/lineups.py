@@ -141,6 +141,22 @@ def parse_roster(d: dict) -> list[str]:
     return [a.get("displayName") or a.get("fullName") for a in athletes if a.get("displayName") or a.get("fullName")]
 
 
+def parse_injuries(d: dict) -> list[dict]:
+    """Players ESPN lists with an injury or suspension (the roster's per-athlete 'injuries')."""
+    athletes = d.get("athletes") or []
+    if athletes and isinstance(athletes[0], dict) and "items" in athletes[0]:
+        athletes = [a for g in athletes for a in g.get("items", [])]
+    out = []
+    for a in athletes:
+        inj = a.get("injuries") or []
+        if inj:
+            i = inj[0] if isinstance(inj[0], dict) else {}
+            out.append(dict(name=a.get("displayName") or a.get("fullName"),
+                            status=i.get("status") or (i.get("type") or {}).get("description") or "out",
+                            detail=(i.get("details") or {}).get("type") or i.get("shortComment") or ""))
+    return out
+
+
 def value_index(synthetic=None) -> dict[str, float]:
     from common.data import load
 
@@ -188,7 +204,8 @@ def shown_games(frames: list[pd.DataFrame], weeks: int = 2) -> pd.DataFrame:
     return pd.concat(parts) if parts else pd.DataFrame()
 
 
-def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_get, synthetic=None, pause=0.15) -> dict:
+def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_get, synthetic=None, pause=0.15,
+           max_requests: int = 900) -> dict:
     """``games``: predictions-like rows (game_id = -ESPN event id) for the games on the dashboard."""
     now = now or datetime.now(timezone.utc)
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
@@ -241,6 +258,18 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
         for tid in (str(e.home_espn_id), str(e.away_espn_id)):
             t = teams.setdefault(tid, {})
             mine = done[(done.home_espn_id.astype(str) == tid) | (done.away_espn_id.astype(str) == tid)]
+            # the last ten XIs, for the line-up features (regulars, usual strength)
+            hist = {int(x["event"]): x for x in t.get("xis", [])}
+            for r in mine.tail(10).itertuples():
+                if int(r.event_id) in hist or int(r.event_id) in set(t.get("xi_missing", [])) or n_req >= max_requests:
+                    continue
+                xi = parse_summary(get(f"{live.BASE}/{r.slug}/summary?event={int(r.event_id)}")).get(tid)
+                if xi:
+                    hist[int(r.event_id)] = dict(event=int(r.event_id), date=r.when.date().isoformat(),
+                                                 players=[p["name"] for p in xi["starters"]])
+                else:
+                    t.setdefault("xi_missing", []).append(int(r.event_id))
+            t["xis"] = sorted(hist.values(), key=lambda x: x["date"])[-12:]
             if len(mine):
                 last = mine.iloc[-1]
                 if t.get("last_event") != int(last.event_id):
@@ -250,10 +279,13 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
                              last_vs=last.away_name if home else last.home_name,
                              last_score=f"{int(last.home_goals)}-{int(last.away_goals)}" if home
                              else f"{int(last.away_goals)}-{int(last.home_goals)}")
-            stale = (not t.get("roster_at") or now - datetime.fromisoformat(t["roster_at"]) > timedelta(days=7)
-                     or "squad_value" not in t)
-            if stale:
-                squad = parse_roster(get(f"{live.BASE}/{e.slug}/teams/{tid}/roster"))
+            age = now - datetime.fromisoformat(t["roster_at"]) if t.get("roster_at") else timedelta(days=99)
+            soon = kick - now <= timedelta(days=3)
+            stale = age > timedelta(days=7) or (soon and age > timedelta(hours=12)) or "injured" not in t
+            if stale and n_req < max_requests:
+                rd = get(f"{live.BASE}/{e.slug}/teams/{tid}/roster")
+                squad = parse_roster(rd)
+                t["injured"] = parse_injuries(rd)
                 if values is None:
                     try:
                         values = value_index(synthetic)
@@ -269,7 +301,54 @@ def update(games: pd.DataFrame, now: datetime | None = None, getter=live.http_ge
     cache["games"] = {k: v for k, v in gcache.items() if k in keep}
     cache["updated"] = now.isoformat()
     CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
-    print(f"  line-ups: {n_req} requests, {sum(1 for t in teams.values() if t.get('last_xi'))} teams with a recent XI, "
+    print(f"  line-ups: {n_req} requests, {sum(len(t.get('xis', [])) for t in teams.values())} past XIs kept, "
+          f"{sum(len(t.get('injured', [])) for t in teams.values())} injured or suspended players listed, "
+          f"{sum(1 for t in teams.values() if t.get('last_xi'))} teams with a recent XI, "
           f"{sum(1 for g in cache['games'].values() if g.get('confirmed'))} games with confirmed XIs, "
           f"{sum(1 for g in cache['games'].values() if g.get('pre'))} with match info")
     return cache
+
+
+def projected_xis(cache: dict | None = None, values: dict | None = None) -> pd.DataFrame:
+    """Line-up features for live-feed games: every kept past XI, and each upcoming game on the dashboard
+    with its confirmed XI or, before that is out, the club's last XI without the players listed injured.
+    Columns: game_id (= -event id), side, xi_value, xi_vs_usual, regulars_missing."""
+    from ucl.features import xi_stats
+
+    cache = cache if cache is not None else (json.loads(CACHE.read_text()) if CACHE.exists() else {})
+    teams = cache.get("teams", {})
+    if not teams:
+        return pd.DataFrame(columns=["game_id", "side", "xi_value", "xi_vs_usual", "regulars_missing"])
+    values = values if values is not None else value_index()
+    ev = live.load_cached().set_index("event_id")
+    upcoming = {}
+    for eid, g in cache.get("games", {}).items():
+        for side in ("home", "away"):
+            tid = g.get(side)
+            conf = (g.get("confirmed") or {}).get(str(tid))
+            t = teams.get(str(tid), {})
+            if conf:
+                players, kind = [p["name"] for p in conf["starters"]], "confirmed"
+            elif t.get("xis"):
+                out_ = {norm(i["name"]) for i in t.get("injured", []) if i.get("name")}
+                players, kind = [p for p in t["xis"][-1]["players"] if norm(p) not in out_], "projected"
+            else:
+                continue
+            upcoming.setdefault(str(tid), []).append((int(eid), g.get("kickoff", "")[:10], players, side))
+    rows = []
+    for tid, t in teams.items():
+        entries = []
+        for x in t.get("xis", []):
+            e = int(x["event"])
+            side = None
+            if e in ev.index:
+                side = "home" if str(ev.at[e, "home_espn_id"]) == tid else "away"
+            entries.append((e, x["date"], x["players"], side))
+        entries += [u for u in upcoming.get(tid, []) if u[0] not in {x[0] for x in entries}]
+        entries.sort(key=lambda x: x[1])
+        stats = xi_stats([(k, d, [norm(p) for p in pl], [values.get(norm(p)) for p in pl]) for k, d, pl, _ in entries])
+        for (k, d, pl, side), st in zip(entries, stats):
+            if side:
+                rows.append(dict(game_id=-k, side=side, xi_value=st["xi_value"], xi_vs_usual=st["xi_vs_usual"],
+                                 regulars_missing=st["regulars_missing"]))
+    return pd.DataFrame(rows).drop_duplicates(["game_id", "side"], keep="last")

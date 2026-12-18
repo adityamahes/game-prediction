@@ -30,6 +30,11 @@ GROUP_TEXT = {
     "league": "Average Elo of each club's domestic league",
     "pi": "Pi-ratings: separate home and away strength, and the goal difference they predict",
     "stage": "Neutral venue, knockout tie, second leg and the first-leg goal difference",
+    "team_sheet": "Points per game over the last 5, clean-sheet rate, the home side's record at home and the away "
+                  "side's away (last 10 each), domestic league points per game and table position",
+    "h2h": "Meetings in the last 8 years: how many, and the home side's points per game and goal difference",
+    "lineup": "The starting XI: its market value, against the club's usual XI, and how many regulars are missing "
+              "(injuries, suspensions, rotation). Before line-ups are out: the last XI minus players ESPN lists injured",
 }
 WANTED = ["n_estimators", "max_depth", "learning_rate", "subsample", "colsample_bytree", "min_child_weight",
           "reg_lambda", "objective", "C", "max_iter", "alpha", "n_neighbors", "weights", "hidden_layer_sizes",
@@ -184,4 +189,6 @@ def lineups() -> dict:
                              last_xi="the club's starting XI in its most recent game in any competition ESPN covers",
                              best_known="squad from ESPN, ranked by Transfermarkt market value (top 3)")],
                 inputs=[], output=["Starting XI (confirmed when available), best-known players, a link to the match page"],
-                caveat="The line-ups are not used by the match model; it does not know who plays.")
+                caveat="The match models use the XI too (see the line-up inputs in the match model note). Until the "
+                       "confirmed XI is out they use the club's last XI minus players listed injured, so predictions "
+                       "can move about an hour before kickoff.")

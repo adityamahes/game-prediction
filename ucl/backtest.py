@@ -153,7 +153,7 @@ def main(argv=None, games: pd.DataFrame | None = None):
             ablation[group] = round(M.metrics(p, y)["log_loss"] - full, 5)  # > 0: the group helps
         print(f"\nLog loss change when a feature group is removed from {best_single} (positive = it helps):")
         print("  " + ", ".join(f"{k} {v:+.4f}" for k, v in sorted(ablation.items(), key=lambda kv: -kv[1])))
-    harmful = [g for g, d in ablation.items() if d < -0.002]
+    harmful = [g for g, d in ablation.items() if d < -0.002 and g not in F.REQUIRED_GROUPS]
     features = [f for f in F.FEATURES if not any(f in F.FEATURE_GROUPS[g] for g in harmful)]
     if harmful:  # rerun stage 1 without the harmful groups so everything below uses the same features
         oof, results = run_stage1(features)
