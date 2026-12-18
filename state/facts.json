@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:26:21.995250",
+"updated": "2026-12-18T16:55:59.167633",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -3353,534 +3353,192 @@
 "elo_rank": 5,
 "elo_of": 740
 },
-"660@2027-01-27": {
-"form": [
-{
-"r": "W",
-"s": "3-1",
-"opp": "AEK Athens",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-10-14"
-},
-{
-"r": "L",
-"s": "0-1",
-"opp": "Internazionale",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-10-21"
-},
-{
-"r": "L",
-"s": "0-1",
-"opp": "Sporting CP",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-03"
-},
-{
-"r": "L",
-"s": "0-1",
-"opp": "Fenerbahce",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-25"
-},
-{
-"r": "W",
-"s": "3-0",
-"opp": "Slovan Bratislava",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-09"
-}
-],
-"last_date": "2027-01-20",
-"home": {
-"p": 3,
-"w": 1,
-"d": 0,
-"l": 2,
-"gf": 3,
-"ga": 3
-},
-"away": {
-"p": 3,
-"w": 1,
-"d": 1,
-"l": 1,
-"gf": 4,
-"ga": 2
-},
-"season": {
-"p": 6,
-"w": 2,
-"d": 1,
-"l": 3,
-"gf": 7,
-"ga": 5
-},
-"l10": {
-"n": 10,
-"gf": 1.7,
-"ga": 0.9,
-"cs": 2,
-"btts": 4,
-"o25": 5
-},
-"elo": 1623,
-"elo_rank": 72,
-"elo_of": 740
-},
-"418@2027-01-27": {
+"234@2027-01-27": {
 "form": [
 {
 "r": "L",
-"s": "1-2",
-"opp": "Alavés",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-11-28"
-},
-{
-"r": "W",
-"s": "4-0",
-"opp": "Real Sociedad",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-02"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Athletic Club",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-06"
-},
-{
-"r": "W",
-"s": "4-2",
-"opp": "Arsenal",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-09"
-},
-{
-"r": "W",
-"s": "5-0",
-"opp": "Osasuna",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-13"
-}
-],
-"last_date": "2027-01-24",
-"home": {
-"p": 11,
-"w": 10,
-"d": 0,
-"l": 1,
-"gf": 36,
-"ga": 9
-},
-"away": {
-"p": 12,
-"w": 9,
-"d": 1,
-"l": 2,
-"gf": 30,
-"ga": 15
-},
-"season": {
-"p": 23,
-"w": 19,
-"d": 1,
-"l": 3,
-"gf": 66,
-"ga": 24
-},
-"l10": {
-"n": 10,
-"gf": 3.1,
-"ga": 0.9,
-"cs": 4,
-"btts": 6,
-"o25": 9
-},
-"league": {
-"pos": 2,
-"of": 20,
-"pts": 40,
-"p": 17,
-"comp": "ES1",
-"name": "La Liga"
-},
-"next": {
-"opp": "Rayo Vallecano",
-"ha": "A",
-"d": "2027-01-31",
-"comp": "La Liga"
-},
-"elo": 1984,
-"elo_rank": 3,
-"elo_of": 740
-},
-"540@2027-01-27": {
-"form": [
-{
-"r": "L",
-"s": "0-3",
-"opp": "VfB Stuttgart",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-10-14"
-},
-{
-"r": "L",
-"s": "0-4",
-"opp": "AS Roma",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-10-20"
-},
-{
-"r": "L",
-"s": "0-4",
-"opp": "LASK Linz",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-11-03"
-},
-{
-"r": "L",
-"s": "0-2",
-"opp": "Real Betis",
+"s": "0-1",
+"opp": "FC Porto",
 "ha": "H",
 "comp": "Champions League",
 "d": "2026-11-24"
 },
 {
-"r": "L",
-"s": "0-3",
-"opp": "Shakhtar Donetsk",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-12-09"
-}
-],
-"last_date": "2027-01-19",
-"home": {
-"p": 6,
-"w": 1,
-"d": 2,
-"l": 3,
-"gf": 4,
-"ga": 10
-},
-"away": {
-"p": 6,
-"w": 3,
-"d": 0,
-"l": 3,
-"gf": 7,
-"ga": 16
-},
-"season": {
-"p": 12,
-"w": 4,
-"d": 2,
-"l": 6,
-"gf": 11,
-"ga": 26
-},
-"l10": {
-"n": 10,
-"gf": 0.8,
-"ga": 2.5,
-"cs": 1,
-"btts": 4,
-"o25": 7
-},
-"elo": 1394,
-"elo_rank": 355,
-"elo_of": 740
-},
-"46@2027-01-27": {
-"form": [
-{
-"r": "W",
-"s": "2-0",
-"opp": "VfB Stuttgart",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-25"
-},
-{
-"r": "W",
-"s": "4-0",
-"opp": "Genoa",
-"ha": "H",
-"comp": "Serie A",
-"d": "2026-11-28"
-},
-{
 "r": "D",
-"s": "4-4",
-"opp": "Frosinone",
+"s": "1-1",
+"opp": "Ajax Amsterdam",
+"ha": "H",
+"comp": "Eredivisie",
+"d": "2026-11-29"
+},
+{
+"r": "L",
+"s": "0-1",
+"opp": "Willem II",
 "ha": "A",
-"comp": "Serie A",
+"comp": "Eredivisie",
 "d": "2026-12-05"
 },
 {
 "r": "L",
-"s": "1-2",
-"opp": "Borussia Dortmund",
+"s": "2-3",
+"opp": "Viking FK",
 "ha": "A",
 "comp": "Champions League",
-"d": "2026-12-09"
+"d": "2026-12-08"
 },
 {
-"r": "D",
-"s": "3-3",
-"opp": "Torino",
-"ha": "H",
-"comp": "Serie A",
+"r": "L",
+"s": "5-6",
+"opp": "FC Groningen",
+"ha": "A",
+"comp": "Eredivisie",
 "d": "2026-12-13"
 }
 ],
 "last_date": "2027-01-23",
 "home": {
-"p": 11,
-"w": 9,
-"d": 1,
-"l": 1,
-"gf": 32,
-"ga": 14
+"p": 10,
+"w": 3,
+"d": 4,
+"l": 3,
+"gf": 18,
+"ga": 15
 },
 "away": {
-"p": 10,
-"w": 4,
-"d": 3,
-"l": 3,
-"gf": 22,
-"ga": 18
+"p": 12,
+"w": 5,
+"d": 1,
+"l": 6,
+"gf": 32,
+"ga": 28
 },
 "season": {
-"p": 21,
-"w": 13,
-"d": 4,
-"l": 4,
-"gf": 54,
-"ga": 32
+"p": 22,
+"w": 8,
+"d": 5,
+"l": 9,
+"gf": 50,
+"ga": 43
 },
 "l10": {
 "n": 10,
-"gf": 2.6,
-"ga": 1.6,
-"cs": 5,
-"btts": 5,
-"o25": 7
+"gf": 1.5,
+"ga": 2.5,
+"cs": 0,
+"btts": 7,
+"o25": 5
 },
 "league": {
-"pos": 2,
-"of": 20,
-"pts": 34,
-"p": 15,
-"comp": "IT1",
-"name": "Serie A"
+"pos": 6,
+"of": 18,
+"pts": 26,
+"p": 16,
+"comp": "NL1",
+"name": "Eredivisie"
 },
 "next": {
-"opp": "Napoli",
+"opp": "AZ Alkmaar",
 "ha": "A",
 "d": "2027-01-31",
-"comp": "Serie A"
+"comp": "Eredivisie"
 },
-"elo": 1807,
-"elo_rank": 9,
+"elo": 1514,
+"elo_rank": 145,
 "elo_of": 740
 },
-"6195@2027-01-27": {
+"23826@2027-01-27": {
 "form": [
 {
-"r": "D",
-"s": "2-2",
-"opp": "Manchester City",
-"ha": "A",
+"r": "W",
+"s": "3-1",
+"opp": "Lens",
+"ha": "H",
 "comp": "Champions League",
 "d": "2026-11-24"
 },
 {
 "r": "D",
-"s": "0-0",
-"opp": "Sassuolo",
+"s": "2-2",
+"opp": "SC Freiburg",
 "ha": "A",
-"comp": "Serie A",
+"comp": "Bundesliga",
 "d": "2026-11-29"
 },
 {
 "r": "L",
-"s": "0-1",
-"opp": "Lecce",
+"s": "1-3",
+"opp": "Mainz",
 "ha": "H",
-"comp": "Serie A",
+"comp": "Bundesliga",
 "d": "2026-12-05"
-},
-{
-"r": "W",
-"s": "2-1",
-"opp": "Club Brugge",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-12-08"
 },
 {
 "r": "D",
 "s": "1-1",
-"opp": "AC Milan",
-"ha": "H",
-"comp": "Serie A",
-"d": "2026-12-13"
-}
-],
-"last_date": "2027-01-24",
-"home": {
-"p": 11,
-"w": 5,
-"d": 3,
-"l": 3,
-"gf": 17,
-"ga": 13
-},
-"away": {
-"p": 10,
-"w": 2,
-"d": 3,
-"l": 5,
-"gf": 13,
-"ga": 17
-},
-"season": {
-"p": 21,
-"w": 7,
-"d": 6,
-"l": 8,
-"gf": 30,
-"ga": 30
-},
-"l10": {
-"n": 10,
-"gf": 1.2,
-"ga": 1.3,
-"cs": 2,
-"btts": 6,
-"o25": 4
-},
-"league": {
-"pos": 10,
-"of": 20,
-"pts": 20,
-"p": 15,
-"comp": "IT1",
-"name": "Serie A"
-},
-"next": {
-"opp": "Internazionale",
-"ha": "H",
-"d": "2027-01-31",
-"comp": "Serie A"
-},
-"elo": 1647,
-"elo_rank": 55,
-"elo_of": 740
-},
-"239@2027-01-27": {
-"form": [
-{
-"r": "L",
-"s": "0-2",
-"opp": "Atlético Madrid",
+"opp": "Manchester United",
 "ha": "A",
-"comp": "Champions League",
-"d": "2026-11-25"
-},
-{
-"r": "W",
-"s": "7-2",
-"opp": "Vålerenga",
-"ha": "H",
-"comp": "Eliteserien",
-"d": "2026-11-29"
-},
-{
-"r": "W",
-"s": "5-3",
-"opp": "Molde",
-"ha": "A",
-"comp": "Eliteserien",
-"d": "2026-12-04"
-},
-{
-"r": "W",
-"s": "3-2",
-"opp": "Feyenoord Rotterdam",
-"ha": "H",
 "comp": "Champions League",
 "d": "2026-12-08"
 },
 {
-"r": "W",
-"s": "3-0",
-"opp": "Hamarkameratene",
-"ha": "H",
-"comp": "Eliteserien",
-"d": "2026-12-13"
+"r": "L",
+"s": "1-4",
+"opp": "FC Cologne",
+"ha": "A",
+"comp": "Bundesliga",
+"d": "2026-12-12"
 }
 ],
-"last_date": "2027-01-20",
+"last_date": "2027-01-23",
 "home": {
-"p": 14,
-"w": 13,
-"d": 1,
-"l": 0,
-"gf": 51,
-"ga": 17
+"p": 9,
+"w": 7,
+"d": 0,
+"l": 2,
+"gf": 30,
+"ga": 9
 },
 "away": {
-"p": 14,
-"w": 4,
-"d": 3,
-"l": 7,
-"gf": 23,
-"ga": 25
+"p": 10,
+"w": 2,
+"d": 2,
+"l": 6,
+"gf": 15,
+"ga": 27
 },
 "season": {
-"p": 28,
-"w": 17,
-"d": 4,
-"l": 7,
-"gf": 74,
-"ga": 42
+"p": 19,
+"w": 9,
+"d": 2,
+"l": 8,
+"gf": 45,
+"ga": 36
 },
 "l10": {
 "n": 10,
-"gf": 3.4,
-"ga": 1.8,
-"cs": 1,
+"gf": 2.6,
+"ga": 1.7,
+"cs": 2,
 "btts": 8,
-"o25": 9
+"o25": 8
 },
 "league": {
-"pos": 3,
-"of": 16,
-"pts": 44,
-"p": 20,
-"comp": "NO1",
-"name": "Eliteserien"
+"pos": 5,
+"of": 18,
+"pts": 22,
+"p": 13,
+"comp": "L1",
+"name": "Bundesliga"
 },
-"elo": 1696,
-"elo_rank": 38,
+"next": {
+"opp": "Werder Bremen",
+"ha": "H",
+"d": "2027-01-30",
+"comp": "Bundesliga"
+},
+"elo": 1665,
+"elo_rank": 50,
 "elo_of": 740
 },
 "131@2027-01-27": {
@@ -4158,7 +3816,7 @@
 "next": {
 "opp": "TSG Hoffenheim",
 "ha": "H",
-"d": "2027-01-30",
+"d": "2027-01-31",
 "comp": "Bundesliga"
 },
 "elo": 1844,
@@ -4259,192 +3917,890 @@
 "elo_rank": 49,
 "elo_of": 740
 },
-"234@2027-01-27": {
+"2282@2027-01-27": {
 "form": [
 {
-"r": "L",
-"s": "0-1",
-"opp": "FC Porto",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-24"
+"r": "W",
+"s": "5-1",
+"opp": "KV Mechelen",
+"ha": "A",
+"comp": "Pro League",
+"d": "2026-11-21"
 },
 {
-"r": "D",
-"s": "1-1",
-"opp": "Ajax Amsterdam",
+"r": "L",
+"s": "0-3",
+"opp": "Liverpool",
 "ha": "H",
-"comp": "Eredivisie",
+"comp": "Champions League",
+"d": "2026-11-25"
+},
+{
+"r": "L",
+"s": "1-3",
+"opp": "Standard Liege",
+"ha": "A",
+"comp": "Pro League",
 "d": "2026-11-29"
 },
 {
 "r": "L",
-"s": "0-1",
-"opp": "Willem II",
-"ha": "A",
-"comp": "Eredivisie",
-"d": "2026-12-05"
-},
-{
-"r": "L",
-"s": "2-3",
-"opp": "Viking FK",
+"s": "1-2",
+"opp": "Napoli",
 "ha": "A",
 "comp": "Champions League",
 "d": "2026-12-08"
 },
 {
-"r": "L",
-"s": "5-6",
-"opp": "FC Groningen",
+"r": "W",
+"s": "2-1",
+"opp": "KVC Westerlo",
+"ha": "H",
+"comp": "Pro League",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-19",
+"home": {
+"p": 10,
+"w": 7,
+"d": 1,
+"l": 2,
+"gf": 21,
+"ga": 11
+},
+"away": {
+"p": 10,
+"w": 7,
+"d": 0,
+"l": 3,
+"gf": 26,
+"ga": 15
+},
+"season": {
+"p": 20,
+"w": 14,
+"d": 1,
+"l": 5,
+"gf": 47,
+"ga": 26
+},
+"l10": {
+"n": 10,
+"gf": 2.2,
+"ga": 1.6,
+"cs": 1,
+"btts": 8,
+"o25": 9
+},
+"league": {
+"pos": 2,
+"of": 18,
+"pts": 34,
+"p": 14,
+"comp": "BE1",
+"name": "Pro League"
+},
+"next": {
+"opp": "Antwerp",
 "ha": "A",
-"comp": "Eredivisie",
+"d": "2027-01-31",
+"comp": "Pro League"
+},
+"elo": 1694,
+"elo_rank": 39,
+"elo_of": 740
+},
+"501@2027-01-27": {
+"form": [
+{
+"r": "W",
+"s": "1-0",
+"opp": "LASK Linz",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-24"
+},
+{
+"r": "W",
+"s": "6-0",
+"opp": "KFUM Oslo",
+"ha": "H",
+"comp": "Eliteserien",
+"d": "2026-11-28"
+},
+{
+"r": "W",
+"s": "4-1",
+"opp": "Aalesund",
+"ha": "A",
+"comp": "Eliteserien",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "0-4",
+"opp": "Lens",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "1-0",
+"opp": "Sarpsborg FK",
+"ha": "H",
+"comp": "Eliteserien",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-19",
+"home": {
+"p": 15,
+"w": 13,
+"d": 1,
+"l": 1,
+"gf": 36,
+"ga": 10
+},
+"away": {
+"p": 14,
+"w": 9,
+"d": 1,
+"l": 4,
+"gf": 31,
+"ga": 24
+},
+"season": {
+"p": 29,
+"w": 22,
+"d": 2,
+"l": 5,
+"gf": 67,
+"ga": 34
+},
+"l10": {
+"n": 10,
+"gf": 2.1,
+"ga": 1.0,
+"cs": 5,
+"btts": 3,
+"o25": 5
+},
+"league": {
+"pos": 1,
+"of": 16,
+"pts": 51,
+"p": 19,
+"comp": "NO1",
+"name": "Eliteserien"
+},
+"elo": 1715,
+"elo_rank": 31,
+"elo_of": 740
+},
+"6195@2027-01-27": {
+"form": [
+{
+"r": "D",
+"s": "2-2",
+"opp": "Manchester City",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-11-24"
+},
+{
+"r": "D",
+"s": "0-0",
+"opp": "Sassuolo",
+"ha": "A",
+"comp": "Serie A",
+"d": "2026-11-29"
+},
+{
+"r": "L",
+"s": "0-1",
+"opp": "Lecce",
+"ha": "H",
+"comp": "Serie A",
+"d": "2026-12-05"
+},
+{
+"r": "W",
+"s": "2-1",
+"opp": "Club Brugge",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-12-08"
+},
+{
+"r": "D",
+"s": "1-1",
+"opp": "AC Milan",
+"ha": "H",
+"comp": "Serie A",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-24",
+"home": {
+"p": 11,
+"w": 5,
+"d": 3,
+"l": 3,
+"gf": 17,
+"ga": 13
+},
+"away": {
+"p": 10,
+"w": 2,
+"d": 3,
+"l": 5,
+"gf": 13,
+"ga": 17
+},
+"season": {
+"p": 21,
+"w": 7,
+"d": 6,
+"l": 8,
+"gf": 30,
+"ga": 30
+},
+"l10": {
+"n": 10,
+"gf": 1.2,
+"ga": 1.3,
+"cs": 2,
+"btts": 6,
+"o25": 4
+},
+"league": {
+"pos": 10,
+"of": 20,
+"pts": 20,
+"p": 15,
+"comp": "IT1",
+"name": "Serie A"
+},
+"next": {
+"opp": "Internazionale",
+"ha": "H",
+"d": "2027-01-31",
+"comp": "Serie A"
+},
+"elo": 1647,
+"elo_rank": 55,
+"elo_of": 740
+},
+"239@2027-01-27": {
+"form": [
+{
+"r": "L",
+"s": "0-2",
+"opp": "Atlético Madrid",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-11-25"
+},
+{
+"r": "W",
+"s": "7-2",
+"opp": "Vålerenga",
+"ha": "H",
+"comp": "Eliteserien",
+"d": "2026-11-29"
+},
+{
+"r": "W",
+"s": "5-3",
+"opp": "Molde",
+"ha": "A",
+"comp": "Eliteserien",
+"d": "2026-12-04"
+},
+{
+"r": "W",
+"s": "3-2",
+"opp": "Feyenoord Rotterdam",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-12-08"
+},
+{
+"r": "W",
+"s": "3-0",
+"opp": "Hamarkameratene",
+"ha": "H",
+"comp": "Eliteserien",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-20",
+"home": {
+"p": 14,
+"w": 13,
+"d": 1,
+"l": 0,
+"gf": 51,
+"ga": 17
+},
+"away": {
+"p": 14,
+"w": 4,
+"d": 3,
+"l": 7,
+"gf": 23,
+"ga": 25
+},
+"season": {
+"p": 28,
+"w": 17,
+"d": 4,
+"l": 7,
+"gf": 74,
+"ga": 42
+},
+"l10": {
+"n": 10,
+"gf": 3.4,
+"ga": 1.8,
+"cs": 1,
+"btts": 8,
+"o25": 9
+},
+"league": {
+"pos": 3,
+"of": 16,
+"pts": 44,
+"p": 20,
+"comp": "NO1",
+"name": "Eliteserien"
+},
+"elo": 1696,
+"elo_rank": 38,
+"elo_of": 740
+},
+"540@2027-01-27": {
+"form": [
+{
+"r": "L",
+"s": "0-3",
+"opp": "VfB Stuttgart",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-10-14"
+},
+{
+"r": "L",
+"s": "0-4",
+"opp": "AS Roma",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-10-20"
+},
+{
+"r": "L",
+"s": "0-4",
+"opp": "LASK Linz",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-11-03"
+},
+{
+"r": "L",
+"s": "0-2",
+"opp": "Real Betis",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-24"
+},
+{
+"r": "L",
+"s": "0-3",
+"opp": "Shakhtar Donetsk",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-12-09"
+}
+],
+"last_date": "2027-01-19",
+"home": {
+"p": 6,
+"w": 1,
+"d": 2,
+"l": 3,
+"gf": 4,
+"ga": 10
+},
+"away": {
+"p": 6,
+"w": 3,
+"d": 0,
+"l": 3,
+"gf": 7,
+"ga": 16
+},
+"season": {
+"p": 12,
+"w": 4,
+"d": 2,
+"l": 6,
+"gf": 11,
+"ga": 26
+},
+"l10": {
+"n": 10,
+"gf": 0.8,
+"ga": 2.5,
+"cs": 1,
+"btts": 4,
+"o25": 7
+},
+"elo": 1394,
+"elo_rank": 355,
+"elo_of": 740
+},
+"46@2027-01-27": {
+"form": [
+{
+"r": "W",
+"s": "2-0",
+"opp": "VfB Stuttgart",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-25"
+},
+{
+"r": "W",
+"s": "4-0",
+"opp": "Genoa",
+"ha": "H",
+"comp": "Serie A",
+"d": "2026-11-28"
+},
+{
+"r": "D",
+"s": "4-4",
+"opp": "Frosinone",
+"ha": "A",
+"comp": "Serie A",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "1-2",
+"opp": "Borussia Dortmund",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-12-09"
+},
+{
+"r": "D",
+"s": "3-3",
+"opp": "Torino",
+"ha": "H",
+"comp": "Serie A",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-23",
+"home": {
+"p": 11,
+"w": 9,
+"d": 1,
+"l": 1,
+"gf": 32,
+"ga": 14
+},
+"away": {
+"p": 10,
+"w": 4,
+"d": 3,
+"l": 3,
+"gf": 22,
+"ga": 18
+},
+"season": {
+"p": 21,
+"w": 13,
+"d": 4,
+"l": 4,
+"gf": 54,
+"ga": 32
+},
+"l10": {
+"n": 10,
+"gf": 2.6,
+"ga": 1.6,
+"cs": 5,
+"btts": 5,
+"o25": 7
+},
+"league": {
+"pos": 2,
+"of": 20,
+"pts": 34,
+"p": 15,
+"comp": "IT1",
+"name": "Serie A"
+},
+"next": {
+"opp": "Napoli",
+"ha": "A",
+"d": "2027-01-31",
+"comp": "Serie A"
+},
+"elo": 1807,
+"elo_rank": 9,
+"elo_of": 740
+},
+"660@2027-01-27": {
+"form": [
+{
+"r": "W",
+"s": "3-1",
+"opp": "AEK Athens",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-10-14"
+},
+{
+"r": "L",
+"s": "0-1",
+"opp": "Internazionale",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-10-21"
+},
+{
+"r": "L",
+"s": "0-1",
+"opp": "Sporting CP",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-03"
+},
+{
+"r": "L",
+"s": "0-1",
+"opp": "Fenerbahce",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-25"
+},
+{
+"r": "W",
+"s": "3-0",
+"opp": "Slovan Bratislava",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-12-09"
+}
+],
+"last_date": "2027-01-20",
+"home": {
+"p": 3,
+"w": 1,
+"d": 0,
+"l": 2,
+"gf": 3,
+"ga": 3
+},
+"away": {
+"p": 3,
+"w": 1,
+"d": 1,
+"l": 1,
+"gf": 4,
+"ga": 2
+},
+"season": {
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gf": 7,
+"ga": 5
+},
+"l10": {
+"n": 10,
+"gf": 1.7,
+"ga": 0.9,
+"cs": 2,
+"btts": 4,
+"o25": 5
+},
+"elo": 1623,
+"elo_rank": 72,
+"elo_of": 740
+},
+"418@2027-01-27": {
+"form": [
+{
+"r": "L",
+"s": "1-2",
+"opp": "Alavés",
+"ha": "H",
+"comp": "La Liga",
+"d": "2026-11-28"
+},
+{
+"r": "W",
+"s": "4-0",
+"opp": "Real Sociedad",
+"ha": "A",
+"comp": "La Liga",
+"d": "2026-12-02"
+},
+{
+"r": "D",
+"s": "1-1",
+"opp": "Athletic Club",
+"ha": "A",
+"comp": "La Liga",
+"d": "2026-12-06"
+},
+{
+"r": "W",
+"s": "4-2",
+"opp": "Arsenal",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "5-0",
+"opp": "Osasuna",
+"ha": "H",
+"comp": "La Liga",
+"d": "2026-12-13"
+}
+],
+"last_date": "2027-01-24",
+"home": {
+"p": 11,
+"w": 10,
+"d": 0,
+"l": 1,
+"gf": 36,
+"ga": 9
+},
+"away": {
+"p": 12,
+"w": 9,
+"d": 1,
+"l": 2,
+"gf": 30,
+"ga": 15
+},
+"season": {
+"p": 23,
+"w": 19,
+"d": 1,
+"l": 3,
+"gf": 66,
+"ga": 24
+},
+"l10": {
+"n": 10,
+"gf": 3.1,
+"ga": 0.9,
+"cs": 4,
+"btts": 6,
+"o25": 9
+},
+"league": {
+"pos": 2,
+"of": 20,
+"pts": 40,
+"p": 17,
+"comp": "ES1",
+"name": "La Liga"
+},
+"next": {
+"opp": "Rayo Vallecano",
+"ha": "A",
+"d": "2027-01-31",
+"comp": "La Liga"
+},
+"elo": 1984,
+"elo_rank": 3,
+"elo_of": 740
+},
+"11@2027-01-27": {
+"form": [
+{
+"r": "D",
+"s": "2-2",
+"opp": "Manchester City",
+"ha": "H",
+"comp": "Premier League",
+"d": "2026-11-29"
+},
+{
+"r": "D",
+"s": "1-1",
+"opp": "Brentford",
+"ha": "A",
+"comp": "Premier League",
+"d": "2026-12-02"
+},
+{
+"r": "D",
+"s": "1-1",
+"opp": "Tottenham Hotspur",
+"ha": "A",
+"comp": "Premier League",
+"d": "2026-12-06"
+},
+{
+"r": "L",
+"s": "2-4",
+"opp": "Real Madrid",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "4-1",
+"opp": "AFC Bournemouth",
+"ha": "H",
+"comp": "Premier League",
 "d": "2026-12-13"
 }
 ],
 "last_date": "2027-01-23",
 "home": {
 "p": 10,
-"w": 3,
-"d": 4,
-"l": 3,
-"gf": 18,
-"ga": 15
+"w": 7,
+"d": 2,
+"l": 1,
+"gf": 22,
+"ga": 10
 },
 "away": {
-"p": 12,
-"w": 5,
-"d": 1,
-"l": 6,
-"gf": 32,
-"ga": 28
+"p": 11,
+"w": 6,
+"d": 4,
+"l": 1,
+"gf": 14,
+"ga": 10
 },
 "season": {
-"p": 22,
-"w": 8,
-"d": 5,
-"l": 9,
-"gf": 50,
-"ga": 43
+"p": 21,
+"w": 13,
+"d": 6,
+"l": 2,
+"gf": 36,
+"ga": 20
 },
 "l10": {
 "n": 10,
-"gf": 1.5,
-"ga": 2.5,
-"cs": 0,
-"btts": 7,
+"gf": 1.7,
+"ga": 1.3,
+"cs": 2,
+"btts": 8,
 "o25": 5
 },
 "league": {
-"pos": 6,
-"of": 18,
-"pts": 26,
-"p": 16,
-"comp": "NL1",
-"name": "Eredivisie"
+"pos": 1,
+"of": 20,
+"pts": 34,
+"p": 15,
+"comp": "GB1",
+"name": "Premier League"
 },
 "next": {
-"opp": "AZ Alkmaar",
+"opp": "Manchester City",
 "ha": "A",
 "d": "2027-01-31",
-"comp": "Eredivisie"
+"comp": "Premier League"
 },
-"elo": 1514,
-"elo_rank": 145,
+"elo": 1924,
+"elo_rank": 4,
 "elo_of": 740
 },
-"23826@2027-01-27": {
+"63993@2027-01-27": {
 "form": [
 {
 "r": "W",
-"s": "3-1",
-"opp": "Lens",
+"s": "2-0",
+"opp": "Slavia Prague",
 "ha": "H",
 "comp": "Champions League",
-"d": "2026-11-24"
-},
-{
-"r": "D",
-"s": "2-2",
-"opp": "SC Freiburg",
-"ha": "A",
-"comp": "Bundesliga",
-"d": "2026-11-29"
+"d": "2026-10-13"
 },
 {
 "r": "L",
-"s": "1-3",
-"opp": "Mainz",
+"s": "1-2",
+"opp": "Borussia Dortmund",
 "ha": "H",
-"comp": "Bundesliga",
-"d": "2026-12-05"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Manchester United",
-"ha": "A",
 "comp": "Champions League",
-"d": "2026-12-08"
+"d": "2026-10-20"
 },
 {
 "r": "L",
 "s": "1-4",
-"opp": "FC Cologne",
+"opp": "Viking FK",
 "ha": "A",
-"comp": "Bundesliga",
-"d": "2026-12-12"
+"comp": "Champions League",
+"d": "2026-11-04"
+},
+{
+"r": "L",
+"s": "1-4",
+"opp": "Barcelona",
+"ha": "H",
+"comp": "Champions League",
+"d": "2026-11-25"
+},
+{
+"r": "L",
+"s": "2-4",
+"opp": "Villarreal",
+"ha": "A",
+"comp": "Champions League",
+"d": "2026-12-08"
 }
 ],
-"last_date": "2027-01-23",
+"last_date": "2027-01-20",
 "home": {
-"p": 9,
-"w": 7,
+"p": 7,
+"w": 5,
 "d": 0,
 "l": 2,
-"gf": 30,
-"ga": 9
+"gf": 16,
+"ga": 8
 },
 "away": {
-"p": 10,
+"p": 7,
 "w": 2,
-"d": 2,
-"l": 6,
-"gf": 15,
-"ga": 27
+"d": 0,
+"l": 5,
+"gf": 9,
+"ga": 17
 },
 "season": {
-"p": 19,
-"w": 9,
-"d": 2,
-"l": 8,
-"gf": 45,
-"ga": 36
+"p": 14,
+"w": 7,
+"d": 0,
+"l": 7,
+"gf": 25,
+"ga": 25
 },
 "l10": {
 "n": 10,
-"gf": 2.6,
-"ga": 1.7,
+"gf": 1.8,
+"ga": 2.4,
 "cs": 2,
-"btts": 8,
-"o25": 8
+"btts": 7,
+"o25": 9
 },
-"league": {
-"pos": 5,
-"of": 18,
-"pts": 22,
-"p": 13,
-"comp": "L1",
-"name": "Bundesliga"
-},
-"next": {
-"opp": "Werder Bremen",
-"ha": "H",
-"d": "2027-01-30",
-"comp": "Bundesliga"
-},
-"elo": 1665,
-"elo_rank": 50,
+"elo": 1497,
+"elo_rank": 165,
 "elo_of": 740
 },
 "583@2027-01-27": {
@@ -4633,362 +4989,6 @@
 },
 "elo": 1724,
 "elo_rank": 29,
-"elo_of": 740
-},
-"11@2027-01-27": {
-"form": [
-{
-"r": "D",
-"s": "2-2",
-"opp": "Manchester City",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-11-29"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Brentford",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-12-02"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Tottenham Hotspur",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-12-06"
-},
-{
-"r": "L",
-"s": "2-4",
-"opp": "Real Madrid",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-12-09"
-},
-{
-"r": "W",
-"s": "4-1",
-"opp": "AFC Bournemouth",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-12-13"
-}
-],
-"last_date": "2027-01-23",
-"home": {
-"p": 10,
-"w": 7,
-"d": 2,
-"l": 1,
-"gf": 22,
-"ga": 10
-},
-"away": {
-"p": 11,
-"w": 6,
-"d": 4,
-"l": 1,
-"gf": 14,
-"ga": 10
-},
-"season": {
-"p": 21,
-"w": 13,
-"d": 6,
-"l": 2,
-"gf": 36,
-"ga": 20
-},
-"l10": {
-"n": 10,
-"gf": 1.7,
-"ga": 1.3,
-"cs": 2,
-"btts": 8,
-"o25": 5
-},
-"league": {
-"pos": 1,
-"of": 20,
-"pts": 34,
-"p": 15,
-"comp": "GB1",
-"name": "Premier League"
-},
-"next": {
-"opp": "Manchester City",
-"ha": "A",
-"d": "2027-01-31",
-"comp": "Premier League"
-},
-"elo": 1924,
-"elo_rank": 4,
-"elo_of": 740
-},
-"63993@2027-01-27": {
-"form": [
-{
-"r": "W",
-"s": "2-0",
-"opp": "Slavia Prague",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-10-13"
-},
-{
-"r": "L",
-"s": "1-2",
-"opp": "Borussia Dortmund",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-10-20"
-},
-{
-"r": "L",
-"s": "1-4",
-"opp": "Viking FK",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-11-04"
-},
-{
-"r": "L",
-"s": "1-4",
-"opp": "Barcelona",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-25"
-},
-{
-"r": "L",
-"s": "2-4",
-"opp": "Villarreal",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-08"
-}
-],
-"last_date": "2027-01-20",
-"home": {
-"p": 7,
-"w": 5,
-"d": 0,
-"l": 2,
-"gf": 16,
-"ga": 8
-},
-"away": {
-"p": 7,
-"w": 2,
-"d": 0,
-"l": 5,
-"gf": 9,
-"ga": 17
-},
-"season": {
-"p": 14,
-"w": 7,
-"d": 0,
-"l": 7,
-"gf": 25,
-"ga": 25
-},
-"l10": {
-"n": 10,
-"gf": 1.8,
-"ga": 2.4,
-"cs": 2,
-"btts": 7,
-"o25": 9
-},
-"elo": 1497,
-"elo_rank": 165,
-"elo_of": 740
-},
-"2282@2027-01-27": {
-"form": [
-{
-"r": "W",
-"s": "5-1",
-"opp": "KV Mechelen",
-"ha": "A",
-"comp": "Pro League",
-"d": "2026-11-21"
-},
-{
-"r": "L",
-"s": "0-3",
-"opp": "Liverpool",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-25"
-},
-{
-"r": "L",
-"s": "1-3",
-"opp": "Standard Liege",
-"ha": "A",
-"comp": "Pro League",
-"d": "2026-11-29"
-},
-{
-"r": "L",
-"s": "1-2",
-"opp": "Napoli",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-08"
-},
-{
-"r": "W",
-"s": "2-1",
-"opp": "KVC Westerlo",
-"ha": "H",
-"comp": "Pro League",
-"d": "2026-12-13"
-}
-],
-"last_date": "2027-01-19",
-"home": {
-"p": 10,
-"w": 7,
-"d": 1,
-"l": 2,
-"gf": 21,
-"ga": 11
-},
-"away": {
-"p": 10,
-"w": 7,
-"d": 0,
-"l": 3,
-"gf": 26,
-"ga": 15
-},
-"season": {
-"p": 20,
-"w": 14,
-"d": 1,
-"l": 5,
-"gf": 47,
-"ga": 26
-},
-"l10": {
-"n": 10,
-"gf": 2.2,
-"ga": 1.6,
-"cs": 1,
-"btts": 8,
-"o25": 9
-},
-"league": {
-"pos": 2,
-"of": 18,
-"pts": 34,
-"p": 14,
-"comp": "BE1",
-"name": "Pro League"
-},
-"next": {
-"opp": "Antwerp",
-"ha": "A",
-"d": "2027-01-31",
-"comp": "Pro League"
-},
-"elo": 1694,
-"elo_rank": 39,
-"elo_of": 740
-},
-"501@2027-01-27": {
-"form": [
-{
-"r": "W",
-"s": "1-0",
-"opp": "LASK Linz",
-"ha": "H",
-"comp": "Champions League",
-"d": "2026-11-24"
-},
-{
-"r": "W",
-"s": "6-0",
-"opp": "KFUM Oslo",
-"ha": "H",
-"comp": "Eliteserien",
-"d": "2026-11-28"
-},
-{
-"r": "W",
-"s": "4-1",
-"opp": "Aalesund",
-"ha": "A",
-"comp": "Eliteserien",
-"d": "2026-12-05"
-},
-{
-"r": "L",
-"s": "0-4",
-"opp": "Lens",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-09"
-},
-{
-"r": "W",
-"s": "1-0",
-"opp": "Sarpsborg FK",
-"ha": "H",
-"comp": "Eliteserien",
-"d": "2026-12-13"
-}
-],
-"last_date": "2027-01-19",
-"home": {
-"p": 15,
-"w": 13,
-"d": 1,
-"l": 1,
-"gf": 36,
-"ga": 10
-},
-"away": {
-"p": 14,
-"w": 9,
-"d": 1,
-"l": 4,
-"gf": 31,
-"ga": 24
-},
-"season": {
-"p": 29,
-"w": 22,
-"d": 2,
-"l": 5,
-"gf": 67,
-"ga": 34
-},
-"l10": {
-"n": 10,
-"gf": 2.1,
-"ga": 1.0,
-"cs": 5,
-"btts": 3,
-"o25": 5
-},
-"league": {
-"pos": 1,
-"of": 16,
-"pts": 51,
-"p": 19,
-"comp": "NO1",
-"name": "Eliteserien"
-},
-"elo": 1715,
-"elo_rank": 31,
 "elo_of": 740
 },
 "27@2027-01-27": {
@@ -6286,7 +6286,7 @@
 "next": {
 "opp": "FC Cologne",
 "ha": "A",
-"d": "2027-01-30",
+"d": "2027-01-31",
 "comp": "Bundesliga"
 },
 "elo": 1615,
@@ -14445,6 +14445,64 @@
 }
 ]
 },
+"-401915271": {
+"n": 0,
+"rec": null,
+"since": "2006",
+"last": []
+},
+"-401915264": {
+"n": 0,
+"rec": null,
+"since": "2006",
+"last": []
+},
+"-401915265": {
+"n": 0,
+"rec": null,
+"since": "2006",
+"last": []
+},
+"-401915266": {
+"n": 2,
+"rec": {
+"p": 2,
+"w": 2,
+"d": 0,
+"l": 0,
+"gf": 4,
+"ga": 1
+},
+"since": "2006",
+"last": [
+{
+"d": "2023-12-14",
+"home": "Club Brugge",
+"away": "Bodo/Glimt",
+"s": "3-1",
+"comp": "Conference League"
+},
+{
+"d": "2023-10-05",
+"home": "Bodo/Glimt",
+"away": "Club Brugge",
+"s": "0-1",
+"comp": "Conference League"
+}
+]
+},
+"-401915268": {
+"n": 0,
+"rec": null,
+"since": "2006",
+"last": []
+},
+"-401915269": {
+"n": 0,
+"rec": null,
+"since": "2006",
+"last": []
+},
 "-401915270": {
 "n": 8,
 "rec": {
@@ -14494,31 +14552,7 @@
 }
 ]
 },
-"-401915269": {
-"n": 0,
-"rec": null,
-"since": "2006",
-"last": []
-},
-"-401915268": {
-"n": 0,
-"rec": null,
-"since": "2006",
-"last": []
-},
-"-401915264": {
-"n": 0,
-"rec": null,
-"since": "2006",
-"last": []
-},
-"-401915265": {
-"n": 0,
-"rec": null,
-"since": "2006",
-"last": []
-},
-"-401915271": {
+"-401915346": {
 "n": 0,
 "rec": null,
 "since": "2006",
@@ -14549,40 +14583,6 @@
 "away": "Paris Saint-Germain",
 "s": "0-1",
 "comp": "Champions League"
-}
-]
-},
-"-401915346": {
-"n": 0,
-"rec": null,
-"since": "2006",
-"last": []
-},
-"-401915266": {
-"n": 2,
-"rec": {
-"p": 2,
-"w": 2,
-"d": 0,
-"l": 0,
-"gf": 4,
-"ga": 1
-},
-"since": "2006",
-"last": [
-{
-"d": "2023-12-14",
-"home": "Club Brugge",
-"away": "Bodo/Glimt",
-"s": "3-1",
-"comp": "Conference League"
-},
-{
-"d": "2023-10-05",
-"home": "Bodo/Glimt",
-"away": "Club Brugge",
-"s": "0-1",
-"comp": "Conference League"
 }
 ]
 },
