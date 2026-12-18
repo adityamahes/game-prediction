@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
+from common.data import TOP5_LEAGUES
 from ucl import features as F
 from ucl import models as M
 from ucl.backtest import sample_weights
@@ -64,11 +65,12 @@ def complete_seasons(feats: pd.DataFrame, comp: str) -> list[int]:
 
 
 def _train(feats, comp, cfg, end: pd.Timestamp, start_season: int):
-    rows = feats[(feats.competition_id == comp) & feats.result.notna() & (feats.date < end)
+    comps = set(TOP5_LEAGUES) if cfg.get("scope") == "top5" else {comp}  # top5: pooled across the big leagues
+    rows = feats[feats.competition_id.isin(comps) & feats.result.notna() & (feats.date < end)
                  & (feats.season >= start_season)]
     w = sample_weights(rows.date, end, cfg.get("half_life"))
     goals = (rows.home_club_goals, rows.away_club_goals)
-    model = M.make(cfg["model"], cfg["features"])
+    model = M.make(cfg["model"], cfg["features"], params=cfg.get("params"))
     M.fit(model, rows, rows.result.astype(int), w, goals=goals)
     elo = M.EloLogit().fit(rows, rows.result.astype(int), w)
     gm = model if hasattr(model, "expected_goals") else M.fit(M.PoissonGoals(cfg["features"]), rows,
@@ -295,7 +297,7 @@ def run_all(feats, games, names, now, sims=5000, synthetic=False):
 def league_features(games, elo, synthetic):
     """Feature rows for European games plus the covered leagues (one pass over all history)."""
     from ucl.config import EUROPEAN
-    return F.build(games, elo, synthetic, feature_comps=set(EUROPEAN) | set(LEAGUES))
+    return F.build(games, elo, synthetic, feature_comps=set(EUROPEAN) | set(LEAGUES) | set(TOP5_LEAGUES))
 
 
 def hide_recent_results(games: pd.DataFrame, days: int = 21) -> pd.DataFrame:

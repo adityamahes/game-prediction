@@ -31,12 +31,14 @@ import time
 import numpy as np
 import pandas as pd
 
+from common.data import TOP5_LEAGUES
 from ucl import features as F
 from ucl import models as M
 from ucl.config import BACKTEST, EUROPEAN, MODEL_CONFIG, OOF, STATE_DIR, UCL
 from ucl.games import load_all_games
 
-SCOPES = {"ucl": {"CL"}, "euro": {"CL", "EL", "UCOL", "USC"}, "euro_q": set(EUROPEAN)}
+SCOPES = {"ucl": {"CL"}, "euro": {"CL", "EL", "UCOL", "USC"}, "euro_q": set(EUROPEAN),
+          "euro_top5": {"CL", "EL", "UCOL", "USC", *TOP5_LEAGUES}}
 
 
 def sample_weights(dates: pd.Series, ref: pd.Timestamp, half_life: float | None) -> np.ndarray | None:
@@ -60,7 +62,7 @@ def walk_forward(feats: pd.DataFrame, cfg: dict, test_seasons: list[int], featur
         if len(train) < 100 or not len(test):
             continue
         w = sample_weights(train.date, pd.Timestamp(s, 7, 1), cfg["half_life"])
-        model = M.make(cfg["model"], features, cfg.get("stack"))
+        model = M.make(cfg["model"], features, cfg.get("stack"), cfg.get("params"))
         M.fit(model, train, train.result.astype(int), w, goals=(train.home_club_goals, train.away_club_goals))
         probs.append(model.predict_proba(test))
         ys.append(test.result.astype(int).values)

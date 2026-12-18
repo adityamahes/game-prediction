@@ -20,6 +20,8 @@ DESCRIBE = {
     "knn": "k-nearest neighbours on rating features",
     "neural_net": "Small multi-layer perceptron with weight decay and early stopping",
     "stacked": "Weighted blend of several models, weights learned out-of-sample",
+    "boosted_goals": "Gradient-boosted trees (Poisson objective) predicting each side's goals, turned into a score grid",
+    "boosted_dixon_coles": "Boosted-tree goal predictions with the Dixon-Coles low-score correction",
 }
 GROUP_TEXT = {
     "elo": "Elo ratings of both clubs, their difference and the win expectancy it implies",
@@ -99,7 +101,7 @@ def match_model(cfg: dict, trained_on: int | None, scope_text: str, backtest_row
     name = cfg["model"]
     features = cfg.get("features") or F.FEATURES
     try:
-        model = M.make(name, features, cfg.get("stack"))
+        model = M.make(name, features, cfg.get("stack"), cfg.get("params"))
         params = model_params(model)
     except Exception:
         params = []
@@ -107,13 +109,15 @@ def match_model(cfg: dict, trained_on: int | None, scope_text: str, backtest_row
     bt = cfg.get("backtest_metrics") or {}
     d = dict(
         title="Match model",
-        model=name, description=DESCRIBE.get(name, name), params=params,
+        model=name, description=DESCRIBE.get(name, name), params=([{"estimator": "chosen settings", **{k: str(v) for k, v in
+                                                                      (cfg.get("params") or {}).items()}}] if cfg.get("params") else []) + params,
         inputs=feature_groups(features), n_inputs=len(features),
         output=["P(home win), P(draw), P(away win), summing to 1",
                 "Expected goals for each side (Poisson regression) → likeliest score",
                 f"Calibrated: probabilities^(1/T), T = {cal.get('temperature', 1):.3f}, then draw shift "
                 f"{cal.get('draw_shift', 0):+.3f} on the log scale" if cal else "No calibration layer yet"],
-        training=dict(scope=scope_text, seasons=cfg.get("lookback"),
+        training=dict(scope=scope_text + (" (pooled with the other big leagues' games)" if cfg.get("scope") in ("top5", "euro_top5") else ""),
+                      seasons=cfg.get("lookback"),
                       recency=f"weights halve every {cfg['half_life']:g} seasons" if cfg.get("half_life") else "all games weigh the same",
                       games=trained_on, refit="after every learning run (every hour on match days)"),
         validation=dict(method="walk-forward: each test season predicted by a model trained only on earlier seasons",

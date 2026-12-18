@@ -48,3 +48,19 @@ def test_lineup_parsing():
     assert names == ["Kylian Mbappé", "Jude Bellingham", "Nobody"]
     known = lineups.known(names, {"kylian mbappe": 2e8, "jude bellingham": 1.8e8})
     assert [k["name"] for k in known] == ["Kylian Mbappé", "Jude Bellingham"]
+
+
+def test_tree_goal_models_and_params():
+    import numpy as np
+    import pandas as pd
+    from ucl import models as M
+    rng = np.random.default_rng(0)
+    X = pd.DataFrame(rng.normal(size=(600, 3)), columns=list("abc"))
+    X["e"] = np.nan  # a column with no data at all must not break the trees
+    gh, ga = rng.poisson(np.exp(0.3 + 0.3 * X.a)), rng.poisson(np.exp(0.1 - 0.3 * X.a))
+    y = np.where(gh > ga, 0, np.where(gh == ga, 1, 2))
+    for name, params in [("boosted_goals", dict(n_estimators=50)), ("boosted_dixon_coles", None),
+                         ("poisson_goals", dict(alpha=0.3)), ("ensemble", dict(booster=dict(n_estimators=50)))]:
+        m = M.fit(M.make(name, list("abce"), params=params), X, y, goals=(gh, ga))
+        p = m.predict_proba(X)
+        assert p.shape == (600, 3) and np.allclose(p.sum(1), 1)

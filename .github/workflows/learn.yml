@@ -62,6 +62,11 @@ jobs:
         if: github.event.schedule == '7 3 * * 1' || inputs.tune
         continue-on-error: true
         run: python -m ucl.leagues --tune
+      - name: Search for more accurate models (nested backtest; switches only when the unseen seasons improve)
+        if: github.event.schedule == '7 3 * * 1' || inputs.tune
+        continue-on-error: true
+        timeout-minutes: 150
+        run: python -m ucl.improve
       - name: Transfer market predictions
         if: github.event.schedule == '7 3 * * 1' || inputs.transfers || hashFiles('state/transfers/value_forecast.csv') == ''
         continue-on-error: true  # a bonus: never block saving the match predictions

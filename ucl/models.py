@@ -53,15 +53,18 @@ class Logistic:
         return self.m.predict_proba(X[self.features])
 
 
+XGB_DEFAULTS = dict(n_estimators=250, max_depth=2, learning_rate=0.03, subsample=0.8, colsample_bytree=0.8,
+                    min_child_weight=15, reg_lambda=5.0)
+
+
 class Booster:
-    def __init__(self, features, seed: int = 0):
+    def __init__(self, features, seed: int = 0, **xgb):
         self.features = features
         if HAS_XGB:
             from xgboost import XGBClassifier
 
-            self.m = XGBClassifier(n_estimators=250, max_depth=2, learning_rate=0.03, subsample=0.8,
-                                   colsample_bytree=0.8, min_child_weight=15, reg_lambda=5.0,
-                                   objective="multi:softprob", eval_metric="mlogloss", random_state=seed)
+            self.m = XGBClassifier(**{**XGB_DEFAULTS, **xgb}, objective="multi:softprob", eval_metric="mlogloss",
+                                   random_state=seed)
         else:
             from sklearn.ensemble import HistGradientBoostingClassifier
 
@@ -94,20 +97,46 @@ def outcome_probs(lam_h, lam_a, draw_boost: float = 0.0, max_goals: int = 10) ->
     return p / p.sum(1, keepdims=True)
 
 
+def _goal_trees(seed, trees):
+    t = {**dict(n_estimators=300, max_depth=3, learning_rate=0.03, subsample=0.8, colsample_bytree=0.8,
+                min_child_weight=20, reg_lambda=5.0), **trees}
+    if HAS_XGB:
+        from xgboost import XGBRegressor
+
+        return XGBRegressor(objective="count:poisson", random_state=seed, **t)
+    from sklearn.ensemble import HistGradientBoostingRegressor
+
+    return HistGradientBoostingRegressor(loss="poisson", learning_rate=t["learning_rate"], max_iter=t["n_estimators"],
+                                         max_depth=t["max_depth"], min_samples_leaf=t["min_child_weight"] * 2,
+                                         l2_regularization=t["reg_lambda"], random_state=seed)
+
+
 class PoissonGoals:
     """Predicts each side's expected goals, then turns the two goal distributions
     into H/D/A probabilities (with a fitted draw adjustment). Also gives score predictions."""
 
-    def __init__(self, features, alpha: float = 1.0):
-        self.features = features
-        self.mh = _pipe(PoissonRegressor(alpha=alpha, max_iter=1000))
-        self.ma = _pipe(PoissonRegressor(alpha=alpha, max_iter=1000))
+    def __init__(self, features, alpha: float = 1.0, goals: str = "linear", seed: int = 0, **trees):
+        self.features, self.goals = features, goals
+        if goals == "trees":  # gradient-boosted trees with a Poisson objective: goals as a non-linear function
+            self.mh, self.ma = _goal_trees(seed, trees), _goal_trees(seed, trees)
+        else:
+            self.mh = _pipe(PoissonRegressor(alpha=alpha, max_iter=1000))
+            self.ma = _pipe(PoissonRegressor(alpha=alpha, max_iter=1000))
         self.draw_boost = 0.0
+
+    def _fit_goals(self, X, gh, ga, w):
+        if self.goals == "trees":
+            self.empty = [c for c in self.features if X[c].isna().all()]
+            Xf = self._xt(X)
+            self.mh.fit(Xf, gh, sample_weight=w)
+            self.ma.fit(Xf, ga, sample_weight=w)
+        else:
+            self.mh.fit(X[self.features], gh, poissonregressor__sample_weight=w)
+            self.ma.fit(X[self.features], ga, poissonregressor__sample_weight=w)
 
     def fit(self, X, y, w=None, goals=None):
         gh, ga = goals
-        self.mh.fit(X[self.features], gh, poissonregressor__sample_weight=w)
-        self.ma.fit(X[self.features], ga, poissonregressor__sample_weight=w)
+        self._fit_goals(X, gh, ga, w)
         lh, la = self.expected_goals(X)
         ww = np.ones(len(y)) if w is None else np.asarray(w)
 
@@ -118,8 +147,14 @@ class PoissonGoals:
         self.draw_boost = float(minimize(loss, [0.0], bounds=[(-0.5, 0.7)]).x[0])
         return self
 
+    def _xt(self, X):
+        Xf = X[self.features].astype(float)
+        empty = getattr(self, "empty", [])
+        return Xf.fillna({c: 0.0 for c in empty}) if empty else Xf
+
     def expected_goals(self, X):
-        return self.mh.predict(X[self.features]), self.ma.predict(X[self.features])
+        Xf = self._xt(X) if self.goals == "trees" else X[self.features]
+        return np.clip(self.mh.predict(Xf), 0.05, None), np.clip(self.ma.predict(Xf), 0.05, None)
 
     def predict_proba(self, X):
         lh, la = self.expected_goals(X)
@@ -127,8 +162,10 @@ class PoissonGoals:
 
 
 class Ensemble:
-    def __init__(self, features):
-        self.parts = [Logistic(features), PoissonGoals(features), Booster(features)]
+    def __init__(self, features, logistic: dict | None = None, poisson: dict | None = None,
+                 booster: dict | None = None):
+        self.parts = [Logistic(features, **(logistic or {})), PoissonGoals(features, **(poisson or {})),
+                      Booster(features, **(booster or {}))]
 
     def fit(self, X, y, w=None, goals=None):
         for m in self.parts:
@@ -206,8 +243,7 @@ class DixonColes(PoissonGoals):
 
     def fit(self, X, y, w=None, goals=None):
         gh, ga = goals
-        self.mh.fit(X[self.features], gh, poissonregressor__sample_weight=w)
-        self.ma.fit(X[self.features], ga, poissonregressor__sample_weight=w)
+        self._fit_goals(X, gh, ga, w)
         lh, la = self.expected_goals(X)
         gh, ga = np.asarray(gh, int), np.asarray(ga, int)
         ww = np.ones(len(gh)) if w is None else np.asarray(w)
@@ -340,17 +376,20 @@ def blend_weights(prob_list: list[np.ndarray], y: np.ndarray) -> np.ndarray:
 
 MODELS = {"elo_only": EloLogit, "logistic": Logistic, "boosted_trees": Booster, "poisson_goals": PoissonGoals,
           "ensemble": Ensemble, "ordered_logit": OrderedLogit, "dixon_coles": DixonColes, "catboost": CatBoost,
-          "knn": KNN, "neural_net": NeuralNet}
+          "knn": KNN, "neural_net": NeuralNet,
+          "boosted_goals": lambda f, **k: PoissonGoals(f, goals="trees", **k),
+          "boosted_dixon_coles": lambda f, **k: DixonColes(f, goals="trees", **k)}
+TUNABLE = {"logistic", "boosted_trees", "poisson_goals", "dixon_coles", "ensemble", "boosted_goals", "boosted_dixon_coles"}
 
 
-def make(name: str, features, stack: dict | None = None):
+def make(name: str, features, stack: dict | None = None, params: dict | None = None):
     if name == "stacked":
         return Stacked(features, stack["parts"], stack["weights"])
-    return MODELS[name](features)
+    return MODELS[name](features, **(params or {})) if name in TUNABLE else MODELS[name](features)
 
 
 def fit(model, X, y, w=None, goals=None):
-    if isinstance(model, (PoissonGoals, Ensemble, Stacked)):
+    if isinstance(model, (PoissonGoals, Ensemble, Stacked)):  # DixonColes and the tree goal models are PoissonGoals
         return model.fit(X, y, w, goals=goals)
     return model.fit(X, y, w)
 

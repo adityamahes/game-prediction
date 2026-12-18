@@ -134,7 +134,7 @@ def train_final(feats: pd.DataFrame, cfg: dict, now: pd.Timestamp):
     rows = feats[feats.competition_id.isin(SCOPES[cfg["scope"]]) & feats.result.notna()
                  & (feats.season >= season_now - cfg["lookback"])]
     w = sample_weights(rows.date, now, cfg.get("half_life"))
-    model = M.make(cfg["model"], cfg.get("features") or F.FEATURES, cfg.get("stack"))
+    model = M.make(cfg["model"], cfg.get("features") or F.FEATURES, cfg.get("stack"), cfg.get("params"))
     M.fit(model, rows, rows.result.astype(int), w, goals=(rows.home_club_goals, rows.away_club_goals))
     elo_model = M.EloLogit().fit(rows, rows.result.astype(int), w)
     goals_model = M.PoissonGoals(cfg.get("features") or F.FEATURES)
