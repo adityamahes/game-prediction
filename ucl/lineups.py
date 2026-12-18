@@ -86,14 +86,15 @@ def rounds(df: pd.DataFrame) -> list[pd.DataFrame]:
     out, cur, seen, start = [], [], set(), None
     for i, r in zip(df.index, df.itertuples()):
         d = pd.Timestamp(r.date)
-        clash = r.home_club_id in seen or r.away_club_id in seen
+        h, a = getattr(r, "home_club_id", getattr(r, "home", None)), getattr(r, "away_club_id", getattr(r, "away", None))
+        clash = h in seen or a in seen
         if cur and (clash or (d - start).days > 4):
             out.append(df.loc[cur])
             cur, seen = [], set()
         if not cur:
             start = d
         cur.append(i)
-        seen |= {r.home_club_id, r.away_club_id}
+        seen |= {h, a}
     if cur:
         out.append(df.loc[cur])
     return out
