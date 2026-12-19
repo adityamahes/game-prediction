@@ -8388,7 +8388,7 @@
    "injured": []
   },
   "2572": {
-   "last_event": 401874821,
+   "last_event": 401875044,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -8407,17 +8407,17 @@
       "place": 2
      },
      {
-      "name": "Kaiki",
-      "short": "Kaiki",
+      "name": "Álex Valle",
+      "short": "Valle",
       "pos": "LB",
-      "jersey": "16",
+      "jersey": "3",
       "place": 3
      },
      {
-      "name": "Samuele Ricci",
-      "short": "Ricci",
+      "name": "Lucas Da Cunha",
+      "short": "Da Cunha",
       "pos": "LM",
-      "jersey": "21",
+      "jersey": "7",
       "place": 4
      },
      {
@@ -8435,17 +8435,17 @@
       "place": 6
      },
      {
-      "name": "Jayden Addai",
-      "short": "Addai",
+      "name": "Assane Diao",
+      "short": "Diao",
       "pos": "AM-R",
-      "jersey": "42",
+      "jersey": "11",
       "place": 7
      },
      {
-      "name": "Lucas Da Cunha",
-      "short": "Da Cunha",
+      "name": "Máximo Perrone",
+      "short": "Perrone",
       "pos": "RM",
-      "jersey": "7",
+      "jersey": "5",
       "place": 8
      },
      {
@@ -8463,17 +8463,17 @@
       "place": 10
      },
      {
-      "name": "Martin Baturina",
-      "short": "Baturina",
+      "name": "Maxence Caqueret",
+      "short": "Caqueret",
       "pos": "AM-L",
-      "jersey": "20",
+      "jersey": "8",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Bologna",
-   "last_score": "2-1",
+   "last_date": "2026-12-19",
+   "last_vs": "AC Milan",
+   "last_score": "1-1",
    "known": [
     {
      "name": "Nico Paz",
@@ -8661,6 +8661,23 @@
       "Tasos Douvikas",
       "Nico Paz",
       "Martin Baturina"
+     ]
+    },
+    {
+     "event": 401875044,
+     "date": "2026-12-19",
+     "players": [
+      "Jean Butez",
+      "Trevoh Chalobah",
+      "Álex Valle",
+      "Lucas Da Cunha",
+      "Jacobo Ramón",
+      "Marc-Oliver Kempf",
+      "Assane Diao",
+      "Máximo Perrone",
+      "Tasos Douvikas",
+      "Nico Paz",
+      "Maxence Caqueret"
      ]
     }
    ],
@@ -21170,7 +21187,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21238,7 +21255,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21306,7 +21323,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21374,7 +21391,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22368,9 +22385,9 @@
     "city": "Barcelona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.831,
+     "h": 0.836,
      "d": 0.101,
-     "a": 0.068,
+     "a": 0.064,
      "ou": 4.5
     },
     "teams": {
@@ -22424,7 +22441,173 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00",
+   "confirmed": {
+    "83": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Joan García",
+       "short": "García",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Jules Koundé",
+       "short": "Koundé",
+       "pos": "RB",
+       "jersey": "23",
+       "place": 2
+      },
+      {
+       "name": "Gerard Martín",
+       "short": "Martín",
+       "pos": "LB",
+       "jersey": "18",
+       "place": 3
+      },
+      {
+       "name": "Rodri",
+       "short": "Rodri",
+       "pos": "CM",
+       "jersey": "16",
+       "place": 4
+      },
+      {
+       "name": "Pau Cubarsí",
+       "short": "Cubarsí",
+       "pos": "CD-R",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Eric García",
+       "short": "García",
+       "pos": "CD-L",
+       "jersey": "24",
+       "place": 6
+      },
+      {
+       "name": "Fermín López",
+       "short": "López",
+       "pos": "RM",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Dani Olmo",
+       "short": "Olmo",
+       "pos": "LM",
+       "jersey": "20",
+       "place": 8
+      },
+      {
+       "name": "Raphinha",
+       "short": "Raphinha",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "Karim Adeyemi",
+       "short": "Adeyemi",
+       "pos": "RF",
+       "jersey": "14",
+       "place": 10
+      },
+      {
+       "name": "Anthony Gordon",
+       "short": "Gordon",
+       "pos": "LF",
+       "jersey": "17",
+       "place": 11
+      }
+     ]
+    },
+    "89": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Álex Remiro",
+       "short": "Remiro",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Héctor Fort",
+       "short": "Fort",
+       "pos": "RB",
+       "jersey": "22",
+       "place": 2
+      },
+      {
+       "name": "Sergio Gómez",
+       "short": "Gómez",
+       "pos": "LB",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Beñat Turrientes",
+       "short": "Turrientes",
+       "pos": "LM",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "Jon Martín",
+       "short": "Martín",
+       "pos": "CD-R",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Mamadou Sarr",
+       "short": "Sarr",
+       "pos": "CD-L",
+       "jersey": "19",
+       "place": 6
+      },
+      {
+       "name": "Takefusa Kubo",
+       "short": "Kubo",
+       "pos": "AM",
+       "jersey": "14",
+       "place": 7
+      },
+      {
+       "name": "Jon Gorrotxategi",
+       "short": "Gorrotxategi",
+       "pos": "RM",
+       "jersey": "4",
+       "place": 8
+      },
+      {
+       "name": "Mikel Oyarzabal",
+       "short": "Oyarzabal",
+       "pos": "F",
+       "jersey": "10",
+       "place": 9
+      },
+      {
+       "name": "Luka Sucic",
+       "short": "Sucic",
+       "pos": "AM-R",
+       "jersey": "24",
+       "place": 10
+      },
+      {
+       "name": "Gonçalo Guedes",
+       "short": "Guedes",
+       "pos": "AM-L",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882759": {
    "slug": "esp.1",
@@ -22492,7 +22675,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22628,7 +22811,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22696,7 +22879,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22764,7 +22947,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T18:48:22.234381+00:00"
+   "pre_at": "2026-12-19T19:04:31.483888+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23515,5 +23698,5 @@
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   }
  },
- "updated": "2026-12-19T18:48:22.234381+00:00"
+ "updated": "2026-12-19T19:04:31.483888+00:00"
 }

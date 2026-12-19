@@ -1,6 +1,6 @@
 # Champions League predictions
 
-_Updated 2026-12-19 18:48 UTC. Results through 19 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
+_Updated 2026-12-19 19:04 UTC. Results through 19 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
@@ -25,7 +25,7 @@ _Updated 2026-12-19 18:48 UTC. Results through 19 Dec 2026. Model: poisson_goals
 | Wed 20 Jan | Sporting CP | Barcelona | 18% | 15% | **68%** | 1-2 | 1.2-2.5 |
 | Wed 20 Jan | Manchester United | Bayern Munich | 20% | 17% | **64%** | 1-2 | 1.1-2.2 |
 | Wed 27 Jan | Feyenoord Rotterdam | RB Leipzig | 29% | 19% | **52%** | 1-1 | 1.3-1.9 |
-| Wed 27 Jan | Barcelona | Como | **86%** | 7% | 6% | 3-0 | 3.9-1.0 |
+| Wed 27 Jan | Barcelona | Como | **85%** | 8% | 7% | 3-0 | 3.7-1.0 |
 | Wed 27 Jan | Borussia Dortmund | AEK Athens | **79%** | 11% | 10% | 2-0 | 3.0-0.9 |
 | Wed 27 Jan | Club Brugge | Bodo/Glimt | **53%** | 19% | 28% | 1-1 | 1.9-1.3 |
 | Wed 27 Jan | Napoli | Viking FK | **67%** | 16% | 18% | 2-1 | 2.3-1.0 |
@@ -47,26 +47,26 @@ _Updated 2026-12-19 18:48 UTC. Results through 19 Dec 2026. Model: poisson_goals
 
 | Club | Pts (P) | Top 8 | Play-off | Out | Quarter-final | Final | **Win** |
 |---|---|---|---|---|---|---|---|
-| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 44% | **28%** |
-| Barcelona | 15 (6) | 100% | 0% | 0% | 85% | 44% | **23%** |
-| Paris Saint-Germain | 14 (6) | 97% | 3% | 0% | 84% | 38% | **20%** |
-| Arsenal | 11 (6) | 80% | 20% | 0% | 72% | 21% | **11%** |
-| Borussia Dortmund | 13 (6) | 87% | 13% | 0% | 60% | 9% | **3%** |
-| Manchester City | 10 (6) | 50% | 50% | 0% | 50% | 8% | **3%** |
-| Bayern Munich | 8 (6) | 11% | 85% | 4% | 35% | 6% | **3%** |
-| Como | 13 (6) | 37% | 63% | 0% | 40% | 5% | **2%** |
-| Internazionale | 9 (6) | 33% | 66% | 1% | 35% | 4% | **1%** |
-| Liverpool | 12 (6) | 77% | 23% | 0% | 47% | 4% | **1%** |
-| Aston Villa | 10 (6) | 36% | 64% | 0% | 36% | 4% | **1%** |
-| Atlético Madrid | 8 (6) | 3% | 88% | 9% | 20% | 2% | **1%** |
-| FC Porto | 9 (6) | 26% | 72% | 2% | 29% | 3% | **1%** |
-| Real Betis | 13 (6) | 28% | 72% | 0% | 25% | 2% | **0%** |
-| Sporting CP | 11 (6) | 9% | 91% | 0% | 19% | 1% | **0%** |
-| AS Roma | 6 (6) | 0% | 71% | 29% | 9% | 1% | **0%** |
-| Galatasaray | 10 (6) | 6% | 92% | 2% | 11% | 1% | **0%** |
-| Villarreal | 9 (6) | 6% | 78% | 16% | 10% | 1% | **0%** |
-| Fenerbahce | 9 (6) | 3% | 72% | 25% | 6% | 0% | **0%** |
-| Club Brugge | 9 (6) | 10% | 81% | 9% | 11% | 0% | **0%** |
+| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 43% | **27%** |
+| Barcelona | 15 (6) | 100% | 0% | 0% | 86% | 44% | **24%** |
+| Paris Saint-Germain | 14 (6) | 98% | 2% | 0% | 83% | 38% | **21%** |
+| Arsenal | 11 (6) | 80% | 20% | 0% | 73% | 22% | **11%** |
+| Borussia Dortmund | 13 (6) | 87% | 13% | 0% | 60% | 10% | **3%** |
+| Manchester City | 10 (6) | 50% | 50% | 0% | 51% | 8% | **3%** |
+| Bayern Munich | 8 (6) | 11% | 85% | 4% | 36% | 7% | **3%** |
+| Liverpool | 12 (6) | 77% | 23% | 0% | 48% | 4% | **2%** |
+| Internazionale | 9 (6) | 33% | 66% | 0% | 34% | 4% | **1%** |
+| Aston Villa | 10 (6) | 36% | 64% | 0% | 37% | 4% | **1%** |
+| Como | 13 (6) | 38% | 62% | 0% | 40% | 4% | **1%** |
+| FC Porto | 9 (6) | 26% | 72% | 2% | 29% | 2% | **1%** |
+| Atlético Madrid | 8 (6) | 3% | 88% | 8% | 21% | 2% | **1%** |
+| Sporting CP | 11 (6) | 9% | 91% | 0% | 18% | 1% | **0%** |
+| Real Betis | 13 (6) | 27% | 73% | 0% | 24% | 2% | **0%** |
+| Villarreal | 9 (6) | 5% | 79% | 15% | 10% | 0% | **0%** |
+| AS Roma | 6 (6) | 0% | 70% | 30% | 9% | 1% | **0%** |
+| PSV Eindhoven | 5 (6) | 0% | 41% | 59% | 5% | 0% | **0%** |
+| Club Brugge | 9 (6) | 10% | 80% | 9% | 10% | 0% | **0%** |
+| Napoli | 7 (6) | 0% | 87% | 13% | 5% | 0% | **0%** |
 
 _Knockout bracket is approximate (seeded path, no draw randomness)._
 
@@ -124,7 +124,7 @@ Latest results vs predictions:
 | 6 | Manchester City | 1850 |
 | 7 | Borussia Dortmund | 1844 |
 | 8 | Internazionale | 1816 |
-| 9 | Como | 1802 |
+| 9 | Como | 1803 |
 | 10 | Aston Villa | 1802 |
 | 11 | FC Porto | 1794 |
 | 12 | Liverpool | 1791 |
