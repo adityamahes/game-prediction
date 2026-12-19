@@ -116,7 +116,7 @@ def team_sheet(games, team, when, ratings_rank, sim_row):
         for r in cur.tail(5).itertuples():
             home, p, q = res(r)
             out["form"].append(dict(r="W" if p > q else "L", s=f"{int(p)}-{int(q)}", ha="H" if home else "A",
-                                    opp=r.away_short if home else r.home_short, d=str(r.when.date())))
+                                    opp=r.away_short if home else r.home_short, d=str((r.when - pd.Timedelta(hours=6)).date())))  # US calendar day
     before = g[g.when < when]
     if len(before):
         rest = (when - before.when.max()).total_seconds() / 86400

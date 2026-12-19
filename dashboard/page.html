@@ -299,7 +299,7 @@ const bn = v => v >= 1e9 ? '€' + (v / 1e9).toFixed(2) + 'bn' : eur(v);
 const dshort = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined, {day: 'numeric', month: 'short'});
 const wday = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined, {weekday: 'short', day: 'numeric', month: 'short'});
 const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
-const chips = f => `<span class="form">${f.map(x => `<i class="${x.r}" title="${esc(`${x.ha === 'H' ? 'v' : '@'} ${x.opp} ${x.s} · ${x.comp} · ${dshort(x.d)}`)}">${x.r}</i>`).join('')}</span>`;
+const chips = f => `<span class="form">${f.map(x => `<i class="${x.r}" title="${esc(`${x.ha === 'H' ? 'v' : '@'} ${x.opp} ${x.s}${x.comp ? ' · ' + x.comp : ''} · ${dshort(x.d)}`)}">${x.r}</i>`).join('')}</span>`;
 const rec = r => r && r.p ? `${r.w}W ${r.d}D ${r.l}L · ${r.gf}–${r.ga}` : '';
 
 /* the team sheet: where, standing, form, home/away record, goals, scorers, strength, schedule, XI, names */
