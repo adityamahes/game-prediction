@@ -2546,7 +2546,7 @@
    "injured": []
   },
   "364": {
-   "last_event": 401878743,
+   "last_event": 401879200,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -2558,10 +2558,10 @@
       "place": 1
      },
      {
-      "name": "Joe Gomez",
-      "short": "Gomez",
+      "name": "Dominik Szoboszlai",
+      "short": "Szoboszlai",
       "pos": "RB",
-      "jersey": "2",
+      "jersey": "8",
       "place": 2
      },
      {
@@ -2593,17 +2593,17 @@
       "place": 6
      },
      {
-      "name": "Víctor Muñoz",
-      "short": "Muñoz",
+      "name": "Bradley Barcola",
+      "short": "Barcola",
       "pos": "AM-R",
-      "jersey": "23",
+      "jersey": "29",
       "place": 7
      },
      {
-      "name": "Dominik Szoboszlai",
-      "short": "Szoboszlai",
+      "name": "Alexis Mac Allister",
+      "short": "Mac Allister",
       "pos": "RM",
-      "jersey": "8",
+      "jersey": "10",
       "place": 8
      },
      {
@@ -2629,9 +2629,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Leeds United",
-   "last_score": "0-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Tottenham Hotspur",
+   "last_score": "2-1",
    "known": [
     {
      "name": "Dominik Szoboszlai",
@@ -2816,6 +2816,23 @@
       "Jérémy Jacquet",
       "Víctor Muñoz",
       "Dominik Szoboszlai",
+      "Alexander Isak",
+      "Florian Wirtz",
+      "Cody Gakpo"
+     ]
+    },
+    {
+     "event": 401879200,
+     "date": "2026-12-19",
+     "players": [
+      "Alisson Becker",
+      "Dominik Szoboszlai",
+      "Milos Kerkez",
+      "Trey Nyoni",
+      "Ronald Araujo",
+      "Jérémy Jacquet",
+      "Bradley Barcola",
+      "Alexis Mac Allister",
       "Alexander Isak",
       "Florian Wirtz",
       "Cody Gakpo"
@@ -4220,9 +4237,9 @@
    "injured": []
   },
   "124": {
-   "last_event": 401884709,
+   "last_event": 401884699,
    "last_xi": {
-    "formation": "3-1-4-2",
+    "formation": "3-5-2",
     "starters": [
      {
       "name": "Alexander Meyer",
@@ -4246,66 +4263,66 @@
       "place": 3
      },
      {
+      "name": "Nico Schlotterbeck",
+      "short": "Schlotterbeck",
+      "pos": "CD-L",
+      "jersey": "4",
+      "place": 4
+     },
+     {
       "name": "Waldemar Anton",
       "short": "Anton",
       "pos": "CD",
       "jersey": "3",
-      "place": 4
+      "place": 5
      },
      {
       "name": "Kouakou Gadou",
       "short": "Gadou",
       "pos": "CD-R",
       "jersey": "22",
-      "place": 5
+      "place": 6
      },
      {
-      "name": "Nico Schlotterbeck",
-      "short": "Schlotterbeck",
-      "pos": "CD-L",
-      "jersey": "4",
-      "place": 6
+      "name": "Carney Chukwuemeka",
+      "short": "Chukwuemeka",
+      "pos": "CM-R",
+      "jersey": "17",
+      "place": 7
      },
      {
       "name": "Jobe Bellingham",
       "short": "Bellingham",
-      "pos": "CM-R",
+      "pos": "CM-L",
       "jersey": "7",
-      "place": 7
-     },
-     {
-      "name": "Joey Veerman",
-      "short": "Veerman",
-      "pos": "SW",
-      "jersey": "25",
       "place": 8
-     },
-     {
-      "name": "Serhou Guirassy",
-      "short": "Guirassy",
-      "pos": "CF-R",
-      "jersey": "9",
-      "place": 9
      },
      {
       "name": "Fábio Silva",
       "short": "Silva",
       "pos": "CF-L",
       "jersey": "21",
+      "place": 9
+     },
+     {
+      "name": "Serhou Guirassy",
+      "short": "Guirassy",
+      "pos": "CF-R",
+      "jersey": "9",
       "place": 10
      },
      {
-      "name": "Felix Nmecha",
-      "short": "Nmecha",
-      "pos": "CM-L",
-      "jersey": "8",
+      "name": "Joey Veerman",
+      "short": "Veerman",
+      "pos": "AM",
+      "jersey": "25",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "FC Augsburg",
-   "last_score": "4-2",
+   "last_date": "2026-12-19",
+   "last_vs": "RB Leipzig",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Nico Schlotterbeck",
@@ -4493,6 +4510,23 @@
       "Serhou Guirassy",
       "Fábio Silva",
       "Felix Nmecha"
+     ]
+    },
+    {
+     "event": 401884699,
+     "date": "2026-12-19",
+     "players": [
+      "Alexander Meyer",
+      "Julian Ryerson",
+      "Maximilian Beier",
+      "Nico Schlotterbeck",
+      "Waldemar Anton",
+      "Kouakou Gadou",
+      "Carney Chukwuemeka",
+      "Jobe Bellingham",
+      "Fábio Silva",
+      "Serhou Guirassy",
+      "Joey Veerman"
      ]
     }
    ],
@@ -7551,7 +7585,7 @@
    "injured": []
   },
   "102": {
-   "last_event": 401882767,
+   "last_event": 401882760,
    "last_xi": {
     "formation": "4-4-2",
     "starters": [
@@ -7577,10 +7611,10 @@
       "place": 3
      },
      {
-      "name": "Carlos Macià",
-      "short": "Macià",
+      "name": "Pape Gueye",
+      "short": "Gueye",
       "pos": "CM-R",
-      "jersey": "16",
+      "jersey": "18",
       "place": 4
      },
      {
@@ -7634,9 +7668,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Rayo Vallecano",
-   "last_score": "2-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Osasuna",
+   "last_score": "3-1",
    "known": [
     {
      "name": "Alberto Moleiro",
@@ -7817,6 +7851,23 @@
       "Alex Freeman",
       "Sergi Cardona",
       "Carlos Macià",
+      "Santiago Mouriño",
+      "Logan Costa",
+      "Nicolas Pépé",
+      "Santi Comesaña",
+      "Georges Mikautadze",
+      "Alberto Moleiro",
+      "Carlos Romero"
+     ]
+    },
+    {
+     "event": 401882760,
+     "date": "2026-12-19",
+     "players": [
+      "Luiz Júnior",
+      "Alex Freeman",
+      "Sergi Cardona",
+      "Pape Gueye",
       "Santiago Mouriño",
       "Logan Costa",
       "Nicolas Pépé",
@@ -9521,7 +9572,7 @@
    "injured": []
   },
   "11420": {
-   "last_event": 401884703,
+   "last_event": 401884699,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -9533,10 +9584,10 @@
       "place": 1
      },
      {
-      "name": "Ridle Baku",
-      "short": "Baku",
+      "name": "Benjamin Henrichs",
+      "short": "Henrichs",
       "pos": "RB",
-      "jersey": "17",
+      "jersey": "39",
       "place": 2
      },
      {
@@ -9547,24 +9598,24 @@
       "place": 3
      },
      {
-      "name": "Neil El Aynaoui",
-      "short": "El Aynaoui",
+      "name": "Christoph Baumgartner",
+      "short": "Baumgartner",
       "pos": "CM",
-      "jersey": "21",
+      "jersey": "14",
       "place": 4
-     },
-     {
-      "name": "Abdoul Koné",
-      "short": "Koné",
-      "pos": "CD-R",
-      "jersey": "2",
-      "place": 5
      },
      {
       "name": "Willi Orbán",
       "short": "Orbán",
-      "pos": "CD-L",
+      "pos": "CD-R",
       "jersey": "4",
+      "place": 5
+     },
+     {
+      "name": "Castello Lukeba",
+      "short": "Lukeba",
+      "pos": "CD-L",
+      "jersey": "23",
       "place": 6
      },
      {
@@ -9575,17 +9626,17 @@
       "place": 7
      },
      {
-      "name": "Christoph Baumgartner",
-      "short": "Baumgartner",
+      "name": "Neil El Aynaoui",
+      "short": "El Aynaoui",
       "pos": "LM",
-      "jersey": "14",
+      "jersey": "21",
       "place": 8
      },
      {
-      "name": "Rômulo",
-      "short": "Rômulo",
+      "name": "Christopher Nkunku",
+      "short": "Nkunku",
       "pos": "F",
-      "jersey": "40",
+      "jersey": "28",
       "place": 9
      },
      {
@@ -9604,9 +9655,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "FC Cologne",
-   "last_score": "1-4",
+   "last_date": "2026-12-19",
+   "last_vs": "Borussia Dortmund",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Castello Lukeba",
@@ -9792,6 +9843,23 @@
       "Ezechiel Banzuzi",
       "Christoph Baumgartner",
       "Rômulo",
+      "Brajan Gruda",
+      "Antonio Nusa"
+     ]
+    },
+    {
+     "event": 401884699,
+     "date": "2026-12-19",
+     "players": [
+      "Maarten Vandevoordt",
+      "Benjamin Henrichs",
+      "David Raum",
+      "Christoph Baumgartner",
+      "Willi Orbán",
+      "Castello Lukeba",
+      "Ezechiel Banzuzi",
+      "Neil El Aynaoui",
+      "Christopher Nkunku",
       "Brajan Gruda",
       "Antonio Nusa"
      ]
@@ -10079,7 +10147,7 @@
    "injured": []
   },
   "367": {
-   "last_event": 401879205,
+   "last_event": 401879200,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -10105,17 +10173,17 @@
       "place": 3
      },
      {
-      "name": "Rodrigo Bentancur",
-      "short": "Bentancur",
+      "name": "Mateus Fernandes",
+      "short": "Fernandes",
       "pos": "LM",
-      "jersey": "30",
+      "jersey": "18",
       "place": 4
      },
      {
-      "name": "Tosin Adarabioyo",
-      "short": "Adarabioyo",
+      "name": "Jan Paul van Hecke",
+      "short": "van Hecke",
       "pos": "CD-R",
-      "jersey": "4",
+      "jersey": "6",
       "place": 5
      },
      {
@@ -10133,10 +10201,10 @@
       "place": 7
      },
      {
-      "name": "Archie Gray",
-      "short": "Gray",
+      "name": "Sandro Tonali",
+      "short": "Tonali",
       "pos": "RM",
-      "jersey": "14",
+      "jersey": "16",
       "place": 8
      },
      {
@@ -10154,17 +10222,17 @@
       "place": 10
      },
      {
-      "name": "Luca Williams-Barnett",
-      "short": "Williams-Barnett",
+      "name": "Mathys Tel",
+      "short": "Tel",
       "pos": "AM-L",
-      "jersey": "68",
+      "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-14",
-   "last_vs": "Hull City",
-   "last_score": "0-2",
+   "last_date": "2026-12-19",
+   "last_vs": "Liverpool",
+   "last_score": "1-2",
    "known": [
     {
      "name": "Sandro Tonali",
@@ -10352,6 +10420,23 @@
       "Dominic Solanke",
       "James Maddison",
       "Luca Williams-Barnett"
+     ]
+    },
+    {
+     "event": 401879200,
+     "date": "2026-12-19",
+     "players": [
+      "Antonín Kinsky",
+      "Pedro Porro",
+      "Andy Robertson",
+      "Mateus Fernandes",
+      "Jan Paul van Hecke",
+      "Micky van de Ven",
+      "Mohammed Kudus",
+      "Sandro Tonali",
+      "Dominic Solanke",
+      "James Maddison",
+      "Mathys Tel"
      ]
     }
    ],
@@ -15567,9 +15652,9 @@
    "injured": []
   },
   "97": {
-   "last_event": 401882769,
+   "last_event": 401882760,
    "last_xi": {
-    "formation": "5-3-2",
+    "formation": "4-2-3-1",
     "starters": [
      {
       "name": "Sergio Herrera",
@@ -15593,66 +15678,66 @@
       "place": 3
      },
      {
-      "name": "Jorge Herrando",
-      "short": "Herrando",
-      "pos": "CD-L",
-      "jersey": "5",
+      "name": "Moi Gómez",
+      "short": "Moi Gómez",
+      "pos": "LM",
+      "jersey": "16",
       "place": 4
      },
      {
       "name": "Alejandro Catena",
       "short": "Catena",
-      "pos": "CD",
+      "pos": "CD-R",
       "jersey": "24",
       "place": 5
      },
      {
       "name": "Enzo Boyomo",
       "short": "Boyomo",
-      "pos": "CD-R",
+      "pos": "CD-L",
       "jersey": "22",
       "place": 6
      },
      {
-      "name": "Jon Moncayola",
-      "short": "Moncayola",
-      "pos": "CM-R",
-      "jersey": "7",
+      "name": "Rubén García",
+      "short": "García",
+      "pos": "AM-R",
+      "jersey": "14",
       "place": 7
      },
      {
-      "name": "Lucas Torró",
-      "short": "Torró",
-      "pos": "CM",
-      "jersey": "6",
+      "name": "Jon Moncayola",
+      "short": "Moncayola",
+      "pos": "RM",
+      "jersey": "7",
       "place": 8
-     },
-     {
-      "name": "Raúl Moro",
-      "short": "Moro",
-      "pos": "CF-L",
-      "jersey": "18",
-      "place": 9
      },
      {
       "name": "Ante Budimir",
       "short": "Budimir",
-      "pos": "CF-R",
+      "pos": "F",
       "jersey": "17",
-      "place": 10
+      "place": 9
      },
      {
       "name": "Aimar Oroz",
       "short": "Oroz",
-      "pos": "CM-L",
+      "pos": "AM",
       "jersey": "10",
+      "place": 10
+     },
+     {
+      "name": "Raúl Moro",
+      "short": "Moro",
+      "pos": "AM-L",
+      "jersey": "18",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Real Madrid",
-   "last_score": "0-5",
+   "last_date": "2026-12-19",
+   "last_vs": "Villarreal",
+   "last_score": "1-3",
    "known": [
     {
      "name": "Enzo Boyomo",
@@ -15840,6 +15925,23 @@
       "Raúl Moro",
       "Ante Budimir",
       "Aimar Oroz"
+     ]
+    },
+    {
+     "event": 401882760,
+     "date": "2026-12-19",
+     "players": [
+      "Sergio Herrera",
+      "Valentin Rosier",
+      "Diego Rico",
+      "Moi Gómez",
+      "Alejandro Catena",
+      "Enzo Boyomo",
+      "Rubén García",
+      "Jon Moncayola",
+      "Ante Budimir",
+      "Aimar Oroz",
+      "Raúl Moro"
      ]
     }
    ],
@@ -20887,240 +20989,6 @@
    },
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   },
-  "401879200": {
-   "slug": "eng.1",
-   "home": "364",
-   "away": "367",
-   "kickoff": "2026-12-19T17:30:00+00:00",
-   "pre": {
-    "venue": "Anfield",
-    "city": "Liverpool",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.499,
-     "d": 0.244,
-     "a": 0.257,
-     "ou": 3.5
-    },
-    "teams": {
-     "364": {
-      "form": "WDLLW",
-      "record": "7-5-3",
-      "standing": {
-       "rank": 5,
-       "pts": 26,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Alexander Isak",
-       "n": 7
-      },
-      "assists": {
-       "name": "Florian Wirtz",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "6",
-       "Total Goals": "21",
-       "Assists": "16",
-       "Goals Against": "15"
-      }
-     },
-     "367": {
-      "form": "LDDWW",
-      "record": "5-5-5",
-      "standing": {
-       "rank": 12,
-       "pts": 20,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "James Maddison",
-       "n": 3
-      },
-      "assists": {
-       "name": "Andy Robertson",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "1",
-       "Total Goals": "16",
-       "Assists": "11",
-       "Goals Against": "15"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00",
-   "confirmed": {
-    "364": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Alisson Becker",
-       "short": "Becker",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Dominik Szoboszlai",
-       "short": "Szoboszlai",
-       "pos": "RB",
-       "jersey": "8",
-       "place": 2
-      },
-      {
-       "name": "Milos Kerkez",
-       "short": "Kerkez",
-       "pos": "LB",
-       "jersey": "6",
-       "place": 3
-      },
-      {
-       "name": "Trey Nyoni",
-       "short": "Nyoni",
-       "pos": "LM",
-       "jersey": "42",
-       "place": 4
-      },
-      {
-       "name": "Ronald Araujo",
-       "short": "Araujo",
-       "pos": "CD-R",
-       "jersey": "33",
-       "place": 5
-      },
-      {
-       "name": "Jérémy Jacquet",
-       "short": "Jacquet",
-       "pos": "CD-L",
-       "jersey": "5",
-       "place": 6
-      },
-      {
-       "name": "Cody Gakpo",
-       "short": "Gakpo",
-       "pos": "AM-R",
-       "jersey": "18",
-       "place": 7
-      },
-      {
-       "name": "Alexis Mac Allister",
-       "short": "Mac Allister",
-       "pos": "RM",
-       "jersey": "10",
-       "place": 8
-      },
-      {
-       "name": "Alexander Isak",
-       "short": "Isak",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Florian Wirtz",
-       "short": "Wirtz",
-       "pos": "AM",
-       "jersey": "7",
-       "place": 10
-      },
-      {
-       "name": "Bradley Barcola",
-       "short": "Barcola",
-       "pos": "AM-L",
-       "jersey": "29",
-       "place": 11
-      }
-     ]
-    },
-    "367": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Antonín Kinsky",
-       "short": "Kinsky",
-       "pos": "G",
-       "jersey": "31",
-       "place": 1
-      },
-      {
-       "name": "Pedro Porro",
-       "short": "Porro",
-       "pos": "RB",
-       "jersey": "23",
-       "place": 2
-      },
-      {
-       "name": "Andy Robertson",
-       "short": "Robertson",
-       "pos": "LB",
-       "jersey": "3",
-       "place": 3
-      },
-      {
-       "name": "Mateus Fernandes",
-       "short": "Fernandes",
-       "pos": "LM",
-       "jersey": "18",
-       "place": 4
-      },
-      {
-       "name": "Jan Paul van Hecke",
-       "short": "van Hecke",
-       "pos": "CD-R",
-       "jersey": "6",
-       "place": 5
-      },
-      {
-       "name": "Micky van de Ven",
-       "short": "van de Ven",
-       "pos": "CD-L",
-       "jersey": "37",
-       "place": 6
-      },
-      {
-       "name": "Mohammed Kudus",
-       "short": "Kudus",
-       "pos": "AM-R",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Sandro Tonali",
-       "short": "Tonali",
-       "pos": "RM",
-       "jersey": "16",
-       "place": 8
-      },
-      {
-       "name": "Dominic Solanke",
-       "short": "Solanke",
-       "pos": "F",
-       "jersey": "19",
-       "place": 9
-      },
-      {
-       "name": "James Maddison",
-       "short": "Maddison",
-       "pos": "AM",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Mathys Tel",
-       "short": "Tel",
-       "pos": "AM-L",
-       "jersey": "11",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401879198": {
    "slug": "eng.1",
    "home": "393",
@@ -21187,7 +21055,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21255,7 +21123,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21323,7 +21191,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21345,7 +21213,7 @@
       "form": "DWDDD",
       "record": "8-3-4",
       "standing": {
-       "rank": 3,
+       "rank": 4,
        "pts": 27,
        "of": 20,
        "group": "English Premier League Standings"
@@ -21391,7 +21259,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22141,240 +22009,6 @@
    },
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   },
-  "401882760": {
-   "slug": "esp.1",
-   "home": "97",
-   "away": "102",
-   "kickoff": "2026-12-19T17:30:00+00:00",
-   "pre": {
-    "venue": "El Sadar",
-    "city": "Pamplona",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.29,
-     "d": 0.266,
-     "a": 0.445,
-     "ou": 2.5
-    },
-    "teams": {
-     "97": {
-      "form": "LLWWD",
-      "record": "5-4-7",
-      "standing": {
-       "rank": 12,
-       "pts": 19,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Ante Budimir",
-       "n": 10
-      },
-      "assists": {
-       "name": "Raúl Moro",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-13",
-       "Total Goals": "16",
-       "Assists": "8",
-       "Goals Against": "29"
-      }
-     },
-     "102": {
-      "form": "LWWWW",
-      "record": "7-3-6",
-      "standing": {
-       "rank": 8,
-       "pts": 24,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Georges Mikautadze",
-       "n": 6
-      },
-      "assists": {
-       "name": "Alberto Moleiro",
-       "n": 7
-      },
-      "stats": {
-       "Goal Difference": "6",
-       "Total Goals": "26",
-       "Assists": "19",
-       "Goals Against": "20"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00",
-   "confirmed": {
-    "97": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Sergio Herrera",
-       "short": "Herrera",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Valentin Rosier",
-       "short": "Rosier",
-       "pos": "D",
-       "jersey": "19",
-       "place": 2
-      },
-      {
-       "name": "Diego Rico",
-       "short": "Rico",
-       "pos": "D",
-       "jersey": "15",
-       "place": 3
-      },
-      {
-       "name": "Moi Gómez",
-       "short": "Moi Gómez",
-       "pos": "M",
-       "jersey": "16",
-       "place": 4
-      },
-      {
-       "name": "Enzo Boyomo",
-       "short": "Boyomo",
-       "pos": "D",
-       "jersey": "22",
-       "place": 5
-      },
-      {
-       "name": "Alejandro Catena",
-       "short": "Catena",
-       "pos": "D",
-       "jersey": "24",
-       "place": 6
-      },
-      {
-       "name": "Rubén García",
-       "short": "García",
-       "pos": "M",
-       "jersey": "14",
-       "place": 7
-      },
-      {
-       "name": "Jon Moncayola",
-       "short": "Moncayola",
-       "pos": "M",
-       "jersey": "7",
-       "place": 8
-      },
-      {
-       "name": "Ante Budimir",
-       "short": "Budimir",
-       "pos": "F",
-       "jersey": "17",
-       "place": 9
-      },
-      {
-       "name": "Aimar Oroz",
-       "short": "Oroz",
-       "pos": "M",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Raúl Moro",
-       "short": "Moro",
-       "pos": "M",
-       "jersey": "18",
-       "place": 11
-      }
-     ]
-    },
-    "102": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Luiz Júnior",
-       "short": "Júnior",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Alex Freeman",
-       "short": "Freeman",
-       "pos": "D",
-       "jersey": "3",
-       "place": 2
-      },
-      {
-       "name": "Sergi Cardona",
-       "short": "Cardona",
-       "pos": "D",
-       "jersey": "23",
-       "place": 3
-      },
-      {
-       "name": "Santi Comesaña",
-       "short": "Comesaña",
-       "pos": "M",
-       "jersey": "14",
-       "place": 4
-      },
-      {
-       "name": "Santiago Mouriño",
-       "short": "Mouriño",
-       "pos": "D",
-       "jersey": "15",
-       "place": 5
-      },
-      {
-       "name": "Logan Costa",
-       "short": "Costa",
-       "pos": "D",
-       "jersey": "2",
-       "place": 6
-      },
-      {
-       "name": "Nicolas Pépé",
-       "short": "Pépé",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Pape Gueye",
-       "short": "Gueye",
-       "pos": "M",
-       "jersey": "18",
-       "place": 8
-      },
-      {
-       "name": "Georges Mikautadze",
-       "short": "Mikautadze",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Alberto Moleiro",
-       "short": "Moleiro",
-       "pos": "F",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Carlos Romero",
-       "short": "Romero",
-       "pos": "M",
-       "jersey": "20",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882762": {
    "slug": "esp.1",
    "home": "83",
@@ -22675,7 +22309,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22811,7 +22445,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22879,7 +22513,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22947,7 +22581,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T19:20:30.017561+00:00"
+   "pre_at": "2026-12-19T19:36:28.482212+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23698,5 +23332,5 @@
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   }
  },
- "updated": "2026-12-19T19:20:30.017561+00:00"
+ "updated": "2026-12-19T19:36:28.482212+00:00"
 }
