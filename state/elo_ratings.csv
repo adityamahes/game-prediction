@@ -28,11 +28,11 @@ club_id,elo,league,last_game,club,in_ucl
 762,1746.6,GB1,2026-12-19,Newcastle United,False
 383,1737.2,NL1,2026-12-13,PSV Eindhoven,True
 279,1736.0,,2026-12-10,Ferencvaros,False
-141,1723.5,TR1,2026-12-12,Galatasaray,True
 162,1716.4,FR1,2026-12-17,AS Monaco,False
 501,1715.0,NO1,2026-12-13,Bodo/Glimt,True
 506,1713.8,IT1,2026-12-14,Juventus,False
 1050,1712.0,ES1,2026-12-12,Villarreal,True
+141,1710.9,TR1,2026-12-19,Galatasaray,True
 631,1706.3,GB1,2026-12-12,Chelsea,False
 703,1705.2,GB1,2026-12-13,Nottingham Forest,False
 265,1704.9,GR1,2026-12-17,Panathinaikos,False

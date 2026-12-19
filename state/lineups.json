@@ -559,7 +559,7 @@
    "injured": []
   },
   "432": {
-   "last_event": 401888227,
+   "last_event": 401888216,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -578,10 +578,10 @@
       "place": 2
      },
      {
-      "name": "Eren Elmali",
-      "short": "Elmali",
+      "name": "Ismail Jakobs",
+      "short": "Jakobs",
       "pos": "LB",
-      "jersey": "17",
+      "jersey": "4",
       "place": 3
      },
      {
@@ -592,17 +592,17 @@
       "place": 4
      },
      {
-      "name": "Mario Lemina",
-      "short": "Lemina",
+      "name": "Davinson Sánchez",
+      "short": "Sánchez",
       "pos": "CD-R",
-      "jersey": "99",
+      "jersey": "6",
       "place": 5
      },
      {
-      "name": "Ismail Jakobs",
-      "short": "Jakobs",
+      "name": "Abdülkerim Bardakçi",
+      "short": "Bardakçi",
       "pos": "CD-L",
-      "jersey": "4",
+      "jersey": "42",
       "place": 6
      },
      {
@@ -642,9 +642,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Eyupspor",
-   "last_score": "4-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Alanyaspor",
+   "last_score": "1-1",
    "known": [
     {
      "name": "Victor Osimhen",
@@ -827,6 +827,23 @@
       "Gabriel Sara",
       "Mario Lemina",
       "Ismail Jakobs",
+      "Yunus Akgün",
+      "Lucas Torreira",
+      "Deniz Gül",
+      "Alexey Batrakov",
+      "Baris Alper Yilmaz"
+     ]
+    },
+    {
+     "event": 401888216,
+     "date": "2026-12-19",
+     "players": [
+      "Ugurcan Çakir",
+      "Roland Sallai",
+      "Ismail Jakobs",
+      "Gabriel Sara",
+      "Davinson Sánchez",
+      "Abdülkerim Bardakçi",
       "Yunus Akgün",
       "Lucas Torreira",
       "Deniz Gül",
@@ -21153,7 +21170,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21221,7 +21238,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21289,7 +21306,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21357,7 +21374,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22407,7 +22424,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401882759": {
    "slug": "esp.1",
@@ -22475,7 +22492,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22611,7 +22628,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22679,7 +22696,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22747,7 +22764,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:49:34.928673+00:00"
+   "pre_at": "2026-12-19T17:56:51.270122+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23498,5 +23515,5 @@
    "pre_at": "2026-12-19T12:07:27.645750+00:00"
   }
  },
- "updated": "2026-12-19T17:49:34.928673+00:00"
+ "updated": "2026-12-19T17:56:51.270122+00:00"
 }
