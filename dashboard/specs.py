@@ -196,3 +196,66 @@ def lineups() -> dict:
                 caveat="The match models use the XI too (see the line-up inputs in the match model note). Until the "
                        "confirmed XI is out they use the club's last XI minus players listed injured, so predictions "
                        "can move about an hour before kickoff.")
+
+
+NBA_GROUP_TEXT = {
+    "elo": "538-style Elo with margin of victory (K 20, home court 100 points, 25% back to the mean each summer)",
+    "season": "Win share and points margin so far this season, the home side's home record and the away side's road record",
+    "form": "Last 10 games: average margin and wins",
+    "rest": "Days since the last game, back-to-backs, games in the last 7 days",
+    "h2h": "Meetings this season and last: how many, and the home side's average margin",
+    "playoffs": "Play-off game, neutral court",
+}
+NBA_DESCRIBE = {
+    "elo_only": "Logistic regression on the Elo win chance (the baseline)",
+    "logistic": "Logistic regression on every input",
+    "margin": "Ridge regression on the points margin; win chance = Normal CDF(margin / sigma)",
+    "boosted": "Gradient-boosted decision trees (XGBoost)",
+    "ensemble": "Average of logistic regression, the margin model and boosted trees",
+}
+
+
+def nba_model(cfg: dict, trained_on: int | None) -> dict:
+    from nba import engine as E
+
+    try:
+        m = E.make(cfg["model"], cfg.get("features", E.FEATURES), cfg.get("params"))
+        parts = getattr(m, "parts", None) or [m]
+        params = [_est_params(p.m) for p in parts if hasattr(p, "m")]
+    except Exception:
+        params = []
+    cal, bt, base = cfg.get("calibration") or {}, cfg.get("backtest_metrics") or {}, cfg.get("elo_baseline") or {}
+    feats = cfg.get("features", E.FEATURES)
+    return dict(
+        title="Game model", model=cfg["model"], description=NBA_DESCRIBE.get(cfg["model"], cfg["model"]),
+        params=([{"estimator": "chosen settings", **{k: str(v) for k, v in (cfg.get("params") or {}).items()}}]
+                if cfg.get("params") else []) + params,
+        inputs=[dict(group=g, what=NBA_GROUP_TEXT.get(g, ""), columns=[c for c in cols if c in feats])
+                for g, cols in E.FEATURE_GROUPS.items()], n_inputs=len(feats),
+        output=["P(home win); the away side gets the rest (no draws)",
+                "Expected points margin (ridge regression) → 'favoured by'",
+                f"Calibrated with Platt scaling: sigmoid({cal.get('a', 1):.3f} × logit(p) {cal.get('b', 0):+.3f})" if cal else "No calibration yet"],
+        training=dict(scope="NBA regular season, play-in and play-off games", seasons=cfg.get("lookback"),
+                      recency=f"weights halve every {cfg['half_life']:g} seasons" if cfg.get("half_life") else "all games weigh the same",
+                      games=trained_on, refit="every learning run (about every 20 minutes while games are on)"),
+        validation=dict(method="walk-forward: each test season predicted by a model trained only on earlier seasons",
+                        seasons=cfg.get("test_seasons"), games=bt.get("n"), accuracy=_clean(bt.get("accuracy")),
+                        log_loss=_clean(bt.get("log_loss")), brier=_clean(bt.get("brier")),
+                        elo_only=f"{base.get('accuracy', 0):.1%} / {base.get('log_loss', 0):.4f}" if base else None),
+        compared=[dict(model=r["model"], log_loss=r["log_loss"], accuracy=r["accuracy"], lookback=r.get("lookback"),
+                       half_life=r.get("half_life")) for r in (cfg.get("backtest") or [])[:8]],
+        elo={k: _clean(v) for k, v in (cfg.get("elo") or {}).items()},
+        caveat="Injuries are shown on the team sheets but are not a model input: there is no free history of who "
+               "missed which game to train on.")
+
+
+def nba_outlook(sims: int) -> dict:
+    return dict(title="Season simulation", model="Monte Carlo", description=f"{sims:,} simulated seasons",
+                params=[dict(estimator="simulation", runs=sims, seed=0,
+                             regular_season="every game left, won with the game model's probability",
+                             play_in="7 v 8 (winner is the 7 seed), 9 v 10, then the 7/8 loser v the 9/10 winner",
+                             playoffs="best of seven, 2-2-1-1-1, home court to the better record; per-game chance from Elo")],
+                inputs=[dict(group="standings", what="Wins so far", columns=["wins"]),
+                        dict(group="games left", what="Game-model probabilities", columns=["p_home"]),
+                        dict(group="play-offs", what="Current Elo ratings with home court", columns=["elo"])],
+                output=["Per team: expected wins, top 6, play-in, play-offs, each round and the title"])

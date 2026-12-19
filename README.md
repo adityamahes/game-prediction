@@ -1,10 +1,11 @@
-# ⚽ Champions League ML: a model that keeps learning
+# Game prediction: models that keep learning
 
-Predicts every Champions League game, simulates the rest of the season, forecasts the transfer market,
-and **learns from every new result**. A scheduled GitHub Action pulls live scores, checks its earlier
-predictions against what happened, retrains, and commits what it learned to this repo.
+Predicts every upcoming **Champions League, Premier League, La Liga and NBA** game, simulates the rest of
+each season, forecasts the football transfer market, and **learns from every new result**. A scheduled
+GitHub Action pulls live scores, checks its earlier predictions against what happened, retrains, and
+commits what it learned to this repo.
 
-**→ Dashboard: [adityamahes.github.io/uefa-champions-league](https://adityamahes.github.io/uefa-champions-league/)** · full report: [`state/REPORT.md`](state/REPORT.md) · transfers: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
+**→ Dashboard: [adityamahes.github.io/game-prediction](https://adityamahes.github.io/game-prediction/)** · full report: [`state/REPORT.md`](state/REPORT.md) · transfers: [`state/transfers/REPORT.md`](state/transfers/REPORT.md)
 
 Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of AI/ML football project ideas.
 
@@ -12,11 +13,22 @@ Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of
 
 | | |
 |---|---|
-| **Match predictions** | Home win / draw / away win probabilities, expected goals and the likeliest score for every upcoming Champions League game |
-| **Season outlook** | 5,000 simulations of the rest of the season: top-8 / play-off / elimination odds, chances of reaching each round and winning it |
+| **Football predictions** | Home win / draw / away win, expected goals and the likeliest score for the Champions League, Premier League and La Liga, each with its own model chosen by backtest |
+| **NBA predictions** | Win probability and projected margin for every game in the next week (538-style Elo plus season, form, rest and head-to-head inputs) |
+| **Season outlook** | 5,000 simulations of each season: Champions League rounds, league titles / top 4 / relegation, NBA seeds, play-in, play-offs and the title |
+| **Team sheets** | Line-ups, injuries, form, home/away records, head-to-head, scorers and schedule beside every game |
 | **Transfer market** | For players at Champions League clubs: market value in 12 months and the chance they change clubs |
-| **Live learning** | Every few hours (hourly on Champions League nights): new results in, predictions scored, model and calibration refit, new predictions out |
-| **Self-tuning** | Every Monday it re-runs walk-forward backtests over the last 5 seasons and switches to whichever setup is most accurate |
+| **Live learning** | Every few hours, and every ~20 minutes while games are on: results in, predictions scored, models and calibration refit |
+| **Self-tuning** | Every Monday: walk-forward backtests re-pick each model, then a nested search for anything more accurate |
+
+## NBA
+
+`python -m nba` (part of every workflow run). Data: ESPN's public scoreboard, ten seasons cached in
+`state/nba/`. Inputs: Elo with margin of victory (K 20, home court 100, 25% regression each summer), win
+share and point differential this season, home/road records, last-10 margin, rest and back-to-backs,
+recent head-to-head. Candidate models (logistic regression, a ridge margin model, boosted trees, their
+average, and Elo alone) are compared on the last three finished seasons; the winner is Platt-calibrated.
+The season simulation plays every remaining game, then the play-in and best-of-seven rounds.
 
 ## How it learns
 
@@ -127,7 +139,7 @@ Your chat id and alert history stay in the workflow cache, not in this public re
 ## Run it yourself
 
 ```bash
-git clone https://github.com/adityamahes/uefa-champions-league.git && cd uefa-champions-league
+git clone https://github.com/adityamahes/game-prediction.git && cd game-prediction
 pip install -r requirements.txt
 make data        # Transfermarkt history
 make tune        # walk-forward backtests -> state/model_config.json (a few minutes)

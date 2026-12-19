@@ -32,7 +32,7 @@ COLUMNS = ["event_id", "slug", "competition_id", "date", "state", "stage", "neut
 def http_get(url: str, retries: int = 2) -> dict:
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ucl-ml)", "Accept-Encoding": "identity"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (game-prediction)", "Accept-Encoding": "identity"})
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as exc:

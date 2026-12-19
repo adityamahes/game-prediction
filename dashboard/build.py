@@ -18,6 +18,7 @@ import json
 import math
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from common.data import ROOT
@@ -27,7 +28,7 @@ from ucl.leagues import LEAGUES
 from ucl.lineups import rounds
 
 SITE = ROOT / "site"
-REPO = "https://github.com/adityamahes/uefa-champions-league"
+REPO = "https://github.com/adityamahes/game-prediction"
 GAME_URL = "https://www.espn.com/soccer/match/_/gameId/{}"
 
 
@@ -212,10 +213,86 @@ def league(comp: str, lineups: dict, facts: dict) -> dict | None:
     return out
 
 
+NBA_GAME_URL = "https://www.espn.com/nba/game/_/gameId/{}"
+
+
+def nba_comp() -> dict | None:
+    d = STATE_DIR / "nba"
+    if not (d / "simulation.csv").exists():
+        return None
+    preds, sim, ledger = _csv(d / "predictions.csv"), _csv(d / "simulation.csv"), _csv(d / "ledger.csv")
+    cfg, run, sheets = _json(d / "model_config.json"), _json(d / "run.json"), _json(d / "sheets.json")
+    short = dict(zip(sim.team_id, sim.short)) if len(sim) else {}
+    weeks_ = []
+    if len(preds):
+        preds["when"] = pd.to_datetime(preds.date, utc=True)
+        preds["us_day"] = (preds.when - pd.Timedelta(hours=6)).dt.date.astype(str)  # US evening games: the US date
+        for i, (day, g) in enumerate(sorted(preds.groupby("us_day"), key=lambda x: x[0])[:2]):
+            rows = []
+            for r in g.sort_values("when").itertuples():
+                gs = (sheets.get("games") or {}).get(str(r.event_id), {})
+                pre = gs.get("pre") or {}
+                def info(side, tid):
+                    t = dict(gs.get(side) or {}, ha=side)
+                    pt = (pre.get("teams") or {}).get(str(tid), {})
+                    if pt.get("injuries") is not None:
+                        t["injuries"] = pt["injuries"]
+                    if pt.get("leaders"):
+                        t["leaders"] = pt["leaders"]
+                    if side == "home" and pre.get("venue"):
+                        t["venue"] = pre["venue"]
+                    return t
+                m = float(r.exp_margin)
+                fav = r.home if m >= 0 else r.away
+                rows.append(dict(date=day, kickoff=r.when.isoformat().replace("+00:00", "Z"), home=r.home, away=r.away,
+                                 h=round(r.p_home, 3), d=None, a=round(1 - r.p_home, 3), margin=round(m, 1),
+                                 score=f"{short.get(r.home_id if m >= 0 else r.away_id, fav)} by {abs(m):.0f}",
+                                 live=bool(getattr(r, "live", False)), url=NBA_GAME_URL.format(int(r.event_id)),
+                                 hi=info("home", r.home_id), ai=info("away", r.away_id)))
+            label = pd.Timestamp(day).strftime("%A %-d %B")
+            weeks_.append(dict(label=label, games=rows))
+    rec = None
+    s = ledger[ledger.status == "scored"].copy() if len(ledger) else pd.DataFrame()
+    if len(s):
+        s["date"] = pd.to_datetime(s.date, utc=True)
+        s = s[s.season == s.season.max()].sort_values("date")
+        s["p_actual"] = np.where(s.home_win == 1, s.p_home, 1 - s.p_home)
+        live = s[~s.model.astype(str).str.contains("backfilled")]
+        rec = dict(n=int(len(s)), right=int(s.correct.sum()), live=int(len(live)), log_loss=_num(s.log_loss.mean()),
+                   elo_log_loss=_num(s.elo_log_loss.mean()),
+                   games=[dict(d=str((r.date - pd.Timedelta(hours=6)).date()), ok=bool(r.correct), p=round(r.p_actual, 2),
+                               t=f"{r.away} {int(r.away_score)} @ {r.home} {int(r.home_score)}") for r in s.itertuples()],
+                   misses=[dict(d=str((r.date - pd.Timedelta(hours=6)).date()), home=r.home, away=r.away,
+                                score=f"{int(r.home_score)}–{int(r.away_score)}", p=round(r.p_actual, 3))
+                           for r in s.nsmallest(4, "p_actual").itertuples()])
+    sims = run.get("sims", 5000)
+    out = dict(key="nba", name="NBA", unit="WK", sport="nba", sims=sims, weeks=weeks_, record=rec,
+               crowd_text=dict(title="One dot, one champion in every thousand", verb="win the title",
+                               note=f"The {run.get('remaining', '')} regular-season games left are played with the model's "
+                                    "odds, then the play-in and four best-of-seven rounds with Elo and home court."))
+    if len(sim):
+        top = sim.sort_values("title", ascending=False)
+        k = 8
+        out["crowd"] = dict(clubs=[dict(club=r.short, win=round(r.title, 4), elo=int(r.elo), pts=None)
+                                   for r in top.head(k).itertuples()],
+                            rest=round(float(top.iloc[k:].title.sum()), 4), rest_n=int(len(top) - k))
+        out["nba_table"] = {c: [dict(team=r.team, short=r.short, w=int(r.wins), l=int(r.losses), exp=_num(r.exp_wins, 1),
+                                     top6=_num(r.top6), playoffs=_num(r.playoffs), title=_num(r.title))
+                                for r in sim[sim.conference == c].sort_values("exp_wins", ascending=False).itertuples()]
+                            for c in ("East", "West")}
+    if cfg:
+        b = cfg.get("backtest_metrics") or {}
+        out["backtest"] = dict(n=b.get("n"), accuracy=_num(b.get("accuracy")), log_loss=_num(b.get("log_loss")),
+                               seasons=len(cfg.get("test_seasons") or []))
+        out["specs"] = dict(games=specs.nba_model(cfg, run.get("trained_on")), outlook=specs.nba_outlook(sims),
+                            record=specs.record("NBA"))
+    return out
+
+
 def collect() -> dict:
     lineups = _json(STATE_DIR / "lineups.json")
     facts = _json(STATE_DIR / "facts.json")
-    comps = [c for c in [ucl(lineups, facts)] + [league(c, lineups, facts) for c in LEAGUES] if c]
+    comps = [c for c in [ucl(lineups, facts)] + [league(c, lineups, facts) for c in LEAGUES] + [nba_comp()] if c]
     out = {"updated": pd.Timestamp.now(tz="UTC").isoformat(), "repo": REPO, "comps": comps}
     tf = _csv(STATE_DIR / "transfers" / "value_forecast.csv")
     if len(tf):

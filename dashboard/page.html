@@ -2,8 +2,8 @@
 <html lang="en"><head>
 <script>document.documentElement.classList.add('js')</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Champions League, Premier League, La Liga: what the model expects</title>
-<meta name="description" content="Win, draw and loss chances for upcoming Champions League, Premier League and La Liga games, from a model that checks itself after every result.">
+<title>Game prediction: Champions League, Premier League, La Liga, NBA</title>
+<meta name="description" content="Win, draw and loss chances for upcoming Champions League, Premier League, La Liga and NBA games, from models that check themselves after every result.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -173,6 +173,9 @@ section.tbl{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
 .tbl td.t1 .bar{background:var(--warm)}
 .tbl tr.down td.c{color:var(--mute)}
 .tbl .scroll{overflow-x:auto}
+.nbat{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:40px}
+.nbat .label{display:block;margin-bottom:10px}
+@media (max-width:720px){.nbat{grid-template-columns:1fr}}
 @media (max-width:720px){.tbl .hide,.tbl td .bar{display:none}.tbl table{font-size:12px}.tbl td.c{font-size:11px}.tbl td,.tbl th{padding-left:6px}}
 
 /* record */
@@ -255,7 +258,7 @@ const eur = v => v >= 1e6 ? '€' + (v / 1e6).toFixed(v >= 1e8 ? 0 : 1) + 'm' : 
 const fmtDay = (iso, opts) => new Date(iso).toLocaleDateString(undefined, opts || {weekday: 'long', day: 'numeric', month: 'long'});
 const fmtTime = iso => new Date(iso).toLocaleTimeString(undefined, {hour: '2-digit', minute: '2-digit'});
 const noMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const SHORT = {'Champions League': 'UCL', 'Premier League': 'Prem', 'La Liga': 'LaLiga'};
+const SHORT = {'Champions League': 'UCL', 'Premier League': 'Prem', 'La Liga': 'LaLiga', 'NBA': 'NBA'};
 $('#repo').href = D.repo;
 $('#stamp').textContent = 'Models last run ' + new Date(D.updated).toLocaleString(undefined, {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
 const SPECS = {};  // id -> spec, for the developer notes
@@ -265,6 +268,7 @@ const devBtn = (spec, what) => { if (!spec) return ''; const id = 's' + (++specN
 
 /* a balance: 100 dots, one per percent, in three piles on a beam that tips toward the heavier side */
 function balance(g, warm) {
+  if (g.d == null) return balance2(g, warm);
   const n = [pct(g.h), pct(g.d)]; n.push(100 - n[0] - n[1]);
   const p = [g.h, g.d, g.a], pick = p.indexOf(Math.max(...p));
   const tilt = ((g.a - g.h) * 9).toFixed(2);
@@ -277,7 +281,17 @@ function balance(g, warm) {
     <span class="beam" style="transform:rotate(${tilt}deg)">${piles}</span><span class="fulcrum"></span>
     <span class="nums" aria-hidden="true">${nums}</span></span>`;
 }
-const link = g => g.url ? `<a class="mp" href="${esc(g.url)}" target="_blank" rel="noopener">match page ↗</a>` : '';
+/* basketball has no draws: two piles */
+function balance2(g, warm) {
+  const n = [pct(g.h)]; n.push(100 - n[0]);
+  const pick = g.h >= g.a ? 0 : 1, tilt = ((g.a - g.h) * 9).toFixed(2);
+  const piles = n.map((k, i) => `<span class="pile" style="--c:${i === pick ? (warm ? 'var(--warm)' : 'var(--ink)') : 'var(--faint)'}">${'<i></i>'.repeat(Math.max(0, k))}</span>`).join('');
+  const nums = n.map((k, i) => `<span class="${i === pick ? 'pick' : ''}">${k}%</span>`).join('');
+  return `<span class="bal" role="img" aria-label="${esc(g.home)} ${n[0]} percent, ${esc(g.away)} ${n[1]} percent">
+    <span class="beam" style="transform:rotate(${tilt}deg)">${piles}</span><span class="fulcrum"></span>
+    <span class="nums" aria-hidden="true">${nums}</span></span>`;
+}
+const link = g => g.url ? `<a class="mp" href="${esc(g.url)}" target="_blank" rel="noopener">${g.compKey === 'nba' ? 'game' : 'match'} page ↗</a>` : '';
 
 /* the club's XI (confirmed, or from its last game) and the players most people would know */
 const ord = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 - 20) % 10] || ['th', 'st', 'nd', 'rd'][n % 100] || 'th');
@@ -289,8 +303,28 @@ const chips = f => `<span class="form">${f.map(x => `<i class="${x.r}" title="${
 const rec = r => r && r.p ? `${r.w}W ${r.d}D ${r.l}L · ${r.gf}–${r.ga}` : '';
 
 /* the team sheet: where, standing, form, home/away record, goals, scorers, strength, schedule, XI, names */
+function nbaSheet(t, g, open) {
+  const home = t.ha === 'home';
+  let core = '', more = '';
+  core += row('Plays', home ? `<b>Home</b>${t.venue ? ' · ' + esc(t.venue) : ''}` : '<b>Away</b>');
+  core += row('Record', t.record ? `<b>${esc(t.record)}</b>${t.conf_rank ? ` · ${ord(t.conf_rank)} in the ${esc(t.conf)}` : ''}` : '');
+  if (t.form && t.form.length) core += row('Form', chips(t.form) + (t.streak ? `<span class="hint">streak ${esc(t.streak)}</span>` : ''));
+  const inj = t.injuries;
+  if (inj) core += row('Injuries', inj.length ? inj.slice(0, 6).map(i => `<b>${esc(i.name)}</b> <span class="hint">${esc(i.status)}${i.what ? ', ' + esc(i.what) : ''}</span>`).join('<br>') : 'none listed');
+  more += row(home ? 'At home' : 'On the road', esc(home ? t.home_rec : t.road_rec));
+  if (t.l10) more += row('Last 10', `${t.l10.w}–${t.l10.l} · ${t.l10.margin > 0 ? '+' : ''}${t.l10.margin} a game`);
+  if (t.ppg) more += row('Scoring', `${t.ppg} scored, ${t.opp_ppg} allowed a game`);
+  if (t.leaders) more += row('Leaders', t.leaders.map(l => `${esc(l.cat.replace('points', 'pts').replace('rebounds', 'reb').replace('assists', 'ast'))} <b>${esc(l.name)}</b> ${esc(l.value)}`).join(' · '));
+  if (t.elo) more += row('Strength', `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} of 30)` : ''}`);
+  let sched = t.rest != null ? (t.b2b ? '<b>back-to-back</b>' : `${t.rest} days' rest`) : '';
+  if (t.next) sched += `${sched ? ' · ' : ''}next ${t.next.ha === 'H' ? 'v' : '@'} ${esc(t.next.opp)}, ${wday(t.next.d)}`;
+  more += row('Schedule', sched);
+  return `<div class="ti"><dl class="sheet">${core}</dl>${more ? `<details class="more"${open ? ' open' : ''}><summary>Team sheet</summary><dl class="sheet">${more}</dl></details>` : ''}</div>`;
+}
+
 function teamInfo(t, g, open) {
   if (!t) return '<div class="ti"></div>';
+  if (g.compKey === 'nba') return nbaSheet(t, g, open);
   const home = t.ha === 'home';
   let core = '', more = '';
   core += row('Plays', home ? `<b>Home</b>${t.venue ? ' · ' + esc(t.venue) : ''}` : '<b>Away</b>');
@@ -346,11 +380,11 @@ function heroHTML(c, first, label) {
       <div><h3 class="wide">${esc(first.home)}</h3>${teamInfo(first.hi, first, true)}</div>
       <div><h3 class="wide">${esc(first.away)}</h3>${teamInfo(first.ai, first, true)}</div></div>` : '';
   return `<section class="wrap next big">
-    <div class="when"><span class="label">Next kickoff · ${esc(label)}</span>
+    <div class="when"><span class="label">Next ${c.key === 'nba' ? 'tip-off' : 'kickoff'} · ${esc(label)}</span>
       <span class="mono">${first.kickoff ? fmtDay(first.kickoff) + ', ' + fmtTime(first.kickoff) + ' your time' : esc(first.date)}</span>${devBtn(sp.games, 'match model')}</div>
     <h1 class="wide"><span class="nm">${esc(first.home)}</span><span class="v">versus</span><span class="nm">${esc(first.away)}</span></h1>
     <div class="call"><div><p>The model leans to <strong>${esc(fav)}</strong>, ${pct(favP)} in 100.
-      Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}.${first.odds ? ` Bookmakers make it ${pct(first.odds.h)} · ${pct(first.odds.d)} · ${pct(first.odds.a)}.` : ''}</p><div class="hmid">${midInfo({...first, odds: null})}</div></div>
+      ${c.key === 'nba' ? `Projected margin: ${esc(first.score)} points.` : `Likeliest score ${esc(first.score)}, expected goals ${first.xg[0]} to ${first.xg[1]}.`}${first.odds ? ` Bookmakers make it ${pct(first.odds.h)} · ${pct(first.odds.d)} · ${pct(first.odds.a)}.` : ''}</p><div class="hmid">${midInfo({...first, odds: null})}</div></div>
       ${balance(first, true)}</div>${teams}
   </section>`;
 }
@@ -362,7 +396,7 @@ function weekHTML(c, w, wi) {
   games.forEach(g => (days[g.date] = days[g.date] || []).push(g));
   let h = `<section class="week ${wi > 0 ? 'back' : ''}"><div class="wrap xl">
     <h2 class="wide">${esc(w.label)}${wi === 0 ? ', the other games' : ''}${devBtn((c.specs || {}).games, 'match model')}</h2>
-    <p class="sub">${wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each club: its XI and the names you would know.' : 'Further off: these will move as the results of the week before come in.'}</p>`;
+    <p class="sub">${c.key === 'nba' ? (wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each team: record, form, rest and injuries.' : 'The next night of games.') : wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each club: its XI and the names you would know.' : 'Further off: these will move as the results of the week before come in.'}</p>`;
   Object.entries(days).forEach(([d, gs]) => {
     h += `<div class="day label">${fmtDay(d + 'T12:00:00Z')}</div>`;
     gs.forEach((g, i) => {
@@ -370,7 +404,7 @@ function weekHTML(c, w, wi) {
       h += `<div class="game" data-reveal style="--i:${i % 6}">
         <div class="side h ${hf ? 'fav' : ''}"><div class="nm wide">${esc(g.home)}<small>${t}${g.live ? ' · <b style="color:var(--warm)">live now</b>' : ''}</small></div>${teamInfo(g.hi, g)}</div>
         <div class="mid">${balance(g, false)}${midInfo(g)}</div>
-        <div class="side a ${hf ? '' : 'fav'}"><div class="nm wide">${esc(g.away)}<small>likely ${esc(g.score)}</small></div>${teamInfo(g.ai, g)}</div></div>`;
+        <div class="side a ${hf ? '' : 'fav'}"><div class="nm wide">${esc(g.away)}<small>${c.key === 'nba' ? '' : 'likely '}${esc(g.score)}</small></div>${teamInfo(g.ai, g)}</div></div>`;
     });
   });
   return h + '</div></section>';
@@ -402,8 +436,23 @@ function tableHTML(c) {
     </tbody></table></div></div></section>`;
 }
 
+function nbaTableHTML(c) {
+  const pc = x => x == null ? '' : x === 0 ? '–' : x >= 0.995 && x < 1 ? '>99%' : (x < 0.005 ? '<1' : pct(x)) + '%';
+  const one = (conf, rows) => `<div><span class="label">${conf}</span><table><thead><tr><th>#</th><th>Team</th><th>Now</th><th>Wins</th><th>Top 6</th><th>Play-offs</th><th>Title</th></tr></thead><tbody>
+    ${rows.map((r, i) => `<tr class="${i === 6 || i === 10 ? 'cut' : ''} ${i >= 10 ? 'down' : ''}"><td class="pos">${i + 1}</td><td class="c">${esc(r.short)}</td><td>${r.w}–${r.l}</td><td>${r.exp}</td><td>${pc(r.top6)}</td><td>${pc(r.playoffs)}</td><td>${pc(r.title)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+  return `<section class="tbl"><div class="wrap"><span class="label">Where it is heading</span>
+    <h2 class="wide">The standings, played to the end${devBtn((c.specs || {}).outlook, 'season simulation')}</h2>
+    <p class="sub">Ordered by expected wins. Lines under 6th (straight into the play-offs) and 10th (the last play-in place).</p>
+    <div class="scroll nbat">${one('East', c.nba_table.East)}${one('West', c.nba_table.West)}</div></div></section>`;
+}
+
 function recordHTML(c) {
   const r = c.record, groups = []; let prev = null;
+  if (c.key === 'nba') {  /* a game every night: group by week */
+    let wk = null;
+    r.games.forEach(g => { const d = new Date(g.d + 'T12:00:00Z'), k = Math.floor((d - new Date('2000-01-03T12:00:00Z')) / 6048e5); if (k !== wk) groups.push([]); wk = k; groups[groups.length - 1].push(g); });
+  } else
   r.games.forEach(g => { const d = new Date(g.d); if (!prev || d - prev > 3 * 864e5) groups.push([]); prev = d; groups[groups.length - 1].push(g); });
   const lab = (m, i) => c.unit === 'MD' ? 'MD' + (i + 1) : fmtDay(m[0].d + 'T12:00:00Z', {day: 'numeric', month: 'short'});
   const bt = c.backtest;
@@ -442,6 +491,7 @@ comps.forEach((c, i) => {
   ws.forEach((w, wi) => h += weekHTML(c, w, wi));
   if (c.crowd) h += crowdHTML(c);
   if (c.table) h += tableHTML(c);
+  if (c.nba_table) h += nbaTableHTML(c);
   if (c.record) h += recordHTML(c);
   if (i === 0 && D.transfers) h += transfersHTML(D.transfers);
   const p = document.createElement('div');
@@ -531,7 +581,7 @@ function tick() {
   const nxt = games.map(g => new Date(g.kickoff)).filter(d => d > now).sort((a, b) => a - b)[0];
   if (!nxt) { $('#lampText').textContent = 'no games scheduled'; return; }
   const s = (nxt - now) / 1000, d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
-  $('#lampText').textContent = `next kickoff in ${d ? d + 'd ' : ''}${h}h ${String(m).padStart(2, '0')}m`;
+  $('#lampText').textContent = `next ${c.key === 'nba' ? 'tip-off' : 'kickoff'} in ${d ? d + 'd ' : ''}${h}h ${String(m).padStart(2, '0')}m`;
 }
 setInterval(tick, 1000);
 
