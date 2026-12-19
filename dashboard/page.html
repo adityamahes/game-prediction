@@ -343,12 +343,12 @@ const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
 const chips = f => `<span class="form">${f.map(x => `<i class="${x.r}" title="${esc(`${x.ha === 'H' ? 'v' : '@'} ${x.opp} ${x.s}${x.comp ? ' · ' + x.comp : ''} · ${dshort(x.d)}`)}">${x.r}</i>`).join('')}</span>`;
 const rec = r => r && r.p ? `${r.w}W ${r.d}D ${r.l}L · ${r.gf}–${r.ga}` : '';
 
-/* the team sheet: where, standing, form, home/away record, goals, scorers, strength, schedule, XI, names */
+/* the team sheet: where, standing and Elo, form, home/away record, recent goals, released line-up */
 function nbaSheet(t, g, open) {
   const home = t.ha === 'home';
   let core = '', more = '';
   core += row('Plays', home ? `<b>Home</b>${t.venue ? ' · ' + esc(t.venue) : ''}` : '<b>Away</b>');
-  core += row('Record', t.record ? `<b>${esc(t.record)}</b>${t.conf_rank ? ` · ${ord(t.conf_rank)} in the ${esc(t.conf)}` : ''}` : '');
+  core += row('Record', t.record ? `<b>${esc(t.record)}</b>${t.conf_rank ? ` · ${ord(t.conf_rank)} in the ${esc(t.conf)}` : ''}${t.elo ? ` · Elo ${t.elo}` : ''}` : '');
   if (t.form && t.form.length) core += row('Form', chips(t.form) + (t.streak ? `<span class="hint">streak ${esc(t.streak)}</span>` : ''));
   const inj = t.injuries;
   if (inj) core += row('Injuries', inj.length ? inj.slice(0, 6).map(i => `<b>${esc(i.name)}</b> <span class="hint">${esc(i.status)}${i.what ? ', ' + esc(i.what) : ''}</span>`).join('<br>') : 'none listed');
@@ -356,10 +356,6 @@ function nbaSheet(t, g, open) {
   if (t.l10) more += row('Last 10', `${t.l10.w}–${t.l10.l} · ${t.l10.margin > 0 ? '+' : ''}${t.l10.margin} a game`);
   if (t.ppg) more += row('Scoring', `${t.ppg} scored, ${t.opp_ppg} allowed a game`);
   if (t.leaders) more += row('Leaders', t.leaders.map(l => `${esc(l.cat.replace('points', 'pts').replace('rebounds', 'reb').replace('assists', 'ast'))} <b>${esc(l.name)}</b> ${esc(l.value)}`).join(' · '));
-  if (t.elo) more += row('Strength', `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} of 30)` : ''}`);
-  let sched = t.rest != null ? (t.b2b ? '<b>back-to-back</b>' : `${t.rest} days' rest`) : '';
-  if (t.next) sched += `${sched ? ' · ' : ''}next ${t.next.ha === 'H' ? 'v' : '@'} ${esc(t.next.opp)}, ${wday(t.next.d)}`;
-  more += row('Schedule', sched);
   return `<div class="ti"><dl class="sheet">${core}</dl>${more ? `<details class="more"${open ? ' open' : ''}><summary>Team sheet</summary><dl class="sheet">${more}</dl></details>` : ''}</div>`;
 }
 
@@ -378,27 +374,17 @@ function teamInfo(t, g, open) {
       + (ss['Total Goals'] != null && ss['Goals Against'] != null ? ` · ${ss['Total Goals']}–${ss['Goals Against']}` : '');
   }
   else if (lg && g.compKey !== 'champions-league') standing = `<b>${ord(lg.pos)}</b> of ${lg.of} · ${lg.pts} pts`;
-  core += row('Table', standing);
+  const elo = t.elo ? `Elo ${t.elo}` : '';
+  core += row('Table', [standing, elo].filter(Boolean).join(' · '));
   if (lg && g.compKey === 'champions-league') core += row('League', `${ord(lg.pos)} in ${esc(lg.name)} · ${lg.pts} pts`);
-  if (t.form && t.form.length) core += row('Form', chips(t.form) + '<span class="hint">all comps, latest right</span>');
-  more += row(home ? 'At home' : 'Away', rec(t.rec) ? rec(t.rec) + ' <span class="hint">this season</span>' : '');
+  if (t.form && t.form.length) core += row('Form', chips(t.form));
+  more += row(home ? 'At home' : 'Away', rec(t.rec));
   const pl = (n, w) => n == null ? '' : `${n} ${w}${n === 1 ? '' : 's'}`;
-  if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${pl(t.l10.cs, 'clean sheet')} · ${t.l10.btts} both scored · ${t.l10.o25} over 2.5`);
-  const sc = [t.goals ? `${esc(t.goals.name)} ${pl(t.goals.n, 'goal')}` : '', t.assists ? `${esc(t.assists.name)} ${pl(t.assists.n, 'assist')}` : ''].filter(Boolean).join(' · ');
-  more += row('Top in comp', sc);
-  const strength = [t.elo ? `Elo ${t.elo}${t.elo_rank ? ` (#${t.elo_rank} in Europe)` : ''}` : '', t.value ? `squad ${bn(t.value)}` : ''].filter(Boolean).join(' · ');
-  more += row('Strength', strength);
-  let sched = '';
-  if (t.last_date && g.date) { const days = Math.round((new Date(g.date) - new Date(t.last_date)) / 864e5); if (days <= 21) sched = `${days} days' rest`; }
-  if (t.next) sched += `${sched ? ' · ' : ''}next ${t.next.ha === 'H' ? 'v' : '@'} ${esc(t.next.opp)}, ${wday(t.next.d)}`;
-  more += row('Schedule', sched);
-  if (t.xi) {
+  if (t.l10) more += row('Last ' + t.l10.n, `${t.l10.gf} scored, ${t.l10.ga} conceded a game · ${pl(t.l10.cs, 'clean sheet')}`);
+  if (t.xi && t.xi.kind === 'confirmed') {  /* only the line-up the club has released; nothing before that */
     const x = t.xi;
-    const lbl = x.kind === 'confirmed' ? `<b class="conf">Starting XI</b>${x.formation ? ' ' + esc(x.formation) : ''}`
-      : `Last XI${x.formation ? ' ' + esc(x.formation) : ''}${x.score ? ' · ' + esc(x.score.replace('-', '–')) : ''}${x.vs ? ' v ' + esc(x.vs) : ''}`;
-    more += `<dt>XI</dt><dd><span class="sub">${lbl}</span><span class="xi">${x.players.map(p => `<span>${esc(p)}</span>`).join('')}</span></dd>`;
+    more += `<dt>Line-up</dt><dd><span class="sub"><b class="conf">Released</b>${x.formation ? ' ' + esc(x.formation) : ''}</span><span class="xi">${x.players.map(p => `<span>${esc(p)}</span>`).join('')}</span></dd>`;
   }
-  if (t.known && t.known.length) more += row('Known', t.known.map(k => `<b title="${eur(k.value)}">${esc(k.name)}</b>`).join(', '));
   return `<div class="ti"><dl class="sheet">${core}</dl>${more ? `<details class="more"${open ? ' open' : ''}><summary>Team sheet</summary><dl class="sheet">${more}</dl></details>` : ''}</div>`;
 }
 
@@ -437,7 +423,7 @@ function weekHTML(c, w, wi) {
   games.forEach(g => (days[g.date] = days[g.date] || []).push(g));
   let h = `<section class="week ${wi > 0 ? 'back' : ''}"><div class="wrap xl">
     <h2 class="wide">${esc(w.label)}${wi === 0 ? ', the other games' : ''}${devBtn((c.specs || {}).games, 'match model')}</h2>
-    <p class="sub">${c.key === 'nba' ? (wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each team: record, form, rest and injuries.' : 'The next night of games.') : wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each club: its XI and the names you would know.' : 'Further off: these will move as the results of the week before come in.'}</p>`;
+    <p class="sub">${c.key === 'nba' ? (wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each team: record, Elo, form and injuries.' : 'The next night of games.') : wi === 0 ? 'Each beam tips toward the side the model favours. One dot is one percent. Beside each club: table, Elo, form and its line-up once released.' : 'Further off: these will move as the results of the week before come in.'}</p>`;
   Object.entries(days).forEach(([d, gs]) => {
     h += `<div class="day label">${fmtDay(d + 'T12:00:00Z')}</div>`;
     gs.forEach((g, i) => {

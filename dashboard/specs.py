@@ -188,11 +188,10 @@ def transfers(metrics: dict | None) -> dict:
 
 
 def lineups() -> dict:
-    return dict(title="Line-ups and best-known players", model="data, not a model", description="ESPN match data plus Transfermarkt values",
-                params=[dict(estimator="sources", confirmed_xi="ESPN match summary, published about an hour before kickoff",
-                             last_xi="the club's starting XI in its most recent game in any competition ESPN covers",
-                             best_known="squad from ESPN, ranked by Transfermarkt market value (top 3)")],
-                inputs=[], output=["Starting XI (confirmed when available), best-known players, a link to the match page"],
+    return dict(title="Team sheets and line-ups", model="data, not a model", description="ESPN match data, standings and the model's Elo ratings",
+                params=[dict(estimator="sources", released_xi="ESPN match summary, published about an hour before kickoff; "
+                             "the sheet shows nothing until then", elo="the match model's rating for the club")],
+                inputs=[], output=["Table position and Elo, form, home or away record, last 10 games, the released line-up, a link to the match page"],
                 caveat="The match models use the XI too (see the line-up inputs in the match model note). Until the "
                        "confirmed XI is out they use the club's last XI minus players listed injured, so predictions "
                        "can move about an hour before kickoff.")
