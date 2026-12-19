@@ -259,3 +259,26 @@ def nba_outlook(sims: int) -> dict:
                         dict(group="games left", what="Game-model probabilities", columns=["p_home"]),
                         dict(group="play-offs", what="Current Elo ratings with home court", columns=["elo"])],
                 output=["Per team: expected wins, top 6, play-in, play-offs, each round and the title"])
+
+
+def bets(summary: dict) -> dict:
+    t = summary.get("total") or {}
+    return dict(title="Paper bets", model="$100 a game, closing price",
+                description="A record of what flat $100 bets on the model's calls would have paid. No money is involved, "
+                            "and the odds never go into any model",
+                params=[dict(estimator="every pick", stake="$100", pick="the outcome the model rated most likely "
+                             "in its last prediction before kickoff", settled="won: stake × decimal odds; lost: $0"),
+                        dict(estimator="value only", stake="$100",
+                             pick="the outcome with the highest model chance × decimal odds, bet only when that is above 1",
+                             settled="same as above; games with no value bet cost nothing")],
+                inputs=[dict(group="ledgers", what="Each competition's prediction ledger (home, draw and away chances, result)",
+                             columns=["p_home", "p_draw", "p_away", "result"]),
+                        dict(group="prices", what=summary.get("market", "DraftKings moneyline via ESPN") +
+                             ". Football is the 90-minute three-way price; the NBA is two-way",
+                             columns=["ml_home", "ml_draw", "ml_away"])],
+                output=["Bets, wins, money staked and cashed out per competition", "Running profit after every bet"],
+                training=dict(bets=t.get("n"), replayed=t.get("replayed"), since=t.get("first"),
+                              source="sports.core.api.espn.com …/competitions/{id}/odds, fetched after each final whistle"),
+                caveat="The closing price includes the bookmaker's margin, so picking favourites at fair odds loses a few "
+                       "percent by design. Games from before the system went live use the replayed predictions from the "
+                       "track record. Games where ESPN kept no price are left out.")

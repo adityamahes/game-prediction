@@ -289,10 +289,58 @@ def nba_comp() -> dict | None:
     return out
 
 
+def bets_comp() -> dict | None:
+    """The fifth tab: $100 on every pick, settled at the closing price."""
+    d = STATE_DIR / "bets"
+    summary, b = _json(d / "summary.json"), _csv(d / "bets.csv")
+    if not summary:
+        return None
+    from bets.__main__ import ledgers
+    names = {k: v["name"] for k, v in (summary.get("leagues") or {}).items()}
+    out = dict(key="bets", name="Bets", kind="bets", summary=summary, specs=dict(bets=specs.bets(summary)))
+    if len(b):
+        b = b.sort_values("when").reset_index(drop=True)
+        b["day"] = (pd.to_datetime(b.when, utc=True) - pd.Timedelta(hours=6)).dt.strftime("%Y-%m-%d")
+        run, vrun = b.profit.cumsum().round(2), b.v_profit.cumsum().round(2)
+        step = max(1, len(b) // 600)  # keep the page light: at most ~600 points
+        idx = sorted(set(range(0, len(b), step)) | {len(b) - 1})
+        out["series"] = [dict(i=i + 1, d=b.day[i], lg=b.league[i], t=f"{b.home[i]} {b.score[i]} {b.away[i]}",
+                              k=b.pick_name[i], w=bool(b.won[i]), y=float(run[i]), v=float(vrun[i])) for i in idx]
+        spark = {}
+        for k in names:
+            s_ = b[b.league == k]
+            if len(s_):
+                cs = s_.profit.cumsum().round(0).tolist()
+                st = max(1, len(cs) // 80)
+                spark[k] = cs[::st] + ([cs[-1]] if (len(cs) - 1) % st else [])
+        out["spark"] = spark
+        cols = ["day", "league", "home", "away", "score", "pick_name", "ml", "won", "cashed", "profit", "p_pick", "v_bet", "v_name", "v_ml", "v_won"]
+        out["recent"] = _safe(b.tail(30).iloc[::-1][cols].to_dict("records"))
+        w = b[b.won]
+        if len(w):
+            top = w.sort_values("dec", ascending=False).head(5)
+            out["longshots"] = _safe(top[cols].to_dict("records"))
+    try:
+        g = ledgers()
+        now = pd.Timestamp.now(tz="UTC")
+        up = g[(g.status == "open") & (g.when > now)].sort_values("when").head(12)
+        nxt = []
+        for r in up.itertuples():
+            pr = [r.p_home, r.p_draw if r.p_draw == r.p_draw else -1, r.p_away]
+            i = max(range(3), key=lambda j: pr[j])
+            nxt.append(dict(when=r.when.isoformat(), league=r.league, home=r.home, away=r.away,
+                            pick=[r.home, "Draw", r.away][i], p=round(float(pr[i]), 3)))
+        out["next"] = nxt
+    except Exception as exc:
+        print(f"  (next bets skipped: {exc})")
+    out["names"] = names
+    return out
+
+
 def collect() -> dict:
     lineups = _json(STATE_DIR / "lineups.json")
     facts = _json(STATE_DIR / "facts.json")
-    comps = [c for c in [ucl(lineups, facts)] + [league(c, lineups, facts) for c in LEAGUES] + [nba_comp()] if c]
+    comps = [c for c in [ucl(lineups, facts)] + [league(c, lineups, facts) for c in LEAGUES] + [nba_comp(), bets_comp()] if c]
     out = {"updated": pd.Timestamp.now(tz="UTC").isoformat(), "repo": REPO, "comps": comps}
     tf = _csv(STATE_DIR / "transfers" / "value_forecast.csv")
     if len(tf):

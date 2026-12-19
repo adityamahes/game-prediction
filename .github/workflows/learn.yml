@@ -76,6 +76,9 @@ jobs:
         if: github.event.schedule == '7 3 * * 1' || inputs.transfers || hashFiles('state/transfers/value_forecast.csv') == ''
         continue-on-error: true  # a bonus: never block saving the match predictions
         run: python -m transfer_market
+      - name: Paper bets ($100 on every pick, settled at the closing price)
+        continue-on-error: true
+        run: python -m bets
       - name: Restore Telegram state (chat id, what was already sent) - kept out of the public repo
         uses: actions/cache@v4
         with:

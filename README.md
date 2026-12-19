@@ -17,6 +17,7 @@ Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of
 | **NBA predictions** | Win probability and projected margin for every game in the next week (538-style Elo plus season, form, rest and head-to-head inputs) |
 | **Season outlook** | 5,000 simulations of each season: Champions League rounds, league titles / top 4 / relegation, NBA seeds, play-in, play-offs and the title |
 | **Team sheets** | Line-ups, injuries, form, home/away records, head-to-head, scorers and schedule beside every game |
+| **Paper bets** | $100 on the model's pick for every game in all four competitions, settled at DraftKings' closing moneyline (from ESPN). Running profit, per competition, and a 'value only' variant. No real money, and odds never feed a model |
 | **Transfer market** | For players at Champions League clubs: market value in 12 months and the chance they change clubs |
 | **Live learning** | Every few hours, and every ~20 minutes while games are on: results in, predictions scored, models and calibration refit |
 | **Self-tuning** | Every Monday: walk-forward backtests re-pick each model, then a nested search for anything more accurate |
@@ -117,6 +118,7 @@ direction right 71% of the time. Of the 10% of players rated most likely to move
 | Source | What | Freshness |
 |---|---|---|
 | [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) | 14 seasons of games in 60+ competitions, lineups, market values, transfers | The current copy stops in mid-2026; re-downloaded weekly |
+| ESPN odds (sports.core.api.espn.com) | DraftKings closing moneyline for each finished game, used only to settle the paper bets | After each game |
 | ESPN public scoreboard | Results and fixtures for the Champions League, its qualifiers, the Europa and Conference Leagues and 29 domestic leagues | Every run |
 
 The two sources number teams differently. ESPN teams are matched to Transfermarkt clubs by **comparing

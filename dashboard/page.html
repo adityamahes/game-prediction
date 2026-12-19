@@ -238,6 +238,38 @@ dialog.note::backdrop{background:rgba(21,21,20,.45)}
  .game{grid-template-columns:1fr 1fr;grid-template-areas:"h a" "b b";row-gap:12px}
  .side.h{grid-area:h;text-align:left}.side.a{grid-area:a;text-align:right}.game .mid{grid-area:b}
 }
+
+/* paper bets */
+section.bk{padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(28px,4vw,48px)}
+.bk .big{font-weight:850;font-size:clamp(56px,14vw,176px);line-height:.86;margin:14px 0 0;padding-bottom:.16em;white-space:nowrap}
+.bk .of{font:400 clamp(13px,1.5vw,16px)/1.4 var(--mono);color:var(--mute);margin:0}
+.bk .verdict{font-size:clamp(17px,2vw,21px);max-width:44ch;margin:22px 0 0}
+.bk .verdict b{font-weight:700}
+.chart{position:relative;margin-top:34px;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart .ax{font:10.5px var(--mono);fill:var(--mute)}
+.chart .key{display:flex;gap:20px;flex-wrap:wrap;font:11px var(--mono);letter-spacing:.06em;color:var(--mute);margin-bottom:10px}
+.chart .key i{display:inline-block;width:18px;height:0;border-top:2px solid var(--warm);vertical-align:middle;margin-right:7px}
+.chart .key i.v{border-top:2px dashed var(--ink)}
+.chart .tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--ground);font:11.5px/1.45 var(--mono);padding:8px 10px;border-radius:3px;
+ max-width:260px;opacity:0;transition:opacity .12s;z-index:2}
+.chart .tip b{color:#fff}
+.chart.on .tip{opacity:1}
+.tbl td.c small{display:block;font:11px var(--mono);text-transform:none;color:var(--mute);font-weight:400;letter-spacing:0}
+.tbl td.neg{color:var(--ink)}
+.tbl td.pos2{color:var(--ink);font-weight:600}
+.tbl tr.sum td{border-top:2px solid var(--ink);font-weight:600}
+.spk{display:block;width:110px;height:28px;margin-left:auto}
+.slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px 44px}
+.slips ol{list-style:none;margin:10px 0 0;padding:0}
+.slips li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.slips li .r{font:600 10px/16px var(--mono);width:18px;text-align:center;border:1.25px solid var(--ink);border-radius:2px}
+.slips li .r.W{background:var(--ink);color:var(--ground)}
+.slips li .g{min-width:0}
+.slips li .g b{font-weight:650}
+.slips li .g span{display:block;font:11.5px var(--mono);color:var(--mute)}
+.slips li .m{font:13px var(--mono);font-variant-numeric:tabular-nums;text-align:right;max-width:10em}
+.slips li .m small{display:block;color:var(--mute);font-size:11px}
 @media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
 </style></head><body>
 <header><div class="wrap xl strip">
@@ -258,7 +290,7 @@ const eur = v => v >= 1e6 ? '€' + (v / 1e6).toFixed(v >= 1e8 ? 0 : 1) + 'm' : 
 const fmtDay = (iso, opts) => new Date(iso).toLocaleDateString(undefined, opts || {weekday: 'long', day: 'numeric', month: 'long'});
 const fmtTime = iso => new Date(iso).toLocaleTimeString(undefined, {hour: '2-digit', minute: '2-digit'});
 const noMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const SHORT = {'Champions League': 'UCL', 'Premier League': 'Prem', 'La Liga': 'LaLiga', 'NBA': 'NBA'};
+const SHORT = {'Champions League': 'UCL', 'Premier League': 'Prem', 'La Liga': 'LaLiga', 'NBA': 'NBA', 'Bets': 'Bets'};
 $('#repo').href = D.repo;
 $('#stamp').textContent = 'Models last run ' + new Date(D.updated).toLocaleString(undefined, {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
 const SPECS = {};  // id -> spec, for the developer notes
@@ -478,6 +510,96 @@ function transfersHTML(T) {
   </div></section>`;
 }
 
+
+/* paper bets: $100 on every pick, settled at the closing price */
+const usd = v => '$' + Math.round(Math.abs(v)).toLocaleString('en-US');
+const sgn = v => (v < 0 ? '−' : v > 0 ? '+' : '') + usd(v);
+const odds = ml => ml == null ? '' : (ml > 0 ? '+' : '') + Math.round(ml);
+const LG = {'champions-league': 'UCL', 'premier-league': 'Prem', 'la-liga': 'LaLiga', 'nba': 'NBA'};
+function spark(arr) {
+  if (!arr || arr.length < 2) return '';
+  const lo = Math.min(0, ...arr), hi = Math.max(0, ...arr), W = 110, H = 28, y = v => H - 2 - (v - lo) / ((hi - lo) || 1) * (H - 4);
+  const pts = arr.map((v, i) => `${(i / (arr.length - 1) * W).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+  return `<svg class="spk" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--faint)" stroke-width="1"/>
+    <polyline points="${pts}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+}
+function betsHTML(c) {
+  const S = c.summary, T = S.total, L = S.leagues, names = c.names || {};
+  if (!T.n) return `<section class="wrap bk"><span class="label">Paper bets</span><h1 class="wide" style="margin:12px 0">No bets settled yet</h1>
+    <p>Each finished game is priced at DraftKings' closing moneyline and settled here after the final whistle.</p></section>`;
+  const back = T.cashed / T.staked * 100;
+  const since = T.first ? fmtDay(T.first + 'T12:00:00Z', {day: 'numeric', month: 'long'}) : '';
+  let h = `<section class="wrap bk">
+    <span class="label">$100 on every pick · DraftKings closing price${since ? ' · since ' + since : ''}</span>${devBtn((c.specs || {}).bets, 'paper bets')}
+    <div class="big wide" data-reveal>${usd(T.cashed)}</div>
+    <p class="of">cashed out from ${usd(T.staked)} staked on ${T.n.toLocaleString('en-US')} games · ${T.won} won</p>
+    <p class="verdict">${T.profit >= 0 ? `<b>${usd(T.profit)} up.</b>` : `<b>${usd(T.profit)} down.</b>`} Every $100 came back as $${back.toFixed(2)}.
+      ${T.value && T.value.n ? `Betting only when the price looked long (${T.value.n} games) would be ${T.value.profit >= 0 ? usd(T.value.profit) + ' up' : usd(T.value.profit) + ' down'}.` : ''}</p>
+    <div class="chart" id="bank"><div class="key"><span><i></i>every pick</span><span><i class="v"></i>only when the price looked long</span></div>
+      <svg role="img" aria-label="Running profit after each bet"></svg><div class="tip"></div></div>
+  </section>`;
+  const keys = Object.keys(L).filter(k => L[k].finished);
+  const row = (k, v) => { const per = v.staked ? (v.cashed / v.staked * 100) : 0;
+    return `<tr><td class="c">${esc(v.name)}<small>${v.no_price ? v.no_price + ' finished games had no price' : ''}</small></td><td>${v.n}</td><td class="hide">${v.won}</td>
+      <td class="hide">${usd(v.staked)}</td><td>${usd(v.cashed)}</td><td class="${v.profit >= 0 ? 'pos2' : 'neg'}">${sgn(v.profit)}</td><td>$${per.toFixed(2)}</td>
+      <td class="hide">${v.value.n ? sgn(v.value.profit) + `<small style="display:block;color:var(--mute);font-size:11px">${v.value.n} bets</small>` : '–'}</td>
+      <td class="hide">${spark((c.spark || {})[k])}</td></tr>`; };
+  h += `<section class="tbl"><div class="wrap"><span class="label">By competition</span>
+    <h2 class="wide">Where the money went</h2>
+    <p class="sub">Win and you get the stake times the decimal price; lose and the $100 is gone. “Per $100” is what each $100 came back as.</p>
+    <div class="scroll"><table><tr><th>Competition</th><th></th><th>Bets</th><th class="hide">Won</th><th class="hide">Staked</th><th>Cashed out</th><th>Profit</th><th>Per $100</th><th class="hide">Value only</th><th class="hide"></th></tr>
+    ${keys.map(k => row(k, L[k]).replace('<td class="c">', '<td class="c" colspan="2">')).join('')}
+    <tr class="sum"><td class="c" colspan="2">All four</td><td>${T.n}</td><td class="hide">${T.won}</td><td class="hide">${usd(T.staked)}</td><td>${usd(T.cashed)}</td>
+      <td>${sgn(T.profit)}</td><td>$${back.toFixed(2)}</td><td class="hide">${T.value.n ? sgn(T.value.profit) : '–'}</td><td class="hide"></td></tr></table></div></div></section>`;
+  const slip = (b, sub) => `<li><span class="r ${b.won ? 'W' : ''}">${b.won ? 'W' : 'L'}</span>
+    <span class="g"><b>${esc(b.home)} ${esc(b.score)} ${esc(b.away)}</b><span>${LG[b.league] || ''} · ${dshort(b.day)} · ${esc(b.pick_name)} ${odds(b.ml)}${sub ? ' · gave it ' + pct(b.p_pick) + '%' : ''}</span></span>
+    <span class="m">${b.won ? usd(b.cashed) : '$0'}<small>${sgn(b.profit)}</small></span></li>`;
+  h += `<section class="tbl"><div class="wrap slips">
+    <div><span class="label">Latest slips</span><ol>${(c.recent || []).slice(0, 12).map(b => slip(b)).join('')}</ol></div>
+    <div><span class="label">Longest prices that came in</span><ol>${(c.longshots || []).map(b => slip(b, true)).join('')}</ol>
+      ${(c.next || []).length ? `<span class="label" style="display:block;margin-top:34px">Next on the slip, priced at the close</span><ol>${c.next.slice(0, 8).map(n =>
+        `<li><span class="r">·</span><span class="g"><b>${esc(n.home)} v ${esc(n.away)}</b><span>${LG[n.league] || ''} · ${fmtDay(n.when, {weekday: 'short', day: 'numeric', month: 'short'})} ${fmtTime(n.when)}</span></span>
+        <span class="m">${esc(n.pick)}<small>${pct(n.p)}%</small></span></li>`).join('')}</ol>` : ''}</div>
+  </div></section>`;
+  return h;
+}
+/* the running total, drawn to the width it has; hover or drag for any bet */
+function drawBank(root) {
+  const box = $('#bank', root); if (!box || !box.clientWidth) return;
+  const S = (comps.find(c => c.kind === 'bets') || {}).series || []; if (S.length < 2) return;
+  const svg = $('svg', box), tip = $('.tip', box);
+  const W = box.clientWidth, H = Math.max(200, Math.min(340, W * .32)), pl = 52, pr = 8, pt = 8, pb = 24;
+  const ys = S.flatMap(p => [p.y, p.v]), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys);
+  const span = hi - lo || 1, stepRaw = span / 4, mag = 10 ** Math.floor(Math.log10(stepRaw)), st = [1, 2, 2.5, 5, 10].map(m => m * mag).find(m => m >= stepRaw);
+  const y0 = Math.floor(lo / st) * st, y1 = Math.ceil(hi / st) * st;
+  const n = S[S.length - 1].i, X = i => pl + (i - 1) / Math.max(1, n - 1) * (W - pl - pr), Y = v => pt + (y1 - v) / (y1 - y0) * (H - pt - pb);
+  let g = '';
+  for (let v = y0; v <= y1 + 1e-9; v += st) g += `<line x1="${pl}" x2="${W - pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 0 ? 'var(--ink)' : 'var(--line)'}" stroke-width="1"/>
+    <text class="ax" x="${pl - 8}" y="${Y(v) + 3.5}" text-anchor="end">${v === 0 ? '$0' : sgn(v)}</text>`;
+  let lastM = '', lastX = -99;
+  S.forEach(p => { const m = p.d.slice(0, 7); if (m === lastM) return; lastM = m; const x = X(p.i);
+    g += `<line x1="${x}" x2="${x}" y1="${H - pb}" y2="${H - pb + 4}" stroke="var(--mute)"/>`;
+    if (x - lastX > 34) { lastX = x; g += `<text class="ax" x="${x + 3}" y="${H - 6}">${new Date(p.d + 'T12:00:00Z').toLocaleDateString(undefined, {month: 'short'})}</text>`; } });
+  const path = k => S.map((p, j) => (j ? 'L' : 'M') + X(p.i).toFixed(1) + ',' + Y(p[k]).toFixed(1)).join('');
+  const L = S[S.length - 1];
+  g += `<path d="${path('v')}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round"/>
+    <path d="${path('y')}" fill="none" stroke="var(--warm)" stroke-width="2" stroke-linejoin="round"/>
+    <line class="xh" y1="${pt}" y2="${H - pb}" stroke="var(--ink)" stroke-width="1" opacity="0"/>
+    <circle class="dt" r="4.5" fill="var(--warm)" stroke="var(--ground)" stroke-width="2" opacity="0"/>`;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('height', H); svg.innerHTML = g;
+  const xh = $('.xh', svg), dt = $('.dt', svg);
+  const at = ev => { const r = svg.getBoundingClientRect(), x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    let best = S[0]; for (const p of S) if (Math.abs(X(p.i) - x) < Math.abs(X(best.i) - x)) best = p; return best; };
+  const move = ev => { const p = at(ev), x = X(p.i);
+    xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('opacity', .35);
+    dt.setAttribute('cx', x); dt.setAttribute('cy', Y(p.y)); dt.setAttribute('opacity', 1);
+    tip.innerHTML = `bet ${p.i} · ${dshort(p.d)} · ${LG[p.lg] || ''}<br>${esc(p.t)}<br>${esc(p.k)} · ${p.w ? 'won' : 'lost'}<br>every pick <b>${sgn(p.y)}</b><br>value only <b>${sgn(p.v)}</b>`;
+    box.classList.add('on'); const tw = tip.offsetWidth; tip.style.left = Math.max(0, Math.min(W - tw, x + (x > W / 2 ? -tw - 12 : 12))) + 'px';
+    tip.style.top = ($('.key', box).offsetHeight + 4) + 'px'; };
+  svg.onpointermove = move; svg.ontouchmove = move;
+  svg.onpointerleave = () => { box.classList.remove('on'); xh.setAttribute('opacity', 0); dt.setAttribute('opacity', 0); };
+}
+
 /* build the panels */
 const comps = D.comps || [];
 const tabs = $('#tabs'), track = $('#track');
@@ -486,7 +608,8 @@ comps.forEach((c, i) => {
   ws.forEach(w => w.games.forEach(g => g.compKey = c.key));
   const first = ws[0] && ws[0].games[0];
   let h = '';
-  if (first) h += heroHTML(c, first, ws[0].label);
+  if (c.kind === 'bets') h += betsHTML(c);
+  else if (first) h += heroHTML(c, first, ws[0].label);
   else h += `<section class="wrap empty"><h1 class="wide" style="margin:0 0 8px">${esc(c.name)}</h1><p>No games in the next few weeks.</p></section>`;
   ws.forEach((w, wi) => h += weekHTML(c, w, wi));
   if (c.crowd) h += crowdHTML(c);
@@ -524,7 +647,7 @@ function show(i, push) {
   $$('#tabs button').forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
   if (prev && scrollY > 0) scrollTo(0, 0);
   next.hidden = false;
-  fitNames(next); layoutCrowds(next); revealIn(next);
+  fitNames(next); layoutCrowds(next); revealIn(next); drawBank(next);
   if (prev && !noMotion && next.animate) {
     const o = {duration: 620, easing: 'cubic-bezier(.16,1,.3,1)'};
     next.animate([{transform: `translateX(${dir * 100}%)`}, {transform: 'none'}], o);
@@ -574,6 +697,7 @@ document.addEventListener('click', e => {
 /* lamp: on while a game of this competition is being played; otherwise counts down to the next kickoff */
 function tick() {
   const c = comps[cur]; if (!c) return;
+  if (c.kind === 'bets') { $('#lamp').classList.remove('on'); $('#lampText').textContent = `${(c.summary.total.n || 0).toLocaleString('en-US')} bets settled`; return; }
   const now = new Date(), games = (c.weeks || []).flatMap(w => w.games).filter(g => g.kickoff);
   const lamp = $('#lamp');
   if (games.some(g => g.live)) { lamp.classList.add('on'); $('#lampText').textContent = `${c.name} game on`; return; }
@@ -655,7 +779,7 @@ function makeCrowd(sec, data) {
 }
 comps.forEach((c, i) => { const s = track.children[i].querySelector('.crowd'); if (s && c.crowd) makeCrowd(s, c.crowd); });
 function layoutCrowds(root) { crowds.forEach(c => { if (!root || root.contains(c.sec)) c.layout(); }); }
-addEventListener('resize', () => { layoutCrowds(); fitNames(track.children[cur]); });
+addEventListener('resize', () => { layoutCrowds(); fitNames(track.children[cur]); drawBank(track.children[cur]); });
 (function frame() {
   const vh = innerHeight;
   for (const c of crowds) {
