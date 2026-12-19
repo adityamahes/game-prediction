@@ -6452,7 +6452,7 @@
    "injured": []
   },
   "83": {
-   "last_event": 401882770,
+   "last_event": 401882762,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -6535,9 +6535,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Málaga",
-   "last_score": "6-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Real Sociedad",
+   "last_score": "3-0",
    "known": [
     {
      "name": "Lamine Yamal",
@@ -6713,6 +6713,23 @@
     {
      "event": 401882770,
      "date": "2026-12-12",
+     "players": [
+      "Joan García",
+      "Jules Koundé",
+      "Gerard Martín",
+      "Rodri",
+      "Pau Cubarsí",
+      "Eric García",
+      "Fermín López",
+      "Dani Olmo",
+      "Raphinha",
+      "Karim Adeyemi",
+      "Anthony Gordon"
+     ]
+    },
+    {
+     "event": 401882762,
+     "date": "2026-12-19",
      "players": [
       "Joan García",
       "Jules Koundé",
@@ -15965,9 +15982,9 @@
    "injured": []
   },
   "89": {
-   "last_event": 401882768,
+   "last_event": 401882762,
    "last_xi": {
-    "formation": "4-2-3-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "name": "Álex Remiro",
@@ -15977,24 +15994,24 @@
       "place": 1
      },
      {
-      "name": "Jon Aramburu",
-      "short": "Aramburu",
+      "name": "Héctor Fort",
+      "short": "Fort",
       "pos": "RB",
-      "jersey": "2",
+      "jersey": "22",
       "place": 2
      },
      {
-      "name": "Aihen Muñoz",
-      "short": "Muñoz",
+      "name": "Sergio Gómez",
+      "short": "Gómez",
       "pos": "LB",
-      "jersey": "3",
+      "jersey": "17",
       "place": 3
      },
      {
-      "name": "Carlos Soler",
-      "short": "Soler",
-      "pos": "LM",
-      "jersey": "18",
+      "name": "Jon Gorrotxategi",
+      "short": "Gorrotxategi",
+      "pos": "CM-R",
+      "jersey": "4",
       "place": 4
      },
      {
@@ -16014,43 +16031,43 @@
      {
       "name": "Takefusa Kubo",
       "short": "Kubo",
-      "pos": "AM-R",
+      "pos": "RM",
       "jersey": "14",
       "place": 7
      },
      {
-      "name": "Jon Gorrotxategi",
-      "short": "Gorrotxategi",
-      "pos": "RM",
-      "jersey": "4",
+      "name": "Beñat Turrientes",
+      "short": "Turrientes",
+      "pos": "CM-L",
+      "jersey": "8",
       "place": 8
-     },
-     {
-      "name": "Orri Óskarsson",
-      "short": "Óskarsson",
-      "pos": "F",
-      "jersey": "9",
-      "place": 9
      },
      {
       "name": "Mikel Oyarzabal",
       "short": "Oyarzabal",
-      "pos": "AM",
+      "pos": "CF-L",
       "jersey": "10",
+      "place": 9
+     },
+     {
+      "name": "Luka Sucic",
+      "short": "Sucic",
+      "pos": "CF-R",
+      "jersey": "24",
       "place": 10
      },
      {
-      "name": "Job Ochieng",
-      "short": "Ochieng",
-      "pos": "AM-L",
-      "jersey": "12",
+      "name": "Gonçalo Guedes",
+      "short": "Guedes",
+      "pos": "LM",
+      "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Getafe",
-   "last_score": "2-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Barcelona",
+   "last_score": "0-3",
    "known": [
     {
      "name": "Jon Martín",
@@ -16238,6 +16255,23 @@
       "Orri Óskarsson",
       "Mikel Oyarzabal",
       "Job Ochieng"
+     ]
+    },
+    {
+     "event": 401882762,
+     "date": "2026-12-19",
+     "players": [
+      "Álex Remiro",
+      "Héctor Fort",
+      "Sergio Gómez",
+      "Jon Gorrotxategi",
+      "Jon Martín",
+      "Mamadou Sarr",
+      "Takefusa Kubo",
+      "Beñat Turrientes",
+      "Mikel Oyarzabal",
+      "Luka Sucic",
+      "Gonçalo Guedes"
      ]
     }
    ],
@@ -21072,7 +21106,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21140,7 +21174,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21208,7 +21242,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21276,7 +21310,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22026,240 +22060,6 @@
    },
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   },
-  "401882762": {
-   "slug": "esp.1",
-   "home": "83",
-   "away": "89",
-   "kickoff": "2026-12-19T20:00:00+00:00",
-   "pre": {
-    "venue": "Spotify Camp Nou",
-    "city": "Barcelona",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.836,
-     "d": 0.101,
-     "a": 0.064,
-     "ou": 4.5
-    },
-    "teams": {
-     "83": {
-      "form": "WWWWW",
-      "record": "16-0-1",
-      "standing": {
-       "rank": 1,
-       "pts": 48,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Raphinha",
-       "n": 22
-      },
-      "assists": {
-       "name": "Lamine Yamal",
-       "n": 11
-      },
-      "stats": {
-       "Goal Difference": "50",
-       "Total Goals": "68",
-       "Assists": "53",
-       "Goals Against": "18"
-      }
-     },
-     "89": {
-      "form": "WWWLL",
-      "record": "8-1-8",
-      "standing": {
-       "rank": 6,
-       "pts": 25,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Luka Sucic",
-       "n": 6
-      },
-      "assists": {
-       "name": "Mikel Oyarzabal",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "-6",
-       "Total Goals": "28",
-       "Assists": "20",
-       "Goals Against": "34"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T19:04:31.483888+00:00",
-   "confirmed": {
-    "83": {
-     "formation": "4-3-3",
-     "starters": [
-      {
-       "name": "Joan García",
-       "short": "García",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Jules Koundé",
-       "short": "Koundé",
-       "pos": "RB",
-       "jersey": "23",
-       "place": 2
-      },
-      {
-       "name": "Gerard Martín",
-       "short": "Martín",
-       "pos": "LB",
-       "jersey": "18",
-       "place": 3
-      },
-      {
-       "name": "Rodri",
-       "short": "Rodri",
-       "pos": "CM",
-       "jersey": "16",
-       "place": 4
-      },
-      {
-       "name": "Pau Cubarsí",
-       "short": "Cubarsí",
-       "pos": "CD-R",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Eric García",
-       "short": "García",
-       "pos": "CD-L",
-       "jersey": "24",
-       "place": 6
-      },
-      {
-       "name": "Fermín López",
-       "short": "López",
-       "pos": "RM",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Dani Olmo",
-       "short": "Olmo",
-       "pos": "LM",
-       "jersey": "20",
-       "place": 8
-      },
-      {
-       "name": "Raphinha",
-       "short": "Raphinha",
-       "pos": "F",
-       "jersey": "11",
-       "place": 9
-      },
-      {
-       "name": "Karim Adeyemi",
-       "short": "Adeyemi",
-       "pos": "RF",
-       "jersey": "14",
-       "place": 10
-      },
-      {
-       "name": "Anthony Gordon",
-       "short": "Gordon",
-       "pos": "LF",
-       "jersey": "17",
-       "place": 11
-      }
-     ]
-    },
-    "89": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Álex Remiro",
-       "short": "Remiro",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Héctor Fort",
-       "short": "Fort",
-       "pos": "RB",
-       "jersey": "22",
-       "place": 2
-      },
-      {
-       "name": "Sergio Gómez",
-       "short": "Gómez",
-       "pos": "LB",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Beñat Turrientes",
-       "short": "Turrientes",
-       "pos": "LM",
-       "jersey": "8",
-       "place": 4
-      },
-      {
-       "name": "Jon Martín",
-       "short": "Martín",
-       "pos": "CD-R",
-       "jersey": "6",
-       "place": 5
-      },
-      {
-       "name": "Mamadou Sarr",
-       "short": "Sarr",
-       "pos": "CD-L",
-       "jersey": "19",
-       "place": 6
-      },
-      {
-       "name": "Takefusa Kubo",
-       "short": "Kubo",
-       "pos": "AM",
-       "jersey": "14",
-       "place": 7
-      },
-      {
-       "name": "Jon Gorrotxategi",
-       "short": "Gorrotxategi",
-       "pos": "RM",
-       "jersey": "4",
-       "place": 8
-      },
-      {
-       "name": "Mikel Oyarzabal",
-       "short": "Oyarzabal",
-       "pos": "F",
-       "jersey": "10",
-       "place": 9
-      },
-      {
-       "name": "Luka Sucic",
-       "short": "Sucic",
-       "pos": "AM-R",
-       "jersey": "24",
-       "place": 10
-      },
-      {
-       "name": "Gonçalo Guedes",
-       "short": "Guedes",
-       "pos": "AM-L",
-       "jersey": "11",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882759": {
    "slug": "esp.1",
    "home": "101",
@@ -22326,7 +22126,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22394,7 +22194,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22462,7 +22262,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22530,7 +22330,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22598,7 +22398,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:46:49.913404+00:00"
+   "pre_at": "2026-12-19T22:03:05.633279+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23349,5 +23149,5 @@
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   }
  },
- "updated": "2026-12-19T21:46:49.913404+00:00"
+ "updated": "2026-12-19T22:03:05.633279+00:00"
 }
