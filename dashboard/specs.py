@@ -268,7 +268,7 @@ def bets(summary: dict) -> dict:
                             "and the odds never go into any model",
                 params=[dict(estimator="every pick", stake="$100", pick="the outcome the model rated most likely "
                              "in its last prediction before kickoff", settled="won: stake × decimal odds; lost: $0"),
-                        dict(estimator="value only", stake="$100",
+                        dict(estimator="only when the model gave the pick a better chance than the odds did", stake="$100",
                              pick="the outcome with the highest model chance × decimal odds, bet only when that is above 1",
                              settled="same as above; games with no value bet cost nothing")],
                 inputs=[dict(group="ledgers", what="Each competition's prediction ledger (home, draw and away chances, result)",
@@ -276,7 +276,8 @@ def bets(summary: dict) -> dict:
                         dict(group="prices", what=summary.get("market", "DraftKings moneyline via ESPN") +
                              ". Football is the 90-minute three-way price; the NBA is two-way",
                              columns=["ml_home", "ml_draw", "ml_away"])],
-                output=["Bets, wins, money staked and cashed out per competition", "Running profit after every bet"],
+                output=["Bets, wins, money staked and cashed out per competition, for the last 7, 30 or 90 days or the season",
+                        "Running profit after every kickoff, one chart per competition, with each model change marked"],
                 training=dict(bets=t.get("n"), replayed=t.get("replayed"), since=t.get("first"),
                               source="sports.core.api.espn.com …/competitions/{id}/odds, fetched after each final whistle"),
                 caveat="The closing price includes the bookmaker's margin, so picking favourites at fair odds loses a few "

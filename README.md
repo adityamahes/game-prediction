@@ -17,7 +17,7 @@ Started from [@ethandojo's reel](https://www.instagram.com/reel/Dd5LUlEN0U2/) of
 | **NBA predictions** | Win probability and projected margin for every game in the next week (538-style Elo plus season, form, rest and head-to-head inputs) |
 | **Season outlook** | 5,000 simulations of each season: Champions League rounds, league titles / top 4 / relegation, NBA seeds, play-in, play-offs and the title |
 | **Team sheets** | Line-ups, injuries, form, home/away records, head-to-head, scorers and schedule beside every game |
-| **Paper bets** | $100 on the model's pick for every game in all four competitions, settled at DraftKings' closing moneyline (from ESPN). Running profit, per competition, and a 'value only' variant. No real money, and odds never feed a model |
+| **Paper bets** | $100 on the model's pick for every game in all four competitions, settled at DraftKings' closing moneyline (from ESPN). One chart per competition (last 7, 30, 90 days or the season) with model changes marked, plus a variant that only bets when the model gives the pick a better chance than the odds do. No real money, and odds never feed a model |
 | **Transfer market** | For players at Champions League clubs: market value in 12 months and the chance they change clubs |
 | **Live learning** | Every few hours, and every ~20 minutes while games are on: results in, predictions scored, models and calibration refit |
 | **Self-tuning** | Every Monday: walk-forward backtests re-pick each model, then a nested search for anything more accurate |

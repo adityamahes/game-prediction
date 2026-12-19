@@ -289,37 +289,37 @@ def nba_comp() -> dict | None:
     return out
 
 
-def bets_comp() -> dict | None:
-    """The fifth tab: $100 on every pick, settled at the closing price."""
+def bets_data() -> dict | None:
+    """Everything the Bets tab draws; also written to site/bets.json so an open page can pick up new bets."""
     d = STATE_DIR / "bets"
-    summary, b = _json(d / "summary.json"), _csv(d / "bets.csv")
+    summary, b, log = _json(d / "summary.json"), _csv(d / "bets.csv"), _csv(d / "model_log.csv")
     if not summary:
         return None
     from bets.__main__ import ledgers
-    names = {k: v["name"] for k, v in (summary.get("leagues") or {}).items()}
-    out = dict(key="bets", name="Bets", kind="bets", summary=summary, specs=dict(bets=specs.bets(summary)))
+    out = dict(updated=summary.get("updated"), market=summary.get("market"), leagues={})
     if len(b):
         b = b.sort_values("when").reset_index(drop=True)
         b["day"] = (pd.to_datetime(b.when, utc=True) - pd.Timedelta(hours=6)).dt.strftime("%Y-%m-%d")
-        run, vrun = b.profit.cumsum().round(2), b.v_profit.cumsum().round(2)
-        step = max(1, len(b) // 600)  # keep the page light: at most ~600 points
-        idx = sorted(set(range(0, len(b), step)) | {len(b) - 1})
-        out["series"] = [dict(i=i + 1, d=b.day[i], lg=b.league[i], t=f"{b.home[i]} {b.score[i]} {b.away[i]}",
-                              k=b.pick_name[i], w=bool(b.won[i]), y=float(run[i]), v=float(vrun[i])) for i in idx]
-        spark = {}
-        for k in names:
-            s_ = b[b.league == k]
-            if len(s_):
-                cs = s_.profit.cumsum().round(0).tolist()
-                st = max(1, len(cs) // 80)
-                spark[k] = cs[::st] + ([cs[-1]] if (len(cs) - 1) % st else [])
-        out["spark"] = spark
-        cols = ["day", "league", "home", "away", "score", "pick_name", "ml", "won", "cashed", "profit", "p_pick", "v_bet", "v_name", "v_ml", "v_won"]
+    for key, info in (summary.get("leagues") or {}).items():
+        s_ = b[b.league == key] if len(b) else b
+        lg = dict(name=info["name"], finished=info.get("finished", 0), no_price=info.get("no_price", 0), bets=[], changes=[])
+        for r in s_.itertuples():
+            lg["bets"].append(dict(t=r.when, d=r.day, g=f"{r.home} {r.score} {r.away}", k=r.pick_name, o=_num(r.ml, 0),
+                                   w=int(bool(r.won)), p=_num(r.profit, 2), vb=int(bool(r.v_bet)), vk=r.v_name,
+                                   vo=_num(r.v_ml, 0), v=_num(r.v_profit, 2), r=int(bool(r.backfilled)),
+                                   m=str(getattr(r, "model", "") or "")))
+        live = s_[~s_.backfilled.astype(bool)] if len(s_) else s_
+        lg["live_from"] = str(live.when.iloc[0]) if len(live) else None
+        if len(log):
+            for r in log[log.league == key].itertuples():
+                lg["changes"].append(dict(at=r.at, model=r.model, detail=r.detail if isinstance(r.detail, str) else ""))
+        out["leagues"][key] = lg
+    if len(b):
+        cols = ["day", "league", "home", "away", "score", "pick_name", "ml", "won", "cashed", "profit", "p_pick"]
         out["recent"] = _safe(b.tail(30).iloc[::-1][cols].to_dict("records"))
         w = b[b.won]
         if len(w):
-            top = w.sort_values("dec", ascending=False).head(5)
-            out["longshots"] = _safe(top[cols].to_dict("records"))
+            out["longshots"] = _safe(w.sort_values("dec", ascending=False).head(5)[cols].to_dict("records"))
     try:
         g = ledgers()
         now = pd.Timestamp.now(tz="UTC")
@@ -333,8 +333,16 @@ def bets_comp() -> dict | None:
         out["next"] = nxt
     except Exception as exc:
         print(f"  (next bets skipped: {exc})")
-    out["names"] = names
-    return out
+    return _safe(out)
+
+
+def bets_comp() -> dict | None:
+    """The fifth tab: $100 on every pick, settled at the closing price, one chart per competition."""
+    data = bets_data()
+    if not data:
+        return None
+    return dict(key="bets", name="Bets", kind="bets", data=data,
+                specs=dict(bets=specs.bets(_json(STATE_DIR / "bets" / "summary.json"))))
 
 
 def collect() -> dict:
@@ -374,6 +382,9 @@ def build() -> Path:
     SITE.mkdir(exist_ok=True)
     data = json.dumps(_safe(collect()), default=str).replace("</", "<\\/")
     (SITE / "index.html").write_text(PAGE.replace("__DATA__", data), encoding="utf-8")
+    bd = bets_data()
+    if bd:  # an open page polls this for new bets
+        (SITE / "bets.json").write_text(json.dumps(bd, default=str), encoding="utf-8")
     return SITE / "index.html"
 
 

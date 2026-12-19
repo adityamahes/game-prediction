@@ -240,27 +240,36 @@ dialog.note::backdrop{background:rgba(21,21,20,.45)}
 }
 
 /* paper bets */
-section.bk{padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(28px,4vw,48px)}
-.bk .big{font-weight:850;font-size:clamp(56px,14vw,176px);line-height:.86;margin:14px 0 0;padding-bottom:.16em;white-space:nowrap}
-.bk .of{font:400 clamp(13px,1.5vw,16px)/1.4 var(--mono);color:var(--mute);margin:0}
-.bk .verdict{font-size:clamp(17px,2vw,21px);max-width:44ch;margin:22px 0 0}
-.bk .verdict b{font-weight:700}
-.chart{position:relative;margin-top:34px;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+section.bk{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(28px,4vw,48px)}
+.bk h2{margin:10px 0 10px;font-weight:800;font-size:clamp(19px,2.4vw,28px);line-height:1.05}
+.bk .sum{font-size:clamp(15px,1.6vw,17px);max-width:70ch;margin:0 0 22px;color:var(--ink)}
+.bk .sum b{font-weight:700}
+.bk .sum span{color:var(--mute)}
+.rng{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.rng .label{margin-right:6px}
+.rng button{all:unset;cursor:pointer;font:600 11.5px/1 var(--mono);letter-spacing:.08em;padding:8px 11px;border:1.25px solid var(--faint);border-radius:3px;color:var(--mute)}
+.rng button:hover{border-color:var(--ink);color:var(--ink)}
+.rng button[aria-checked="true"]{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+.rng button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.bkkey{display:flex;gap:6px 22px;flex-wrap:wrap;font:11px var(--mono);letter-spacing:.04em;color:var(--mute);margin:0 0 18px}
+.bkkey i{display:inline-block;width:18px;height:0;border-top:2px solid var(--warm);vertical-align:middle;margin-right:7px}
+.bkkey i.v{border-top:2px dashed var(--ink)}
+.bkkey i.m{width:0;height:12px;border-top:0;border-left:1.5px dotted var(--ink);margin:0 9px 0 4px}
+.bkkey i.r{width:14px;height:10px;border:0;background:rgba(21,21,20,.1);vertical-align:-1px}
+.bkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:34px 44px}
+.card h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding-top:12px;border-top:2px solid var(--ink);
+ font:800 15px/1.2 var(--wide);font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase}
+.card h3 .pl{font:600 15px var(--mono);font-variant-numeric:tabular-nums;text-transform:none;letter-spacing:0}
+.card .meta{font:11.5px/1.5 var(--mono);color:var(--mute);margin:4px 0 0;min-height:3em}
+.chart{position:relative;margin-top:8px;user-select:none;-webkit-user-select:none;touch-action:pan-y}
 .chart svg{display:block;width:100%;overflow:visible}
 .chart .ax{font:10.5px var(--mono);fill:var(--mute)}
-.chart .key{display:flex;gap:20px;flex-wrap:wrap;font:11px var(--mono);letter-spacing:.06em;color:var(--mute);margin-bottom:10px}
-.chart .key i{display:inline-block;width:18px;height:0;border-top:2px solid var(--warm);vertical-align:middle;margin-right:7px}
-.chart .key i.v{border-top:2px dashed var(--ink)}
+.chart .mk{font:10px var(--mono);fill:var(--ink)}
 .chart .tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--ground);font:11.5px/1.45 var(--mono);padding:8px 10px;border-radius:3px;
- max-width:260px;opacity:0;transition:opacity .12s;z-index:2}
+ width:max-content;max-width:250px;opacity:0;transition:opacity .12s;z-index:2}
 .chart .tip b{color:#fff}
 .chart.on .tip{opacity:1}
-.tbl td.c small{display:block;font:11px var(--mono);text-transform:none;color:var(--mute);font-weight:400;letter-spacing:0}
-.tbl td.neg{color:var(--ink)}
-.tbl td.pos2{color:var(--ink);font-weight:600}
-.tbl tr.sum td{border-top:2px solid var(--ink);font-weight:600}
-.spk{display:block;width:110px;height:28px;margin-left:auto}
-.slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px 44px}
+.slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 44px}
 .slips ol{list-style:none;margin:10px 0 0;padding:0}
 .slips li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
 .slips li .r{font:600 10px/16px var(--mono);width:18px;text-align:center;border:1.25px solid var(--ink);border-radius:2px}
@@ -511,94 +520,158 @@ function transfersHTML(T) {
 }
 
 
-/* paper bets: $100 on every pick, settled at the closing price */
+/* paper bets: $100 on every pick, settled at the closing price; one chart per competition */
 const usd = v => '$' + Math.round(Math.abs(v)).toLocaleString('en-US');
 const sgn = v => (v < 0 ? '−' : v > 0 ? '+' : '') + usd(v);
 const odds = ml => ml == null ? '' : (ml > 0 ? '+' : '') + Math.round(ml);
 const LG = {'champions-league': 'UCL', 'premier-league': 'Prem', 'la-liga': 'LaLiga', 'nba': 'NBA'};
-function spark(arr) {
-  if (!arr || arr.length < 2) return '';
-  const lo = Math.min(0, ...arr), hi = Math.max(0, ...arr), W = 110, H = 28, y = v => H - 2 - (v - lo) / ((hi - lo) || 1) * (H - 4);
-  const pts = arr.map((v, i) => `${(i / (arr.length - 1) * W).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
-  return `<svg class="spk" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--faint)" stroke-width="1"/>
-    <polyline points="${pts}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+const MODEL = {poisson_goals: 'Poisson goals', dixon_coles: 'Dixon-Coles', ensemble: 'ensemble', boosted_trees: 'boosted trees',
+  logistic: 'logistic', elo_only: 'Elo only', margin: 'margin model', boosted: 'boosted trees', stacked: 'stacked blend',
+  ordered_logit: 'ordered logit', boosted_goals: 'boosted goals', boosted_dixon_coles: 'boosted Dixon-Coles', catboost: 'CatBoost'};
+const mname = m => MODEL[m] || String(m || '').replace(/_/g, ' ');
+const RANGES = [['7d', '7 days', 7], ['30d', '30 days', 30], ['90d', '90 days', 90], ['all', 'Season', 0]];
+const BK = {range: (() => { try { return localStorage.getItem('bkRange') || 'all'; } catch (e) { return 'all'; } })()};
+const betsComp = () => comps.find(c => c.kind === 'bets');
+function bkWindow(data) {
+  const all = Object.values(data.leagues).flatMap(l => l.bets.map(b => +new Date(b.t)));
+  const now = Date.now(), first = all.length ? Math.min(...all) : now - 864e5 * 30;
+  const r = RANGES.find(x => x[0] === BK.range) || RANGES[3];
+  return [r[2] ? now - r[2] * 864e5 : first - 864e5, now];
+}
+function tally(bets) {
+  const n = bets.length, won = bets.filter(b => b.w).length, profit = bets.reduce((s, b) => s + b.p, 0);
+  const vb = bets.filter(b => b.vb);
+  return {n, won, staked: n * 100, cashed: n * 100 + profit, profit, vn: vb.length, vprofit: vb.reduce((s, b) => s + b.v, 0)};
 }
 function betsHTML(c) {
-  const S = c.summary, T = S.total, L = S.leagues, names = c.names || {};
-  if (!T.n) return `<section class="wrap bk"><span class="label">Paper bets</span><h1 class="wide" style="margin:12px 0">No bets settled yet</h1>
-    <p>Each finished game is priced at DraftKings' closing moneyline and settled here after the final whistle.</p></section>`;
-  const back = T.cashed / T.staked * 100;
-  const since = T.first ? fmtDay(T.first + 'T12:00:00Z', {day: 'numeric', month: 'long'}) : '';
+  const D = c.data;
   let h = `<section class="wrap bk">
-    <span class="label">$100 on every pick · DraftKings closing price${since ? ' · since ' + since : ''}</span>${devBtn((c.specs || {}).bets, 'paper bets')}
-    <div class="big wide" data-reveal>${usd(T.cashed)}</div>
-    <p class="of">cashed out from ${usd(T.staked)} staked on ${T.n.toLocaleString('en-US')} games · ${T.won} won</p>
-    <p class="verdict">${T.profit >= 0 ? `<b>${usd(T.profit)} up.</b>` : `<b>${usd(T.profit)} down.</b>`} Every $100 came back as $${back.toFixed(2)}.
-      ${T.value && T.value.n ? `Betting only when the price looked long (${T.value.n} games) would be ${T.value.profit >= 0 ? usd(T.value.profit) + ' up' : usd(T.value.profit) + ' down'}.` : ''}</p>
-    <div class="chart" id="bank"><div class="key"><span><i></i>every pick</span><span><i class="v"></i>only when the price looked long</span></div>
-      <svg role="img" aria-label="Running profit after each bet"></svg><div class="tip"></div></div>
+    <span class="label">Paper bets · $100 on every pick · DraftKings closing price</span>${devBtn((c.specs || {}).bets, 'paper bets')}
+    <h2 class="wide">What the picks would have paid</h2>
+    <p class="sum" id="bkSum"></p>
+    <div class="rng" role="radiogroup" aria-label="Time range"><span class="label">Show the last</span>${RANGES.map(r =>
+      `<button role="radio" data-r="${r[0]}" aria-checked="${r[0] === BK.range}">${r[1]}</button>`).join('')}</div>
+    <div class="bkkey"><span><i></i>$100 on every pick</span><span><i class="v"></i>only when the model gave the pick a better chance than the odds did</span>
+      <span><i class="m"></i>model changed</span><span><i class="r"></i>replayed games (before the system went live)</span></div>
+    <div class="bkgrid">${Object.entries(D.leagues).map(([k, l]) => `<div class="card" data-lg="${k}"><h3>${esc(l.name)}<span class="pl"></span></h3>
+      <p class="meta"></p><div class="chart"><svg role="img" aria-label="${esc(l.name)}: running profit after each bet"></svg><div class="tip"></div></div></div>`).join('')}</div>
   </section>`;
-  const keys = Object.keys(L).filter(k => L[k].finished);
-  const row = (k, v) => { const per = v.staked ? (v.cashed / v.staked * 100) : 0;
-    return `<tr><td class="c">${esc(v.name)}<small>${v.no_price ? v.no_price + ' finished games not priced yet' : ''}</small></td><td>${v.n}</td><td class="hide">${v.won}</td>
-      <td class="hide">${usd(v.staked)}</td><td>${usd(v.cashed)}</td><td class="${v.profit >= 0 ? 'pos2' : 'neg'}">${sgn(v.profit)}</td><td>$${per.toFixed(2)}</td>
-      <td class="hide">${v.value.n ? sgn(v.value.profit) + `<small style="display:block;color:var(--mute);font-size:11px">${v.value.n} bets</small>` : '–'}</td>
-      <td class="hide">${spark((c.spark || {})[k])}</td></tr>`; };
-  h += `<section class="tbl"><div class="wrap"><span class="label">By competition</span>
-    <h2 class="wide">Where the money went</h2>
-    <p class="sub">Win and you get the stake times the decimal price; lose and the $100 is gone. “Per $100” is what each $100 came back as.</p>
-    <div class="scroll"><table><tr><th>Competition</th><th></th><th>Bets</th><th class="hide">Won</th><th class="hide">Staked</th><th>Cashed out</th><th>Profit</th><th>Per $100</th><th class="hide">Value only</th><th class="hide"></th></tr>
-    ${keys.map(k => row(k, L[k]).replace('<td class="c">', '<td class="c" colspan="2">')).join('')}
-    <tr class="sum"><td class="c" colspan="2">All four</td><td>${T.n}</td><td class="hide">${T.won}</td><td class="hide">${usd(T.staked)}</td><td>${usd(T.cashed)}</td>
-      <td>${sgn(T.profit)}</td><td>$${back.toFixed(2)}</td><td class="hide">${T.value.n ? sgn(T.value.profit) : '–'}</td><td class="hide"></td></tr></table></div></div></section>`;
   const slip = (b, sub) => `<li><span class="r ${b.won ? 'W' : ''}">${b.won ? 'W' : 'L'}</span>
     <span class="g"><b>${esc(b.home)} ${esc(b.score)} ${esc(b.away)}</b><span>${LG[b.league] || ''} · ${dshort(b.day)} · ${esc(b.pick_name)} ${odds(b.ml)}${sub ? ' · gave it ' + pct(b.p_pick) + '%' : ''}</span></span>
     <span class="m">${b.won ? usd(b.cashed) : '$0'}<small>${sgn(b.profit)}</small></span></li>`;
   h += `<section class="tbl"><div class="wrap slips">
-    <div><span class="label">Latest slips</span><ol>${(c.recent || []).slice(0, 12).map(b => slip(b)).join('')}</ol></div>
-    <div><span class="label">Longest prices that came in</span><ol>${(c.longshots || []).map(b => slip(b, true)).join('')}</ol>
-      ${(c.next || []).length ? `<span class="label" style="display:block;margin-top:34px">Next on the slip, priced at the close</span><ol>${c.next.slice(0, 8).map(n =>
+    <div><span class="label">Latest slips</span><ol>${(D.recent || []).slice(0, 12).map(b => slip(b)).join('')}</ol></div>
+    <div><span class="label">Longest prices that came in</span><ol>${(D.longshots || []).map(b => slip(b, true)).join('')}</ol>
+      ${(D.next || []).length ? `<span class="label" style="display:block;margin-top:34px">Next on the slip, priced at the close</span><ol>${D.next.slice(0, 8).map(n =>
         `<li><span class="r">·</span><span class="g"><b>${esc(n.home)} v ${esc(n.away)}</b><span>${LG[n.league] || ''} · ${fmtDay(n.when, {weekday: 'short', day: 'numeric', month: 'short'})} ${fmtTime(n.when)}</span></span>
         <span class="m">${esc(n.pick)}<small>${pct(n.p)}%</small></span></li>`).join('')}</ol>` : ''}</div>
   </div></section>`;
   return h;
 }
-/* the running total, drawn to the width it has; hover or drag for any bet */
-function drawBank(root) {
-  const box = $('#bank', root); if (!box || !box.clientWidth) return;
-  const S = (comps.find(c => c.kind === 'bets') || {}).series || []; if (S.length < 2) return;
-  const svg = $('svg', box), tip = $('.tip', box);
-  const W = box.clientWidth, H = Math.max(200, Math.min(340, W * .32)), pl = 52, pr = 8, pt = 8, pb = 24;
-  const ys = S.flatMap(p => [p.y, p.v]), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys);
-  const span = hi - lo || 1, stepRaw = span / 4, mag = 10 ** Math.floor(Math.log10(stepRaw)), st = [1, 2, 2.5, 5, 10].map(m => m * mag).find(m => m >= stepRaw);
-  const y0 = Math.floor(lo / st) * st, y1 = Math.ceil(hi / st) * st;
-  const n = S[S.length - 1].i, X = i => pl + (i - 1) / Math.max(1, n - 1) * (W - pl - pr), Y = v => pt + (y1 - v) / (y1 - y0) * (H - pt - pb);
+function drawBets(root) {
+  const c = betsComp(); if (!c || !root || !root.querySelector('.bkgrid')) return;
+  const D = c.data, [from, to] = bkWindow(D);
+  $$('.rng button', root).forEach(b => b.setAttribute('aria-checked', b.dataset.r === BK.range));
+  const all = [];
+  $$('.card', root).forEach(card => {
+    const l = D.leagues[card.dataset.lg]; if (!l) return;
+    const bets = l.bets.filter(b => +new Date(b.t) >= from && +new Date(b.t) <= to);
+    all.push(...bets);
+    const t = tally(bets);
+    $('.pl', card).textContent = t.n ? sgn(t.profit) : '';
+    $('.meta', card).innerHTML = t.n ? `${t.n} bets · ${t.won} won · ${usd(t.cashed)} back from ${usd(t.staked)} · $${(t.cashed / t.staked * 100).toFixed(2)} per $100<br>only when the model rated the pick above the odds: ${t.vn} bets, ${sgn(t.vprofit)}`
+      : 'No settled bets in this window.';
+    drawLeague($('.chart', card), l, bets, from, to);
+  });
+  const t = tally(all), r = RANGES.find(x => x[0] === BK.range);
+  $('#bkSum', root).innerHTML = t.n ? `<span>${r[2] ? 'Last ' + r[1] : 'This season'}, all four competitions:</span> ${usd(t.cashed)} back from ${usd(t.staked)} staked on ${t.n.toLocaleString('en-US')} games.
+    <b>${usd(t.profit)} ${t.profit >= 0 ? 'up' : 'down'}</b>, so every $100 came back as $${(t.cashed / t.staked * 100).toFixed(2)}.
+    Betting only when the model gave the pick a better chance than the odds did: ${t.vn} games, ${usd(t.vprofit)} ${t.vprofit >= 0 ? 'up' : 'down'}.`
+    : 'No bets settled in this window yet.';
+}
+function niceStep(span, n) { const raw = span / n, mag = 10 ** Math.floor(Math.log10(raw || 1)); return [1, 2, 2.5, 5, 10].map(m => m * mag).find(m => m >= raw); }
+function drawLeague(box, l, bets, from, to) {
+  const svg = $('svg', box), tip = $('.tip', box), W = box.clientWidth; if (!W) return;
+  const H = Math.max(170, Math.min(230, W * .42)), pl = 50, pr = 8, pt = 18, pb = 22;
+  /* games that start at the same moment settle together: one step per kickoff time */
+  let y = 0, v = 0; const pts = [];
+  bets.forEach(b => { const x = +new Date(b.t); y += b.p; v += b.v;
+    const last = pts[pts.length - 1];
+    if (last && last.x === x) { last.items.push(b); last.y = y; last.v = v; } else pts.push({x, d: b.d, items: [b], y, v}); });
+  const ys = [0, ...pts.flatMap(p => [p.y, p.v])], lo = Math.min(...ys), hi = Math.max(...ys);
+  const st = niceStep((hi - lo) || 400, 3), y0 = Math.floor(lo / st) * st, y1 = Math.ceil(hi / st) * st || st;
+  const X = t => pl + (t - from) / (to - from) * (W - pl - pr), Y = val => pt + (y1 - val) / ((y1 - y0) || 1) * (H - pt - pb);
   let g = '';
-  for (let v = y0; v <= y1 + 1e-9; v += st) g += `<line x1="${pl}" x2="${W - pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 0 ? 'var(--ink)' : 'var(--line)'}" stroke-width="1"/>
-    <text class="ax" x="${pl - 8}" y="${Y(v) + 3.5}" text-anchor="end">${v === 0 ? '$0' : sgn(v)}</text>`;
-  let lastM = '', lastX = -99;
-  S.forEach(p => { const m = p.d.slice(0, 7); if (m === lastM) return; lastM = m; const x = X(p.i);
-    g += `<line x1="${x}" x2="${x}" y1="${H - pb}" y2="${H - pb + 4}" stroke="var(--mute)"/>`;
-    if (x - lastX > 34) { lastX = x; g += `<text class="ax" x="${x + 3}" y="${H - 6}">${new Date(p.d + 'T12:00:00Z').toLocaleDateString(undefined, {month: 'short'})}</text>`; } });
-  const path = k => S.map((p, j) => (j ? 'L' : 'M') + X(p.i).toFixed(1) + ',' + Y(p[k]).toFixed(1)).join('');
-  const L = S[S.length - 1];
-  g += `<path d="${path('v')}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round"/>
-    <path d="${path('y')}" fill="none" stroke="var(--warm)" stroke-width="2" stroke-linejoin="round"/>
-    <line class="xh" y1="${pt}" y2="${H - pb}" stroke="var(--ink)" stroke-width="1" opacity="0"/>
+  /* replayed stretch */
+  const lf = l.live_from ? +new Date(l.live_from) : (pts.length ? pts[pts.length - 1].x : null);
+  if (lf && lf > from) { const xe = X(Math.min(lf, to)); g += `<rect x="${pl}" y="${pt}" width="${Math.max(0, xe - pl)}" height="${H - pt - pb}" fill="rgba(21,21,20,.05)"/>`; }
+  for (let val = y0; val <= y1 + 1e-9; val += st) g += `<line x1="${pl}" x2="${W - pr}" y1="${Y(val)}" y2="${Y(val)}" stroke="${Math.abs(val) < 1e-9 ? 'var(--ink)' : 'var(--line)'}" stroke-width="1"/>
+    <text class="ax" x="${pl - 7}" y="${Y(val) + 3.5}" text-anchor="end">${Math.abs(val) < 1e-9 ? '$0' : sgn(val)}</text>`;
+  /* time ticks */
+  const days = (to - from) / 864e5, step = days <= 10 ? 1 : days <= 45 ? 7 : 0;
+  if (step) { const d0 = new Date(from); d0.setUTCHours(12, 0, 0, 0); let lastX = -99;
+    for (let t = +d0; t <= to; t += step * 864e5) { const x = X(t); if (x < pl || x - lastX < 46) continue; lastX = x;
+      g += `<line x1="${x}" x2="${x}" y1="${H - pb}" y2="${H - pb + 4}" stroke="var(--mute)"/><text class="ax" x="${x}" y="${H - 6}" text-anchor="middle">${new Date(t).toLocaleDateString(undefined, step === 1 ? {weekday: 'short'} : {day: 'numeric', month: 'short'})}</text>`; } }
+  else { const d = new Date(from); d.setUTCDate(1); d.setUTCHours(0, 0, 0, 0); let lastX = -99;
+    for (; +d <= to; d.setUTCMonth(d.getUTCMonth() + 1)) { const x = X(+d); if (x < pl || x - lastX < 34) continue; lastX = x;
+      g += `<line x1="${x}" x2="${x}" y1="${H - pb}" y2="${H - pb + 4}" stroke="var(--mute)"/><text class="ax" x="${x + 3}" y="${H - 6}">${d.toLocaleDateString(undefined, {month: 'short'})}</text>`; } }
+  /* model changes, one mark per day */
+  const marks = [];
+  (l.changes || []).forEach(ch => { const t = +new Date(ch.at); if (t < from || t > to) return;
+    const last = marks[marks.length - 1];
+    if (last && Math.abs(X(t) - X(last.t)) < 14) { last.items.push(ch); last.t = t; } else marks.push({t, items: [ch]}); });
+  let room = W;  /* labels right to left, each only if it fits beside the one after it */
+  marks.slice().reverse().forEach(m => { const x = X(m.t), last = m.items[m.items.length - 1];
+    const txt = (m.items.length > 1 ? m.items.length + ' changes → ' : '→ ') + mname(last.model), w = txt.length * 6.1;
+    g += `<line x1="${x}" x2="${x}" y1="${pt - 4}" y2="${H - pb}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="1.5 3"/>`;
+    if (x - 4 <= room && x - 4 - w >= 0) { g += `<text class="mk" x="${x - 4}" y="${pt - 7}" text-anchor="end">${esc(txt)}</text>`; room = x - 4 - w - 10; } });
+  if (pts.length) {
+    const path = k => `M${X(from).toFixed(1)},${Y(0).toFixed(1)}` + pts.map((p, j) => `H${X(p.x).toFixed(1)}V${Y(p[k]).toFixed(1)}`).join('');
+    g += `<path d="${path('v')}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round"/>
+      <path d="${path('y')}" fill="none" stroke="var(--warm)" stroke-width="2" stroke-linejoin="round"/>`;
+  } else g += `<text class="ax" x="${(pl + W) / 2}" y="${(pt + H - pb) / 2}" text-anchor="middle">no bets in this window</text>`;
+  g += `<line class="xh" y1="${pt}" y2="${H - pb}" stroke="var(--ink)" stroke-width="1" opacity="0"/>
     <circle class="dt" r="4.5" fill="var(--warm)" stroke="var(--ground)" stroke-width="2" opacity="0"/>`;
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('height', H); svg.innerHTML = g;
   const xh = $('.xh', svg), dt = $('.dt', svg);
-  const at = ev => { const r = svg.getBoundingClientRect(), x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
-    let best = S[0]; for (const p of S) if (Math.abs(X(p.i) - x) < Math.abs(X(best.i) - x)) best = p; return best; };
-  const move = ev => { const p = at(ev), x = X(p.i);
-    xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('opacity', .35);
-    dt.setAttribute('cx', x); dt.setAttribute('cy', Y(p.y)); dt.setAttribute('opacity', 1);
-    tip.innerHTML = `bet ${p.i} · ${dshort(p.d)} · ${LG[p.lg] || ''}<br>${esc(p.t)}<br>${esc(p.k)} · ${p.w ? 'won' : 'lost'}<br>every pick <b>${sgn(p.y)}</b><br>value only <b>${sgn(p.v)}</b>`;
-    box.classList.add('on'); const tw = tip.offsetWidth; tip.style.left = Math.max(0, Math.min(W - tw, x + (x > W / 2 ? -tw - 12 : 12))) + 'px';
-    tip.style.top = ($('.key', box).offsetHeight + 4) + 'px'; };
-  svg.onpointermove = move; svg.ontouchmove = move;
-  svg.onpointerleave = () => { box.classList.remove('on'); xh.setAttribute('opacity', 0); dt.setAttribute('opacity', 0); };
+  const hide = () => { box.classList.remove('on'); xh.setAttribute('opacity', 0); dt.setAttribute('opacity', 0); };
+  const place = x => { box.classList.add('on'); const tw = tip.offsetWidth; tip.style.left = Math.max(0, Math.min(W - tw, x + (x > W / 2 ? -tw - 12 : 12))) + 'px'; tip.style.top = pt + 'px'; };
+  const move = ev => {
+    const r = svg.getBoundingClientRect(), x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    const mk = marks.find(m => Math.abs(X(m.t) - x) < 7);
+    if (mk) { xh.setAttribute('opacity', 0); dt.setAttribute('opacity', 0);
+      tip.innerHTML = mk.items.map(ch => `<b>Model changed</b> · ${fmtDay(ch.at, {day: 'numeric', month: 'short'})} ${fmtTime(ch.at)}<br>${esc(mname(ch.model))}${ch.detail ? '<br>' + esc(ch.detail) : ''}`).join('<br>');
+      place(X(mk.t)); return; }
+    if (!pts.length) return hide();
+    let best = pts[0]; for (const p of pts) if (Math.abs(X(p.x) - x) < Math.abs(X(best.x) - x)) best = p;
+    const bx = X(best.x);
+    xh.setAttribute('x1', bx); xh.setAttribute('x2', bx); xh.setAttribute('opacity', .35);
+    dt.setAttribute('cx', bx); dt.setAttribute('cy', Y(best.y)); dt.setAttribute('opacity', 1);
+    const it = best.items, f = it[0];
+    const lines = it.slice(0, 4).map(b => `${b.w ? 'W' : 'L'} ${esc(b.g)}<br>&nbsp;&nbsp;${esc(b.k)} ${odds(b.o)} ${b.w ? sgn(b.p) : '−$100'}`).join('<br>');
+    tip.innerHTML = `${dshort(best.d)} · ${fmtTime(f.t)}${it.length > 1 ? ' · ' + it.length + ' games' : ''}<br>${lines}${it.length > 4 ? `<br>&nbsp;&nbsp;and ${it.length - 4} more` : ''}<br>
+      model: ${esc(mname(f.m))}${f.r ? ' (replayed)' : ''}<br>running total <b>${sgn(best.y)}</b> · value-only <b>${sgn(best.v)}</b>`;
+    place(bx); };
+  svg.onpointermove = move; svg.ontouchmove = move; svg.onpointerleave = hide;
 }
+/* new bets arrive while the page is open: the learning run republishes bets.json */
+async function pollBets() {
+  const c = betsComp(); if (!c) return;
+  try {
+    const r = await fetch('bets.json', {cache: 'no-store'}); if (!r.ok) return;
+    const d = await r.json();
+    if (d.updated && d.updated !== c.data.updated) {
+      c.data = d; const panel = $('#p-bets'), y = scrollY;
+      panel.innerHTML = betsHTML(c); if (!panel.hidden) { drawBets(panel); scrollTo(0, y); }
+      tick();
+    }
+  } catch (e) { /* offline or opened from disk: keep what we have */ }
+}
+setInterval(pollBets, 5 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) pollBets(); });
+$('#track').addEventListener('click', e => { const b = e.target.closest('.rng button'); if (!b) return;
+  BK.range = b.dataset.r; try { localStorage.setItem('bkRange', BK.range); } catch (err) {}
+  drawBets(b.closest('.panel')); });
 
 /* build the panels */
 const comps = D.comps || [];
@@ -647,7 +720,7 @@ function show(i, push) {
   $$('#tabs button').forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
   if (prev && scrollY > 0) scrollTo(0, 0);
   next.hidden = false;
-  fitNames(next); layoutCrowds(next); revealIn(next); drawBank(next);
+  fitNames(next); layoutCrowds(next); revealIn(next); drawBets(next);
   if (prev && !noMotion && next.animate) {
     const o = {duration: 620, easing: 'cubic-bezier(.16,1,.3,1)'};
     next.animate([{transform: `translateX(${dir * 100}%)`}, {transform: 'none'}], o);
@@ -697,7 +770,7 @@ document.addEventListener('click', e => {
 /* lamp: on while a game of this competition is being played; otherwise counts down to the next kickoff */
 function tick() {
   const c = comps[cur]; if (!c) return;
-  if (c.kind === 'bets') { $('#lamp').classList.remove('on'); $('#lampText').textContent = `${(c.summary.total.n || 0).toLocaleString('en-US')} bets settled`; return; }
+  if (c.kind === 'bets') { $('#lamp').classList.remove('on'); $('#lampText').textContent = `${Object.values(c.data.leagues).reduce((s, l) => s + l.bets.length, 0).toLocaleString('en-US')} bets settled`; return; }
   const now = new Date(), games = (c.weeks || []).flatMap(w => w.games).filter(g => g.kickoff);
   const lamp = $('#lamp');
   if (games.some(g => g.live)) { lamp.classList.add('on'); $('#lampText').textContent = `${c.name} game on`; return; }
@@ -779,7 +852,7 @@ function makeCrowd(sec, data) {
 }
 comps.forEach((c, i) => { const s = track.children[i].querySelector('.crowd'); if (s && c.crowd) makeCrowd(s, c.crowd); });
 function layoutCrowds(root) { crowds.forEach(c => { if (!root || root.contains(c.sec)) c.layout(); }); }
-addEventListener('resize', () => { layoutCrowds(); fitNames(track.children[cur]); drawBank(track.children[cur]); });
+addEventListener('resize', () => { layoutCrowds(); fitNames(track.children[cur]); drawBets(track.children[cur]); });
 (function frame() {
   const vh = innerHeight;
   for (const c of crowds) {

@@ -32,6 +32,68 @@ DIR = STATE_DIR / "bets"
 ODDS = DIR / "odds.csv"
 BETS = DIR / "bets.csv"
 SUMMARY = DIR / "summary.json"
+MODEL_LOG = DIR / "model_log.csv"
+MODEL_LOG_COLS = ["league", "at", "model", "fingerprint", "detail"]
+# What each competition's model was before this log existed (from the repository history)
+SEED_LOG = [
+    ("champions-league", "2026-12-17T20:32:30+00:00", "boosted_trees", "European games, 5 seasons, half-life 3"),
+    ("champions-league", "2026-12-17T20:38:18+00:00", "ensemble", "European games, 10 seasons"),
+    ("champions-league", "2026-12-17T21:20:54+00:00", "boosted_trees", "European games, 10 seasons"),
+    ("champions-league", "2026-12-18T12:11:03+00:00", "poisson_goals", "Champions League games, 10 seasons"),
+    ("premier-league", "2026-12-18T03:20:52+00:00", "dixon_coles", "8 seasons"),
+    ("premier-league", "2026-12-18T13:24:18+00:00", "dixon_coles", "top-5 leagues pooled, 10 seasons, alpha 0.1"),
+    ("la-liga", "2026-12-18T03:20:52+00:00", "ensemble", "8 seasons, half-life 3"),
+    ("la-liga", "2026-12-18T12:11:03+00:00", "ensemble", "8 seasons"),
+    ("la-liga", "2026-12-18T13:24:18+00:00", "ensemble", "top-5 leagues pooled, 10 seasons, alpha 0.3, max_depth 2, C 0.2"),
+    ("nba", "2026-12-19T17:25:13+00:00", "ensemble", "7 seasons"),
+]
+CONFIGS = {"champions-league": STATE_DIR / "model_config.json",
+           "premier-league": STATE_DIR / "leagues" / "GB1" / "model_config.json",
+           "la-liga": STATE_DIR / "leagues" / "ES1" / "model_config.json",
+           "nba": STATE_DIR / "nba" / "model_config.json"}
+
+
+def _describe(c: dict) -> str:
+    bits = []
+    scope = c.get("scope")
+    if scope:
+        bits.append({"ucl": "Champions League games", "euro": "European games", "euro_q": "European games",
+                     "top5": "top-5 leagues pooled", "league": "own league"}.get(scope, str(scope)))
+    if c.get("lookback"):
+        bits.append(f"{c['lookback']} seasons")
+    if c.get("half_life"):
+        bits.append(f"half-life {c['half_life']:g}")
+    p = c.get("params")
+    if isinstance(p, dict) and p:
+        flat = []
+        for k, v in p.items():
+            flat += [f"{kk} {vv}" for kk, vv in v.items()] if isinstance(v, dict) else [f"{k} {v}"]
+        bits.append(", ".join(flat))
+    return ", ".join(bits)
+
+
+def update_model_log() -> pd.DataFrame:
+    """One row each time a competition's model (or its settings) changes; calibration refits don't count."""
+    log = pd.read_csv(MODEL_LOG) if MODEL_LOG.exists() else pd.DataFrame(
+        [dict(league=l, at=a, model=m, fingerprint="", detail=d) for l, a, m, d in SEED_LOG], columns=MODEL_LOG_COLS)
+    now = pd.Timestamp.now(tz="UTC").isoformat()
+    for key, path in CONFIGS.items():
+        if not path.exists():
+            continue
+        c = json.loads(path.read_text())
+        fp = json.dumps({k: c.get(k) for k in ("model", "scope", "lookback", "half_life", "params")}, sort_keys=True)
+        mine = log[log.league == key]
+        last = mine.iloc[-1] if len(mine) else None
+        if last is not None and (last.fingerprint == fp or (not isinstance(last.fingerprint, str) or not last.fingerprint)
+                                 and last.model == c.get("model") and last.detail == _describe(c)):
+            if not isinstance(last.fingerprint, str) or not last.fingerprint:
+                log.loc[mine.index[-1], "fingerprint"] = fp  # adopt the seed row
+            continue
+        log = pd.concat([log, pd.DataFrame([dict(league=key, at=now, model=c.get("model"), fingerprint=fp,
+                                                 detail=_describe(c))])], ignore_index=True)
+        print(f"  model change logged: {key} -> {c.get('model')} ({_describe(c)})")
+    log.to_csv(MODEL_LOG, index=False)
+    return log
 STAKE = 100.0
 ODDS_COLS = ["league", "event_id", "provider", "ml_home", "ml_draw", "ml_away", "after_90", "tries", "fetched_at"]
 CORE = "https://sports.core.api.espn.com/v2/sports/{sport}/leagues/{slug}/events/{id}/competitions/{id}"
@@ -121,7 +183,8 @@ def ledgers() -> pd.DataFrame:
                                    status=l.status, round="regular",
                                    score=[f"{int(a)}-{int(b)}" if a == a and b == b else "" for a, b in zip(l.home_score, l.away_score)],
                                    result=[(0 if w == 1 else 2) if w == w else float("nan") for w in l.home_win],
-                                   backfilled=l.model.astype(str).str.contains("backfill")))
+                                   backfilled=l.model.astype(str).str.contains("backfill"),
+                                   model=l.model.astype(str).str.replace(" (backfilled)", "", regex=False)))
         else:
             when = pd.to_datetime(l.kickoff if "kickoff" in l else l.date, utc=True, errors="coerce")
             when = when.fillna(pd.to_datetime(l.date, utc=True) + pd.Timedelta(hours=18))
@@ -129,7 +192,8 @@ def ledgers() -> pd.DataFrame:
                                    p_home=l.p_home, p_draw=l.p_draw, p_away=l.p_away, status=l.status,
                                    round=l["round"].astype(str),
                                    score=[f"{int(a)}-{int(b)}" if a == a and b == b else "" for a, b in zip(l.home_goals, l.away_goals)],
-                                   result=l.result, backfilled=l.model.astype(str).str.contains("backfill")))
+                                   result=l.result, backfilled=l.model.astype(str).str.contains("backfill"),
+                                   model=l.model.astype(str).str.replace(" (backfilled)", "", regex=False)))
             df = df[l.game_id.lt(0).values]  # ESPN games only (their ids carry the odds)
         out.append(df.assign(league=lg["key"]))
     return pd.concat(out, ignore_index=True) if out else pd.DataFrame()
@@ -213,7 +277,7 @@ def settle(games: pd.DataFrame, odds: pd.DataFrame) -> pd.DataFrame:
             v_edge=round(evs[vpick], 4), v_won=vpick == res,
             v_cashed=round(STAKE * decs[vpick], 2) if (evs[vpick] > 0 and vpick == res) else 0.0,
             v_profit=(round(STAKE * (decs[vpick] - 1), 2) if vpick == res else -STAKE) if evs[vpick] > 0 else 0.0,
-            provider=g.provider))
+            provider=g.provider, model=getattr(g, "model", "")))
     return pd.DataFrame(rows).sort_values("when").reset_index(drop=True) if rows else pd.DataFrame()
 
 
@@ -253,6 +317,7 @@ def main() -> None:
     if not args.no_fetch and len(games):
         odds = fetch(games, odds, args.max_requests)
         odds.to_csv(ODDS, index=False)
+    update_model_log()
     bets = settle(games, odds)
     bets.to_csv(BETS, index=False)
     s = summarize(bets, games, odds)
