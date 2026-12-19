@@ -1,0 +1,176 @@
+{
+ "model": "ensemble",
+ "lookback": 7,
+ "half_life": null,
+ "params": null,
+ "features": [
+  "elo_diff",
+  "elo_prob",
+  "home_elo",
+  "away_elo",
+  "home_win_pct",
+  "away_win_pct",
+  "home_pd",
+  "away_pd",
+  "home_home_pct",
+  "away_road_pct",
+  "pd_diff",
+  "home_l10_margin",
+  "away_l10_margin",
+  "home_l10_wins",
+  "away_l10_wins",
+  "form_diff",
+  "home_rest",
+  "away_rest",
+  "home_b2b",
+  "away_b2b",
+  "home_g7",
+  "away_g7",
+  "rest_diff",
+  "h2h_n",
+  "h2h_margin",
+  "playoffs",
+  "neutral"
+ ],
+ "calibration": {
+  "a": 1.1160213295577723,
+  "b": -0.06532596687831495
+ },
+ "backtest_metrics": {
+  "n": 3970.0,
+  "accuracy": 0.6695214105793451,
+  "log_loss": 0.6056783150709377,
+  "brier": 0.20918882749039636
+ },
+ "test_seasons": [
+  2024,
+  2025,
+  2026
+ ],
+ "elo": {
+  "k": 20.0,
+  "home": 100.0,
+  "carry": 0.75,
+  "mean": 1505.0
+ },
+ "backtest": [
+  {
+   "model": "ensemble",
+   "lookback": 7,
+   "half_life": null,
+   "params": null,
+   "log_loss": 0.6057,
+   "accuracy": 0.6695
+  },
+  {
+   "model": "logistic",
+   "lookback": 7,
+   "half_life": 2.0,
+   "params": {
+    "C": 0.03
+   },
+   "log_loss": 0.606,
+   "accuracy": 0.667
+  },
+  {
+   "model": "margin",
+   "lookback": 7,
+   "half_life": null,
+   "params": {
+    "alpha": 30.0
+   },
+   "log_loss": 0.606,
+   "accuracy": 0.6688
+  },
+  {
+   "model": "margin",
+   "lookback": 7,
+   "half_life": 2.0,
+   "params": {
+    "alpha": 30.0
+   },
+   "log_loss": 0.6061,
+   "accuracy": 0.669
+  },
+  {
+   "model": "margin",
+   "lookback": 7,
+   "half_life": null,
+   "params": {
+    "alpha": 3.0
+   },
+   "log_loss": 0.6061,
+   "accuracy": 0.6685
+  },
+  {
+   "model": "ensemble",
+   "lookback": 7,
+   "half_life": 2.0,
+   "params": null,
+   "log_loss": 0.6062,
+   "accuracy": 0.666
+  },
+  {
+   "model": "margin",
+   "lookback": 7,
+   "half_life": 2.0,
+   "params": {
+    "alpha": 3.0
+   },
+   "log_loss": 0.6062,
+   "accuracy": 0.6683
+  },
+  {
+   "model": "logistic",
+   "lookback": 7,
+   "half_life": 2.0,
+   "params": {
+    "C": 0.3
+   },
+   "log_loss": 0.6063,
+   "accuracy": 0.6673
+  },
+  {
+   "model": "logistic",
+   "lookback": 7,
+   "half_life": null,
+   "params": {
+    "C": 0.03
+   },
+   "log_loss": 0.6063,
+   "accuracy": 0.668
+  },
+  {
+   "model": "ensemble",
+   "lookback": 4,
+   "half_life": null,
+   "params": null,
+   "log_loss": 0.6064,
+   "accuracy": 0.6675
+  },
+  {
+   "model": "logistic",
+   "lookback": 4,
+   "half_life": 2.0,
+   "params": {
+    "C": 0.03
+   },
+   "log_loss": 0.6064,
+   "accuracy": 0.6657
+  },
+  {
+   "model": "logistic",
+   "lookback": 7,
+   "half_life": null,
+   "params": {
+    "C": 0.3
+   },
+   "log_loss": 0.6064,
+   "accuracy": 0.6683
+  }
+ ],
+ "elo_baseline": {
+  "accuracy": 0.6617128463476071,
+  "log_loss": 0.6095344371610182
+ }
+}

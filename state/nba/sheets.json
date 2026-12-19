@@ -1,0 +1,9784 @@
+{
+"games": {
+"401910145": {
+"home": {
+"record": "9-17",
+"home_rec": "7-8",
+"road_rec": "2-9",
+"ppg": 103.7,
+"opp_ppg": 108.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 3.7
+},
+"streak": "W4",
+"form": [
+{
+"r": "L",
+"s": "103-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "96-90",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "110-99",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "109-86",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "121-109",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "76ers",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 13,
+"elo": 1466,
+"elo_rank": 21
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-6",
+"road_rec": "9-5",
+"ppg": 113.6,
+"opp_ppg": 110.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -2.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "88-102",
+"ha": "H",
+"opp": "Grizzlies",
+"d": "2026-12-06"
+},
+{
+"r": "L",
+"s": "95-129",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "114-121",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "111-120",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "108-100",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Nets",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 6,
+"elo": 1538,
+"elo_rank": 12
+},
+"pre": {
+"teams": {
+"30": {
+"injuries": [
+{
+"name": "Brandon Miller",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Kon Knueppel",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Brandon Miller",
+"value": "19.2"
+},
+{
+"cat": "assists",
+"name": "Coby White",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Moussa Diabate",
+"value": "10.3"
+}
+]
+},
+"22": {
+"injuries": [
+{
+"name": "Yang Hansen",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Jrue Holiday",
+"status": "Out",
+"what": "Shoulder"
+},
+{
+"name": "Damian Lillard",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Vit Krejci",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Shaedon Sharpe",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Deni Avdija",
+"value": "24.0"
+},
+{
+"cat": "assists",
+"name": "Deni Avdija",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Donovan Clingan",
+"value": "11.0"
+}
+]
+}
+},
+"venue": "Spectrum Center, Charlotte"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910146": {
+"home": {
+"record": "16-10",
+"home_rec": "6-5",
+"road_rec": "10-5",
+"ppg": 114.4,
+"opp_ppg": 112.3,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "107-98",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "97-111",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "121-114",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-124",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "122-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Thunder",
+"ha": "H",
+"d": "2026-12-21"
+},
+"conf": "East",
+"conf_rank": 4,
+"elo": 1579,
+"elo_rank": 9
+},
+"away": {
+"record": "14-12",
+"home_rec": "2-8",
+"road_rec": "12-4",
+"ppg": 109.1,
+"opp_ppg": 109.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 6.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "101-106",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "118-100",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "133-101",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "112-130",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "101-97",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Kings",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 7,
+"elo": 1548,
+"elo_rank": 11
+},
+"pre": {
+"teams": {
+"1": {
+"injuries": [
+{
+"name": "Aaron Wiggins",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Mouhamed Gueye",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "CJ McCollum",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Jalen Johnson",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Asa Newell",
+"status": "Out",
+"what": "Toe"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Nickeil Alexander-Walker",
+"value": "20.7"
+},
+{
+"cat": "assists",
+"name": "Jalen Johnson",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Johnson",
+"value": "8.9"
+}
+]
+},
+"19": {
+"injuries": [
+{
+"name": "Wendell Carter Jr.",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Noah Penda",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Jonathan Isaac",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Paolo Banchero",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Franz Wagner",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Franz Wagner",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Franz Wagner",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Wendell Carter Jr.",
+"value": "8.8"
+}
+]
+}
+},
+"venue": "State Farm Arena, Atlanta"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910147": {
+"home": {
+"record": "15-11",
+"home_rec": "9-5",
+"road_rec": "6-6",
+"ppg": 113.2,
+"opp_ppg": 111.8,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "122-129",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-05"
+},
+{
+"r": "W",
+"s": "129-95",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "119-104",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "124-118",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "108-111",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Warriors",
+"ha": "A",
+"d": "2026-12-23"
+},
+"conf": "West",
+"conf_rank": 7,
+"elo": 1497,
+"elo_rank": 17
+},
+"away": {
+"record": "12-15",
+"home_rec": "6-9",
+"road_rec": "6-6",
+"ppg": 115.0,
+"opp_ppg": 118.5,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 1.7
+},
+"streak": "W2",
+"form": [
+{
+"r": "W",
+"s": "106-101",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "115-107",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "120-125",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "131-96",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "111-107",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Heat",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 8,
+"elo": 1440,
+"elo_rank": 23
+},
+"pre": {
+"teams": {
+"6": {
+"injuries": [
+{
+"name": "Jett Howard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Sergio de Larrea",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Tarik Biberovic",
+"status": "Out",
+"what": "Heel"
+},
+{
+"name": "Kyrie Irving",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "P.J. Washington",
+"status": "Out",
+"what": "Finger"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Cooper Flagg",
+"value": "25.8"
+},
+{
+"cat": "assists",
+"name": "Cooper Flagg",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Cooper Flagg",
+"value": "6.8"
+}
+]
+},
+"4": {
+"injuries": [
+{
+"name": "Noa Essengue",
+"status": "Day-To-Day",
+"what": "Neck"
+},
+{
+"name": "Caleb Wilson",
+"status": "Out",
+"what": "Hand"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Norman Powell",
+"value": "21.0"
+},
+{
+"cat": "assists",
+"name": "Josh Giddey",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Smith",
+"value": "7.5"
+}
+]
+}
+},
+"venue": "American Airlines Center, Dallas"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910148": {
+"home": {
+"record": "14-11",
+"home_rec": "5-5",
+"road_rec": "9-6",
+"ppg": 115.5,
+"opp_ppg": 116.2,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -4.4
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "115-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "117-142",
+"ha": "A",
+"opp": "Warriors",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "137-123",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "120-111",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-16"
+},
+{
+"r": "L",
+"s": "115-122",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Clippers",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 9,
+"elo": 1535,
+"elo_rank": 13
+},
+"away": {
+"record": "21-6",
+"home_rec": "9-3",
+"road_rec": "12-3",
+"ppg": 117.8,
+"opp_ppg": 112.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.0
+},
+"streak": "W3",
+"form": [
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "119-120",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "111-103",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "121-118",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-116",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Pacers",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 3,
+"elo": 1642,
+"elo_rank": 4
+},
+"pre": {
+"teams": {
+"7": {
+"injuries": [
+{
+"name": "Derrick Jones Jr.",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Rui Hachimura",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Trevon Brazile",
+"status": "Out",
+"what": "Thumb"
+},
+{
+"name": "Kris Dunn",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jamal Murray",
+"value": "25.9"
+},
+{
+"cat": "assists",
+"name": "Nikola Jokic",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Nikola Jokic",
+"value": "10.4"
+}
+]
+},
+"13": {
+"injuries": [
+{
+"name": "Matisse Thybulle",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Bronny James",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Luka Doncic",
+"value": "36.4"
+},
+{
+"cat": "assists",
+"name": "Luka Doncic",
+"value": "7.8"
+},
+{
+"cat": "rebounds",
+"name": "Walker Kessler",
+"value": "11.0"
+}
+]
+}
+},
+"venue": "Ball Arena, Denver"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910149": {
+"home": {
+"record": "9-18",
+"home_rec": "2-10",
+"road_rec": "7-8",
+"ppg": 110.7,
+"opp_ppg": 116.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.8
+},
+"streak": "L2",
+"form": [
+{
+"r": "W",
+"s": "121-116",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "105-115",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "108-106",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-124",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "97-101",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Trail Blazers",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 14,
+"elo": 1372,
+"elo_rank": 25
+},
+"away": {
+"record": "10-18",
+"home_rec": "5-8",
+"road_rec": "5-10",
+"ppg": 109.0,
+"opp_ppg": 115.5,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "106-105",
+"ha": "H",
+"opp": "Pacers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "90-96",
+"ha": "H",
+"opp": "Hornets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "103-134",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "114-119",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "108-105",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Raptors",
+"ha": "H",
+"d": "2026-12-23"
+},
+"conf": "East",
+"conf_rank": 12,
+"elo": 1336,
+"elo_rank": 28
+},
+"pre": {
+"teams": {
+"17": {
+"injuries": [
+{
+"name": "Egor Demin",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Nolan Traore",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Julius Randle",
+"value": "22.9"
+},
+{
+"cat": "assists",
+"name": "Julius Randle",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Day'Ron Sharpe",
+"value": "8.1"
+}
+]
+},
+"27": {
+"injuries": [
+{
+"name": "Anthony Davis",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Tristan Vukcevic",
+"status": "Out",
+"what": "Hip"
+},
+{
+"name": "Justin Champagnie",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Jamir Watkins",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Anthony Davis",
+"value": "24.8"
+},
+{
+"cat": "assists",
+"name": "Trae Young",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Anthony Davis",
+"value": "11.2"
+}
+]
+}
+},
+"venue": "Barclays Center, Brooklyn"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910150": {
+"home": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 112.0,
+"opp_ppg": 111.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "130-119",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-116",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "99-110",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "93-106",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "115-112",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Wizards",
+"ha": "A",
+"d": "2026-12-23"
+},
+"conf": "East",
+"conf_rank": 11,
+"elo": 1491,
+"elo_rank": 19
+},
+"away": {
+"record": "21-7",
+"home_rec": "14-2",
+"road_rec": "7-5",
+"ppg": 118.5,
+"opp_ppg": 109.5,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 10.9
+},
+"streak": "W2",
+"form": [
+{
+"r": "W",
+"s": "127-113",
+"ha": "A",
+"opp": "Clippers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "107-115",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "107-113",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "122-111",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-104",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "76ers",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 2,
+"elo": 1651,
+"elo_rank": 3
+},
+"pre": {
+"teams": {
+"28": {
+"injuries": [
+{
+"name": "Jamison Battle",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Scottie Barnes",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jakob Poeltl",
+"status": "Day-To-Day",
+"what": "Oblique"
+},
+{
+"name": "Kawhi Leonard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kevin McCullar Jr.",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Scottie Barnes",
+"value": "28.0"
+},
+{
+"cat": "assists",
+"name": "Immanuel Quickley",
+"value": "7.2"
+},
+{
+"cat": "rebounds",
+"name": "Jakob Poeltl",
+"value": "7.2"
+}
+]
+},
+"10": {
+"injuries": [
+{
+"name": "Steven Adams",
+"status": "Day-To-Day",
+"what": "Back"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Alperen Sengun",
+"value": "22.2"
+},
+{
+"cat": "assists",
+"name": "Alperen Sengun",
+"value": "7.4"
+},
+{
+"cat": "rebounds",
+"name": "Alperen Sengun",
+"value": "8.8"
+}
+]
+}
+},
+"venue": "Scotiabank Arena, Toronto"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910151": {
+"home": {
+"record": "19-10",
+"home_rec": "8-7",
+"road_rec": "11-3",
+"ppg": 115.8,
+"opp_ppg": 109.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.2
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "91-109",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "136-103",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "135-129",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "113-106",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "104-131",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pelicans",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 5,
+"elo": 1512,
+"elo_rank": 15
+},
+"away": {
+"record": "13-14",
+"home_rec": "7-8",
+"road_rec": "6-6",
+"ppg": 113.1,
+"opp_ppg": 114.4,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -1.2
+},
+"streak": "W3",
+"form": [
+{
+"r": "L",
+"s": "104-123",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "119-131",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "124-106",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "120-108",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "119-113",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Timberwolves",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 11,
+"elo": 1510,
+"elo_rank": 16
+},
+"pre": {
+"teams": {
+"29": {
+"injuries": [
+{
+"name": "Quinten Post",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Karim Lopez",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Lawson Lovering",
+"status": "Day-To-Day",
+"what": "Toe"
+},
+{
+"name": "Ty Jerome",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Cameron Boozer",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Ty Jerome",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Cam Spencer",
+"value": "5.9"
+},
+{
+"cat": "rebounds",
+"name": "Cedric Coward",
+"value": "8.0"
+}
+]
+},
+"21": {
+"injuries": [
+{
+"name": "Luke Kennard",
+"status": "Out",
+"what": "Back"
+},
+{
+"name": "Collin Gillespie",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Dillon Brooks",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Koa Peat",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Mark Williams",
+"status": "Out",
+"what": "Shoulder"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Devin Booker",
+"value": "25.7"
+},
+{
+"cat": "assists",
+"name": "Devin Booker",
+"value": "5.0"
+},
+{
+"cat": "rebounds",
+"name": "Miles Bridges",
+"value": "6.7"
+}
+]
+}
+},
+"venue": "FedExForum, Memphis"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910152": {
+"home": {
+"record": "11-17",
+"home_rec": "7-8",
+"road_rec": "4-9",
+"ppg": 115.1,
+"opp_ppg": 117.7,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.7
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "89-139",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-116",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "130-112",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-118",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Knicks",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 10,
+"elo": 1494,
+"elo_rank": 18
+},
+"away": {
+"record": "7-22",
+"home_rec": "3-12",
+"road_rec": "4-10",
+"ppg": 110.7,
+"opp_ppg": 117.4,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -5.1
+},
+"streak": "L4",
+"form": [
+{
+"r": "W",
+"s": "120-119",
+"ha": "A",
+"opp": "Lakers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "123-137",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "115-119",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "96-131",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "129-144",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Knicks",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 13,
+"elo": 1346,
+"elo_rank": 26
+},
+"pre": {
+"teams": {
+"5": {
+"injuries": [
+{
+"name": "Nae'Qwan Tomlin",
+"status": "Out",
+"what": "Back"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Donovan Mitchell",
+"value": "25.3"
+},
+{
+"cat": "assists",
+"name": "James Harden",
+"value": "6.5"
+},
+{
+"cat": "rebounds",
+"name": "Jarrett Allen",
+"value": "8.3"
+}
+]
+},
+"26": {
+"injuries": [
+{
+"name": "Darryn Peterson",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Josh Green",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Keyonte George",
+"value": "20.4"
+},
+{
+"cat": "assists",
+"name": "Keyonte George",
+"value": "6.5"
+},
+{
+"cat": "rebounds",
+"name": "Jaxson Hayes",
+"value": "6.3"
+}
+]
+}
+},
+"venue": "Rocket Arena, Cleveland"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910153": {
+"home": {
+"record": "18-9",
+"home_rec": "11-3",
+"road_rec": "7-6",
+"ppg": 118.4,
+"opp_ppg": 116.0,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 5.4
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "139-89",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "104-98",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "125-120",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-113",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "117-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Bulls",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 3,
+"elo": 1577,
+"elo_rank": 10
+},
+"away": {
+"record": "4-22",
+"home_rec": "2-13",
+"road_rec": "2-9",
+"ppg": 106.8,
+"opp_ppg": 118.1,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "102-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "109-106",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-122",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "102-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "123-112",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Magic",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 15,
+"elo": 1296,
+"elo_rank": 30
+},
+"pre": {
+"teams": {
+"14": {
+"injuries": [
+{
+"name": "Andrew Wiggins",
+"status": "Day-To-Day",
+"what": "Personal"
+},
+{
+"name": "Davion Mitchell",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Giannis Antetokounmpo",
+"value": "27.3"
+},
+{
+"cat": "assists",
+"name": "Davion Mitchell",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Giannis Antetokounmpo",
+"value": "13.0"
+}
+]
+},
+"23": {
+"injuries": [
+{
+"name": "Keegan Murray",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Ben Simmons",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Acuff Jr.",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Darius Acuff Jr.",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Domantas Sabonis",
+"value": "13.0"
+}
+]
+}
+},
+"venue": "Kaseya Center, Miami"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910154": {
+"home": {
+"record": "16-10",
+"home_rec": "6-5",
+"road_rec": "10-5",
+"ppg": 114.4,
+"opp_ppg": 112.3,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "107-98",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "97-111",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "121-114",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-124",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "122-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-18"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Pistons",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 4,
+"elo": 1579,
+"elo_rank": 9
+},
+"away": {
+"record": "14-13",
+"home_rec": "8-4",
+"road_rec": "6-9",
+"ppg": 113.0,
+"opp_ppg": 110.7,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": 0.0
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "123-104",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-110",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-121",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pistons",
+"ha": "H",
+"d": "2026-12-23"
+},
+"conf": "West",
+"conf_rank": 8,
+"elo": 1580,
+"elo_rank": 8
+},
+"pre": {
+"teams": {
+"1": {
+"injuries": [
+{
+"name": "Aaron Wiggins",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Mouhamed Gueye",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "CJ McCollum",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Jalen Johnson",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Asa Newell",
+"status": "Out",
+"what": "Toe"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Nickeil Alexander-Walker",
+"value": "20.7"
+},
+{
+"cat": "assists",
+"name": "Jalen Johnson",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Johnson",
+"value": "8.9"
+}
+]
+},
+"25": {
+"injuries": [
+{
+"name": "Alex Caruso",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Jaylin Williams",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Ajay Mitchell",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jalen Williams",
+"status": "Out",
+"what": "Leg"
+},
+{
+"name": "Thomas Sorber",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Shai Gilgeous-Alexander",
+"value": "30.7"
+},
+{
+"cat": "assists",
+"name": "Shai Gilgeous-Alexander",
+"value": "5.2"
+},
+{
+"cat": "rebounds",
+"name": "Isaiah Hartenstein",
+"value": "10.9"
+}
+]
+}
+},
+"venue": "State Farm Arena, Atlanta"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910155": {
+"home": {
+"record": "8-21",
+"home_rec": "4-12",
+"road_rec": "4-9",
+"ppg": 114.2,
+"opp_ppg": 119.9,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -1.4
+},
+"streak": "L3",
+"form": [
+{
+"r": "L",
+"s": "116-121",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-110",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "103-111",
+"ha": "A",
+"opp": "Lakers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "113-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-123",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Grizzlies",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 12,
+"elo": 1339,
+"elo_rank": 27
+},
+"away": {
+"record": "23-7",
+"home_rec": "11-4",
+"road_rec": "12-3",
+"ppg": 115.4,
+"opp_ppg": 106.2,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "84-94",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "111-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-14"
+},
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "106-93",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "107-111",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Bucks",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 1,
+"elo": 1706,
+"elo_rank": 1
+},
+"pre": {
+"teams": {
+"3": {
+"injuries": [
+{
+"name": "Bryce McGowens",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Bennedict Mathurin",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Karlo Matkovic",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "AJ Johnson",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Zion Williamson",
+"value": "23.2"
+},
+{
+"cat": "assists",
+"name": "Jeremiah Fears",
+"value": "5.4"
+},
+{
+"cat": "rebounds",
+"name": "Derik Queen",
+"value": "7.0"
+}
+]
+},
+"24": {
+"injuries": [
+{
+"name": "Jayden Quaintance",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "De'Aaron Fox",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Keldon Johnson",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Victor Wembanyama",
+"value": "32.0"
+},
+{
+"cat": "assists",
+"name": "Stephon Castle",
+"value": "6.9"
+},
+{
+"cat": "rebounds",
+"name": "Victor Wembanyama",
+"value": "12.6"
+}
+]
+}
+},
+"venue": "Smoothie King Center, New Orleans"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910156": {
+"home": {
+"record": "21-8",
+"home_rec": "11-2",
+"road_rec": "10-6",
+"ppg": 113.0,
+"opp_ppg": 103.4,
+"l10": {
+"w": 9,
+"l": 1,
+"margin": 10.8
+},
+"streak": "W9",
+"form": [
+{
+"r": "W",
+"s": "94-84",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "115-105",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "134-103",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "119-114",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "144-129",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Trail Blazers",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 1,
+"elo": 1701,
+"elo_rank": 2
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-7",
+"road_rec": "9-4",
+"ppg": 110.9,
+"opp_ppg": 106.9,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "110-93",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "108-122",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-108",
+"ha": "H",
+"opp": "Nets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "108-120",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "118-109",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Thunder",
+"ha": "A",
+"d": "2026-12-23"
+},
+"conf": "East",
+"conf_rank": 5,
+"elo": 1595,
+"elo_rank": 7
+},
+"pre": {
+"teams": {
+"2": {
+"injuries": [
+{
+"name": "Baylor Scheierman",
+"status": "Day-To-Day",
+"what": "Rest"
+},
+{
+"name": "Neemias Queta",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jayson Tatum",
+"value": "27.4"
+},
+{
+"cat": "assists",
+"name": "Jayson Tatum",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Neemias Queta",
+"value": "7.3"
+}
+]
+},
+"8": {
+"injuries": [
+{
+"name": "Jalen Duren",
+"status": "Day-To-Day",
+"what": "Hamstring"
+},
+{
+"name": "Javonte Green",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Paul Reed",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Cade Cunningham",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Taurean Prince",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Duncan Robinson",
+"value": "15.4"
+},
+{
+"cat": "assists",
+"name": "Ausar Thompson",
+"value": "5.5"
+},
+{
+"cat": "rebounds",
+"name": "Ausar Thompson",
+"value": "8.6"
+}
+]
+}
+},
+"venue": "TD Garden, Boston"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910157": {
+"home": {
+"record": "5-24",
+"home_rec": "4-11",
+"road_rec": "1-13",
+"ppg": 110.1,
+"opp_ppg": 120.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.2
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "119-130",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "103-136",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-12"
+},
+{
+"r": "L",
+"s": "104-119",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "111-122",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "113-119",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Spurs",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 15,
+"elo": 1319,
+"elo_rank": 29
+},
+"away": {
+"record": "14-13",
+"home_rec": "10-2",
+"road_rec": "4-11",
+"ppg": 113.1,
+"opp_ppg": 113.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.1
+},
+"streak": "L3",
+"form": [
+{
+"r": "W",
+"s": "142-117",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-106",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "129-135",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-129",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-115",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Mavericks",
+"ha": "H",
+"d": "2026-12-23"
+},
+"conf": "West",
+"conf_rank": 10,
+"elo": 1477,
+"elo_rank": 20
+},
+"pre": {
+"teams": {
+"15": {
+"injuries": [
+{
+"name": "Tyler Herro",
+"status": "Day-To-Day",
+"what": "Foot"
+},
+{
+"name": "Nate Ament",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Caris LeVert",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jaime Jaquez Jr.",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Myles Turner",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyler Herro",
+"value": "20.9"
+},
+{
+"cat": "assists",
+"name": "Tyler Herro",
+"value": "4.6"
+},
+{
+"cat": "rebounds",
+"name": "Kel'el Ware",
+"value": "7.8"
+}
+]
+},
+"9": {
+"injuries": [
+{
+"name": "De'Anthony Melton",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Draymond Green",
+"status": "Day-To-Day",
+"what": "Abdomen"
+},
+{
+"name": "Moses Moody",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Jimmy Butler III",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kristaps Porzingis",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Yaxel Lendeborg",
+"value": "18.6"
+},
+{
+"cat": "assists",
+"name": "Draymond Green",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Yaxel Lendeborg",
+"value": "7.3"
+}
+]
+}
+},
+"venue": "Fiserv Forum, Milwaukee"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910158": {
+"home": {
+"record": "5-21",
+"home_rec": "4-7",
+"road_rec": "1-14",
+"ppg": 108.3,
+"opp_ppg": 115.1,
+"l10": {
+"w": 1,
+"l": 9,
+"margin": -6.7
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "104-105",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "113-127",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-111",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "86-109",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "106-117",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Nuggets",
+"ha": "H",
+"d": "2026-12-22"
+},
+"conf": "West",
+"conf_rank": 14,
+"elo": 1402,
+"elo_rank": 24
+},
+"away": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 113.4,
+"opp_ppg": 113.6,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 6.1
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "138-110",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-08"
+},
+{
+"r": "L",
+"s": "105-106",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-108",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "129-106",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "100-108",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-18"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Lakers",
+"ha": "A",
+"d": "2026-12-22"
+},
+"conf": "East",
+"conf_rank": 9,
+"elo": 1454,
+"elo_rank": 22
+},
+"pre": {
+"teams": {
+"12": {
+"injuries": [
+{
+"name": "Zeke Nnaji",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Aaron Gordon",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Brandon Ingram",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Isaiah Jackson",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Bradley Beal",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Garland",
+"value": "19.6"
+},
+{
+"cat": "assists",
+"name": "Darius Garland",
+"value": "6.7"
+},
+{
+"cat": "rebounds",
+"name": "Brook Lopez",
+"value": "5.0"
+}
+]
+},
+"11": {
+"injuries": [
+{
+"name": "Tyrese Haliburton",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Johnny Furphy",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Quenton Jackson",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Ben Sheppard",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Pascal Siakam",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Andrew Nembhard",
+"value": "7.4"
+},
+{
+"cat": "rebounds",
+"name": "Ivica Zubac",
+"value": "10.2"
+}
+]
+}
+},
+"venue": "Intuit Dome, Inglewood"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910159": {
+"home": {
+"record": "9-17",
+"home_rec": "7-8",
+"road_rec": "2-9",
+"ppg": 103.7,
+"opp_ppg": 108.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 3.7
+},
+"streak": "W4",
+"form": [
+{
+"r": "L",
+"s": "103-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "96-90",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "110-99",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "109-86",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "121-109",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Magic",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 13,
+"elo": 1466,
+"elo_rank": 21
+},
+"away": {
+"record": "19-9",
+"home_rec": "11-5",
+"road_rec": "8-4",
+"ppg": 111.2,
+"opp_ppg": 112.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -5.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "98-107",
+"ha": "A",
+"opp": "Hawks",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "93-110",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "100-118",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "101-133",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "111-108",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-18"
+}
+],
+"rest": 4,
+"b2b": false,
+"next": {
+"opp": "Rockets",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 2,
+"elo": 1524,
+"elo_rank": 14
+},
+"pre": {
+"teams": {
+"30": {
+"injuries": [
+{
+"name": "Brandon Miller",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Kon Knueppel",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Brandon Miller",
+"value": "19.2"
+},
+{
+"cat": "assists",
+"name": "Coby White",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Moussa Diabate",
+"value": "10.3"
+}
+]
+},
+"20": {
+"injuries": [
+{
+"name": "Jabari Walker",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Ariel Hukporti",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyrese Maxey",
+"value": "24.5"
+},
+{
+"cat": "assists",
+"name": "LeBron James",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Joel Embiid",
+"value": "8.8"
+}
+]
+}
+},
+"venue": "Spectrum Center, Charlotte"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910160": {
+"home": {
+"record": "11-17",
+"home_rec": "7-8",
+"road_rec": "4-9",
+"ppg": 115.1,
+"opp_ppg": 117.7,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.7
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "89-139",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-116",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "130-112",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-118",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Wizards",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 10,
+"elo": 1494,
+"elo_rank": 18
+},
+"away": {
+"record": "15-13",
+"home_rec": "7-6",
+"road_rec": "8-7",
+"ppg": 109.4,
+"opp_ppg": 106.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "114-103",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "98-104",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-107",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "114-113",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "105-108",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-19"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Jazz",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 6,
+"elo": 1618,
+"elo_rank": 5
+},
+"pre": {
+"teams": {
+"5": {
+"injuries": [
+{
+"name": "Nae'Qwan Tomlin",
+"status": "Out",
+"what": "Back"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Donovan Mitchell",
+"value": "25.3"
+},
+{
+"cat": "assists",
+"name": "James Harden",
+"value": "6.5"
+},
+{
+"cat": "rebounds",
+"name": "Jarrett Allen",
+"value": "8.3"
+}
+]
+},
+"18": {
+"injuries": [
+{
+"name": "Landry Shamet",
+"status": "Day-To-Day",
+"what": "Calf"
+},
+{
+"name": "Mohamed Diawara",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Miles McBride",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Jordan Clarkson",
+"status": "Out",
+"what": "Foot"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jalen Brunson",
+"value": "25.4"
+},
+{
+"cat": "assists",
+"name": "Jalen Brunson",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Karl-Anthony Towns",
+"value": "13.2"
+}
+]
+}
+},
+"venue": "Rocket Arena, Cleveland"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910161": {
+"home": {
+"record": "14-12",
+"home_rec": "2-8",
+"road_rec": "12-4",
+"ppg": 109.1,
+"opp_ppg": 109.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 6.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "101-106",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "118-100",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "133-101",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "112-130",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "101-97",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Hornets",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 7,
+"elo": 1548,
+"elo_rank": 11
+},
+"away": {
+"record": "4-22",
+"home_rec": "2-13",
+"road_rec": "2-9",
+"ppg": 106.8,
+"opp_ppg": 118.1,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "102-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "109-106",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-122",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "102-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "123-112",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Mavericks",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 15,
+"elo": 1296,
+"elo_rank": 30
+},
+"pre": {
+"teams": {
+"19": {
+"injuries": [
+{
+"name": "Wendell Carter Jr.",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Noah Penda",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Jonathan Isaac",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Paolo Banchero",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Franz Wagner",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Franz Wagner",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Franz Wagner",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Wendell Carter Jr.",
+"value": "8.8"
+}
+]
+},
+"23": {
+"injuries": [
+{
+"name": "Keegan Murray",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Ben Simmons",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Acuff Jr.",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Darius Acuff Jr.",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Domantas Sabonis",
+"value": "13.0"
+}
+]
+}
+},
+"venue": "Kia Center, Orlando"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910162": {
+"home": {
+"record": "9-18",
+"home_rec": "2-10",
+"road_rec": "7-8",
+"ppg": 110.7,
+"opp_ppg": 116.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.8
+},
+"streak": "L2",
+"form": [
+{
+"r": "W",
+"s": "121-116",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "105-115",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "108-106",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-124",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "97-101",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Spurs",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 14,
+"elo": 1372,
+"elo_rank": 25
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-6",
+"road_rec": "9-5",
+"ppg": 113.6,
+"opp_ppg": 110.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -2.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "88-102",
+"ha": "H",
+"opp": "Grizzlies",
+"d": "2026-12-06"
+},
+{
+"r": "L",
+"s": "95-129",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "114-121",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "111-120",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "108-100",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Celtics",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 6,
+"elo": 1538,
+"elo_rank": 12
+},
+"pre": {
+"teams": {
+"17": {
+"injuries": [
+{
+"name": "Egor Demin",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Nolan Traore",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Julius Randle",
+"value": "22.9"
+},
+{
+"cat": "assists",
+"name": "Julius Randle",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Day'Ron Sharpe",
+"value": "8.1"
+}
+]
+},
+"22": {
+"injuries": [
+{
+"name": "Yang Hansen",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Jrue Holiday",
+"status": "Out",
+"what": "Shoulder"
+},
+{
+"name": "Damian Lillard",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Vit Krejci",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Shaedon Sharpe",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Deni Avdija",
+"value": "24.0"
+},
+{
+"cat": "assists",
+"name": "Deni Avdija",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Donovan Clingan",
+"value": "11.0"
+}
+]
+}
+},
+"venue": "Barclays Center, Brooklyn"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910163": {
+"home": {
+"record": "18-9",
+"home_rec": "11-3",
+"road_rec": "7-6",
+"ppg": 118.4,
+"opp_ppg": 116.0,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 5.4
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "139-89",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "104-98",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "125-120",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-113",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "117-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Bulls",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 3,
+"elo": 1577,
+"elo_rank": 10
+},
+"away": {
+"record": "12-15",
+"home_rec": "6-9",
+"road_rec": "6-6",
+"ppg": 115.0,
+"opp_ppg": 118.5,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 1.7
+},
+"streak": "W2",
+"form": [
+{
+"r": "W",
+"s": "106-101",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "115-107",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "120-125",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "131-96",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "111-107",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Heat",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 8,
+"elo": 1440,
+"elo_rank": 23
+},
+"pre": {
+"teams": {
+"14": {
+"injuries": [
+{
+"name": "Andrew Wiggins",
+"status": "Day-To-Day",
+"what": "Personal"
+},
+{
+"name": "Davion Mitchell",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Giannis Antetokounmpo",
+"value": "27.3"
+},
+{
+"cat": "assists",
+"name": "Davion Mitchell",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Giannis Antetokounmpo",
+"value": "13.0"
+}
+]
+},
+"4": {
+"injuries": [
+{
+"name": "Noa Essengue",
+"status": "Day-To-Day",
+"what": "Neck"
+},
+{
+"name": "Caleb Wilson",
+"status": "Out",
+"what": "Hand"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Norman Powell",
+"value": "21.0"
+},
+{
+"cat": "assists",
+"name": "Josh Giddey",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Smith",
+"value": "7.5"
+}
+]
+}
+},
+"venue": "Kaseya Center, Miami"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910164": {
+"home": {
+"record": "20-9",
+"home_rec": "10-6",
+"road_rec": "10-3",
+"ppg": 116.0,
+"opp_ppg": 108.5,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 2.0
+},
+"streak": "L2",
+"form": [
+{
+"r": "L",
+"s": "106-109",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "131-119",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "119-115",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-121",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "116-131",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-19"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Bucks",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 4,
+"elo": 1608,
+"elo_rank": 6
+},
+"away": {
+"record": "13-14",
+"home_rec": "7-8",
+"road_rec": "6-6",
+"ppg": 113.1,
+"opp_ppg": 114.4,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -1.2
+},
+"streak": "W3",
+"form": [
+{
+"r": "L",
+"s": "104-123",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "119-131",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "124-106",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "120-108",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "119-113",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Pacers",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 11,
+"elo": 1510,
+"elo_rank": 16
+},
+"pre": {
+"teams": {
+"16": {
+"injuries": [
+{
+"name": "Terrence Shannon Jr.",
+"status": "Out",
+"what": "Wrist"
+},
+{
+"name": "Joan Beringer",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Donte DiVincenzo",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Anthony Edwards",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "LaMelo Ball",
+"value": "18.5"
+},
+{
+"cat": "assists",
+"name": "LaMelo Ball",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Rudy Gobert",
+"value": "10.0"
+}
+]
+},
+"21": {
+"injuries": [
+{
+"name": "Luke Kennard",
+"status": "Out",
+"what": "Back"
+},
+{
+"name": "Collin Gillespie",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Dillon Brooks",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Koa Peat",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Mark Williams",
+"status": "Out",
+"what": "Shoulder"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Devin Booker",
+"value": "25.7"
+},
+{
+"cat": "assists",
+"name": "Devin Booker",
+"value": "5.0"
+},
+{
+"cat": "rebounds",
+"name": "Miles Bridges",
+"value": "6.7"
+}
+]
+}
+},
+"venue": "Target Center, Minneapolis"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910165": {
+"home": {
+"record": "8-21",
+"home_rec": "4-12",
+"road_rec": "4-9",
+"ppg": 114.2,
+"opp_ppg": 119.9,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -1.4
+},
+"streak": "L3",
+"form": [
+{
+"r": "L",
+"s": "116-121",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-110",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "103-111",
+"ha": "A",
+"opp": "Lakers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "113-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-123",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Thunder",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 12,
+"elo": 1339,
+"elo_rank": 27
+},
+"away": {
+"record": "19-10",
+"home_rec": "8-7",
+"road_rec": "11-3",
+"ppg": 115.8,
+"opp_ppg": 109.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.2
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "91-109",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "136-103",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "135-129",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "113-106",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "104-131",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Raptors",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 5,
+"elo": 1512,
+"elo_rank": 15
+},
+"pre": {
+"teams": {
+"3": {
+"injuries": [
+{
+"name": "Bryce McGowens",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Bennedict Mathurin",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Karlo Matkovic",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "AJ Johnson",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Zion Williamson",
+"value": "23.2"
+},
+{
+"cat": "assists",
+"name": "Jeremiah Fears",
+"value": "5.4"
+},
+{
+"cat": "rebounds",
+"name": "Derik Queen",
+"value": "7.0"
+}
+]
+},
+"29": {
+"injuries": [
+{
+"name": "Quinten Post",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Karim Lopez",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Lawson Lovering",
+"status": "Day-To-Day",
+"what": "Toe"
+},
+{
+"name": "Ty Jerome",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Cameron Boozer",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Ty Jerome",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Cam Spencer",
+"value": "5.9"
+},
+{
+"cat": "rebounds",
+"name": "Cedric Coward",
+"value": "8.0"
+}
+]
+}
+},
+"venue": "Smoothie King Center, New Orleans"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910166": {
+"home": {
+"record": "23-7",
+"home_rec": "11-4",
+"road_rec": "12-3",
+"ppg": 115.4,
+"opp_ppg": 106.2,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "84-94",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "111-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-14"
+},
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "106-93",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "107-111",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Nets",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 1,
+"elo": 1706,
+"elo_rank": 1
+},
+"away": {
+"record": "5-24",
+"home_rec": "4-11",
+"road_rec": "1-13",
+"ppg": 110.1,
+"opp_ppg": 120.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.2
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "119-130",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "103-136",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-12"
+},
+{
+"r": "L",
+"s": "104-119",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "111-122",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "113-119",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Timberwolves",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 15,
+"elo": 1319,
+"elo_rank": 29
+},
+"pre": {
+"teams": {
+"24": {
+"injuries": [
+{
+"name": "Jayden Quaintance",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "De'Aaron Fox",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Keldon Johnson",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Victor Wembanyama",
+"value": "32.0"
+},
+{
+"cat": "assists",
+"name": "Stephon Castle",
+"value": "6.9"
+},
+{
+"cat": "rebounds",
+"name": "Victor Wembanyama",
+"value": "12.6"
+}
+]
+},
+"15": {
+"injuries": [
+{
+"name": "Tyler Herro",
+"status": "Day-To-Day",
+"what": "Foot"
+},
+{
+"name": "Nate Ament",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Caris LeVert",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jaime Jaquez Jr.",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Myles Turner",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyler Herro",
+"value": "20.9"
+},
+{
+"cat": "assists",
+"name": "Tyler Herro",
+"value": "4.6"
+},
+{
+"cat": "rebounds",
+"name": "Kel'el Ware",
+"value": "7.8"
+}
+]
+}
+},
+"venue": "Frost Bank Center, San Antonio"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910167": {
+"home": {
+"record": "21-6",
+"home_rec": "9-3",
+"road_rec": "12-3",
+"ppg": 117.8,
+"opp_ppg": 112.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.0
+},
+"streak": "W3",
+"form": [
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "119-120",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "111-103",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "121-118",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-116",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Nuggets",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 3,
+"elo": 1642,
+"elo_rank": 4
+},
+"away": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 113.4,
+"opp_ppg": 113.6,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 6.1
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "138-110",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-08"
+},
+{
+"r": "L",
+"s": "105-106",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-108",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "129-106",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "100-108",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-18"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Suns",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 9,
+"elo": 1454,
+"elo_rank": 22
+},
+"pre": {
+"teams": {
+"13": {
+"injuries": [
+{
+"name": "Matisse Thybulle",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Bronny James",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Luka Doncic",
+"value": "36.4"
+},
+{
+"cat": "assists",
+"name": "Luka Doncic",
+"value": "7.8"
+},
+{
+"cat": "rebounds",
+"name": "Walker Kessler",
+"value": "11.0"
+}
+]
+},
+"11": {
+"injuries": [
+{
+"name": "Tyrese Haliburton",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Johnny Furphy",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Quenton Jackson",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Ben Sheppard",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Pascal Siakam",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Andrew Nembhard",
+"value": "7.4"
+},
+{
+"cat": "rebounds",
+"name": "Ivica Zubac",
+"value": "10.2"
+}
+]
+}
+},
+"venue": "crypto.com Arena, Los Angeles"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910168": {
+"home": {
+"record": "5-21",
+"home_rec": "4-7",
+"road_rec": "1-14",
+"ppg": 108.3,
+"opp_ppg": 115.1,
+"l10": {
+"w": 1,
+"l": 9,
+"margin": -6.7
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "104-105",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "113-127",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-111",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "86-109",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "106-117",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Warriors",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 14,
+"elo": 1402,
+"elo_rank": 24
+},
+"away": {
+"record": "14-11",
+"home_rec": "5-5",
+"road_rec": "9-6",
+"ppg": 115.5,
+"opp_ppg": 116.2,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -4.4
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "115-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "117-142",
+"ha": "A",
+"opp": "Warriors",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "137-123",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "120-111",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-16"
+},
+{
+"r": "L",
+"s": "115-122",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Lakers",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 9,
+"elo": 1535,
+"elo_rank": 13
+},
+"pre": {
+"teams": {
+"12": {
+"injuries": [
+{
+"name": "Zeke Nnaji",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Aaron Gordon",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Brandon Ingram",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Isaiah Jackson",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Bradley Beal",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Garland",
+"value": "19.6"
+},
+{
+"cat": "assists",
+"name": "Darius Garland",
+"value": "6.7"
+},
+{
+"cat": "rebounds",
+"name": "Brook Lopez",
+"value": "5.0"
+}
+]
+},
+"7": {
+"injuries": [
+{
+"name": "Derrick Jones Jr.",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Rui Hachimura",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Trevon Brazile",
+"status": "Out",
+"what": "Thumb"
+},
+{
+"name": "Kris Dunn",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jamal Murray",
+"value": "25.9"
+},
+{
+"cat": "assists",
+"name": "Nikola Jokic",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Nikola Jokic",
+"value": "10.4"
+}
+]
+}
+},
+"venue": "Intuit Dome, Inglewood"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910169": {
+"home": {
+"record": "10-18",
+"home_rec": "5-8",
+"road_rec": "5-10",
+"ppg": 109.0,
+"opp_ppg": 115.5,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "106-105",
+"ha": "H",
+"opp": "Pacers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "90-96",
+"ha": "H",
+"opp": "Hornets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "103-134",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "114-119",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "108-105",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Cavaliers",
+"ha": "H",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 12,
+"elo": 1336,
+"elo_rank": 28
+},
+"away": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 112.0,
+"opp_ppg": 111.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "130-119",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-116",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "99-110",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "93-106",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "115-112",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Grizzlies",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 11,
+"elo": 1491,
+"elo_rank": 19
+},
+"pre": {
+"teams": {
+"27": {
+"injuries": [
+{
+"name": "Anthony Davis",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Tristan Vukcevic",
+"status": "Out",
+"what": "Hip"
+},
+{
+"name": "Justin Champagnie",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Jamir Watkins",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Anthony Davis",
+"value": "24.8"
+},
+{
+"cat": "assists",
+"name": "Trae Young",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Anthony Davis",
+"value": "11.2"
+}
+]
+},
+"28": {
+"injuries": [
+{
+"name": "Jamison Battle",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Scottie Barnes",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jakob Poeltl",
+"status": "Day-To-Day",
+"what": "Oblique"
+},
+{
+"name": "Kawhi Leonard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kevin McCullar Jr.",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Scottie Barnes",
+"value": "28.0"
+},
+{
+"cat": "assists",
+"name": "Immanuel Quickley",
+"value": "7.2"
+},
+{
+"cat": "rebounds",
+"name": "Jakob Poeltl",
+"value": "7.2"
+}
+]
+}
+},
+"venue": "Capital One Arena, Washington"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910170": {
+"home": {
+"record": "14-13",
+"home_rec": "8-4",
+"road_rec": "6-9",
+"ppg": 113.0,
+"opp_ppg": 110.7,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": 0.0
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "123-104",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-110",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-121",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pelicans",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 8,
+"elo": 1580,
+"elo_rank": 8
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-7",
+"road_rec": "9-4",
+"ppg": 110.9,
+"opp_ppg": 106.9,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "110-93",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "108-122",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-108",
+"ha": "H",
+"opp": "Nets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "108-120",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "118-109",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Hawks",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "East",
+"conf_rank": 5,
+"elo": 1595,
+"elo_rank": 7
+},
+"pre": {
+"teams": {
+"25": {
+"injuries": [
+{
+"name": "Alex Caruso",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Jaylin Williams",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Ajay Mitchell",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jalen Williams",
+"status": "Out",
+"what": "Leg"
+},
+{
+"name": "Thomas Sorber",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Shai Gilgeous-Alexander",
+"value": "30.7"
+},
+{
+"cat": "assists",
+"name": "Shai Gilgeous-Alexander",
+"value": "5.2"
+},
+{
+"cat": "rebounds",
+"name": "Isaiah Hartenstein",
+"value": "10.9"
+}
+]
+},
+"8": {
+"injuries": [
+{
+"name": "Jalen Duren",
+"status": "Day-To-Day",
+"what": "Hamstring"
+},
+{
+"name": "Javonte Green",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Paul Reed",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Cade Cunningham",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Taurean Prince",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Duncan Robinson",
+"value": "15.4"
+},
+{
+"cat": "assists",
+"name": "Ausar Thompson",
+"value": "5.5"
+},
+{
+"cat": "rebounds",
+"name": "Ausar Thompson",
+"value": "8.6"
+}
+]
+}
+},
+"venue": "Paycom Center, Oklahoma City"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910171": {
+"home": {
+"record": "14-13",
+"home_rec": "10-2",
+"road_rec": "4-11",
+"ppg": 113.1,
+"opp_ppg": 113.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.1
+},
+"streak": "L3",
+"form": [
+{
+"r": "W",
+"s": "142-117",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-106",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "129-135",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-129",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-115",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Clippers",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 10,
+"elo": 1477,
+"elo_rank": 20
+},
+"away": {
+"record": "15-11",
+"home_rec": "9-5",
+"road_rec": "6-6",
+"ppg": 113.2,
+"opp_ppg": 111.8,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "122-129",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-05"
+},
+{
+"r": "W",
+"s": "129-95",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "119-104",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "124-118",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "108-111",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-18"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Kings",
+"ha": "A",
+"d": "2026-12-24"
+},
+"conf": "West",
+"conf_rank": 7,
+"elo": 1497,
+"elo_rank": 17
+},
+"pre": {
+"teams": {
+"9": {
+"injuries": [
+{
+"name": "De'Anthony Melton",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Draymond Green",
+"status": "Day-To-Day",
+"what": "Abdomen"
+},
+{
+"name": "Moses Moody",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Jimmy Butler III",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kristaps Porzingis",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Yaxel Lendeborg",
+"value": "18.6"
+},
+{
+"cat": "assists",
+"name": "Draymond Green",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Yaxel Lendeborg",
+"value": "7.3"
+}
+]
+},
+"6": {
+"injuries": [
+{
+"name": "Jett Howard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Sergio de Larrea",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Tarik Biberovic",
+"status": "Out",
+"what": "Heel"
+},
+{
+"name": "Kyrie Irving",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "P.J. Washington",
+"status": "Out",
+"what": "Finger"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Cooper Flagg",
+"value": "25.8"
+},
+{
+"cat": "assists",
+"name": "Cooper Flagg",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Cooper Flagg",
+"value": "6.8"
+}
+]
+}
+},
+"venue": "Chase Center, San Francisco"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910172": {
+"home": {
+"record": "16-10",
+"home_rec": "6-5",
+"road_rec": "10-5",
+"ppg": 114.4,
+"opp_ppg": 112.3,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "107-98",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "97-111",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "121-114",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-124",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "122-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-18"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Hornets",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "East",
+"conf_rank": 4,
+"elo": 1579,
+"elo_rank": 9
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-7",
+"road_rec": "9-4",
+"ppg": 110.9,
+"opp_ppg": 106.9,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.3
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "110-93",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "108-122",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "106-108",
+"ha": "H",
+"opp": "Nets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "108-120",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "118-109",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Bulls",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 5,
+"elo": 1595,
+"elo_rank": 7
+},
+"pre": {
+"teams": {
+"1": {
+"injuries": [
+{
+"name": "Aaron Wiggins",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Mouhamed Gueye",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "CJ McCollum",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Jalen Johnson",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Asa Newell",
+"status": "Out",
+"what": "Toe"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Nickeil Alexander-Walker",
+"value": "20.7"
+},
+{
+"cat": "assists",
+"name": "Jalen Johnson",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Johnson",
+"value": "8.9"
+}
+]
+},
+"8": {
+"injuries": [
+{
+"name": "Jalen Duren",
+"status": "Day-To-Day",
+"what": "Hamstring"
+},
+{
+"name": "Javonte Green",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Paul Reed",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Cade Cunningham",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Taurean Prince",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Duncan Robinson",
+"value": "15.4"
+},
+{
+"cat": "assists",
+"name": "Ausar Thompson",
+"value": "5.5"
+},
+{
+"cat": "rebounds",
+"name": "Ausar Thompson",
+"value": "8.6"
+}
+]
+}
+},
+"venue": "State Farm Arena, Atlanta"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910173": {
+"home": {
+"record": "14-12",
+"home_rec": "2-8",
+"road_rec": "12-4",
+"ppg": 109.1,
+"opp_ppg": 109.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 6.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "101-106",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "118-100",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "133-101",
+"ha": "H",
+"opp": "76ers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "112-130",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "101-97",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Raptors",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 7,
+"elo": 1548,
+"elo_rank": 11
+},
+"away": {
+"record": "9-17",
+"home_rec": "7-8",
+"road_rec": "2-9",
+"ppg": 103.7,
+"opp_ppg": 108.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 3.7
+},
+"streak": "W4",
+"form": [
+{
+"r": "L",
+"s": "103-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "96-90",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "110-99",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "109-86",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "121-109",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Hawks",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "East",
+"conf_rank": 13,
+"elo": 1466,
+"elo_rank": 21
+},
+"pre": {
+"teams": {
+"19": {
+"injuries": [
+{
+"name": "Wendell Carter Jr.",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Noah Penda",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Jonathan Isaac",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Paolo Banchero",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Franz Wagner",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Franz Wagner",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Franz Wagner",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Wendell Carter Jr.",
+"value": "8.8"
+}
+]
+},
+"30": {
+"injuries": [
+{
+"name": "Brandon Miller",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Kon Knueppel",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Brandon Miller",
+"value": "19.2"
+},
+{
+"cat": "assists",
+"name": "Coby White",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Moussa Diabate",
+"value": "10.3"
+}
+]
+}
+},
+"venue": "Kia Center, Orlando"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910174": {
+"home": {
+"record": "10-18",
+"home_rec": "5-8",
+"road_rec": "5-10",
+"ppg": 109.0,
+"opp_ppg": 115.5,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "106-105",
+"ha": "H",
+"opp": "Pacers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "90-96",
+"ha": "H",
+"opp": "Hornets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "103-134",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "114-119",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "108-105",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Trail Blazers",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "East",
+"conf_rank": 12,
+"elo": 1336,
+"elo_rank": 28
+},
+"away": {
+"record": "11-17",
+"home_rec": "7-8",
+"road_rec": "4-9",
+"ppg": 115.1,
+"opp_ppg": 117.7,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.7
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "89-139",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-116",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "130-112",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-118",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Wizards",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 10,
+"elo": 1494,
+"elo_rank": 18
+},
+"pre": {
+"teams": {
+"27": {
+"injuries": [
+{
+"name": "Anthony Davis",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Tristan Vukcevic",
+"status": "Out",
+"what": "Hip"
+},
+{
+"name": "Justin Champagnie",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Jamir Watkins",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Anthony Davis",
+"value": "24.8"
+},
+{
+"cat": "assists",
+"name": "Trae Young",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Anthony Davis",
+"value": "11.2"
+}
+]
+},
+"5": {
+"injuries": [
+{
+"name": "Nae'Qwan Tomlin",
+"status": "Out",
+"what": "Back"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Donovan Mitchell",
+"value": "25.3"
+},
+{
+"cat": "assists",
+"name": "James Harden",
+"value": "6.5"
+},
+{
+"cat": "rebounds",
+"name": "Jarrett Allen",
+"value": "8.3"
+}
+]
+}
+},
+"venue": "Capital One Arena, Washington"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910175": {
+"home": {
+"record": "21-8",
+"home_rec": "11-2",
+"road_rec": "10-6",
+"ppg": 113.0,
+"opp_ppg": 103.4,
+"l10": {
+"w": 9,
+"l": 1,
+"margin": 10.8
+},
+"streak": "W9",
+"form": [
+{
+"r": "W",
+"s": "94-84",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "115-105",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "134-103",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "119-114",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "144-129",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-19"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Heat",
+"ha": "H",
+"d": "2026-12-25"
+},
+"conf": "East",
+"conf_rank": 1,
+"elo": 1701,
+"elo_rank": 2
+},
+"away": {
+"record": "16-11",
+"home_rec": "7-6",
+"road_rec": "9-5",
+"ppg": 113.6,
+"opp_ppg": 110.5,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -2.6
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "88-102",
+"ha": "H",
+"opp": "Grizzlies",
+"d": "2026-12-06"
+},
+{
+"r": "L",
+"s": "95-129",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "114-121",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "111-120",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "108-100",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Wizards",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 6,
+"elo": 1538,
+"elo_rank": 12
+},
+"pre": {
+"teams": {
+"2": {
+"injuries": [
+{
+"name": "Baylor Scheierman",
+"status": "Day-To-Day",
+"what": "Rest"
+},
+{
+"name": "Neemias Queta",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jayson Tatum",
+"value": "27.4"
+},
+{
+"cat": "assists",
+"name": "Jayson Tatum",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Neemias Queta",
+"value": "7.3"
+}
+]
+},
+"22": {
+"injuries": [
+{
+"name": "Yang Hansen",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Jrue Holiday",
+"status": "Out",
+"what": "Shoulder"
+},
+{
+"name": "Damian Lillard",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Vit Krejci",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Shaedon Sharpe",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Deni Avdija",
+"value": "24.0"
+},
+{
+"cat": "assists",
+"name": "Deni Avdija",
+"value": "6.2"
+},
+{
+"cat": "rebounds",
+"name": "Donovan Clingan",
+"value": "11.0"
+}
+]
+}
+},
+"venue": "TD Garden, Boston"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910176": {
+"home": {
+"record": "9-18",
+"home_rec": "2-10",
+"road_rec": "7-8",
+"ppg": 110.7,
+"opp_ppg": 116.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.8
+},
+"streak": "L2",
+"form": [
+{
+"r": "W",
+"s": "121-116",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "105-115",
+"ha": "H",
+"opp": "Celtics",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "108-106",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-124",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "97-101",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pelicans",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "East",
+"conf_rank": 14,
+"elo": 1372,
+"elo_rank": 25
+},
+"away": {
+"record": "23-7",
+"home_rec": "11-4",
+"road_rec": "12-3",
+"ppg": 115.4,
+"opp_ppg": 106.2,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "84-94",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "111-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-14"
+},
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "106-93",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "107-111",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Knicks",
+"ha": "A",
+"d": "2026-12-25"
+},
+"conf": "West",
+"conf_rank": 1,
+"elo": 1706,
+"elo_rank": 1
+},
+"pre": {
+"teams": {
+"17": {
+"injuries": [
+{
+"name": "Egor Demin",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Nolan Traore",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Julius Randle",
+"value": "22.9"
+},
+{
+"cat": "assists",
+"name": "Julius Randle",
+"value": "4.3"
+},
+{
+"cat": "rebounds",
+"name": "Day'Ron Sharpe",
+"value": "8.1"
+}
+]
+},
+"24": {
+"injuries": [
+{
+"name": "Jayden Quaintance",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "De'Aaron Fox",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Keldon Johnson",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Victor Wembanyama",
+"value": "32.0"
+},
+{
+"cat": "assists",
+"name": "Stephon Castle",
+"value": "6.9"
+},
+{
+"cat": "rebounds",
+"name": "Victor Wembanyama",
+"value": "12.6"
+}
+]
+}
+},
+"venue": "Barclays Center, Brooklyn"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910177": {
+"home": {
+"record": "18-9",
+"home_rec": "11-3",
+"road_rec": "7-6",
+"ppg": 118.4,
+"opp_ppg": 116.0,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 5.4
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "139-89",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "104-98",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "125-120",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-113",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "117-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Celtics",
+"ha": "A",
+"d": "2026-12-25"
+},
+"conf": "East",
+"conf_rank": 3,
+"elo": 1577,
+"elo_rank": 10
+},
+"away": {
+"record": "12-15",
+"home_rec": "6-9",
+"road_rec": "6-6",
+"ppg": 115.0,
+"opp_ppg": 118.5,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 1.7
+},
+"streak": "W2",
+"form": [
+{
+"r": "W",
+"s": "106-101",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "115-107",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "120-125",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "131-96",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "111-107",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pistons",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 8,
+"elo": 1440,
+"elo_rank": 23
+},
+"pre": {
+"teams": {
+"14": {
+"injuries": [
+{
+"name": "Andrew Wiggins",
+"status": "Day-To-Day",
+"what": "Personal"
+},
+{
+"name": "Davion Mitchell",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Giannis Antetokounmpo",
+"value": "27.3"
+},
+{
+"cat": "assists",
+"name": "Davion Mitchell",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Giannis Antetokounmpo",
+"value": "13.0"
+}
+]
+},
+"4": {
+"injuries": [
+{
+"name": "Noa Essengue",
+"status": "Day-To-Day",
+"what": "Neck"
+},
+{
+"name": "Caleb Wilson",
+"status": "Out",
+"what": "Hand"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Norman Powell",
+"value": "21.0"
+},
+{
+"cat": "assists",
+"name": "Josh Giddey",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Jalen Smith",
+"value": "7.5"
+}
+]
+}
+},
+"venue": "Kaseya Center, Miami"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910178": {
+"home": {
+"record": "15-13",
+"home_rec": "7-6",
+"road_rec": "8-7",
+"ppg": 109.4,
+"opp_ppg": 106.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "114-103",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "98-104",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-107",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "114-113",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "105-108",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Spurs",
+"ha": "H",
+"d": "2026-12-25"
+},
+"conf": "East",
+"conf_rank": 6,
+"elo": 1618,
+"elo_rank": 5
+},
+"away": {
+"record": "7-22",
+"home_rec": "3-12",
+"road_rec": "4-10",
+"ppg": 110.7,
+"opp_ppg": 117.4,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -5.1
+},
+"streak": "L4",
+"form": [
+{
+"r": "W",
+"s": "120-119",
+"ha": "A",
+"opp": "Lakers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "123-137",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "115-119",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "96-131",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "129-144",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-19"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Pacers",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 13,
+"elo": 1346,
+"elo_rank": 26
+},
+"pre": {
+"teams": {
+"18": {
+"injuries": [
+{
+"name": "Landry Shamet",
+"status": "Day-To-Day",
+"what": "Calf"
+},
+{
+"name": "Mohamed Diawara",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Miles McBride",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Jordan Clarkson",
+"status": "Out",
+"what": "Foot"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jalen Brunson",
+"value": "25.4"
+},
+{
+"cat": "assists",
+"name": "Jalen Brunson",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Karl-Anthony Towns",
+"value": "13.2"
+}
+]
+},
+"26": {
+"injuries": [
+{
+"name": "Darryn Peterson",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Josh Green",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Keyonte George",
+"value": "20.4"
+},
+{
+"cat": "assists",
+"name": "Keyonte George",
+"value": "6.5"
+},
+{
+"cat": "rebounds",
+"name": "Jaxson Hayes",
+"value": "6.3"
+}
+]
+}
+},
+"venue": "Madison Square Garden, New York"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910179": {
+"home": {
+"record": "19-9",
+"home_rec": "11-5",
+"road_rec": "8-4",
+"ppg": 111.2,
+"opp_ppg": 112.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -5.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "98-107",
+"ha": "A",
+"opp": "Hawks",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "93-110",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "100-118",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "101-133",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "111-108",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Lakers",
+"ha": "A",
+"d": "2026-12-25"
+},
+"conf": "East",
+"conf_rank": 2,
+"elo": 1524,
+"elo_rank": 14
+},
+"away": {
+"record": "21-7",
+"home_rec": "14-2",
+"road_rec": "7-5",
+"ppg": 118.5,
+"opp_ppg": 109.5,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 10.9
+},
+"streak": "W2",
+"form": [
+{
+"r": "W",
+"s": "127-113",
+"ha": "A",
+"opp": "Clippers",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "107-115",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "107-113",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "122-111",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-104",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-19"
+}
+],
+"rest": 3,
+"b2b": false,
+"next": {
+"opp": "Thunder",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 2,
+"elo": 1651,
+"elo_rank": 3
+},
+"pre": {
+"teams": {
+"20": {
+"injuries": [
+{
+"name": "Jabari Walker",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Ariel Hukporti",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyrese Maxey",
+"value": "24.5"
+},
+{
+"cat": "assists",
+"name": "LeBron James",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Joel Embiid",
+"value": "8.8"
+}
+]
+},
+"10": {
+"injuries": [
+{
+"name": "Steven Adams",
+"status": "Day-To-Day",
+"what": "Back"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Alperen Sengun",
+"value": "22.2"
+},
+{
+"cat": "assists",
+"name": "Alperen Sengun",
+"value": "7.4"
+},
+{
+"cat": "rebounds",
+"name": "Alperen Sengun",
+"value": "8.8"
+}
+]
+}
+},
+"venue": "Xfinity Mobile Arena, Philadelphia"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910180": {
+"home": {
+"record": "19-10",
+"home_rec": "8-7",
+"road_rec": "11-3",
+"ppg": 115.8,
+"opp_ppg": 109.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.2
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "91-109",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-09"
+},
+{
+"r": "W",
+"s": "136-103",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "135-129",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "113-106",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "104-131",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Clippers",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 5,
+"elo": 1512,
+"elo_rank": 15
+},
+"away": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 112.0,
+"opp_ppg": 111.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": 1.1
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "130-119",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-116",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "99-110",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "93-106",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "115-112",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Magic",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 11,
+"elo": 1491,
+"elo_rank": 19
+},
+"pre": {
+"teams": {
+"29": {
+"injuries": [
+{
+"name": "Quinten Post",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Karim Lopez",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Lawson Lovering",
+"status": "Day-To-Day",
+"what": "Toe"
+},
+{
+"name": "Ty Jerome",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Cameron Boozer",
+"status": "Out",
+"what": "Ankle"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Ty Jerome",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Cam Spencer",
+"value": "5.9"
+},
+{
+"cat": "rebounds",
+"name": "Cedric Coward",
+"value": "8.0"
+}
+]
+},
+"28": {
+"injuries": [
+{
+"name": "Jamison Battle",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Scottie Barnes",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jakob Poeltl",
+"status": "Day-To-Day",
+"what": "Oblique"
+},
+{
+"name": "Kawhi Leonard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kevin McCullar Jr.",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Scottie Barnes",
+"value": "28.0"
+},
+{
+"cat": "assists",
+"name": "Immanuel Quickley",
+"value": "7.2"
+},
+{
+"cat": "rebounds",
+"name": "Jakob Poeltl",
+"value": "7.2"
+}
+]
+}
+},
+"venue": "FedExForum, Memphis"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910181": {
+"home": {
+"record": "5-24",
+"home_rec": "4-11",
+"road_rec": "1-13",
+"ppg": 110.1,
+"opp_ppg": 120.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -9.2
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "119-130",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "103-136",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-12"
+},
+{
+"r": "L",
+"s": "104-119",
+"ha": "A",
+"opp": "Mavericks",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "111-122",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "113-119",
+"ha": "H",
+"opp": "Suns",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Magic",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 15,
+"elo": 1319,
+"elo_rank": 29
+},
+"away": {
+"record": "20-9",
+"home_rec": "10-6",
+"road_rec": "10-3",
+"ppg": 116.0,
+"opp_ppg": 108.5,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 2.0
+},
+"streak": "L2",
+"form": [
+{
+"r": "L",
+"s": "106-109",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "131-119",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "119-115",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-121",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "116-131",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Thunder",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 4,
+"elo": 1608,
+"elo_rank": 6
+},
+"pre": {
+"teams": {
+"15": {
+"injuries": [
+{
+"name": "Tyler Herro",
+"status": "Day-To-Day",
+"what": "Foot"
+},
+{
+"name": "Nate Ament",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Caris LeVert",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jaime Jaquez Jr.",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Myles Turner",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyler Herro",
+"value": "20.9"
+},
+{
+"cat": "assists",
+"name": "Tyler Herro",
+"value": "4.6"
+},
+{
+"cat": "rebounds",
+"name": "Kel'el Ware",
+"value": "7.8"
+}
+]
+},
+"16": {
+"injuries": [
+{
+"name": "Terrence Shannon Jr.",
+"status": "Out",
+"what": "Wrist"
+},
+{
+"name": "Joan Beringer",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Donte DiVincenzo",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Anthony Edwards",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "LaMelo Ball",
+"value": "18.5"
+},
+{
+"cat": "assists",
+"name": "LaMelo Ball",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Rudy Gobert",
+"value": "10.0"
+}
+]
+}
+},
+"venue": "Fiserv Forum, Milwaukee"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910182": {
+"home": {
+"record": "8-21",
+"home_rec": "4-12",
+"road_rec": "4-9",
+"ppg": 114.2,
+"opp_ppg": 119.9,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -1.4
+},
+"streak": "L3",
+"form": [
+{
+"r": "L",
+"s": "116-121",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-110",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "103-111",
+"ha": "A",
+"opp": "Lakers",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "113-114",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-123",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Nets",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 12,
+"elo": 1339,
+"elo_rank": 27
+},
+"away": {
+"record": "14-13",
+"home_rec": "8-4",
+"road_rec": "6-9",
+"ppg": 113.0,
+"opp_ppg": 110.7,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": 0.0
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "123-104",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-110",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-121",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Timberwolves",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 8,
+"elo": 1580,
+"elo_rank": 8
+},
+"pre": {
+"teams": {
+"3": {
+"injuries": [
+{
+"name": "Bryce McGowens",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Bennedict Mathurin",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Karlo Matkovic",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "AJ Johnson",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Zion Williamson",
+"value": "23.2"
+},
+{
+"cat": "assists",
+"name": "Jeremiah Fears",
+"value": "5.4"
+},
+{
+"cat": "rebounds",
+"name": "Derik Queen",
+"value": "7.0"
+}
+]
+},
+"25": {
+"injuries": [
+{
+"name": "Alex Caruso",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Jaylin Williams",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Ajay Mitchell",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jalen Williams",
+"status": "Out",
+"what": "Leg"
+},
+{
+"name": "Thomas Sorber",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Shai Gilgeous-Alexander",
+"value": "30.7"
+},
+{
+"cat": "assists",
+"name": "Shai Gilgeous-Alexander",
+"value": "5.2"
+},
+{
+"cat": "rebounds",
+"name": "Isaiah Hartenstein",
+"value": "10.9"
+}
+]
+}
+},
+"venue": "Smoothie King Center, New Orleans"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910183": {
+"home": {
+"record": "13-14",
+"home_rec": "7-8",
+"road_rec": "6-6",
+"ppg": 113.1,
+"opp_ppg": 114.4,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -1.2
+},
+"streak": "W3",
+"form": [
+{
+"r": "L",
+"s": "104-123",
+"ha": "H",
+"opp": "Thunder",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "119-131",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "124-106",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "120-108",
+"ha": "A",
+"opp": "Pistons",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "119-113",
+"ha": "A",
+"opp": "Bucks",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Mavericks",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 11,
+"elo": 1510,
+"elo_rank": 16
+},
+"away": {
+"record": "11-16",
+"home_rec": "6-8",
+"road_rec": "5-8",
+"ppg": 113.4,
+"opp_ppg": 113.6,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 6.1
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "138-110",
+"ha": "H",
+"opp": "Heat",
+"d": "2026-12-08"
+},
+{
+"r": "L",
+"s": "105-106",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "122-108",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "129-106",
+"ha": "H",
+"opp": "Warriors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "100-108",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Jazz",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "East",
+"conf_rank": 9,
+"elo": 1454,
+"elo_rank": 22
+},
+"pre": {
+"teams": {
+"21": {
+"injuries": [
+{
+"name": "Luke Kennard",
+"status": "Out",
+"what": "Back"
+},
+{
+"name": "Collin Gillespie",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Dillon Brooks",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Koa Peat",
+"status": "Out",
+"what": "Ankle"
+},
+{
+"name": "Mark Williams",
+"status": "Out",
+"what": "Shoulder"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Devin Booker",
+"value": "25.7"
+},
+{
+"cat": "assists",
+"name": "Devin Booker",
+"value": "5.0"
+},
+{
+"cat": "rebounds",
+"name": "Miles Bridges",
+"value": "6.7"
+}
+]
+},
+"11": {
+"injuries": [
+{
+"name": "Tyrese Haliburton",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Johnny Furphy",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Quenton Jackson",
+"status": "Out",
+"what": "Foot"
+},
+{
+"name": "Ben Sheppard",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Pascal Siakam",
+"value": "21.9"
+},
+{
+"cat": "assists",
+"name": "Andrew Nembhard",
+"value": "7.4"
+},
+{
+"cat": "rebounds",
+"name": "Ivica Zubac",
+"value": "10.2"
+}
+]
+}
+},
+"venue": "Mortgage Matchup Center, Phoenix"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910184": {
+"home": {
+"record": "21-6",
+"home_rec": "9-3",
+"road_rec": "12-3",
+"ppg": 117.8,
+"opp_ppg": 112.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.0
+},
+"streak": "W3",
+"form": [
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "119-120",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "111-103",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "121-118",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-116",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "76ers",
+"ha": "H",
+"d": "2026-12-25"
+},
+"conf": "West",
+"conf_rank": 3,
+"elo": 1642,
+"elo_rank": 4
+},
+"away": {
+"record": "14-11",
+"home_rec": "5-5",
+"road_rec": "9-6",
+"ppg": 115.5,
+"opp_ppg": 116.2,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -4.4
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "115-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "117-142",
+"ha": "A",
+"opp": "Warriors",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "137-123",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "120-111",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-16"
+},
+{
+"r": "L",
+"s": "115-122",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Warriors",
+"ha": "A",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 9,
+"elo": 1535,
+"elo_rank": 13
+},
+"pre": {
+"teams": {
+"13": {
+"injuries": [
+{
+"name": "Matisse Thybulle",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Bronny James",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Luka Doncic",
+"value": "36.4"
+},
+{
+"cat": "assists",
+"name": "Luka Doncic",
+"value": "7.8"
+},
+{
+"cat": "rebounds",
+"name": "Walker Kessler",
+"value": "11.0"
+}
+]
+},
+"7": {
+"injuries": [
+{
+"name": "Derrick Jones Jr.",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Rui Hachimura",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Trevon Brazile",
+"status": "Out",
+"what": "Thumb"
+},
+{
+"name": "Kris Dunn",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jamal Murray",
+"value": "25.9"
+},
+{
+"cat": "assists",
+"name": "Nikola Jokic",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Nikola Jokic",
+"value": "10.4"
+}
+]
+}
+},
+"venue": "crypto.com Arena, Los Angeles"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910185": {
+"home": {
+"record": "4-22",
+"home_rec": "2-13",
+"road_rec": "2-9",
+"ppg": 106.8,
+"opp_ppg": 118.1,
+"l10": {
+"w": 2,
+"l": 8,
+"margin": -9.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "102-115",
+"ha": "A",
+"opp": "Nuggets",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "109-106",
+"ha": "H",
+"opp": "Timberwolves",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "110-122",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "102-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "123-112",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Jazz",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 15,
+"elo": 1296,
+"elo_rank": 30
+},
+"away": {
+"record": "15-11",
+"home_rec": "9-5",
+"road_rec": "6-6",
+"ppg": 113.2,
+"opp_ppg": 111.8,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "122-129",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-05"
+},
+{
+"r": "W",
+"s": "129-95",
+"ha": "H",
+"opp": "Trail Blazers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "119-104",
+"ha": "H",
+"opp": "Bucks",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "124-118",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "108-111",
+"ha": "A",
+"opp": "76ers",
+"d": "2026-12-18"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Suns",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 7,
+"elo": 1497,
+"elo_rank": 17
+},
+"pre": {
+"teams": {
+"23": {
+"injuries": [
+{
+"name": "Keegan Murray",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Ben Simmons",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Acuff Jr.",
+"value": "24.7"
+},
+{
+"cat": "assists",
+"name": "Darius Acuff Jr.",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Domantas Sabonis",
+"value": "13.0"
+}
+]
+},
+"6": {
+"injuries": [
+{
+"name": "Jett Howard",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Sergio de Larrea",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Tarik Biberovic",
+"status": "Out",
+"what": "Heel"
+},
+{
+"name": "Kyrie Irving",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "P.J. Washington",
+"status": "Out",
+"what": "Finger"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Cooper Flagg",
+"value": "25.8"
+},
+{
+"cat": "assists",
+"name": "Cooper Flagg",
+"value": "7.7"
+},
+{
+"cat": "rebounds",
+"name": "Cooper Flagg",
+"value": "6.8"
+}
+]
+}
+},
+"venue": "Golden 1 Center, Sacramento"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401910186": {
+"home": {
+"record": "5-21",
+"home_rec": "4-7",
+"road_rec": "1-14",
+"ppg": 108.3,
+"opp_ppg": 115.1,
+"l10": {
+"w": 1,
+"l": 9,
+"margin": -6.7
+},
+"streak": "L6",
+"form": [
+{
+"r": "L",
+"s": "104-105",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "113-127",
+"ha": "H",
+"opp": "Rockets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "106-111",
+"ha": "A",
+"opp": "Spurs",
+"d": "2026-12-14"
+},
+{
+"r": "L",
+"s": "86-109",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "106-117",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Grizzlies",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 14,
+"elo": 1402,
+"elo_rank": 24
+},
+"away": {
+"record": "14-13",
+"home_rec": "10-2",
+"road_rec": "4-11",
+"ppg": 113.1,
+"opp_ppg": 113.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.1
+},
+"streak": "L3",
+"form": [
+{
+"r": "W",
+"s": "142-117",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-106",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "129-135",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-129",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-115",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-19"
+}
+],
+"rest": 1,
+"b2b": true,
+"next": {
+"opp": "Nuggets",
+"ha": "H",
+"d": "2026-12-26"
+},
+"conf": "West",
+"conf_rank": 10,
+"elo": 1477,
+"elo_rank": 20
+},
+"pre": {
+"teams": {
+"12": {
+"injuries": [
+{
+"name": "Zeke Nnaji",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Aaron Gordon",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Brandon Ingram",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Isaiah Jackson",
+"status": "Day-To-Day",
+"what": "Head"
+},
+{
+"name": "Bradley Beal",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Darius Garland",
+"value": "19.6"
+},
+{
+"cat": "assists",
+"name": "Darius Garland",
+"value": "6.7"
+},
+{
+"cat": "rebounds",
+"name": "Brook Lopez",
+"value": "5.0"
+}
+]
+},
+"9": {
+"injuries": [
+{
+"name": "De'Anthony Melton",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Draymond Green",
+"status": "Day-To-Day",
+"what": "Abdomen"
+},
+{
+"name": "Moses Moody",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Jimmy Butler III",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kristaps Porzingis",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Yaxel Lendeborg",
+"value": "18.6"
+},
+{
+"cat": "assists",
+"name": "Draymond Green",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Yaxel Lendeborg",
+"value": "7.3"
+}
+]
+}
+},
+"venue": "Intuit Dome, Inglewood"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401909097": {
+"home": {
+"record": "15-13",
+"home_rec": "7-6",
+"road_rec": "8-7",
+"ppg": 109.4,
+"opp_ppg": 106.6,
+"l10": {
+"w": 3,
+"l": 7,
+"margin": -3.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "114-103",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "98-104",
+"ha": "A",
+"opp": "Heat",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-107",
+"ha": "A",
+"opp": "Rockets",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "114-113",
+"ha": "A",
+"opp": "Pelicans",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "105-108",
+"ha": "A",
+"opp": "Wizards",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Nets",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 6,
+"elo": 1618,
+"elo_rank": 5
+},
+"away": {
+"record": "23-7",
+"home_rec": "11-4",
+"road_rec": "12-3",
+"ppg": 115.4,
+"opp_ppg": 106.2,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.8
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "84-94",
+"ha": "A",
+"opp": "Celtics",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "111-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-14"
+},
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-16"
+},
+{
+"r": "W",
+"s": "106-93",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "107-111",
+"ha": "H",
+"opp": "Bulls",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Hawks",
+"ha": "H",
+"d": "2026-12-28"
+},
+"conf": "West",
+"conf_rank": 1,
+"elo": 1706,
+"elo_rank": 1
+},
+"pre": {
+"teams": {
+"18": {
+"injuries": [
+{
+"name": "Landry Shamet",
+"status": "Day-To-Day",
+"what": "Calf"
+},
+{
+"name": "Mohamed Diawara",
+"status": "Out",
+"what": "Calf"
+},
+{
+"name": "Miles McBride",
+"status": "Out",
+"what": "Groin"
+},
+{
+"name": "Jordan Clarkson",
+"status": "Out",
+"what": "Foot"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jalen Brunson",
+"value": "25.4"
+},
+{
+"cat": "assists",
+"name": "Jalen Brunson",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Karl-Anthony Towns",
+"value": "13.2"
+}
+]
+},
+"24": {
+"injuries": [
+{
+"name": "Jayden Quaintance",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "De'Aaron Fox",
+"status": "Out",
+"what": "Hamstring"
+},
+{
+"name": "Keldon Johnson",
+"status": "Out",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Victor Wembanyama",
+"value": "32.0"
+},
+{
+"cat": "assists",
+"name": "Stephon Castle",
+"value": "6.9"
+},
+{
+"cat": "rebounds",
+"name": "Victor Wembanyama",
+"value": "12.6"
+}
+]
+}
+},
+"venue": "Madison Square Garden, New York"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401909098": {
+"home": {
+"record": "21-8",
+"home_rec": "11-2",
+"road_rec": "10-6",
+"ppg": 113.0,
+"opp_ppg": 103.4,
+"l10": {
+"w": 9,
+"l": 1,
+"margin": 10.8
+},
+"streak": "W9",
+"form": [
+{
+"r": "W",
+"s": "94-84",
+"ha": "H",
+"opp": "Spurs",
+"d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "115-105",
+"ha": "A",
+"opp": "Nets",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "134-103",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "119-114",
+"ha": "H",
+"opp": "Wizards",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "144-129",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Cavaliers",
+"ha": "H",
+"d": "2026-12-29"
+},
+"conf": "East",
+"conf_rank": 1,
+"elo": 1701,
+"elo_rank": 2
+},
+"away": {
+"record": "18-9",
+"home_rec": "11-3",
+"road_rec": "7-6",
+"ppg": 118.4,
+"opp_ppg": 116.0,
+"l10": {
+"w": 8,
+"l": 2,
+"margin": 5.4
+},
+"streak": "W1",
+"form": [
+{
+"r": "W",
+"s": "139-89",
+"ha": "H",
+"opp": "Cavaliers",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "104-98",
+"ha": "H",
+"opp": "Knicks",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "125-120",
+"ha": "A",
+"opp": "Bulls",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-113",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "117-106",
+"ha": "H",
+"opp": "Clippers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Hornets",
+"ha": "H",
+"d": "2026-12-27"
+},
+"conf": "East",
+"conf_rank": 3,
+"elo": 1577,
+"elo_rank": 10
+},
+"pre": {
+"teams": {
+"2": {
+"injuries": [
+{
+"name": "Baylor Scheierman",
+"status": "Day-To-Day",
+"what": "Rest"
+},
+{
+"name": "Neemias Queta",
+"status": "Day-To-Day",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jayson Tatum",
+"value": "27.4"
+},
+{
+"cat": "assists",
+"name": "Jayson Tatum",
+"value": "7.0"
+},
+{
+"cat": "rebounds",
+"name": "Neemias Queta",
+"value": "7.3"
+}
+]
+},
+"14": {
+"injuries": [
+{
+"name": "Andrew Wiggins",
+"status": "Day-To-Day",
+"what": "Personal"
+},
+{
+"name": "Davion Mitchell",
+"status": "Day-To-Day",
+"what": "Hamstring"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Giannis Antetokounmpo",
+"value": "27.3"
+},
+{
+"cat": "assists",
+"name": "Davion Mitchell",
+"value": "8.9"
+},
+{
+"cat": "rebounds",
+"name": "Giannis Antetokounmpo",
+"value": "13.0"
+}
+]
+}
+},
+"venue": "TD Garden, Boston"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401909099": {
+"home": {
+"record": "21-6",
+"home_rec": "9-3",
+"road_rec": "12-3",
+"ppg": 117.8,
+"opp_ppg": 112.1,
+"l10": {
+"w": 7,
+"l": 3,
+"margin": 5.0
+},
+"streak": "W3",
+"form": [
+{
+"r": "W",
+"s": "117-113",
+"ha": "A",
+"opp": "Thunder",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "119-120",
+"ha": "H",
+"opp": "Jazz",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "111-103",
+"ha": "H",
+"opp": "Pelicans",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "121-118",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-17"
+},
+{
+"r": "W",
+"s": "131-116",
+"ha": "A",
+"opp": "Timberwolves",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Grizzlies",
+"ha": "H",
+"d": "2026-12-28"
+},
+"conf": "West",
+"conf_rank": 3,
+"elo": 1642,
+"elo_rank": 4
+},
+"away": {
+"record": "19-9",
+"home_rec": "11-5",
+"road_rec": "8-4",
+"ppg": 111.2,
+"opp_ppg": 112.1,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -5.8
+},
+"streak": "W1",
+"form": [
+{
+"r": "L",
+"s": "98-107",
+"ha": "A",
+"opp": "Hawks",
+"d": "2026-12-05"
+},
+{
+"r": "L",
+"s": "93-110",
+"ha": "H",
+"opp": "Pistons",
+"d": "2026-12-11"
+},
+{
+"r": "L",
+"s": "100-118",
+"ha": "H",
+"opp": "Magic",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "101-133",
+"ha": "A",
+"opp": "Magic",
+"d": "2026-12-15"
+},
+{
+"r": "W",
+"s": "111-108",
+"ha": "H",
+"opp": "Mavericks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Clippers",
+"ha": "A",
+"d": "2026-12-28"
+},
+"conf": "East",
+"conf_rank": 2,
+"elo": 1524,
+"elo_rank": 14
+},
+"pre": {
+"teams": {
+"13": {
+"injuries": [
+{
+"name": "Matisse Thybulle",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Bronny James",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Luka Doncic",
+"value": "36.4"
+},
+{
+"cat": "assists",
+"name": "Luka Doncic",
+"value": "7.8"
+},
+{
+"cat": "rebounds",
+"name": "Walker Kessler",
+"value": "11.0"
+}
+]
+},
+"20": {
+"injuries": [
+{
+"name": "Jabari Walker",
+"status": "Day-To-Day",
+"what": "Illness"
+},
+{
+"name": "Ariel Hukporti",
+"status": "Out",
+"what": "Achilles"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Tyrese Maxey",
+"value": "24.5"
+},
+{
+"cat": "assists",
+"name": "LeBron James",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Joel Embiid",
+"value": "8.8"
+}
+]
+}
+},
+"venue": "crypto.com Arena, Los Angeles"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401909100": {
+"home": {
+"record": "20-9",
+"home_rec": "10-6",
+"road_rec": "10-3",
+"ppg": 116.0,
+"opp_ppg": 108.5,
+"l10": {
+"w": 6,
+"l": 4,
+"margin": 2.0
+},
+"streak": "L2",
+"form": [
+{
+"r": "L",
+"s": "106-109",
+"ha": "A",
+"opp": "Kings",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "131-119",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "119-115",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "118-121",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "116-131",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Warriors",
+"ha": "A",
+"d": "2026-12-28"
+},
+"conf": "West",
+"conf_rank": 4,
+"elo": 1608,
+"elo_rank": 6
+},
+"away": {
+"record": "14-13",
+"home_rec": "8-4",
+"road_rec": "6-9",
+"ppg": 113.0,
+"opp_ppg": 110.7,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": 0.0
+},
+"streak": "L1",
+"form": [
+{
+"r": "L",
+"s": "113-117",
+"ha": "H",
+"opp": "Lakers",
+"d": "2026-12-07"
+},
+{
+"r": "W",
+"s": "123-104",
+"ha": "A",
+"opp": "Suns",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-110",
+"ha": "H",
+"opp": "Raptors",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "113-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "109-121",
+"ha": "A",
+"opp": "Hornets",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Rockets",
+"ha": "A",
+"d": "2026-12-27"
+},
+"conf": "West",
+"conf_rank": 8,
+"elo": 1580,
+"elo_rank": 8
+},
+"pre": {
+"teams": {
+"16": {
+"injuries": [
+{
+"name": "Terrence Shannon Jr.",
+"status": "Out",
+"what": "Wrist"
+},
+{
+"name": "Joan Beringer",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Donte DiVincenzo",
+"status": "Out",
+"what": "Achilles"
+},
+{
+"name": "Anthony Edwards",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "LaMelo Ball",
+"value": "18.5"
+},
+{
+"cat": "assists",
+"name": "LaMelo Ball",
+"value": "6.4"
+},
+{
+"cat": "rebounds",
+"name": "Rudy Gobert",
+"value": "10.0"
+}
+]
+},
+"25": {
+"injuries": [
+{
+"name": "Alex Caruso",
+"status": "Day-To-Day",
+"what": "Ankle"
+},
+{
+"name": "Jaylin Williams",
+"status": "Day-To-Day",
+"what": "Back"
+},
+{
+"name": "Ajay Mitchell",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Jalen Williams",
+"status": "Out",
+"what": "Leg"
+},
+{
+"name": "Thomas Sorber",
+"status": "Out",
+"what": "Knee"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Shai Gilgeous-Alexander",
+"value": "30.7"
+},
+{
+"cat": "assists",
+"name": "Shai Gilgeous-Alexander",
+"value": "5.2"
+},
+{
+"cat": "rebounds",
+"name": "Isaiah Hartenstein",
+"value": "10.9"
+}
+]
+}
+},
+"venue": "Target Center, Minneapolis"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+},
+"401909101": {
+"home": {
+"record": "14-13",
+"home_rec": "10-2",
+"road_rec": "4-11",
+"ppg": 113.1,
+"opp_ppg": 113.7,
+"l10": {
+"w": 5,
+"l": 5,
+"margin": -0.1
+},
+"streak": "L3",
+"form": [
+{
+"r": "W",
+"s": "142-117",
+"ha": "H",
+"opp": "Nuggets",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "116-106",
+"ha": "A",
+"opp": "Cavaliers",
+"d": "2026-12-13"
+},
+{
+"r": "L",
+"s": "129-135",
+"ha": "A",
+"opp": "Grizzlies",
+"d": "2026-12-15"
+},
+{
+"r": "L",
+"s": "106-129",
+"ha": "A",
+"opp": "Pacers",
+"d": "2026-12-17"
+},
+{
+"r": "L",
+"s": "112-115",
+"ha": "A",
+"opp": "Raptors",
+"d": "2026-12-19"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Timberwolves",
+"ha": "H",
+"d": "2026-12-28"
+},
+"conf": "West",
+"conf_rank": 10,
+"elo": 1477,
+"elo_rank": 20
+},
+"away": {
+"record": "14-11",
+"home_rec": "5-5",
+"road_rec": "9-6",
+"ppg": 115.5,
+"opp_ppg": 116.2,
+"l10": {
+"w": 4,
+"l": 6,
+"margin": -4.4
+},
+"streak": "L1",
+"form": [
+{
+"r": "W",
+"s": "115-102",
+"ha": "H",
+"opp": "Kings",
+"d": "2026-12-07"
+},
+{
+"r": "L",
+"s": "117-142",
+"ha": "A",
+"opp": "Warriors",
+"d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "137-123",
+"ha": "A",
+"opp": "Jazz",
+"d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "120-111",
+"ha": "A",
+"opp": "Trail Blazers",
+"d": "2026-12-16"
+},
+{
+"r": "L",
+"s": "115-122",
+"ha": "H",
+"opp": "Hawks",
+"d": "2026-12-18"
+}
+],
+"rest": 2,
+"b2b": false,
+"next": {
+"opp": "Pacers",
+"ha": "H",
+"d": "2026-12-28"
+},
+"conf": "West",
+"conf_rank": 9,
+"elo": 1535,
+"elo_rank": 13
+},
+"pre": {
+"teams": {
+"9": {
+"injuries": [
+{
+"name": "De'Anthony Melton",
+"status": "Day-To-Day",
+"what": "Knee"
+},
+{
+"name": "Draymond Green",
+"status": "Day-To-Day",
+"what": "Abdomen"
+},
+{
+"name": "Moses Moody",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Jimmy Butler III",
+"status": "Out",
+"what": "Knee"
+},
+{
+"name": "Kristaps Porzingis",
+"status": "Out",
+"what": "Illness"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Yaxel Lendeborg",
+"value": "18.6"
+},
+{
+"cat": "assists",
+"name": "Draymond Green",
+"value": "6.0"
+},
+{
+"cat": "rebounds",
+"name": "Yaxel Lendeborg",
+"value": "7.3"
+}
+]
+},
+"7": {
+"injuries": [
+{
+"name": "Derrick Jones Jr.",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Rui Hachimura",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+},
+{
+"name": "Trevon Brazile",
+"status": "Out",
+"what": "Thumb"
+},
+{
+"name": "Kris Dunn",
+"status": "Day-To-Day",
+"what": "Not Injury Related"
+}
+],
+"leaders": [
+{
+"cat": "points",
+"name": "Jamal Murray",
+"value": "25.9"
+},
+{
+"cat": "assists",
+"name": "Nikola Jokic",
+"value": "8.8"
+},
+{
+"cat": "rebounds",
+"name": "Nikola Jokic",
+"value": "10.4"
+}
+]
+}
+},
+"venue": "Chase Center, San Francisco"
+},
+"pre_at": "2026-12-19T17:33:16.892306+00:00"
+}
+},
+"updated": "2026-12-19T17:33:16.892306+00:00"
+}
