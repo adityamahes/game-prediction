@@ -14941,9 +14941,9 @@
    "injured": []
   },
   "94": {
-   "last_event": 401882776,
+   "last_event": 401882757,
    "last_xi": {
-    "formation": "4-4-1-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "name": "Stole Dimitrievski",
@@ -14953,10 +14953,10 @@
       "place": 1
      },
      {
-      "name": "Arnau Martínez",
-      "short": "Martínez",
+      "name": "Pablo Maffeo",
+      "short": "Maffeo",
       "pos": "RB",
-      "jersey": "22",
+      "jersey": "24",
       "place": 2
      },
      {
@@ -14967,10 +14967,10 @@
       "place": 3
      },
      {
-      "name": "Filip Ugrinic",
-      "short": "Ugrinic",
+      "name": "Guido Rodríguez",
+      "short": "Rodríguez",
       "pos": "CM-R",
-      "jersey": "23",
+      "jersey": "2",
       "place": 4
      },
      {
@@ -14995,38 +14995,38 @@
       "place": 7
      },
      {
-      "name": "Guido Rodríguez",
-      "short": "Rodríguez",
+      "name": "Javi Guerra",
+      "short": "Guerra",
       "pos": "CM-L",
-      "jersey": "2",
+      "jersey": "8",
       "place": 8
      },
      {
       "name": "Umar Sadiq",
       "short": "Sadiq",
-      "pos": "F",
+      "pos": "CF-L",
       "jersey": "6",
       "place": 9
      },
      {
       "name": "Arnaut Danjuma",
       "short": "Danjuma",
-      "pos": "RCF",
+      "pos": "CF-R",
       "jersey": "7",
       "place": 10
      },
      {
-      "name": "Javi Guerra",
-      "short": "Guerra",
+      "name": "Filip Ugrinic",
+      "short": "Ugrinic",
       "pos": "LM",
-      "jersey": "8",
+      "jersey": "23",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Atlético Madrid",
-   "last_score": "2-2",
+   "last_date": "2026-12-19",
+   "last_vs": "Espanyol",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Javi Guerra",
@@ -15215,12 +15215,29 @@
       "Arnaut Danjuma",
       "Javi Guerra"
      ]
+    },
+    {
+     "event": 401882757,
+     "date": "2026-12-19",
+     "players": [
+      "Stole Dimitrievski",
+      "Pablo Maffeo",
+      "José Gayà",
+      "Guido Rodríguez",
+      "César Tárrega",
+      "Copete",
+      "Luis Rioja",
+      "Javi Guerra",
+      "Umar Sadiq",
+      "Arnaut Danjuma",
+      "Filip Ugrinic"
+     ]
     }
    ],
    "injured": []
   },
   "88": {
-   "last_event": 401882772,
+   "last_event": 401882757,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -15232,10 +15249,10 @@
       "place": 1
      },
      {
-      "name": "Alejandro Santiago",
-      "short": "Santiago",
+      "name": "Omar El Hilali",
+      "short": "El Hilali",
       "pos": "RM",
-      "jersey": "36",
+      "jersey": "23",
       "place": 2
      },
      {
@@ -15267,10 +15284,10 @@
       "place": 6
      },
      {
-      "name": "Javi Hernandez",
-      "short": "Hernandez",
+      "name": "Pol Lozano",
+      "short": "Lozano",
       "pos": "CM-R",
-      "jersey": "28",
+      "jersey": "10",
       "place": 7
      },
      {
@@ -15288,10 +15305,10 @@
       "place": 9
      },
      {
-      "name": "Marcos Fernández",
-      "short": "Fernández",
+      "name": "Javi Hernandez",
+      "short": "Hernandez",
       "pos": "CF-R",
-      "jersey": "18",
+      "jersey": "28",
       "place": 10
      },
      {
@@ -15303,9 +15320,9 @@
      }
     ]
    },
-   "last_date": "2026-12-14",
-   "last_vs": "Celta Vigo",
-   "last_score": "1-1",
+   "last_date": "2026-12-19",
+   "last_vs": "Valencia",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Quilindschy Hartman",
@@ -15492,6 +15509,23 @@
       "Edu Expósito",
       "Roberto Fernández",
       "Marcos Fernández",
+      "Bryan Zaragoza"
+     ]
+    },
+    {
+     "event": 401882757,
+     "date": "2026-12-19",
+     "players": [
+      "Ángel Fortuño",
+      "Omar El Hilali",
+      "Roger Hinojo",
+      "Quilindschy Hartman",
+      "Vanja Drkusic",
+      "Clemens Riedel",
+      "Pol Lozano",
+      "Edu Expósito",
+      "Roberto Fernández",
+      "Javi Hernandez",
       "Bryan Zaragoza"
      ]
     }
@@ -21119,7 +21153,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21187,7 +21221,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21255,7 +21289,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21323,7 +21357,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22073,270 +22107,6 @@
    },
    "pre_at": "2026-12-19T12:07:27.645750+00:00"
   },
-  "401882757": {
-   "slug": "esp.1",
-   "home": "94",
-   "away": "88",
-   "kickoff": "2026-12-19T15:15:00+00:00",
-   "pre": {
-    "venue": "Mestalla Stadium",
-    "city": "Manises",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.423,
-     "d": 0.297,
-     "a": 0.28,
-     "ou": 2.5
-    },
-    "teams": {
-     "94": {
-      "record": "4-5-7",
-      "standing": {
-       "rank": 15,
-       "pts": 17,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "10",
-       "Yellow Cards": "3",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "0",
-       "Saves": "3",
-       "Possession": "47.5",
-       "SHOTS": "3",
-       "ON GOAL": "2",
-       "On Target %": "0.7",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "150",
-       "Passes": "184",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "1",
-       "Crosses": "3",
-       "Cross %": "0.3",
-       "Long Balls": "25",
-       "Accurate Long Balls": "9",
-       "Long Balls %": "0.4",
-       "Blocked Shots": "0",
-       "Effective Tackles": "1",
-       "Tackles": "4",
-       "Tackle %": "0.3",
-       "Interceptions": "4",
-       "Effective Clearances": "11",
-       "Clearances": "11"
-      }
-     },
-     "88": {
-      "record": "4-6-6",
-      "standing": {
-       "rank": 13,
-       "pts": 18,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "6",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "3",
-       "Corner Kicks": "4",
-       "Saves": "2",
-       "Possession": "52.5",
-       "SHOTS": "8",
-       "ON GOAL": "3",
-       "On Target %": "0.4",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "160",
-       "Passes": "200",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "2",
-       "Crosses": "8",
-       "Cross %": "0.3",
-       "Long Balls": "22",
-       "Accurate Long Balls": "10",
-       "Long Balls %": "0.5",
-       "Blocked Shots": "3",
-       "Effective Tackles": "7",
-       "Tackles": "8",
-       "Tackle %": "0.9",
-       "Interceptions": "5",
-       "Effective Clearances": "10",
-       "Clearances": "10"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T16:03:42.512529+00:00",
-   "confirmed": {
-    "94": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Stole Dimitrievski",
-       "short": "Dimitrievski",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Pablo Maffeo",
-       "short": "Maffeo",
-       "pos": "RB",
-       "jersey": "24",
-       "place": 2
-      },
-      {
-       "name": "José Gayà",
-       "short": "Gayà",
-       "pos": "LB",
-       "jersey": "14",
-       "place": 3
-      },
-      {
-       "name": "Guido Rodríguez",
-       "short": "Rodríguez",
-       "pos": "CM-R",
-       "jersey": "2",
-       "place": 4
-      },
-      {
-       "name": "César Tárrega",
-       "short": "Tárrega",
-       "pos": "CD-R",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Copete",
-       "short": "Copete",
-       "pos": "CD-L",
-       "jersey": "3",
-       "place": 6
-      },
-      {
-       "name": "Luis Rioja",
-       "short": "Rioja",
-       "pos": "RM",
-       "jersey": "11",
-       "place": 7
-      },
-      {
-       "name": "Javi Guerra",
-       "short": "Guerra",
-       "pos": "CM-L",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Umar Sadiq",
-       "short": "Sadiq",
-       "pos": "CF-L",
-       "jersey": "6",
-       "place": 9
-      },
-      {
-       "name": "Arnaut Danjuma",
-       "short": "Danjuma",
-       "pos": "CF-R",
-       "jersey": "7",
-       "place": 10
-      },
-      {
-       "name": "Filip Ugrinic",
-       "short": "Ugrinic",
-       "pos": "LM",
-       "jersey": "23",
-       "place": 11
-      }
-     ]
-    },
-    "88": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Ángel Fortuño",
-       "short": "Fortuño",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Omar El Hilali",
-       "short": "El Hilali",
-       "pos": "RM",
-       "jersey": "23",
-       "place": 2
-      },
-      {
-       "name": "Roger Hinojo",
-       "short": "Hinojo",
-       "pos": "LM",
-       "jersey": "21",
-       "place": 3
-      },
-      {
-       "name": "Quilindschy Hartman",
-       "short": "Hartman",
-       "pos": "CD-L",
-       "jersey": "3",
-       "place": 4
-      },
-      {
-       "name": "Vanja Drkusic",
-       "short": "Drkusic",
-       "pos": "CD",
-       "jersey": "16",
-       "place": 5
-      },
-      {
-       "name": "Clemens Riedel",
-       "short": "Riedel",
-       "pos": "CD-R",
-       "jersey": "5",
-       "place": 6
-      },
-      {
-       "name": "Pol Lozano",
-       "short": "Lozano",
-       "pos": "CM-R",
-       "jersey": "10",
-       "place": 7
-      },
-      {
-       "name": "Edu Expósito",
-       "short": "Expósito",
-       "pos": "CM-L",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Roberto Fernández",
-       "short": "Fernández",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Javi Hernandez",
-       "short": "Hernandez",
-       "pos": "CF-R",
-       "jersey": "28",
-       "place": 10
-      },
-      {
-       "name": "Bryan Zaragoza",
-       "short": "Zaragoza",
-       "pos": "CF-L",
-       "jersey": "15",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882760": {
    "slug": "esp.1",
    "home": "97",
@@ -22581,9 +22351,9 @@
     "city": "Barcelona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.841,
-     "d": 0.095,
-     "a": 0.064,
+     "h": 0.832,
+     "d": 0.1,
+     "a": 0.068,
      "ou": 4.5
     },
     "teams": {
@@ -22637,7 +22407,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401882759": {
    "slug": "esp.1",
@@ -22705,7 +22475,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22841,7 +22611,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T17:07:15.679611+00:00"
+   "pre_at": "2026-12-19T17:23:54.619141+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -23728,5 +23498,5 @@
    "pre_at": "2026-12-19T12:07:27.645750+00:00"
   }
  },
- "updated": "2026-12-19T17:07:15.679611+00:00"
+ "updated": "2026-12-19T17:23:54.619141+00:00"
 }
