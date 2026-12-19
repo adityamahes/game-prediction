@@ -381,7 +381,7 @@
     }
    ],
    "squad_size": 31,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 618500000.0,
    "squad_valued": 23,
    "xis": [
@@ -2630,7 +2630,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 997800000.0,
    "squad_valued": 29,
    "xis": [
@@ -3467,7 +3467,7 @@
     }
    ],
    "squad_size": 38,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 1396550000.0,
    "squad_valued": 28,
    "xis": [
@@ -4025,7 +4025,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 540700000.0,
    "squad_valued": 26,
    "xis": [
@@ -5631,7 +5631,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 900500000.0,
    "squad_valued": 28,
    "xis": [
@@ -6485,7 +6485,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 1197800000.0,
    "squad_valued": 24,
    "xis": [
@@ -7043,7 +7043,7 @@
     }
    ],
    "squad_size": 28,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 1309300000.0,
    "squad_valued": 22,
    "xis": [
@@ -7618,7 +7618,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 309800000.0,
    "squad_valued": 23,
    "xis": [
@@ -7897,7 +7897,7 @@
     }
    ],
    "squad_size": 34,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 254700000.0,
    "squad_valued": 26,
    "xis": [
@@ -8176,7 +8176,7 @@
     }
    ],
    "squad_size": 33,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 1243300000.0,
    "squad_valued": 24,
    "xis": [
@@ -10129,7 +10129,7 @@
     }
    ],
    "squad_size": 31,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 742700000.0,
    "squad_valued": 27,
    "xis": [
@@ -10408,7 +10408,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 574200000.0,
    "squad_valued": 28,
    "xis": [
@@ -10687,7 +10687,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 166000000.0,
    "squad_valued": 21,
    "xis": [
@@ -10966,7 +10966,7 @@
     }
    ],
    "squad_size": 34,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 201650000.0,
    "squad_valued": 28,
    "xis": [
@@ -11245,7 +11245,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 394050000.0,
    "squad_valued": 23,
    "xis": [
@@ -11524,7 +11524,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 397200000.0,
    "squad_valued": 26,
    "xis": [
@@ -11702,7 +11702,7 @@
    "injured": []
   },
   "337": {
-   "last_event": 401879206,
+   "last_event": 401879203,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -11728,24 +11728,24 @@
       "place": 3
      },
      {
-      "name": "Mamadou Sangare",
-      "short": "Sangare",
+      "name": "Vitaly Janelt",
+      "short": "Janelt",
       "pos": "LM",
-      "jersey": "18",
+      "jersey": "27",
       "place": 4
+     },
+     {
+      "name": "Kristoffer Ajer",
+      "short": "Ajer",
+      "pos": "CD-R",
+      "jersey": "20",
+      "place": 5
      },
      {
       "name": "Sepp van den Berg",
       "short": "van den Berg",
-      "pos": "CD-R",
-      "jersey": "4",
-      "place": 5
-     },
-     {
-      "name": "Vitaly Janelt",
-      "short": "Janelt",
       "pos": "CD-L",
-      "jersey": "27",
+      "jersey": "4",
       "place": 6
      },
      {
@@ -11756,10 +11756,10 @@
       "place": 7
      },
      {
-      "name": "Yehor Yarmoliuk",
-      "short": "Yarmoliuk",
+      "name": "Mamadou Sangare",
+      "short": "Sangare",
       "pos": "RM",
-      "jersey": "6",
+      "jersey": "18",
       "place": 8
      },
      {
@@ -11785,9 +11785,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Fulham",
-   "last_score": "2-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Newcastle United",
+   "last_score": "1-4",
    "known": [
     {
      "name": "Igor Thiago",
@@ -11976,12 +11976,29 @@
       "Mikkel Damsgaard",
       "Jaidon Anthony"
      ]
+    },
+    {
+     "event": 401879203,
+     "date": "2026-12-19",
+     "players": [
+      "Caoimhín Kelleher",
+      "Michael Kayode",
+      "Keane Lewis-Potter",
+      "Vitaly Janelt",
+      "Kristoffer Ajer",
+      "Sepp van den Berg",
+      "Dango Ouattara",
+      "Mamadou Sangare",
+      "Igor Thiago",
+      "Mikkel Damsgaard",
+      "Jaidon Anthony"
+     ]
     }
    ],
    "injured": []
   },
   "361": {
-   "last_event": 401878744,
+   "last_event": 401879203,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -12007,10 +12024,10 @@
       "place": 3
      },
      {
-      "name": "Nico González",
-      "short": "González",
+      "name": "Jacob Ramsey",
+      "short": "Ramsey",
       "pos": "LM",
-      "jersey": "6",
+      "jersey": "41",
       "place": 4
      },
      {
@@ -12030,15 +12047,15 @@
      {
       "name": "Jacob Murphy",
       "short": "Murphy",
-      "pos": "AM",
+      "pos": "AM-R",
       "jersey": "23",
       "place": 7
      },
      {
-      "name": "Jacob Ramsey",
-      "short": "Ramsey",
+      "name": "Nico González",
+      "short": "González",
       "pos": "RM",
-      "jersey": "41",
+      "jersey": "6",
       "place": 8
      },
      {
@@ -12051,7 +12068,7 @@
      {
       "name": "Joelinton",
       "short": "Joelinton",
-      "pos": "AM-R",
+      "pos": "AM",
       "jersey": "7",
       "place": 10
      },
@@ -12064,9 +12081,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Ipswich Town",
-   "last_score": "3-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Brentford",
+   "last_score": "4-1",
    "known": [
     {
      "name": "Tino Livramento",
@@ -12255,6 +12272,23 @@
       "Joelinton",
       "Harvey Barnes"
      ]
+    },
+    {
+     "event": 401879203,
+     "date": "2026-12-19",
+     "players": [
+      "Lukás Hornícek",
+      "Lewis Miley",
+      "Lewis Hall",
+      "Jacob Ramsey",
+      "Malick Thiaw",
+      "Dan Burn",
+      "Jacob Murphy",
+      "Nico González",
+      "Matias Fernandez-Pardo",
+      "Joelinton",
+      "Harvey Barnes"
+     ]
     }
    ],
    "injured": []
@@ -12361,7 +12395,7 @@
     }
    ],
    "squad_size": 25,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 520500000.0,
    "squad_valued": 24,
    "xis": [
@@ -12640,7 +12674,7 @@
     }
    ],
    "squad_size": 24,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 347100000.0,
    "squad_valued": 19,
    "xis": [
@@ -12919,7 +12953,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 387075000.0,
    "squad_valued": 24,
    "xis": [
@@ -13198,7 +13232,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 570200000.0,
    "squad_valued": 29,
    "xis": [
@@ -13477,7 +13511,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 500900000.0,
    "squad_valued": 26,
    "xis": [
@@ -13756,7 +13790,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 277000000.0,
    "squad_valued": 26,
    "xis": [
@@ -14035,7 +14069,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 1053700000.0,
    "squad_valued": 26,
    "xis": [
@@ -14213,7 +14247,7 @@
    "injured": []
   },
   "243": {
-   "last_event": 401882773,
+   "last_event": 401882758,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -14239,10 +14273,10 @@
       "place": 3
      },
      {
-      "name": "Lucien Agoumé",
-      "short": "Agoumé",
+      "name": "Jon Guridi",
+      "short": "Guridi",
       "pos": "LM",
-      "jersey": "6",
+      "jersey": "18",
       "place": 4
      },
      {
@@ -14267,17 +14301,17 @@
       "place": 7
      },
      {
-      "name": "Giorgi Kochorashvili",
-      "short": "Kochorashvili",
+      "name": "Lucien Agoumé",
+      "short": "Agoumé",
       "pos": "RM",
-      "jersey": "8",
+      "jersey": "6",
       "place": 8
      },
      {
-      "name": "Lucas Stassin",
-      "short": "Stassin",
+      "name": "Robbie Ure",
+      "short": "Ure",
       "pos": "F",
-      "jersey": "19",
+      "jersey": "9",
       "place": 9
      },
      {
@@ -14296,9 +14330,9 @@
      }
     ]
    },
-   "last_date": "2026-12-11",
-   "last_vs": "Elche",
-   "last_score": "0-0",
+   "last_date": "2026-12-19",
+   "last_vs": "Racing Santander",
+   "last_score": "4-0",
    "known": [
     {
      "name": "Youssouf Fofana",
@@ -14487,12 +14521,29 @@
       "Youssouf Fofana",
       "Felix Correia"
      ]
+    },
+    {
+     "event": 401882758,
+     "date": "2026-12-19",
+     "players": [
+      "Odisseas Vlachodimos",
+      "Juan Iglesias",
+      "Gabriel Suazo",
+      "Jon Guridi",
+      "Andrés Castrín",
+      "Enrique Salas",
+      "Rubén Vargas",
+      "Lucien Agoumé",
+      "Robbie Ure",
+      "Youssouf Fofana",
+      "Felix Correia"
+     ]
     }
    ],
    "injured": []
   },
   "87": {
-   "last_event": 401882775,
+   "last_event": 401882758,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -14511,10 +14562,10 @@
       "place": 2
      },
      {
-      "name": "Aarón Martín",
-      "short": "Martín",
+      "name": "Jeanuël Belocian",
+      "short": "Belocian",
       "pos": "LB",
-      "jersey": "3",
+      "jersey": "24",
       "place": 3
      },
      {
@@ -14546,10 +14597,10 @@
       "place": 7
      },
      {
-      "name": "Matteo Prati",
-      "short": "Prati",
+      "name": "Iván Martín",
+      "short": "Martín",
       "pos": "RM",
-      "jersey": "18",
+      "jersey": "23",
       "place": 8
      },
      {
@@ -14575,9 +14626,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Real Betis",
-   "last_score": "1-1",
+   "last_date": "2026-12-19",
+   "last_vs": "Sevilla",
+   "last_score": "0-4",
    "known": [
     {
      "name": "Jeanuël Belocian",
@@ -14766,6 +14817,23 @@
       "Sergio Canales",
       "Iñigo Vicente"
      ]
+    },
+    {
+     "event": 401882758,
+     "date": "2026-12-19",
+     "players": [
+      "Julen Agirrezabala",
+      "Jorge Salinas",
+      "Jeanuël Belocian",
+      "André Almeida",
+      "Pedro Felipe",
+      "Facundo González",
+      "Iker Luque",
+      "Iván Martín",
+      "Yassir Zabiri",
+      "Sergio Canales",
+      "Iñigo Vicente"
+     ]
     }
    ],
    "injured": []
@@ -14872,7 +14940,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 143000000.0,
    "squad_valued": 26,
    "xis": [
@@ -15151,7 +15219,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 101200000.0,
    "squad_valued": 19,
    "xis": [
@@ -15430,7 +15498,7 @@
     }
    ],
    "squad_size": 28,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 72425000.0,
    "squad_valued": 22,
    "xis": [
@@ -15709,7 +15777,7 @@
     }
    ],
    "squad_size": 34,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 278200000.0,
    "squad_valued": 27,
    "xis": [
@@ -15988,7 +16056,7 @@
     }
    ],
    "squad_size": 33,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 82500000.0,
    "squad_valued": 26,
    "xis": [
@@ -16267,7 +16335,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 32000000.0,
    "squad_valued": 14,
    "xis": [
@@ -16546,7 +16614,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 63950000.0,
    "squad_valued": 19,
    "xis": [
@@ -16825,7 +16893,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 158850000.0,
    "squad_valued": 24,
    "xis": [
@@ -17104,7 +17172,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 61450000.0,
    "squad_valued": 23,
    "xis": [
@@ -17383,7 +17451,7 @@
     }
    ],
    "squad_size": 31,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 69900000.0,
    "squad_valued": 23,
    "xis": [
@@ -17662,7 +17730,7 @@
     }
    ],
    "squad_size": 40,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 86150000.0,
    "squad_valued": 25,
    "xis": [
@@ -17941,7 +18009,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 56500000.0,
    "squad_valued": 16,
    "xis": [
@@ -18220,7 +18288,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-19T00:54:33.469884+00:00",
+   "roster_at": "2026-12-19T16:03:42.512529+00:00",
    "squad_value": 222600000.0,
    "squad_valued": 24,
    "xis": [
@@ -20715,7 +20783,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401878740": {
    "slug": "eng.1",
@@ -20734,7 +20802,6 @@
     },
     "teams": {
      "349": {
-      "form": "LLLLD",
       "record": "6-4-5",
       "standing": {
        "rank": 11,
@@ -20742,23 +20809,38 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Evanilson",
-       "n": 6
-      },
-      "assists": {
-       "name": "Evanilson",
-       "n": 5
-      },
       "stats": {
-       "Goal Difference": "0",
-       "Total Goals": "21",
-       "Assists": "14",
-       "Goals Against": "21"
+       "Fouls": "5",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "6",
+       "Saves": "1",
+       "Possession": "77.9",
+       "SHOTS": "9",
+       "ON GOAL": "4",
+       "On Target %": "0.4",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "351",
+       "Passes": "404",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "3",
+       "Crosses": "11",
+       "Cross %": "0.3",
+       "Long Balls": "43",
+       "Accurate Long Balls": "25",
+       "Long Balls %": "0.6",
+       "Blocked Shots": "2",
+       "Effective Tackles": "3",
+       "Tackles": "7",
+       "Tackle %": "0.4",
+       "Interceptions": "0",
+       "Effective Clearances": "6",
+       "Clearances": "6"
       }
      },
      "388": {
-      "form": "LLWLW",
       "record": "5-0-10",
       "standing": {
        "rank": 15,
@@ -20766,24 +20848,206 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Jack Rudoni",
-       "n": 4
-      },
-      "assists": {
-       "name": "Jack Rudoni",
-       "n": 3
-      },
       "stats": {
-       "Goal Difference": "-17",
-       "Total Goals": "16",
-       "Assists": "8",
-       "Goals Against": "33"
+       "Fouls": "2",
+       "Yellow Cards": "1",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "0",
+       "Saves": "2",
+       "Possession": "22.1",
+       "SHOTS": "1",
+       "ON GOAL": "1",
+       "On Target %": "1.0",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "69",
+       "Passes": "114",
+       "Pass Completion %": "0.6",
+       "Accurate Crosses": "0",
+       "Crosses": "2",
+       "Cross %": "0.0",
+       "Long Balls": "35",
+       "Accurate Long Balls": "8",
+       "Long Balls %": "0.2",
+       "Blocked Shots": "0",
+       "Effective Tackles": "4",
+       "Tackles": "5",
+       "Tackle %": "0.8",
+       "Interceptions": "7",
+       "Effective Clearances": "21",
+       "Clearances": "21"
       }
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00",
+   "confirmed": {
+    "349": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Djordje Petrovic",
+       "short": "Petrovic",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Adam Smith",
+       "short": "Smith",
+       "pos": "RB",
+       "jersey": "15",
+       "place": 2
+      },
+      {
+       "name": "Adrien Truffert",
+       "short": "Truffert",
+       "pos": "LB",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Alex Scott",
+       "short": "Scott",
+       "pos": "LM",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "James Hill",
+       "short": "Hill",
+       "pos": "CD-R",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "António Silva",
+       "short": "Silva",
+       "pos": "CD-L",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Amine Adli",
+       "short": "Adli",
+       "pos": "AM-R",
+       "jersey": "21",
+       "place": 7
+      },
+      {
+       "name": "Tyler Adams",
+       "short": "Adams",
+       "pos": "RM",
+       "jersey": "12",
+       "place": 8
+      },
+      {
+       "name": "Evanilson",
+       "short": "Evanilson",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Justin Kluivert",
+       "short": "Kluivert",
+       "pos": "AM",
+       "jersey": "19",
+       "place": 10
+      },
+      {
+       "name": "Marcus Tavernier",
+       "short": "Tavernier",
+       "pos": "AM-L",
+       "jersey": "16",
+       "place": 11
+      }
+     ]
+    },
+    "388": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Carl Rushworth",
+       "short": "Rushworth",
+       "pos": "G",
+       "jersey": "19",
+       "place": 1
+      },
+      {
+       "name": "Milan van Ewijk",
+       "short": "van Ewijk",
+       "pos": "RM",
+       "jersey": "27",
+       "place": 2
+      },
+      {
+       "name": "Stephen Mfuni",
+       "short": "Mfuni",
+       "pos": "LM",
+       "jersey": "12",
+       "place": 3
+      },
+      {
+       "name": "Ethan Pinnock",
+       "short": "Pinnock",
+       "pos": "CD-L",
+       "jersey": "2",
+       "place": 4
+      },
+      {
+       "name": "Bobby Thomas",
+       "short": "Thomas",
+       "pos": "CD",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Aurèle Amenda",
+       "short": "Amenda",
+       "pos": "CD-R",
+       "jersey": "24",
+       "place": 6
+      },
+      {
+       "name": "Victor Torp",
+       "short": "Torp",
+       "pos": "CM-R",
+       "jersey": "29",
+       "place": 7
+      },
+      {
+       "name": "Gustavo Hamer",
+       "short": "Hamer",
+       "pos": "CM-L",
+       "jersey": "38",
+       "place": 8
+      },
+      {
+       "name": "Brandon Thomas-Asante",
+       "short": "Thomas-Asante",
+       "pos": "F",
+       "jersey": "23",
+       "place": 9
+      },
+      {
+       "name": "Caleb Yirenkyi",
+       "short": "Yirenkyi",
+       "pos": "CF-R",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Jack Rudoni",
+       "short": "Rudoni",
+       "pos": "CF-L",
+       "jersey": "5",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879199": {
    "slug": "eng.1",
@@ -20795,14 +21059,13 @@
     "city": "Manchester",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.785,
-     "d": 0.136,
+     "h": 0.794,
+     "d": 0.127,
      "a": 0.079,
      "ou": 3.5
     },
     "teams": {
      "382": {
-      "form": "WDLDW",
       "record": "8-4-3",
       "standing": {
        "rank": 2,
@@ -20810,48 +21073,245 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Erling Haaland",
-       "n": 13
-      },
-      "assists": {
-       "name": "Josko Gvardiol",
-       "n": 4
-      },
       "stats": {
-       "Goal Difference": "10",
-       "Total Goals": "30",
-       "Assists": "22",
-       "Goals Against": "20"
+       "Fouls": "3",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "1",
+       "Saves": "1",
+       "Possession": "80.3",
+       "SHOTS": "11",
+       "ON GOAL": "4",
+       "On Target %": "0.4",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "376",
+       "Passes": "407",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "3",
+       "Crosses": "7",
+       "Cross %": "0.4",
+       "Long Balls": "20",
+       "Accurate Long Balls": "11",
+       "Long Balls %": "0.6",
+       "Blocked Shots": "2",
+       "Effective Tackles": "4",
+       "Tackles": "4",
+       "Tackle %": "1.0",
+       "Interceptions": "5",
+       "Effective Clearances": "7",
+       "Clearances": "7"
       }
      },
      "306": {
-      "form": "WWDWW",
       "record": "6-6-3",
       "standing": {
-       "rank": 6,
+       "rank": 7,
        "pts": 24,
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Oliver McBurnie",
-       "n": 7
-      },
-      "assists": {
-       "name": "Oliver McBurnie",
-       "n": 3
-      },
       "stats": {
-       "Goal Difference": "7",
-       "Total Goals": "21",
-       "Assists": "12",
-       "Goals Against": "14"
+       "Fouls": "4",
+       "Yellow Cards": "2",
+       "Red Cards": "0",
+       "Offsides": "1",
+       "Corner Kicks": "3",
+       "Saves": "2",
+       "Possession": "19.7",
+       "SHOTS": "2",
+       "ON GOAL": "1",
+       "On Target %": "0.5",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "52",
+       "Passes": "90",
+       "Pass Completion %": "0.6",
+       "Accurate Crosses": "1",
+       "Crosses": "7",
+       "Cross %": "0.1",
+       "Long Balls": "33",
+       "Accurate Long Balls": "11",
+       "Long Balls %": "0.3",
+       "Blocked Shots": "0",
+       "Effective Tackles": "11",
+       "Tackles": "11",
+       "Tackle %": "1.0",
+       "Interceptions": "6",
+       "Effective Clearances": "7",
+       "Clearances": "7"
       }
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00",
+   "confirmed": {
+    "382": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Gianluigi Donnarumma",
+       "short": "Donnarumma",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Abdukodir Khusanov",
+       "short": "Khusanov",
+       "pos": "RB",
+       "jersey": "45",
+       "place": 2
+      },
+      {
+       "name": "Josko Gvardiol",
+       "short": "Gvardiol",
+       "pos": "LB",
+       "jersey": "24",
+       "place": 3
+      },
+      {
+       "name": "Elliot Anderson",
+       "short": "Anderson",
+       "pos": "LM",
+       "jersey": "5",
+       "place": 4
+      },
+      {
+       "name": "Rúben Dias",
+       "short": "Dias",
+       "pos": "CD-R",
+       "jersey": "3",
+       "place": 5
+      },
+      {
+       "name": "Marc Guéhi",
+       "short": "Guéhi",
+       "pos": "CD-L",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Iliman Ndiaye",
+       "short": "Ndiaye",
+       "pos": "AM-R",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Enzo Fernández",
+       "short": "Fernández",
+       "pos": "RM",
+       "jersey": "17",
+       "place": 8
+      },
+      {
+       "name": "Erling Haaland",
+       "short": "Haaland",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Rayan Cherki",
+       "short": "Cherki",
+       "pos": "AM",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Jérémy Doku",
+       "short": "Doku",
+       "pos": "AM-L",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    },
+    "306": {
+     "formation": "5-3-2",
+     "starters": [
+      {
+       "name": "Konstantinos Tzolakis",
+       "short": "Tzolakis",
+       "pos": "G",
+       "jersey": "19",
+       "place": 1
+      },
+      {
+       "name": "Brooke Norton-Cuffy",
+       "short": "Norton-Cuffy",
+       "pos": "RB",
+       "jersey": "18",
+       "place": 2
+      },
+      {
+       "name": "Lewie Coyle",
+       "short": "Coyle",
+       "pos": "LB",
+       "jersey": "2",
+       "place": 3
+      },
+      {
+       "name": "Nobel Mendy",
+       "short": "Mendy",
+       "pos": "CD-L",
+       "jersey": "32",
+       "place": 4
+      },
+      {
+       "name": "John Egan",
+       "short": "Egan",
+       "pos": "CD",
+       "jersey": "15",
+       "place": 5
+      },
+      {
+       "name": "Semi Ajayi",
+       "short": "Ajayi",
+       "pos": "CD-R",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Matt Crooks",
+       "short": "Crooks",
+       "pos": "CM-R",
+       "jersey": "25",
+       "place": 7
+      },
+      {
+       "name": "Lucas Gourna-Douath",
+       "short": "Gourna-Douath",
+       "pos": "CM",
+       "jersey": "29",
+       "place": 8
+      },
+      {
+       "name": "Sorba Thomas",
+       "short": "Thomas",
+       "pos": "CF-L",
+       "jersey": "7",
+       "place": 9
+      },
+      {
+       "name": "Mohamed Belloumi",
+       "short": "Belloumi",
+       "pos": "CF-R",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Regan Slater",
+       "short": "Slater",
+       "pos": "CM-L",
+       "jersey": "27",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879201": {
    "slug": "eng.1",
@@ -20863,38 +21323,52 @@
     "city": "Leeds",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.508,
-     "d": 0.271,
-     "a": 0.221,
+     "h": 0.499,
+     "d": 0.289,
+     "a": 0.212,
      "ou": 2.5
     },
     "teams": {
      "357": {
-      "form": "DWLWW",
       "record": "6-6-3",
       "standing": {
-       "rank": 7,
+       "rank": 8,
        "pts": 24,
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Dominic Calvert-Lewin",
-       "n": 7
-      },
-      "assists": {
-       "name": "Tarik Muharemovic",
-       "n": 2
-      },
       "stats": {
-       "Goal Difference": "7",
-       "Total Goals": "19",
-       "Assists": "13",
-       "Goals Against": "12"
+       "Fouls": "2",
+       "Yellow Cards": "1",
+       "Red Cards": "0",
+       "Offsides": "1",
+       "Corner Kicks": "1",
+       "Saves": "0",
+       "Possession": "49.4",
+       "SHOTS": "5",
+       "ON GOAL": "1",
+       "On Target %": "0.2",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "222",
+       "Passes": "257",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "1",
+       "Crosses": "7",
+       "Cross %": "0.1",
+       "Long Balls": "27",
+       "Accurate Long Balls": "16",
+       "Long Balls %": "0.6",
+       "Blocked Shots": "2",
+       "Effective Tackles": "4",
+       "Tackles": "6",
+       "Tackle %": "0.7",
+       "Interceptions": "4",
+       "Effective Clearances": "13",
+       "Clearances": "13"
       }
      },
      "370": {
-      "form": "LDDLD",
       "record": "2-7-6",
       "standing": {
        "rank": 16,
@@ -20902,253 +21376,201 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Rodrigo Muniz",
-       "n": 4
-      },
-      "assists": {
-       "name": "Sander Berge",
-       "n": 1
-      },
       "stats": {
-       "Goal Difference": "-5",
-       "Total Goals": "15",
-       "Assists": "7",
-       "Goals Against": "20"
+       "Fouls": "9",
+       "Yellow Cards": "0",
+       "Red Cards": "1",
+       "Offsides": "2",
+       "Corner Kicks": "1",
+       "Saves": "1",
+       "Possession": "50.6",
+       "SHOTS": "3",
+       "ON GOAL": "0",
+       "On Target %": "0.0",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "223",
+       "Passes": "261",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "1",
+       "Crosses": "11",
+       "Cross %": "0.1",
+       "Long Balls": "23",
+       "Accurate Long Balls": "10",
+       "Long Balls %": "0.4",
+       "Blocked Shots": "2",
+       "Effective Tackles": "4",
+       "Tackles": "6",
+       "Tackle %": "0.7",
+       "Interceptions": "6",
+       "Effective Clearances": "11",
+       "Clearances": "11"
       }
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
-  },
-  "401879203": {
-   "slug": "eng.1",
-   "home": "337",
-   "away": "361",
-   "kickoff": "2026-12-19T12:30:00+00:00",
-   "pre": {
-    "venue": "Gtech Community Stadium",
-    "city": "Brentford",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.479,
-     "d": 0.255,
-     "a": 0.266,
-     "ou": 2.5
-    },
-    "teams": {
-     "337": {
-      "form": "WDDWW",
-      "record": "6-7-2",
-      "standing": {
-       "rank": 5,
-       "pts": 25,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Keane Lewis-Potter",
-       "n": 5
-      },
-      "assists": {
-       "name": "Jaidon Anthony",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "15",
-       "Total Goals": "28",
-       "Assists": "16",
-       "Goals Against": "13"
-      }
-     },
-     "361": {
-      "form": "DLWWD",
-      "record": "6-4-5",
-      "standing": {
-       "rank": 10,
-       "pts": 22,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Harvey Barnes",
-       "n": 6
-      },
-      "assists": {
-       "name": "Jacob Murphy",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "1",
-       "Total Goals": "21",
-       "Assists": "16",
-       "Goals Against": "20"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00",
+   "pre_at": "2026-12-19T16:03:42.512529+00:00",
    "confirmed": {
-    "337": {
+    "357": {
      "formation": "4-2-3-1",
      "starters": [
       {
-       "name": "Caoimhín Kelleher",
-       "short": "Kelleher",
+       "name": "James Trafford",
+       "short": "Trafford",
        "pos": "G",
        "jersey": "1",
        "place": 1
       },
       {
-       "name": "Michael Kayode",
-       "short": "Kayode",
-       "pos": "D",
-       "jersey": "33",
+       "name": "James Justin",
+       "short": "Justin",
+       "pos": "RB",
+       "jersey": "24",
        "place": 2
       },
       {
-       "name": "Keane Lewis-Potter",
-       "short": "Lewis-Potter",
-       "pos": "D",
-       "jersey": "23",
+       "name": "Gabriel Gudmundsson",
+       "short": "Gudmundsson",
+       "pos": "LB",
+       "jersey": "3",
        "place": 3
       },
       {
-       "name": "Vitaly Janelt",
-       "short": "Janelt",
-       "pos": "M",
-       "jersey": "27",
+       "name": "Ao Tanaka",
+       "short": "Tanaka",
+       "pos": "LM",
+       "jersey": "22",
        "place": 4
       },
       {
-       "name": "Kristoffer Ajer",
-       "short": "Ajer",
-       "pos": "D",
-       "jersey": "20",
+       "name": "Nico Elvedi",
+       "short": "Elvedi",
+       "pos": "CD-R",
+       "jersey": "30",
        "place": 5
       },
       {
-       "name": "Sepp van den Berg",
-       "short": "van den Berg",
-       "pos": "D",
-       "jersey": "4",
+       "name": "Tarik Muharemovic",
+       "short": "Muharemovic",
+       "pos": "CD-L",
+       "jersey": "5",
        "place": 6
       },
       {
-       "name": "Dango Ouattara",
-       "short": "Ouattara",
-       "pos": "M",
-       "jersey": "11",
+       "name": "Jayden Bogle",
+       "short": "Bogle",
+       "pos": "AM-R",
+       "jersey": "2",
        "place": 7
       },
       {
-       "name": "Mamadou Sangare",
-       "short": "Sangare",
-       "pos": "M",
-       "jersey": "18",
+       "name": "Ethan Ampadu",
+       "short": "Ampadu",
+       "pos": "RM",
+       "jersey": "4",
        "place": 8
       },
       {
-       "name": "Igor Thiago",
-       "short": "Thiago",
+       "name": "Dominic Calvert-Lewin",
+       "short": "Calvert-Lewin",
        "pos": "F",
        "jersey": "9",
        "place": 9
       },
       {
-       "name": "Mikkel Damsgaard",
-       "short": "Damsgaard",
-       "pos": "M",
-       "jersey": "24",
+       "name": "Sean Longstaff",
+       "short": "Longstaff",
+       "pos": "AM",
+       "jersey": "8",
        "place": 10
       },
       {
-       "name": "Jaidon Anthony",
-       "short": "Anthony",
-       "pos": "M",
-       "jersey": "19",
+       "name": "Harry Wilson",
+       "short": "Wilson",
+       "pos": "AM-L",
+       "jersey": "10",
        "place": 11
       }
      ]
     },
-    "361": {
-     "formation": "4-2-3-1",
+    "370": {
+     "formation": "3-4-2-1",
      "starters": [
       {
-       "name": "Lukás Hornícek",
-       "short": "Hornícek",
+       "name": "Bernd Leno",
+       "short": "Leno",
        "pos": "G",
-       "jersey": "21",
+       "jersey": "1",
        "place": 1
       },
       {
-       "name": "Lewis Miley",
-       "short": "Miley",
-       "pos": "D",
-       "jersey": "67",
+       "name": "Timothy Castagne",
+       "short": "Castagne",
+       "pos": "RM",
+       "jersey": "21",
        "place": 2
       },
       {
-       "name": "Lewis Hall",
-       "short": "Hall",
-       "pos": "D",
-       "jersey": "3",
+       "name": "Antonee Robinson",
+       "short": "Robinson",
+       "pos": "LM",
+       "jersey": "33",
        "place": 3
       },
       {
-       "name": "Jacob Ramsey",
-       "short": "Ramsey",
-       "pos": "M",
-       "jersey": "41",
+       "name": "Calvin Bassey",
+       "short": "Bassey",
+       "pos": "CD-L",
+       "jersey": "3",
        "place": 4
       },
       {
-       "name": "Malick Thiaw",
-       "short": "Thiaw",
-       "pos": "D",
-       "jersey": "12",
+       "name": "David Affengruber",
+       "short": "Affengruber",
+       "pos": "CD",
+       "jersey": "22",
        "place": 5
       },
       {
-       "name": "Dan Burn",
-       "short": "Burn",
-       "pos": "D",
-       "jersey": "33",
+       "name": "Kenny Tete",
+       "short": "Tete",
+       "pos": "CD-R",
+       "jersey": "2",
        "place": 6
       },
       {
-       "name": "Jacob Murphy",
-       "short": "Murphy",
-       "pos": "M",
-       "jersey": "23",
+       "name": "Sander Berge",
+       "short": "Berge",
+       "pos": "CM-R",
+       "jersey": "16",
        "place": 7
       },
       {
-       "name": "Nico González",
-       "short": "González",
-       "pos": "M",
-       "jersey": "6",
+       "name": "Shea Charles",
+       "short": "Charles",
+       "pos": "CM-L",
+       "jersey": "19",
        "place": 8
       },
       {
-       "name": "Matias Fernandez-Pardo",
-       "short": "Fernandez-Pardo",
+       "name": "Rodrigo Muniz",
+       "short": "Muniz",
        "pos": "F",
-       "jersey": "20",
+       "jersey": "9",
        "place": 9
       },
       {
-       "name": "Joelinton",
-       "short": "Joelinton",
-       "pos": "M",
-       "jersey": "7",
+       "name": "Tom Cairney",
+       "short": "Cairney",
+       "pos": "CF-R",
+       "jersey": "10",
        "place": 10
       },
       {
-       "name": "Harvey Barnes",
-       "short": "Barnes",
-       "pos": "M",
-       "jersey": "11",
+       "name": "Alex Iwobi",
+       "short": "Iwobi",
+       "pos": "CF-L",
+       "jersey": "17",
        "place": 11
       }
      ]
@@ -21221,7 +21643,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21301,9 +21723,9 @@
     "city": "Sunderland",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.407,
-     "d": 0.285,
-     "a": 0.308,
+     "h": 0.399,
+     "d": 0.286,
+     "a": 0.314,
      "ou": 2.5
     },
     "teams": {
@@ -21357,7 +21779,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21425,7 +21847,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22175,240 +22597,6 @@
    },
    "pre_at": "2026-12-19T12:07:27.645750+00:00"
   },
-  "401882758": {
-   "slug": "esp.1",
-   "home": "243",
-   "away": "87",
-   "kickoff": "2026-12-19T13:00:00+00:00",
-   "pre": {
-    "venue": "Ramón Sánchez Pizjuán Stadium",
-    "city": "Sevilla",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.662,
-     "d": 0.191,
-     "a": 0.147,
-     "ou": 3.5
-    },
-    "teams": {
-     "243": {
-      "form": "WDWWW",
-      "record": "7-5-4",
-      "standing": {
-       "rank": 5,
-       "pts": 26,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Isaac Romero",
-       "n": 5
-      },
-      "assists": {
-       "name": "Youssouf Fofana",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "5",
-       "Total Goals": "28",
-       "Assists": "21",
-       "Goals Against": "23"
-      }
-     },
-     "87": {
-      "form": "DLLWW",
-      "record": "6-3-7",
-      "standing": {
-       "rank": 10,
-       "pts": 21,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Yassir Zabiri",
-       "n": 13
-      },
-      "assists": {
-       "name": "Iñigo Vicente",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "-11",
-       "Total Goals": "25",
-       "Assists": "13",
-       "Goals Against": "36"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00",
-   "confirmed": {
-    "243": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Odisseas Vlachodimos",
-       "short": "Vlachodimos",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Juan Iglesias",
-       "short": "Iglesias",
-       "pos": "D",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Gabriel Suazo",
-       "short": "Suazo",
-       "pos": "D",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Lucien Agoumé",
-       "short": "Agoumé",
-       "pos": "M",
-       "jersey": "6",
-       "place": 4
-      },
-      {
-       "name": "Andrés Castrín",
-       "short": "Castrín",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Enrique Salas",
-       "short": "Salas",
-       "pos": "D",
-       "jersey": "4",
-       "place": 6
-      },
-      {
-       "name": "Rubén Vargas",
-       "short": "Vargas",
-       "pos": "M",
-       "jersey": "11",
-       "place": 7
-      },
-      {
-       "name": "Youssouf Fofana",
-       "short": "Fofana",
-       "pos": "M",
-       "jersey": "24",
-       "place": 8
-      },
-      {
-       "name": "Robbie Ure",
-       "short": "Ure",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Jon Guridi",
-       "short": "Guridi",
-       "pos": "M",
-       "jersey": "18",
-       "place": 10
-      },
-      {
-       "name": "Felix Correia",
-       "short": "Correia",
-       "pos": "M",
-       "jersey": "20",
-       "place": 11
-      }
-     ]
-    },
-    "87": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Julen Agirrezabala",
-       "short": "Agirrezabala",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Jorge Salinas",
-       "short": "Salinas",
-       "pos": "D",
-       "jersey": "17",
-       "place": 2
-      },
-      {
-       "name": "Jeanuël Belocian",
-       "short": "Belocian",
-       "pos": "D",
-       "jersey": "24",
-       "place": 3
-      },
-      {
-       "name": "André Almeida",
-       "short": "Almeida",
-       "pos": "M",
-       "jersey": "8",
-       "place": 4
-      },
-      {
-       "name": "Pedro Felipe",
-       "short": "Pedro Felipe",
-       "pos": "D",
-       "jersey": "22",
-       "place": 5
-      },
-      {
-       "name": "Facundo González",
-       "short": "González",
-       "pos": "D",
-       "jersey": "16",
-       "place": 6
-      },
-      {
-       "name": "Iker Luque",
-       "short": "Luque",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Iván Martín",
-       "short": "Martín",
-       "pos": "M",
-       "jersey": "23",
-       "place": 8
-      },
-      {
-       "name": "Yassir Zabiri",
-       "short": "Zabiri",
-       "pos": "F",
-       "jersey": "21",
-       "place": 9
-      },
-      {
-       "name": "Sergio Canales",
-       "short": "Canales",
-       "pos": "M",
-       "jersey": "20",
-       "place": 10
-      },
-      {
-       "name": "Iñigo Vicente",
-       "short": "Vicente",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882757": {
    "slug": "esp.1",
    "home": "94",
@@ -22419,14 +22607,13 @@
     "city": "Manises",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.434,
-     "d": 0.289,
-     "a": 0.277,
+     "h": 0.423,
+     "d": 0.297,
+     "a": 0.28,
      "ou": 2.5
     },
     "teams": {
      "94": {
-      "form": "WDWWD",
       "record": "4-5-7",
       "standing": {
        "rank": 15,
@@ -22434,23 +22621,38 @@
        "of": 20,
        "group": "Spanish LALIGA Standings"
       },
-      "goals": {
-       "name": "Arnaut Danjuma",
-       "n": 3
-      },
-      "assists": {
-       "name": "Javi Guerra",
-       "n": 5
-      },
       "stats": {
-       "Goal Difference": "-8",
-       "Total Goals": "15",
-       "Assists": "10",
-       "Goals Against": "23"
+       "Fouls": "10",
+       "Yellow Cards": "3",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "0",
+       "Saves": "3",
+       "Possession": "47.5",
+       "SHOTS": "3",
+       "ON GOAL": "2",
+       "On Target %": "0.7",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "150",
+       "Passes": "184",
+       "Pass Completion %": "0.8",
+       "Accurate Crosses": "1",
+       "Crosses": "3",
+       "Cross %": "0.3",
+       "Long Balls": "25",
+       "Accurate Long Balls": "9",
+       "Long Balls %": "0.4",
+       "Blocked Shots": "0",
+       "Effective Tackles": "1",
+       "Tackles": "4",
+       "Tackle %": "0.3",
+       "Interceptions": "4",
+       "Effective Clearances": "11",
+       "Clearances": "11"
       }
      },
      "88": {
-      "form": "DDDWD",
       "record": "4-6-6",
       "standing": {
        "rank": 13,
@@ -22458,24 +22660,206 @@
        "of": 20,
        "group": "Spanish LALIGA Standings"
       },
-      "goals": {
-       "name": "Roberto Fernández",
-       "n": 8
-      },
-      "assists": {
-       "name": "Javi Hernandez",
-       "n": 7
-      },
       "stats": {
-       "Goal Difference": "0",
-       "Total Goals": "17",
-       "Assists": "14",
-       "Goals Against": "17"
+       "Fouls": "6",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "3",
+       "Corner Kicks": "4",
+       "Saves": "2",
+       "Possession": "52.5",
+       "SHOTS": "8",
+       "ON GOAL": "3",
+       "On Target %": "0.4",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "160",
+       "Passes": "200",
+       "Pass Completion %": "0.8",
+       "Accurate Crosses": "2",
+       "Crosses": "8",
+       "Cross %": "0.3",
+       "Long Balls": "22",
+       "Accurate Long Balls": "10",
+       "Long Balls %": "0.5",
+       "Blocked Shots": "3",
+       "Effective Tackles": "7",
+       "Tackles": "8",
+       "Tackle %": "0.9",
+       "Interceptions": "5",
+       "Effective Clearances": "10",
+       "Clearances": "10"
       }
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00",
+   "confirmed": {
+    "94": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Stole Dimitrievski",
+       "short": "Dimitrievski",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Pablo Maffeo",
+       "short": "Maffeo",
+       "pos": "RB",
+       "jersey": "24",
+       "place": 2
+      },
+      {
+       "name": "José Gayà",
+       "short": "Gayà",
+       "pos": "LB",
+       "jersey": "14",
+       "place": 3
+      },
+      {
+       "name": "Guido Rodríguez",
+       "short": "Rodríguez",
+       "pos": "CM-R",
+       "jersey": "2",
+       "place": 4
+      },
+      {
+       "name": "César Tárrega",
+       "short": "Tárrega",
+       "pos": "CD-R",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Copete",
+       "short": "Copete",
+       "pos": "CD-L",
+       "jersey": "3",
+       "place": 6
+      },
+      {
+       "name": "Luis Rioja",
+       "short": "Rioja",
+       "pos": "RM",
+       "jersey": "11",
+       "place": 7
+      },
+      {
+       "name": "Javi Guerra",
+       "short": "Guerra",
+       "pos": "CM-L",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Umar Sadiq",
+       "short": "Sadiq",
+       "pos": "CF-L",
+       "jersey": "6",
+       "place": 9
+      },
+      {
+       "name": "Arnaut Danjuma",
+       "short": "Danjuma",
+       "pos": "CF-R",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Filip Ugrinic",
+       "short": "Ugrinic",
+       "pos": "LM",
+       "jersey": "23",
+       "place": 11
+      }
+     ]
+    },
+    "88": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Ángel Fortuño",
+       "short": "Fortuño",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Omar El Hilali",
+       "short": "El Hilali",
+       "pos": "RM",
+       "jersey": "23",
+       "place": 2
+      },
+      {
+       "name": "Roger Hinojo",
+       "short": "Hinojo",
+       "pos": "LM",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Quilindschy Hartman",
+       "short": "Hartman",
+       "pos": "CD-L",
+       "jersey": "3",
+       "place": 4
+      },
+      {
+       "name": "Vanja Drkusic",
+       "short": "Drkusic",
+       "pos": "CD",
+       "jersey": "16",
+       "place": 5
+      },
+      {
+       "name": "Clemens Riedel",
+       "short": "Riedel",
+       "pos": "CD-R",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Pol Lozano",
+       "short": "Lozano",
+       "pos": "CM-R",
+       "jersey": "10",
+       "place": 7
+      },
+      {
+       "name": "Edu Expósito",
+       "short": "Expósito",
+       "pos": "CM-L",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Roberto Fernández",
+       "short": "Fernández",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Javi Hernandez",
+       "short": "Hernandez",
+       "pos": "CF-R",
+       "jersey": "28",
+       "place": 10
+      },
+      {
+       "name": "Bryan Zaragoza",
+       "short": "Zaragoza",
+       "pos": "CF-L",
+       "jersey": "15",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882760": {
    "slug": "esp.1",
@@ -22487,9 +22871,9 @@
     "city": "Pamplona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.295,
-     "d": 0.259,
-     "a": 0.446,
+     "h": 0.282,
+     "d": 0.262,
+     "a": 0.456,
      "ou": 2.5
     },
     "teams": {
@@ -22543,7 +22927,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401882762": {
    "slug": "esp.1",
@@ -22555,9 +22939,9 @@
     "city": "Barcelona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.831,
-     "d": 0.101,
-     "a": 0.068,
+     "h": 0.841,
+     "d": 0.095,
+     "a": 0.064,
      "ou": 4.5
     },
     "teams": {
@@ -22611,7 +22995,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401882759": {
    "slug": "esp.1",
@@ -22679,7 +23063,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22815,7 +23199,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T12:07:27.645750+00:00"
+   "pre_at": "2026-12-19T16:03:42.512529+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -23702,5 +24086,5 @@
    "pre_at": "2026-12-19T12:07:27.645750+00:00"
   }
  },
- "updated": "2026-12-19T12:07:27.645750+00:00"
+ "updated": "2026-12-19T16:03:42.512529+00:00"
 }

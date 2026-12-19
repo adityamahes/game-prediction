@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:07:27.645750",
+"updated": "2026-12-19T16:03:42.512529",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -92,7 +92,7 @@
 "comp": "Süper Lig"
 },
 "elo": 1724,
-"elo_rank": 29,
+"elo_rank": 30,
 "elo_of": 740
 },
 "234@2027-01-19": {
@@ -280,7 +280,7 @@
 "comp": "Champions League"
 },
 "elo": 1715,
-"elo_rank": 31,
+"elo_rank": 32,
 "elo_of": 740
 },
 "13@2027-01-19": {
@@ -374,7 +374,7 @@
 "comp": "La Liga"
 },
 "elo": 1789,
-"elo_rank": 16,
+"elo_rank": 15,
 "elo_of": 740
 },
 "720@2027-01-19": {
@@ -634,7 +634,7 @@
 "o25": 6
 },
 "league": {
-"pos": 9,
+"pos": 10,
 "of": 20,
 "pts": 22,
 "p": 15,
@@ -1118,7 +1118,7 @@
 "comp": "Premier League"
 },
 "elo": 1791,
-"elo_rank": 15,
+"elo_rank": 14,
 "elo_of": 740
 },
 "418@2027-01-19": {
@@ -1760,7 +1760,7 @@
 "comp": "Champions League"
 },
 "elo": 1497,
-"elo_rank": 165,
+"elo_rank": 164,
 "elo_of": 740
 },
 "6195@2027-01-20": {
@@ -2042,7 +2042,7 @@
 "comp": "La Liga"
 },
 "elo": 1712,
-"elo_rank": 33,
+"elo_rank": 34,
 "elo_of": 740
 },
 "239@2027-01-20": {
@@ -2230,7 +2230,7 @@
 "comp": "Eredivisie"
 },
 "elo": 1737,
-"elo_rank": 26,
+"elo_rank": 27,
 "elo_of": 740
 },
 "1047@2027-01-20": {
@@ -3068,7 +3068,7 @@
 "comp": "Liga Portugal"
 },
 "elo": 1764,
-"elo_rank": 21,
+"elo_rank": 20,
 "elo_of": 740
 },
 "131@2027-01-20": {
@@ -4096,7 +4096,7 @@
 "name": "Eliteserien"
 },
 "elo": 1715,
-"elo_rank": 31,
+"elo_rank": 32,
 "elo_of": 740
 },
 "6195@2027-01-27": {
@@ -4800,7 +4800,7 @@
 "o25": 9
 },
 "elo": 1497,
-"elo_rank": 165,
+"elo_rank": 164,
 "elo_of": 740
 },
 "583@2027-01-27": {
@@ -4988,7 +4988,7 @@
 "comp": "Süper Lig"
 },
 "elo": 1724,
-"elo_rank": 29,
+"elo_rank": 30,
 "elo_of": 740
 },
 "27@2027-01-27": {
@@ -5646,7 +5646,7 @@
 "comp": "Premier League"
 },
 "elo": 1791,
-"elo_rank": 15,
+"elo_rank": 14,
 "elo_of": 740
 },
 "826@2027-01-27": {
@@ -5834,7 +5834,7 @@
 "comp": "La Liga"
 },
 "elo": 1789,
-"elo_rank": 16,
+"elo_rank": 15,
 "elo_of": 740
 },
 "36@2027-01-27": {
@@ -6088,7 +6088,7 @@
 "o25": 6
 },
 "league": {
-"pos": 9,
+"pos": 10,
 "of": 20,
 "pts": 22,
 "p": 15,
@@ -6196,7 +6196,7 @@
 "comp": "Eredivisie"
 },
 "elo": 1737,
-"elo_rank": 26,
+"elo_rank": 27,
 "elo_of": 740
 },
 "79@2027-01-27": {
@@ -6384,7 +6384,7 @@
 "comp": "La Liga"
 },
 "elo": 1712,
-"elo_rank": 33,
+"elo_rank": 34,
 "elo_of": 740
 },
 "985@2027-01-27": {
@@ -6666,195 +6666,7 @@
 "comp": "Liga Portugal"
 },
 "elo": 1764,
-"elo_rank": 21,
-"elo_of": 740
-},
-"1148@2026-12-19": {
-"form": [
-{
-"r": "W",
-"s": "4-0",
-"opp": "Everton",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-11-23"
-},
-{
-"r": "W",
-"s": "4-0",
-"opp": "Manchester United",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-11-28"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Arsenal",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-12-02"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Manchester City",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-12-05"
-},
-{
-"r": "W",
-"s": "2-0",
-"opp": "Fulham",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-12-12"
-}
-],
-"last_date": "2026-12-12",
-"home": {
-"p": 8,
-"w": 4,
-"d": 3,
-"l": 1,
-"gf": 16,
-"ga": 5
-},
-"away": {
-"p": 7,
-"w": 2,
-"d": 4,
-"l": 1,
-"gf": 12,
-"ga": 8
-},
-"season": {
-"p": 15,
-"w": 6,
-"d": 7,
-"l": 2,
-"gf": 28,
-"ga": 13
-},
-"l10": {
-"n": 10,
-"gf": 1.8,
-"ga": 0.9,
-"cs": 4,
-"btts": 5,
-"o25": 4
-},
-"league": {
-"pos": 5,
-"of": 20,
-"pts": 25,
-"p": 15,
-"comp": "GB1",
-"name": "Premier League"
-},
-"next": {
-"opp": "Ipswich Town",
-"ha": "A",
-"d": "2026-12-26",
-"comp": "Premier League"
-},
-"elo": 1791,
-"elo_rank": 14,
-"elo_of": 740
-},
-"762@2026-12-19": {
-"form": [
-{
-"r": "D",
-"s": "2-2",
-"opp": "Arsenal",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-11-21"
-},
-{
-"r": "W",
-"s": "1-0",
-"opp": "Brighton & Hove Albion",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-11-29"
-},
-{
-"r": "W",
-"s": "2-1",
-"opp": "Manchester United",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-12-02"
-},
-{
-"r": "L",
-"s": "0-1",
-"opp": "Sunderland",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-12-06"
-},
-{
-"r": "W",
-"s": "3-0",
-"opp": "Ipswich Town",
-"ha": "A",
-"comp": "Premier League",
-"d": "2026-12-12"
-}
-],
-"last_date": "2026-12-12",
-"home": {
-"p": 8,
-"w": 2,
-"d": 3,
-"l": 3,
-"gf": 10,
-"ga": 11
-},
-"away": {
-"p": 7,
-"w": 4,
-"d": 1,
-"l": 2,
-"gf": 11,
-"ga": 9
-},
-"season": {
-"p": 15,
-"w": 6,
-"d": 4,
-"l": 5,
-"gf": 21,
-"ga": 20
-},
-"l10": {
-"n": 10,
-"gf": 1.2,
-"ga": 1.1,
-"cs": 3,
-"btts": 4,
-"o25": 4
-},
-"league": {
-"pos": 10,
-"of": 20,
-"pts": 22,
-"p": 15,
-"comp": "GB1",
-"name": "Premier League"
-},
-"next": {
-"opp": "Manchester City",
-"ha": "H",
-"d": "2026-12-26",
-"comp": "Premier League"
-},
-"elo": 1712,
-"elo_rank": 34,
+"elo_rank": 20,
 "elo_of": 740
 },
 "399@2026-12-19": {
@@ -6934,7 +6746,7 @@
 "o25": 4
 },
 "league": {
-"pos": 7,
+"pos": 8,
 "of": 20,
 "pts": 24,
 "p": 15,
@@ -6948,7 +6760,7 @@
 "comp": "Premier League"
 },
 "elo": 1736,
-"elo_rank": 27,
+"elo_rank": 28,
 "elo_of": 740
 },
 "931@2026-12-19": {
@@ -7042,7 +6854,7 @@
 "comp": "Premier League"
 },
 "elo": 1638,
-"elo_rank": 60,
+"elo_rank": 61,
 "elo_of": 740
 },
 "989@2026-12-19": {
@@ -7136,7 +6948,7 @@
 "comp": "Premier League"
 },
 "elo": 1770,
-"elo_rank": 19,
+"elo_rank": 18,
 "elo_of": 740
 },
 "990@2026-12-19": {
@@ -7230,7 +7042,7 @@
 "comp": "Premier League"
 },
 "elo": 1467,
-"elo_rank": 204,
+"elo_rank": 205,
 "elo_of": 740
 },
 "281@2026-12-19": {
@@ -7404,7 +7216,7 @@
 "o25": 3
 },
 "league": {
-"pos": 6,
+"pos": 7,
 "of": 20,
 "pts": 24,
 "p": 15,
@@ -7512,7 +7324,7 @@
 "comp": "Premier League"
 },
 "elo": 1791,
-"elo_rank": 15,
+"elo_rank": 14,
 "elo_of": 740
 },
 "148@2026-12-19": {
@@ -7888,7 +7700,7 @@
 "comp": "Premier League"
 },
 "elo": 1787,
-"elo_rank": 17,
+"elo_rank": 16,
 "elo_of": 740
 },
 "677@2026-12-20": {
@@ -7982,7 +7794,7 @@
 "comp": "Premier League"
 },
 "elo": 1443,
-"elo_rank": 248,
+"elo_rank": 247,
 "elo_of": 740
 },
 "703@2026-12-20": {
@@ -8438,7 +8250,7 @@
 "o25": 6
 },
 "league": {
-"pos": 8,
+"pos": 9,
 "of": 20,
 "pts": 23,
 "p": 15,
@@ -8532,7 +8344,7 @@
 "o25": 6
 },
 "league": {
-"pos": 9,
+"pos": 10,
 "of": 20,
 "pts": 22,
 "p": 15,
@@ -8626,7 +8438,7 @@
 "o25": 6
 },
 "league": {
-"pos": 9,
+"pos": 10,
 "of": 20,
 "pts": 22,
 "p": 15,
@@ -8720,7 +8532,7 @@
 "o25": 4
 },
 "league": {
-"pos": 7,
+"pos": 8,
 "of": 20,
 "pts": 24,
 "p": 15,
@@ -8734,7 +8546,7 @@
 "comp": "Premier League"
 },
 "elo": 1736,
-"elo_rank": 27,
+"elo_rank": 28,
 "elo_of": 740
 },
 "148@2026-12-26": {
@@ -8922,7 +8734,7 @@
 "comp": "Premier League"
 },
 "elo": 1770,
-"elo_rank": 19,
+"elo_rank": 18,
 "elo_of": 740
 },
 "677@2026-12-26": {
@@ -9016,19 +8828,11 @@
 "comp": "Premier League"
 },
 "elo": 1443,
-"elo_rank": 248,
+"elo_rank": 247,
 "elo_of": 740
 },
 "1148@2026-12-26": {
 "form": [
-{
-"r": "W",
-"s": "4-0",
-"opp": "Everton",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-11-23"
-},
 {
 "r": "W",
 "s": "4-0",
@@ -9060,16 +8864,24 @@
 "ha": "A",
 "comp": "Premier League",
 "d": "2026-12-12"
+},
+{
+"r": "L",
+"s": "1-4",
+"opp": "Newcastle United",
+"ha": "H",
+"comp": "Premier League",
+"d": "2026-12-19"
 }
 ],
 "last_date": "2026-12-19",
 "home": {
-"p": 8,
+"p": 9,
 "w": 4,
 "d": 3,
-"l": 1,
-"gf": 16,
-"ga": 5
+"l": 2,
+"gf": 17,
+"ga": 9
 },
 "away": {
 "p": 7,
@@ -9080,17 +8892,17 @@
 "ga": 8
 },
 "season": {
-"p": 15,
+"p": 16,
 "w": 6,
 "d": 7,
-"l": 2,
-"gf": 28,
-"ga": 13
+"l": 3,
+"gf": 29,
+"ga": 17
 },
 "l10": {
 "n": 10,
-"gf": 1.8,
-"ga": 0.9,
+"gf": 1.7,
+"ga": 1.1,
 "cs": 4,
 "btts": 5,
 "o25": 4
@@ -9099,7 +8911,7 @@
 "pos": 5,
 "of": 20,
 "pts": 25,
-"p": 15,
+"p": 16,
 "comp": "GB1",
 "name": "Premier League"
 },
@@ -9109,8 +8921,8 @@
 "d": "2026-12-30",
 "comp": "Premier League"
 },
-"elo": 1791,
-"elo_rank": 14,
+"elo": 1757,
+"elo_rank": 22,
 "elo_of": 740
 },
 "931@2026-12-26": {
@@ -9204,7 +9016,7 @@
 "comp": "Premier League"
 },
 "elo": 1638,
-"elo_rank": 60,
+"elo_rank": 61,
 "elo_of": 740
 },
 "1237@2026-12-26": {
@@ -9298,7 +9110,7 @@
 "comp": "Premier League"
 },
 "elo": 1787,
-"elo_rank": 17,
+"elo_rank": 16,
 "elo_of": 740
 },
 "29@2026-12-26": {
@@ -9566,7 +9378,7 @@
 "o25": 3
 },
 "league": {
-"pos": 6,
+"pos": 7,
 "of": 20,
 "pts": 24,
 "p": 15,
@@ -9674,19 +9486,11 @@
 "comp": "Premier League"
 },
 "elo": 1791,
-"elo_rank": 15,
+"elo_rank": 14,
 "elo_of": 740
 },
 "762@2026-12-26": {
 "form": [
-{
-"r": "D",
-"s": "2-2",
-"opp": "Arsenal",
-"ha": "H",
-"comp": "Premier League",
-"d": "2026-11-21"
-},
 {
 "r": "W",
 "s": "1-0",
@@ -9718,6 +9522,14 @@
 "ha": "A",
 "comp": "Premier League",
 "d": "2026-12-12"
+},
+{
+"r": "W",
+"s": "4-1",
+"opp": "Brentford",
+"ha": "A",
+"comp": "Premier League",
+"d": "2026-12-19"
 }
 ],
 "last_date": "2026-12-19",
@@ -9730,34 +9542,34 @@
 "ga": 11
 },
 "away": {
-"p": 7,
-"w": 4,
+"p": 8,
+"w": 5,
 "d": 1,
 "l": 2,
-"gf": 11,
-"ga": 9
+"gf": 15,
+"ga": 10
 },
 "season": {
-"p": 15,
-"w": 6,
+"p": 16,
+"w": 7,
 "d": 4,
 "l": 5,
-"gf": 21,
-"ga": 20
+"gf": 25,
+"ga": 21
 },
 "l10": {
 "n": 10,
-"gf": 1.2,
-"ga": 1.1,
+"gf": 1.5,
+"ga": 0.8,
 "cs": 3,
 "btts": 4,
 "o25": 4
 },
 "league": {
-"pos": 10,
+"pos": 6,
 "of": 20,
-"pts": 22,
-"p": 15,
+"pts": 25,
+"p": 16,
 "comp": "GB1",
 "name": "Premier League"
 },
@@ -9767,8 +9579,8 @@
 "d": "2026-12-30",
 "comp": "Premier League"
 },
-"elo": 1712,
-"elo_rank": 34,
+"elo": 1747,
+"elo_rank": 26,
 "elo_of": 740
 },
 "281@2026-12-26": {
@@ -9956,7 +9768,7 @@
 "comp": "Premier League"
 },
 "elo": 1467,
-"elo_rank": 204,
+"elo_rank": 205,
 "elo_of": 740
 },
 "631@2026-12-27": {
@@ -10036,7 +9848,7 @@
 "o25": 6
 },
 "league": {
-"pos": 8,
+"pos": 9,
 "of": 20,
 "pts": 23,
 "p": 15,
@@ -10429,194 +10241,6 @@
 "elo_rank": 4,
 "elo_of": 740
 },
-"368@2026-12-19": {
-"form": [
-{
-"r": "D",
-"s": "0-0",
-"opp": "Alavés",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-11-06"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Real Betis",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-11-21"
-},
-{
-"r": "W",
-"s": "4-2",
-"opp": "Real Sociedad",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-29"
-},
-{
-"r": "W",
-"s": "6-1",
-"opp": "Málaga",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-07"
-},
-{
-"r": "D",
-"s": "0-0",
-"opp": "Elche",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-11"
-}
-],
-"last_date": "2026-12-11",
-"home": {
-"p": 8,
-"w": 4,
-"d": 2,
-"l": 2,
-"gf": 14,
-"ga": 9
-},
-"away": {
-"p": 8,
-"w": 3,
-"d": 3,
-"l": 2,
-"gf": 14,
-"ga": 14
-},
-"season": {
-"p": 16,
-"w": 7,
-"d": 5,
-"l": 4,
-"gf": 28,
-"ga": 23
-},
-"l10": {
-"n": 10,
-"gf": 1.9,
-"ga": 1.7,
-"cs": 3,
-"btts": 7,
-"o25": 6
-},
-"league": {
-"pos": 5,
-"of": 20,
-"pts": 26,
-"p": 16,
-"comp": "ES1",
-"name": "La Liga"
-},
-"next": {
-"opp": "Villarreal",
-"ha": "A",
-"d": "2027-01-03",
-"comp": "La Liga"
-},
-"elo": 1628,
-"elo_rank": 68,
-"elo_of": 740
-},
-"630@2026-12-19": {
-"form": [
-{
-"r": "W",
-"s": "2-1",
-"opp": "Málaga",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-07"
-},
-{
-"r": "W",
-"s": "3-2",
-"opp": "Real Sociedad",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-11-22"
-},
-{
-"r": "W",
-"s": "3-1",
-"opp": "Levante",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-27"
-},
-{
-"r": "L",
-"s": "1-2",
-"opp": "Deportivo",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-05"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "Real Betis",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-12"
-}
-],
-"last_date": "2026-12-12",
-"home": {
-"p": 8,
-"w": 4,
-"d": 2,
-"l": 2,
-"gf": 15,
-"ga": 15
-},
-"away": {
-"p": 8,
-"w": 2,
-"d": 1,
-"l": 5,
-"gf": 10,
-"ga": 21
-},
-"season": {
-"p": 16,
-"w": 6,
-"d": 3,
-"l": 7,
-"gf": 25,
-"ga": 36
-},
-"l10": {
-"n": 10,
-"gf": 1.4,
-"ga": 2.0,
-"cs": 0,
-"btts": 7,
-"o25": 8
-},
-"league": {
-"pos": 10,
-"of": 20,
-"pts": 21,
-"p": 16,
-"comp": "ES1",
-"name": "La Liga"
-},
-"next": {
-"opp": "Athletic Club",
-"ha": "H",
-"d": "2027-01-03",
-"comp": "La Liga"
-},
-"elo": 1503,
-"elo_rank": 158,
-"elo_of": 740
-},
 "1049@2026-12-19": {
 "form": [
 {
@@ -10708,7 +10332,7 @@
 "comp": "La Liga"
 },
 "elo": 1630,
-"elo_rank": 67,
+"elo_rank": 68,
 "elo_of": 740
 },
 "714@2026-12-19": {
@@ -10990,7 +10614,7 @@
 "comp": "La Liga"
 },
 "elo": 1712,
-"elo_rank": 33,
+"elo_rank": 34,
 "elo_of": 740
 },
 "131@2026-12-19": {
@@ -11554,7 +11178,7 @@
 "comp": "La Liga"
 },
 "elo": 1789,
-"elo_rank": 16,
+"elo_rank": 15,
 "elo_of": 740
 },
 "1108@2026-12-20": {
@@ -11836,7 +11460,7 @@
 "comp": "La Liga"
 },
 "elo": 1501,
-"elo_rank": 159,
+"elo_rank": 158,
 "elo_of": 740
 },
 "3368@2026-12-20": {
@@ -12494,7 +12118,7 @@
 "comp": "La Liga"
 },
 "elo": 1789,
-"elo_rank": 16,
+"elo_rank": 15,
 "elo_of": 740
 },
 "3368@2027-01-02": {
@@ -12682,7 +12306,7 @@
 "comp": "La Liga"
 },
 "elo": 1630,
-"elo_rank": 67,
+"elo_rank": 68,
 "elo_of": 740
 },
 "681@2027-01-02": {
@@ -13152,19 +12776,11 @@
 "comp": "La Liga"
 },
 "elo": 1712,
-"elo_rank": 33,
+"elo_rank": 34,
 "elo_of": 740
 },
 "368@2027-01-03": {
 "form": [
-{
-"r": "D",
-"s": "0-0",
-"opp": "Alavés",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-11-06"
-},
 {
 "r": "D",
 "s": "1-1",
@@ -13196,15 +12812,23 @@
 "ha": "A",
 "comp": "La Liga",
 "d": "2026-12-11"
+},
+{
+"r": "W",
+"s": "4-0",
+"opp": "Racing Santander",
+"ha": "H",
+"comp": "La Liga",
+"d": "2026-12-19"
 }
 ],
 "last_date": "2026-12-19",
 "home": {
-"p": 8,
-"w": 4,
+"p": 9,
+"w": 5,
 "d": 2,
 "l": 2,
-"gf": 14,
+"gf": 18,
 "ga": 9
 },
 "away": {
@@ -13216,26 +12840,26 @@
 "ga": 14
 },
 "season": {
-"p": 16,
-"w": 7,
+"p": 17,
+"w": 8,
 "d": 5,
 "l": 4,
-"gf": 28,
+"gf": 32,
 "ga": 23
 },
 "l10": {
 "n": 10,
-"gf": 1.9,
-"ga": 1.7,
-"cs": 3,
-"btts": 7,
+"gf": 2.2,
+"ga": 1.4,
+"cs": 4,
+"btts": 6,
 "o25": 6
 },
 "league": {
 "pos": 5,
 "of": 20,
-"pts": 26,
-"p": 16,
+"pts": 29,
+"p": 17,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -13245,8 +12869,8 @@
 "d": "2027-01-11",
 "comp": "La Liga"
 },
-"elo": 1628,
-"elo_rank": 68,
+"elo": 1640,
+"elo_rank": 59,
 "elo_of": 740
 },
 "418@2027-01-03": {
@@ -13434,19 +13058,11 @@
 "comp": "La Liga"
 },
 "elo": 1501,
-"elo_rank": 159,
+"elo_rank": 158,
 "elo_of": 740
 },
 "630@2027-01-03": {
 "form": [
-{
-"r": "W",
-"s": "2-1",
-"opp": "Málaga",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-07"
-},
 {
 "r": "W",
 "s": "3-2",
@@ -13478,6 +13094,14 @@
 "ha": "A",
 "comp": "La Liga",
 "d": "2026-12-12"
+},
+{
+"r": "L",
+"s": "0-4",
+"opp": "Sevilla",
+"ha": "A",
+"comp": "La Liga",
+"d": "2026-12-19"
 }
 ],
 "last_date": "2026-12-19",
@@ -13490,25 +13114,25 @@
 "ga": 15
 },
 "away": {
-"p": 8,
+"p": 9,
 "w": 2,
 "d": 1,
-"l": 5,
+"l": 6,
 "gf": 10,
-"ga": 21
+"ga": 25
 },
 "season": {
-"p": 16,
+"p": 17,
 "w": 6,
 "d": 3,
-"l": 7,
+"l": 8,
 "gf": 25,
-"ga": 36
+"ga": 40
 },
 "l10": {
 "n": 10,
 "gf": 1.4,
-"ga": 2.0,
+"ga": 1.9,
 "cs": 0,
 "btts": 7,
 "o25": 8
@@ -13517,7 +13141,7 @@
 "pos": 10,
 "of": 20,
 "pts": 21,
-"p": 16,
+"p": 17,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -13527,8 +13151,8 @@
 "d": "2027-01-09",
 "comp": "La Liga"
 },
-"elo": 1503,
-"elo_rank": 158,
+"elo": 1490,
+"elo_rank": 173,
 "elo_of": 740
 },
 "621@2027-01-03": {
@@ -14713,55 +14337,6 @@
 }
 ]
 },
-"-401879203": {
-"n": 10,
-"rec": {
-"p": 10,
-"w": 3,
-"d": 1,
-"l": 6,
-"gf": 18,
-"ga": 24
-},
-"since": "2006",
-"last": [
-{
-"d": "2026-02-07",
-"home": "Newcastle United",
-"away": "Brentford",
-"s": "2-3",
-"comp": "Premier League"
-},
-{
-"d": "2025-11-09",
-"home": "Brentford",
-"away": "Newcastle United",
-"s": "3-1",
-"comp": "Premier League"
-},
-{
-"d": "2025-04-02",
-"home": "Newcastle United",
-"away": "Brentford",
-"s": "2-1",
-"comp": "Premier League"
-},
-{
-"d": "2024-12-07",
-"home": "Brentford",
-"away": "Newcastle United",
-"s": "4-2",
-"comp": "Premier League"
-},
-{
-"d": "2024-05-19",
-"home": "Brentford",
-"away": "Newcastle United",
-"s": "2-4",
-"comp": "Premier League"
-}
-]
-},
 "-401879201": {
 "n": 7,
 "rec": {
@@ -15562,34 +15137,6 @@
 "away": "Arsenal",
 "s": "1-5",
 "comp": "Premier League"
-}
-]
-},
-"-401882758": {
-"n": 2,
-"rec": {
-"p": 2,
-"w": 1,
-"d": 0,
-"l": 1,
-"gf": 1,
-"ga": 2
-},
-"since": "2006",
-"last": [
-{
-"d": "2013-12-18",
-"home": "Sevilla",
-"away": "Racing Santander",
-"s": "0-2",
-"comp": "CDR"
-},
-{
-"d": "2013-12-06",
-"home": "Racing Santander",
-"away": "Sevilla",
-"s": "0-1",
-"comp": "CDR"
 }
 ]
 },
