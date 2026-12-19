@@ -1,7 +1,7 @@
 {
  "stake": 100.0,
  "market": "DraftKings moneyline (match result), closing price, via ESPN",
- "updated": "2026-12-19T18:00:29.174261+00:00",
+ "updated": "2026-12-19T18:01:11.796217+00:00",
  "total": {
   "n": 773,
   "won": 463,
@@ -54,7 +54,7 @@
     "profit": 156.74
    },
    "finished": 154,
-   "no_price": 0
+   "no_price": 28
   },
   "la-liga": {
    "name": "La Liga",
@@ -72,7 +72,7 @@
     "profit": -1997.49
    },
    "finished": 164,
-   "no_price": 0
+   "no_price": 36
   },
   "nba": {
    "name": "NBA",

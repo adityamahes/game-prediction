@@ -540,7 +540,7 @@ function betsHTML(c) {
   </section>`;
   const keys = Object.keys(L).filter(k => L[k].finished);
   const row = (k, v) => { const per = v.staked ? (v.cashed / v.staked * 100) : 0;
-    return `<tr><td class="c">${esc(v.name)}<small>${v.no_price ? v.no_price + ' finished games had no price' : ''}</small></td><td>${v.n}</td><td class="hide">${v.won}</td>
+    return `<tr><td class="c">${esc(v.name)}<small>${v.no_price ? v.no_price + ' finished games not priced yet' : ''}</small></td><td>${v.n}</td><td class="hide">${v.won}</td>
       <td class="hide">${usd(v.staked)}</td><td>${usd(v.cashed)}</td><td class="${v.profit >= 0 ? 'pos2' : 'neg'}">${sgn(v.profit)}</td><td>$${per.toFixed(2)}</td>
       <td class="hide">${v.value.n ? sgn(v.value.profit) + `<small style="display:block;color:var(--mute);font-size:11px">${v.value.n} bets</small>` : '–'}</td>
       <td class="hide">${spark((c.spark || {})[k])}</td></tr>`; };

@@ -91,7 +91,9 @@ def parse_odds(d: dict) -> dict | None:
         dr = None
         if it.get("drawOdds") is not None:
             dr = _ml(it.get("drawOdds"), ((it.get("close") or {}).get("draw")))
-        return dict(provider=(it.get("provider") or {}).get("name", ""), ml_home=h, ml_draw=dr, ml_away=a)
+        name = str((it.get("provider") or {}).get("name", ""))
+        name = "DraftKings" if "draftkings" in name.lower().replace(" ", "") else name
+        return dict(provider=name, ml_home=h, ml_draw=dr, ml_away=a)
     return None
 
 
@@ -133,7 +135,7 @@ def ledgers() -> pd.DataFrame:
     return pd.concat(out, ignore_index=True) if out else pd.DataFrame()
 
 
-def fetch(games: pd.DataFrame, odds: pd.DataFrame, max_requests: int = 900) -> pd.DataFrame:
+def fetch(games: pd.DataFrame, odds: pd.DataFrame, max_requests: int = 400) -> pd.DataFrame:
     """Closing prices for finished games that don't have one yet. Missing lines are retried for a few days."""
     now = pd.Timestamp.now(tz="UTC")
     have = {(r.league, int(r.event_id)): r for r in odds.itertuples()} if len(odds) else {}
@@ -145,7 +147,7 @@ def fetch(games: pd.DataFrame, odds: pd.DataFrame, max_requests: int = 900) -> p
             continue
         todo.append(g)
     print(f"  closing prices to fetch: {len(todo)} (capped at {max_requests})")
-    rows, n = [], 0
+    rows, n, fails = [], 0, 0
     by_key = {lg["key"]: lg for lg in LEAGUES}
     for g in sorted(todo, key=lambda g: g.when, reverse=True):
         if n >= max_requests:
@@ -157,14 +159,19 @@ def fetch(games: pd.DataFrame, odds: pd.DataFrame, max_requests: int = 900) -> p
             a90 = None
             if lg["sport"] == "soccer" and not str(g.round).lower().startswith(LEAGUE_PHASE) and o:
                 a90 = _after_90(lg, int(g.event_id)); n += 1
-        except Exception as exc:  # a flaky request never blocks the run
+        except Exception as exc:  # a flaky request never blocks the run; a run of them means ESPN wants a break
             print(f"    {g.league} {g.event_id}: {exc}")
+            fails += 1
+            if fails >= 5:
+                print("  too many failed requests in a row: the rest wait for the next run")
+                break
             continue
+        fails = 0
         prev = have.get((g.league, int(g.event_id)))
         rows.append(dict(league=g.league, event_id=int(g.event_id), provider=o.get("provider", ""),
                          ml_home=o.get("ml_home"), ml_draw=o.get("ml_draw"), ml_away=o.get("ml_away"), after_90=a90,
                          tries=(0 if prev is None else int(prev.tries)) + 1, fetched_at=now.isoformat()))
-        time.sleep(0.1)
+        time.sleep(0.25)
     if rows:
         new = pd.DataFrame(rows, columns=ODDS_COLS)
         keep = odds[~odds.set_index(["league", "event_id"]).index.isin(new.set_index(["league", "event_id"]).index)] if len(odds) else odds
@@ -226,9 +233,8 @@ def summarize(bets: pd.DataFrame, games: pd.DataFrame, odds: pd.DataFrame) -> di
     for lg in LEAGUES:
         b = bets[bets.league == lg["key"]] if len(bets) else bets
         d = done[done.league == lg["key"]] if len(done) else done
-        ob = odds[(odds.league == lg["key"])] if len(odds) else odds
         out["leagues"][lg["key"]] = dict(name=lg["name"], **block(b), finished=int(len(d)),
-                                         no_price=int(ob.ml_home.isna().sum()) if len(ob) else 0)
+                                         no_price=int(len(d) - len(b)))  # finished, but not priced (yet)
     if len(bets):
         out["total"]["replayed"] = int(bets.backfilled.sum())
         out["total"]["first"] = str(bets.when.min())[:10]
@@ -238,7 +244,7 @@ def summarize(bets: pd.DataFrame, games: pd.DataFrame, odds: pd.DataFrame) -> di
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-fetch", action="store_true")
-    ap.add_argument("--max-requests", type=int, default=900)
+    ap.add_argument("--max-requests", type=int, default=400)
     args = ap.parse_args()
     DIR.mkdir(parents=True, exist_ok=True)
     odds = pd.read_csv(ODDS) if ODDS.exists() else pd.DataFrame(columns=ODDS_COLS)
