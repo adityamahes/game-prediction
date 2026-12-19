@@ -1413,7 +1413,7 @@
    "injured": []
   },
   "104": {
-   "last_event": 401875007,
+   "last_event": 401874813,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -1432,10 +1432,10 @@
       "place": 2
      },
      {
-      "name": "Nahuel Molina",
-      "short": "Molina",
+      "name": "Devyne Rensch",
+      "short": "Rensch",
       "pos": "LM",
-      "jersey": "20",
+      "jersey": "2",
       "place": 3
      },
      {
@@ -1460,17 +1460,17 @@
       "place": 6
      },
      {
-      "name": "Manu Koné",
-      "short": "Koné",
+      "name": "Bryan Cristante",
+      "short": "Cristante",
       "pos": "CM-R",
-      "jersey": "17",
+      "jersey": "4",
       "place": 7
      },
      {
-      "name": "Bryan Cristante",
-      "short": "Cristante",
+      "name": "Marten de Roon",
+      "short": "de Roon",
       "pos": "CM-L",
-      "jersey": "4",
+      "jersey": "15",
       "place": 8
      },
      {
@@ -1496,9 +1496,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Lazio",
-   "last_score": "1-2",
+   "last_date": "2026-12-19",
+   "last_vs": "Juventus",
+   "last_score": "0-3",
    "known": [
     {
      "name": "Manu Koné",
@@ -1683,6 +1683,23 @@
       "Leonardo Balerdi",
       "Manu Koné",
       "Bryan Cristante",
+      "Donyell Malen",
+      "Paulo Dybala",
+      "Matìas Soulè"
+     ]
+    },
+    {
+     "event": 401874813,
+     "date": "2026-12-19",
+     "players": [
+      "Mile Svilar",
+      "Emanuele Lulli",
+      "Devyne Rensch",
+      "Mario Hermoso",
+      "Evan Ndicka",
+      "Leonardo Balerdi",
+      "Bryan Cristante",
+      "Marten de Roon",
       "Donyell Malen",
       "Paulo Dybala",
       "Matìas Soulè"
@@ -21055,7 +21072,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21123,7 +21140,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21191,7 +21208,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21259,7 +21276,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22309,7 +22326,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401882763": {
    "slug": "esp.1",
@@ -22377,7 +22394,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22445,7 +22462,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22513,7 +22530,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22581,7 +22598,7 @@
      }
     }
    },
-   "pre_at": "2026-12-19T21:30:30.343318+00:00"
+   "pre_at": "2026-12-19T21:46:49.913404+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23332,5 +23349,5 @@
    "pre_at": "2026-12-19T18:31:26.354508+00:00"
   }
  },
- "updated": "2026-12-19T21:30:30.343318+00:00"
+ "updated": "2026-12-19T21:46:49.913404+00:00"
 }
