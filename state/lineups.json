@@ -12566,7 +12566,7 @@
    "injured": []
   },
   "393": {
-   "last_event": 401878741,
+   "last_event": 401879198,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -12585,24 +12585,24 @@
       "place": 2
      },
      {
-      "name": "Neco Williams",
-      "short": "Williams",
+      "name": "Luca Netz",
+      "short": "Netz",
       "pos": "LM",
-      "jersey": "3",
+      "jersey": "25",
       "place": 3
-     },
-     {
-      "name": "Murillo",
-      "short": "Murillo",
-      "pos": "CD-L",
-      "jersey": "5",
-      "place": 4
      },
      {
       "name": "Ousmane Diomande",
       "short": "Diomande",
-      "pos": "CD",
+      "pos": "CD-L",
       "jersey": "2",
+      "place": 4
+     },
+     {
+      "name": "Nikola Milenkovic",
+      "short": "Milenkovic",
+      "pos": "CD",
+      "jersey": "31",
       "place": 5
      },
      {
@@ -12613,17 +12613,17 @@
       "place": 6
      },
      {
-      "name": "Ryan Yates",
-      "short": "Yates",
+      "name": "Xaver Schlager",
+      "short": "Schlager",
       "pos": "CM-R",
-      "jersey": "22",
+      "jersey": "21",
       "place": 7
      },
      {
-      "name": "Xaver Schlager",
-      "short": "Schlager",
+      "name": "Ibrahim Sangaré",
+      "short": "Sangaré",
       "pos": "CM-L",
-      "jersey": "21",
+      "jersey": "6",
       "place": 8
      },
      {
@@ -12649,9 +12649,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Sunderland",
-   "last_score": "2-2",
+   "last_date": "2026-12-20",
+   "last_vs": "Everton",
+   "last_score": "2-1",
    "known": [
     {
      "name": "Morgan Gibbs-White",
@@ -12840,12 +12840,29 @@
       "Dan Ndoye",
       "Morgan Gibbs-White"
      ]
+    },
+    {
+     "event": 401879198,
+     "date": "2026-12-20",
+     "players": [
+      "Matz Sels",
+      "Daniel Muñoz",
+      "Luca Netz",
+      "Ousmane Diomande",
+      "Nikola Milenkovic",
+      "Jair Cunha",
+      "Xaver Schlager",
+      "Ibrahim Sangaré",
+      "Liam Delap",
+      "Dan Ndoye",
+      "Morgan Gibbs-White"
+     ]
     }
    ],
    "injured": []
   },
   "368": {
-   "last_event": 401878745,
+   "last_event": 401879198,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -12871,10 +12888,10 @@
       "place": 3
      },
      {
-      "name": "James Garner",
-      "short": "Garner",
+      "name": "Hayden Hackney",
+      "short": "Hackney",
       "pos": "LM",
-      "jersey": "37",
+      "jersey": "30",
       "place": 4
      },
      {
@@ -12899,10 +12916,10 @@
       "place": 7
      },
      {
-      "name": "Hayden Hackney",
-      "short": "Hackney",
+      "name": "James Garner",
+      "short": "Garner",
       "pos": "RM",
-      "jersey": "30",
+      "jersey": "37",
       "place": 8
      },
      {
@@ -12920,16 +12937,16 @@
       "place": 10
      },
      {
-      "name": "Jack Grealish",
-      "short": "Grealish",
+      "name": "Tyrique George",
+      "short": "George",
       "pos": "AM-L",
-      "jersey": "10",
+      "jersey": "19",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Brighton & Hove Albion",
+   "last_date": "2026-12-20",
+   "last_vs": "Nottingham Forest",
    "last_score": "1-2",
    "known": [
     {
@@ -13119,14 +13136,31 @@
       "Kiernan Dewsbury-Hall",
       "Jack Grealish"
      ]
+    },
+    {
+     "event": 401879198,
+     "date": "2026-12-20",
+     "players": [
+      "Jordan Pickford",
+      "Merlin Röhl",
+      "Vitaliy Mykolenko",
+      "Hayden Hackney",
+      "James Tarkowski",
+      "Jarrad Branthwaite",
+      "Tyler Dibling",
+      "James Garner",
+      "Thierno Barry",
+      "Kiernan Dewsbury-Hall",
+      "Tyrique George"
+     ]
     }
    ],
    "injured": []
   },
   "366": {
-   "last_event": 401878741,
+   "last_event": 401878738,
    "last_xi": {
-    "formation": "3-4-2-1",
+    "formation": "3-1-4-2",
     "starters": [
      {
       "name": "Robin Roefs",
@@ -13136,10 +13170,10 @@
       "place": 1
      },
      {
-      "name": "Trai Hume",
-      "short": "Hume",
+      "name": "Thomas Meunier",
+      "short": "Meunier",
       "pos": "RM",
-      "jersey": "32",
+      "jersey": "12",
       "place": 2
      },
      {
@@ -13152,63 +13186,63 @@
      {
       "name": "Luke O'Nien",
       "short": "O'Nien",
-      "pos": "CD-L",
+      "pos": "CD",
       "jersey": "13",
       "place": 4
      },
      {
       "name": "Kevin Danso",
       "short": "Danso",
-      "pos": "CD",
+      "pos": "CD-R",
       "jersey": "4",
       "place": 5
      },
      {
       "name": "Nordi Mukiele",
       "short": "Mukiele",
-      "pos": "CD-R",
+      "pos": "CD-L",
       "jersey": "20",
       "place": 6
      },
      {
-      "name": "Jules Ahoka",
-      "short": "Ahoka",
+      "name": "Trai Hume",
+      "short": "Hume",
       "pos": "CM-R",
-      "jersey": "29",
+      "jersey": "32",
       "place": 7
      },
      {
-      "name": "Chris Rigg",
-      "short": "Rigg",
-      "pos": "CM-L",
-      "jersey": "11",
+      "name": "Jules Ahoka",
+      "short": "Ahoka",
+      "pos": "SW",
+      "jersey": "29",
       "place": 8
      },
      {
-      "name": "Wilson Isidor",
-      "short": "Isidor",
-      "pos": "F",
-      "jersey": "18",
+      "name": "Tymur Tutierov",
+      "short": "Tutierov",
+      "pos": "CF-R",
+      "jersey": "57",
       "place": 9
      },
      {
       "name": "Nilson Angulo",
       "short": "Angulo",
-      "pos": "CF-R",
+      "pos": "CF-L",
       "jersey": "10",
       "place": 10
      },
      {
-      "name": "Chemsdine Talbi",
-      "short": "Talbi",
-      "pos": "CF-L",
-      "jersey": "7",
+      "name": "Habib Diarra",
+      "short": "Diarra",
+      "pos": "CM-L",
+      "jersey": "19",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Nottingham Forest",
+   "last_date": "2026-12-20",
+   "last_vs": "Crystal Palace",
    "last_score": "2-2",
    "known": [
     {
@@ -13398,12 +13432,29 @@
       "Nilson Angulo",
       "Chemsdine Talbi"
      ]
+    },
+    {
+     "event": 401878738,
+     "date": "2026-12-20",
+     "players": [
+      "Robin Roefs",
+      "Thomas Meunier",
+      "Reinildo Mandava",
+      "Luke O'Nien",
+      "Kevin Danso",
+      "Nordi Mukiele",
+      "Trai Hume",
+      "Jules Ahoka",
+      "Tymur Tutierov",
+      "Nilson Angulo",
+      "Habib Diarra"
+     ]
     }
    ],
    "injured": []
   },
   "384": {
-   "last_event": 401879207,
+   "last_event": 401878738,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -13429,10 +13480,10 @@
       "place": 3
      },
      {
-      "name": "Jaydee Canvot",
-      "short": "Canvot",
+      "name": "Jefferson Lerma",
+      "short": "Lerma",
       "pos": "CD-L",
-      "jersey": "6",
+      "jersey": "8",
       "place": 4
      },
      {
@@ -13486,9 +13537,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Manchester United",
-   "last_score": "2-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Sunderland",
+   "last_score": "2-2",
    "known": [
     {
      "name": "Adam Wharton",
@@ -13677,12 +13728,29 @@
       "Darío Osorio",
       "Yéremy Pino"
      ]
+    },
+    {
+     "event": 401878738,
+     "date": "2026-12-20",
+     "players": [
+      "Dean Henderson",
+      "Óscar Mingueza",
+      "Ben Chilwell",
+      "Jefferson Lerma",
+      "Axel Disasi",
+      "Chris Richards",
+      "Adam Wharton",
+      "Daichi Kamada",
+      "Jean-Philippe Mateta",
+      "Darío Osorio",
+      "Yéremy Pino"
+     ]
     }
    ],
    "injured": []
   },
   "331": {
-   "last_event": 401915616,
+   "last_event": 401878739,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -13694,24 +13762,24 @@
       "place": 1
      },
      {
-      "name": "Costinha",
-      "short": "Costinha",
+      "name": "Ferdi Kadioglu",
+      "short": "Kadioglu",
       "pos": "RB",
-      "jersey": "20",
+      "jersey": "24",
       "place": 2
      },
      {
-      "name": "Jaouen Hadjam",
-      "short": "Hadjam",
+      "name": "Olivier Boscagli",
+      "short": "Boscagli",
       "pos": "LB",
-      "jersey": "3",
+      "jersey": "21",
       "place": 3
      },
      {
-      "name": "Pascal Gross",
-      "short": "Gross",
+      "name": "Chema Andrés",
+      "short": "Andrés",
       "pos": "LM",
-      "jersey": "13",
+      "jersey": "14",
       "place": 4
      },
      {
@@ -13722,52 +13790,52 @@
       "place": 5
      },
      {
-      "name": "Olivier Boscagli",
-      "short": "Boscagli",
+      "name": "Pascal Struijk",
+      "short": "Struijk",
       "pos": "CD-L",
-      "jersey": "21",
+      "jersey": "4",
       "place": 6
      },
      {
-      "name": "Yasin Ayari",
-      "short": "Ayari",
+      "name": "Diego Gómez",
+      "short": "Gómez",
       "pos": "AM-R",
-      "jersey": "26",
+      "jersey": "25",
       "place": 7
      },
      {
-      "name": "Chema Andrés",
-      "short": "Andrés",
+      "name": "Pascal Gross",
+      "short": "Gross",
       "pos": "RM",
-      "jersey": "14",
+      "jersey": "13",
       "place": 8
-     },
-     {
-      "name": "Georginio Rutter",
-      "short": "Rutter",
-      "pos": "F",
-      "jersey": "10",
-      "place": 9
      },
      {
       "name": "Charalambos Kostoulas",
       "short": "Kostoulas",
-      "pos": "AM",
+      "pos": "F",
       "jersey": "19",
+      "place": 9
+     },
+     {
+      "name": "Jack Hinshelwood",
+      "short": "Hinshelwood",
+      "pos": "AM",
+      "jersey": "8",
       "place": 10
      },
      {
-      "name": "Ibrahim Osman",
-      "short": "Osman",
+      "name": "Maxim De Cuyper",
+      "short": "De Cuyper",
       "pos": "AM-L",
-      "jersey": "15",
+      "jersey": "29",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-17",
-   "last_vs": "Panathinaikos",
-   "last_score": "1-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Ipswich Town",
+   "last_score": "4-0",
    "known": [
     {
      "name": "Luka Vuskovic",
@@ -13956,12 +14024,29 @@
       "Charalambos Kostoulas",
       "Ibrahim Osman"
      ]
+    },
+    {
+     "event": 401878739,
+     "date": "2026-12-20",
+     "players": [
+      "Bart Verbruggen",
+      "Ferdi Kadioglu",
+      "Olivier Boscagli",
+      "Chema Andrés",
+      "Luka Vuskovic",
+      "Pascal Struijk",
+      "Diego Gómez",
+      "Pascal Gross",
+      "Charalambos Kostoulas",
+      "Jack Hinshelwood",
+      "Maxim De Cuyper"
+     ]
     }
    ],
    "injured": []
   },
   "373": {
-   "last_event": 401878744,
+   "last_event": 401878739,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -14008,31 +14093,31 @@
       "place": 6
      },
      {
-      "name": "Sasa Lukic",
-      "short": "Lukic",
+      "name": "Florentino",
+      "short": "Florentino",
       "pos": "CM-R",
-      "jersey": "23",
+      "jersey": "12",
       "place": 7
      },
      {
-      "name": "Florentino",
-      "short": "Florentino",
+      "name": "Azor Matusiwa",
+      "short": "Matusiwa",
       "pos": "CM-L",
-      "jersey": "12",
+      "jersey": "5",
       "place": 8
      },
      {
-      "name": "Emersonn",
-      "short": "Emersonn",
+      "name": "Zian Flemming",
+      "short": "Flemming",
       "pos": "F",
-      "jersey": "19",
+      "jersey": "9",
       "place": 9
      },
      {
-      "name": "Fatawu Issahaku",
-      "short": "Issahaku",
+      "name": "Daizen Maeda",
+      "short": "Maeda",
       "pos": "CF-R",
-      "jersey": "7",
+      "jersey": "38",
       "place": 10
      },
      {
@@ -14044,9 +14129,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Newcastle United",
-   "last_score": "0-3",
+   "last_date": "2026-12-20",
+   "last_vs": "Brighton & Hove Albion",
+   "last_score": "0-4",
    "known": [
     {
      "name": "Julio Enciso",
@@ -14233,6 +14318,23 @@
       "Florentino",
       "Emersonn",
       "Fatawu Issahaku",
+      "Julio Enciso"
+     ]
+    },
+    {
+     "event": 401878739,
+     "date": "2026-12-20",
+     "players": [
+      "Christian Walton",
+      "Abdoul Ouattara",
+      "Leif Davis",
+      "Jacob Greaves",
+      "Issa Diop",
+      "Dara O'Shea",
+      "Florentino",
+      "Azor Matusiwa",
+      "Zian Flemming",
+      "Daizen Maeda",
       "Julio Enciso"
      ]
     }
@@ -21091,240 +21193,6 @@
    },
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   },
-  "401879198": {
-   "slug": "eng.1",
-   "home": "393",
-   "away": "368",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "pre": {
-    "venue": "The City Ground",
-    "city": "Nottingham",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.405,
-     "d": 0.293,
-     "a": 0.302,
-     "ou": 2.5
-    },
-    "teams": {
-     "393": {
-      "form": "DDDWL",
-      "record": "3-6-6",
-      "standing": {
-       "rank": 15,
-       "pts": 15,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Liam Delap",
-       "n": 4
-      },
-      "assists": {
-       "name": "Morgan Gibbs-White",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "-5",
-       "Total Goals": "15",
-       "Assists": "10",
-       "Goals Against": "20"
-      }
-     },
-     "368": {
-      "form": "WLDLD",
-      "record": "4-6-5",
-      "standing": {
-       "rank": 13,
-       "pts": 18,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Thierno Barry",
-       "n": 7
-      },
-      "assists": {
-       "name": "Thierno Barry",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-4",
-       "Total Goals": "17",
-       "Assists": "10",
-       "Goals Against": "21"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T13:05:42.353583+00:00",
-   "confirmed": {
-    "393": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Matz Sels",
-       "short": "Sels",
-       "pos": "G",
-       "jersey": "26",
-       "place": 1
-      },
-      {
-       "name": "Daniel Muñoz",
-       "short": "Muñoz",
-       "pos": "M",
-       "jersey": "27",
-       "place": 2
-      },
-      {
-       "name": "Luca Netz",
-       "short": "Netz",
-       "pos": "M",
-       "jersey": "25",
-       "place": 3
-      },
-      {
-       "name": "Nikola Milenkovic",
-       "short": "Milenkovic",
-       "pos": "D",
-       "jersey": "31",
-       "place": 4
-      },
-      {
-       "name": "Ousmane Diomande",
-       "short": "Diomande",
-       "pos": "D",
-       "jersey": "2",
-       "place": 5
-      },
-      {
-       "name": "Jair Cunha",
-       "short": "Cunha",
-       "pos": "D",
-       "jersey": "23",
-       "place": 6
-      },
-      {
-       "name": "Ibrahim Sangaré",
-       "short": "Sangaré",
-       "pos": "M",
-       "jersey": "6",
-       "place": 7
-      },
-      {
-       "name": "Xaver Schlager",
-       "short": "Schlager",
-       "pos": "M",
-       "jersey": "21",
-       "place": 8
-      },
-      {
-       "name": "Liam Delap",
-       "short": "Delap",
-       "pos": "F",
-       "jersey": "19",
-       "place": 9
-      },
-      {
-       "name": "Dan Ndoye",
-       "short": "Ndoye",
-       "pos": "M",
-       "jersey": "14",
-       "place": 10
-      },
-      {
-       "name": "Morgan Gibbs-White",
-       "short": "Gibbs-White",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    },
-    "368": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Jordan Pickford",
-       "short": "Pickford",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Merlin Röhl",
-       "short": "Röhl",
-       "pos": "D",
-       "jersey": "34",
-       "place": 2
-      },
-      {
-       "name": "Vitaliy Mykolenko",
-       "short": "Mykolenko",
-       "pos": "D",
-       "jersey": "16",
-       "place": 3
-      },
-      {
-       "name": "James Garner",
-       "short": "Garner",
-       "pos": "M",
-       "jersey": "37",
-       "place": 4
-      },
-      {
-       "name": "James Tarkowski",
-       "short": "Tarkowski",
-       "pos": "D",
-       "jersey": "6",
-       "place": 5
-      },
-      {
-       "name": "Jarrad Branthwaite",
-       "short": "Branthwaite",
-       "pos": "D",
-       "jersey": "4",
-       "place": 6
-      },
-      {
-       "name": "Tyler Dibling",
-       "short": "Dibling",
-       "pos": "M",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Hayden Hackney",
-       "short": "Hackney",
-       "pos": "M",
-       "jersey": "30",
-       "place": 8
-      },
-      {
-       "name": "Thierno Barry",
-       "short": "Barry",
-       "pos": "F",
-       "jersey": "11",
-       "place": 9
-      },
-      {
-       "name": "Kiernan Dewsbury-Hall",
-       "short": "Dewsbury-Hall",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Tyrique George",
-       "short": "George",
-       "pos": "M",
-       "jersey": "19",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401879204": {
    "slug": "eng.1",
    "home": "359",
@@ -21553,474 +21421,6 @@
        "short": "Mount",
        "pos": "M",
        "jersey": "7",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
-  "401878738": {
-   "slug": "eng.1",
-   "home": "366",
-   "away": "384",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "pre": {
-    "venue": "Stadium of Light",
-    "city": "Sunderland",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.365,
-     "d": 0.301,
-     "a": 0.333,
-     "ou": 2.5
-    },
-    "teams": {
-     "366": {
-      "form": "LDLWL",
-      "record": "3-4-8",
-      "standing": {
-       "rank": 17,
-       "pts": 13,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Wilson Isidor",
-       "n": 3
-      },
-      "assists": {
-       "name": "Trai Hume",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-11",
-       "Total Goals": "12",
-       "Assists": "7",
-       "Goals Against": "23"
-      }
-     },
-     "384": {
-      "form": "WWDDL",
-      "record": "3-2-10",
-      "standing": {
-       "rank": 20,
-       "pts": 11,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Jean-Philippe Mateta",
-       "n": 5
-      },
-      "assists": {
-       "name": "Daichi Kamada",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-16",
-       "Total Goals": "20",
-       "Assists": "14",
-       "Goals Against": "36"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T13:05:42.353583+00:00",
-   "confirmed": {
-    "366": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Robin Roefs",
-       "short": "Roefs",
-       "pos": "G",
-       "jersey": "22",
-       "place": 1
-      },
-      {
-       "name": "Thomas Meunier",
-       "short": "Meunier",
-       "pos": "M",
-       "jersey": "12",
-       "place": 2
-      },
-      {
-       "name": "Reinildo Mandava",
-       "short": "Mandava",
-       "pos": "M",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Luke O'Nien",
-       "short": "O'Nien",
-       "pos": "D",
-       "jersey": "13",
-       "place": 4
-      },
-      {
-       "name": "Kevin Danso",
-       "short": "Danso",
-       "pos": "D",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Nordi Mukiele",
-       "short": "Mukiele",
-       "pos": "D",
-       "jersey": "20",
-       "place": 6
-      },
-      {
-       "name": "Habib Diarra",
-       "short": "Diarra",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Jules Ahoka",
-       "short": "Ahoka",
-       "pos": "M",
-       "jersey": "29",
-       "place": 8
-      },
-      {
-       "name": "Tymur Tutierov",
-       "short": "Tutierov",
-       "pos": "F",
-       "jersey": "57",
-       "place": 9
-      },
-      {
-       "name": "Trai Hume",
-       "short": "Hume",
-       "pos": "M",
-       "jersey": "32",
-       "place": 10
-      },
-      {
-       "name": "Nilson Angulo",
-       "short": "Angulo",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    },
-    "384": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Dean Henderson",
-       "short": "Henderson",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Óscar Mingueza",
-       "short": "Mingueza",
-       "pos": "M",
-       "jersey": "30",
-       "place": 2
-      },
-      {
-       "name": "Ben Chilwell",
-       "short": "Chilwell",
-       "pos": "M",
-       "jersey": "33",
-       "place": 3
-      },
-      {
-       "name": "Chris Richards",
-       "short": "Richards",
-       "pos": "D",
-       "jersey": "26",
-       "place": 4
-      },
-      {
-       "name": "Axel Disasi",
-       "short": "Disasi",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Jefferson Lerma",
-       "short": "Lerma",
-       "pos": "D",
-       "jersey": "8",
-       "place": 6
-      },
-      {
-       "name": "Adam Wharton",
-       "short": "Wharton",
-       "pos": "M",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Daichi Kamada",
-       "short": "Kamada",
-       "pos": "M",
-       "jersey": "18",
-       "place": 8
-      },
-      {
-       "name": "Jean-Philippe Mateta",
-       "short": "Mateta",
-       "pos": "F",
-       "jersey": "14",
-       "place": 9
-      },
-      {
-       "name": "Darío Osorio",
-       "short": "Osorio",
-       "pos": "M",
-       "jersey": "24",
-       "place": 10
-      },
-      {
-       "name": "Yéremy Pino",
-       "short": "Pino",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
-  "401878739": {
-   "slug": "eng.1",
-   "home": "331",
-   "away": "373",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "pre": {
-    "venue": "American Express Stadium",
-    "city": "Falmer",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.738,
-     "d": 0.166,
-     "a": 0.096,
-     "ou": 3.5
-    },
-    "teams": {
-     "331": {
-      "form": "DWDDD",
-      "record": "8-3-4",
-      "standing": {
-       "rank": 4,
-       "pts": 27,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Pascal Gross",
-       "n": 5
-      },
-      "assists": {
-       "name": "Pascal Gross",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "17",
-       "Total Goals": "28",
-       "Assists": "17",
-       "Goals Against": "11"
-      }
-     },
-     "373": {
-      "form": "DLLDL",
-      "record": "3-3-9",
-      "standing": {
-       "rank": 18,
-       "pts": 12,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Leif Davis",
-       "n": 3
-      },
-      "assists": {
-       "name": "Julio Enciso",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-13",
-       "Total Goals": "18",
-       "Assists": "12",
-       "Goals Against": "31"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T13:05:42.353583+00:00",
-   "confirmed": {
-    "331": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Bart Verbruggen",
-       "short": "Verbruggen",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Ferdi Kadioglu",
-       "short": "Kadioglu",
-       "pos": "D",
-       "jersey": "24",
-       "place": 2
-      },
-      {
-       "name": "Olivier Boscagli",
-       "short": "Boscagli",
-       "pos": "D",
-       "jersey": "21",
-       "place": 3
-      },
-      {
-       "name": "Chema Andrés",
-       "short": "Andrés",
-       "pos": "M",
-       "jersey": "14",
-       "place": 4
-      },
-      {
-       "name": "Luka Vuskovic",
-       "short": "Vuskovic",
-       "pos": "D",
-       "jersey": "44",
-       "place": 5
-      },
-      {
-       "name": "Pascal Struijk",
-       "short": "Struijk",
-       "pos": "D",
-       "jersey": "4",
-       "place": 6
-      },
-      {
-       "name": "Diego Gómez",
-       "short": "Gómez",
-       "pos": "M",
-       "jersey": "25",
-       "place": 7
-      },
-      {
-       "name": "Pascal Gross",
-       "short": "Gross",
-       "pos": "M",
-       "jersey": "13",
-       "place": 8
-      },
-      {
-       "name": "Charalambos Kostoulas",
-       "short": "Kostoulas",
-       "pos": "F",
-       "jersey": "19",
-       "place": 9
-      },
-      {
-       "name": "Jack Hinshelwood",
-       "short": "Hinshelwood",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Maxim De Cuyper",
-       "short": "De Cuyper",
-       "pos": "M",
-       "jersey": "29",
-       "place": 11
-      }
-     ]
-    },
-    "373": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Christian Walton",
-       "short": "Walton",
-       "pos": "G",
-       "jersey": "28",
-       "place": 1
-      },
-      {
-       "name": "Abdoul Ouattara",
-       "short": "Ouattara",
-       "pos": "M",
-       "jersey": "42",
-       "place": 2
-      },
-      {
-       "name": "Leif Davis",
-       "short": "Davis",
-       "pos": "M",
-       "jersey": "3",
-       "place": 3
-      },
-      {
-       "name": "Jacob Greaves",
-       "short": "Greaves",
-       "pos": "D",
-       "jersey": "24",
-       "place": 4
-      },
-      {
-       "name": "Issa Diop",
-       "short": "Diop",
-       "pos": "D",
-       "jersey": "6",
-       "place": 5
-      },
-      {
-       "name": "Dara O'Shea",
-       "short": "O'Shea",
-       "pos": "D",
-       "jersey": "26",
-       "place": 6
-      },
-      {
-       "name": "Azor Matusiwa",
-       "short": "Matusiwa",
-       "pos": "M",
-       "jersey": "5",
-       "place": 7
-      },
-      {
-       "name": "Florentino",
-       "short": "Florentino",
-       "pos": "M",
-       "jersey": "12",
-       "place": 8
-      },
-      {
-       "name": "Zian Flemming",
-       "short": "Flemming",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Julio Enciso",
-       "short": "Enciso",
-       "pos": "M",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Daizen Maeda",
-       "short": "Maeda",
-       "pos": "M",
-       "jersey": "38",
        "place": 11
       }
      ]
@@ -22841,7 +22241,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:49:01.653797+00:00"
+   "pre_at": "2026-12-20T16:04:44.681208+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -23143,7 +22543,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:49:01.653797+00:00"
+   "pre_at": "2026-12-20T16:04:44.681208+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -23211,7 +22611,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:49:01.653797+00:00"
+   "pre_at": "2026-12-20T16:04:44.681208+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23962,5 +23362,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T15:49:01.653797+00:00"
+ "updated": "2026-12-20T16:04:44.681208+00:00"
 }
