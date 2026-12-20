@@ -855,7 +855,7 @@
    "injured": []
   },
   "142": {
-   "last_event": 401875518,
+   "last_event": 401875509,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -874,24 +874,24 @@
       "place": 2
      },
      {
-      "name": "Gijs Smal",
-      "short": "Smal",
+      "name": "Javi López",
+      "short": "López",
       "pos": "LB",
-      "jersey": "5",
+      "jersey": "16",
       "place": 3
      },
      {
-      "name": "Charles Vanhoutte",
-      "short": "Vanhoutte",
+      "name": "Gjivai Zechiël",
+      "short": "Zechiël",
       "pos": "CM",
-      "jersey": "34",
+      "jersey": "8",
       "place": 4
      },
      {
-      "name": "Tsuyoshi Watanabe",
-      "short": "Watanabe",
+      "name": "Thijs Kraaijeveld",
+      "short": "Kraaijeveld",
       "pos": "CD-R",
-      "jersey": "4",
+      "jersey": "24",
       "place": 5
      },
      {
@@ -902,10 +902,10 @@
       "place": 6
      },
      {
-      "name": "Gjivai Zechiël",
-      "short": "Zechiël",
+      "name": "Charles Vanhoutte",
+      "short": "Vanhoutte",
       "pos": "RM",
-      "jersey": "8",
+      "jersey": "34",
       "place": 7
      },
      {
@@ -916,31 +916,31 @@
       "place": 8
      },
      {
-      "name": "Nacho Ferri",
-      "short": "Nacho Ferri",
+      "name": "Shaqueel Van Persie",
+      "short": "Van Persie",
       "pos": "F",
-      "jersey": "19",
+      "jersey": "49",
       "place": 9
+     },
+     {
+      "name": "Tobias van den Elshout",
+      "short": "van den Elshout",
+      "pos": "RF",
+      "jersey": "22",
+      "place": 10
      },
      {
       "name": "Anis Hadj Moussa",
       "short": "Hadj Moussa",
-      "pos": "RF",
-      "jersey": "23",
-      "place": 10
-     },
-     {
-      "name": "Luciano Valente",
-      "short": "Valente",
       "pos": "LF",
-      "jersey": "10",
+      "jersey": "23",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "FC Groningen",
-   "last_score": "5-6",
+   "last_date": "2026-12-20",
+   "last_vs": "FC Twente",
+   "last_score": "1-4",
    "known": [
     {
      "name": "Givairo Read",
@@ -1128,6 +1128,23 @@
       "Nacho Ferri",
       "Anis Hadj Moussa",
       "Luciano Valente"
+     ]
+    },
+    {
+     "event": 401875509,
+     "date": "2026-12-20",
+     "players": [
+      "Florian Kastenmeier",
+      "Givairo Read",
+      "Javi López",
+      "Gjivai Zechiël",
+      "Thijs Kraaijeveld",
+      "Mika Mármol",
+      "Charles Vanhoutte",
+      "Oussama Targhaline",
+      "Shaqueel Van Persie",
+      "Tobias van den Elshout",
+      "Anis Hadj Moussa"
      ]
     }
    ],
@@ -21374,7 +21391,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:16:06.822403+00:00"
+   "pre_at": "2026-12-20T15:32:55.521788+00:00",
+   "confirmed": {
+    "359": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "David Raya",
+       "short": "Raya",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Ben White",
+       "short": "White",
+       "pos": "D",
+       "jersey": "4",
+       "place": 2
+      },
+      {
+       "name": "Piero Hincapié",
+       "short": "Hincapié",
+       "pos": "D",
+       "jersey": "5",
+       "place": 3
+      },
+      {
+       "name": "Bruno Guimarães",
+       "short": "Guimarães",
+       "pos": "M",
+       "jersey": "39",
+       "place": 4
+      },
+      {
+       "name": "Ezri Konsa",
+       "short": "Konsa",
+       "pos": "D",
+       "jersey": "15",
+       "place": 5
+      },
+      {
+       "name": "Gabriel Magalhães",
+       "short": "Magalhães",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Noni Madueke",
+       "short": "Madueke",
+       "pos": "M",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Declan Rice",
+       "short": "Rice",
+       "pos": "M",
+       "jersey": "41",
+       "place": 8
+      },
+      {
+       "name": "Kai Havertz",
+       "short": "Havertz",
+       "pos": "F",
+       "jersey": "29",
+       "place": 9
+      },
+      {
+       "name": "Martin Ødegaard",
+       "short": "Ødegaard",
+       "pos": "M",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Christos Tzolis",
+       "short": "Tzolis",
+       "pos": "M",
+       "jersey": "17",
+       "place": 11
+      }
+     ]
+    },
+    "360": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Senne Lammens",
+       "short": "Lammens",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Diogo Dalot",
+       "short": "Dalot",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Luke Shaw",
+       "short": "Shaw",
+       "pos": "D",
+       "jersey": "23",
+       "place": 3
+      },
+      {
+       "name": "Kobbie Mainoo",
+       "short": "Mainoo",
+       "pos": "M",
+       "jersey": "37",
+       "place": 4
+      },
+      {
+       "name": "Harry Maguire",
+       "short": "Maguire",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Noussair Mazraoui",
+       "short": "Mazraoui",
+       "pos": "D",
+       "jersey": "3",
+       "place": 6
+      },
+      {
+       "name": "Bryan Mbeumo",
+       "short": "Mbeumo",
+       "pos": "M",
+       "jersey": "19",
+       "place": 7
+      },
+      {
+       "name": "Andrey Santos",
+       "short": "Santos",
+       "pos": "M",
+       "jersey": "17",
+       "place": 8
+      },
+      {
+       "name": "Marcus Rashford",
+       "short": "Rashford",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Bruno Fernandes",
+       "short": "Fernandes",
+       "pos": "M",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Mason Mount",
+       "short": "Mount",
+       "pos": "M",
+       "jersey": "7",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878738": {
    "slug": "eng.1",
@@ -22658,7 +22841,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:16:06.822403+00:00"
+   "pre_at": "2026-12-20T15:32:55.521788+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22960,7 +23143,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:16:06.822403+00:00"
+   "pre_at": "2026-12-20T15:32:55.521788+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -23028,7 +23211,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T15:16:06.822403+00:00"
+   "pre_at": "2026-12-20T15:32:55.521788+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23779,5 +23962,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T15:16:06.822403+00:00"
+ "updated": "2026-12-20T15:32:55.521788+00:00"
 }
