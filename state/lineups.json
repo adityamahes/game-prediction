@@ -21340,7 +21340,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:10:20.200144+00:00"
+   "pre_at": "2026-12-20T14:27:01.175053+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -22858,7 +22858,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:10:20.200144+00:00"
+   "pre_at": "2026-12-20T14:27:01.175053+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22870,9 +22870,9 @@
     "city": "Vigo",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.25,
-     "d": 0.288,
-     "a": 0.463,
+     "h": 0.239,
+     "d": 0.282,
+     "a": 0.479,
      "ou": 2.5
     },
     "teams": {
@@ -22926,7 +22926,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:10:20.200144+00:00"
+   "pre_at": "2026-12-20T14:27:01.175053+00:00",
+   "confirmed": {
+    "85": {
+     "formation": "3-4-3",
+     "starters": [
+      {
+       "name": "Andrei Radu",
+       "short": "Radu",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Javi Rueda",
+       "short": "Rueda",
+       "pos": "M",
+       "jersey": "17",
+       "place": 2
+      },
+      {
+       "name": "Sergio Carreira",
+       "short": "Carreira",
+       "pos": "M",
+       "jersey": "5",
+       "place": 3
+      },
+      {
+       "name": "Yoel Lago",
+       "short": "Lago",
+       "pos": "D",
+       "jersey": "18",
+       "place": 4
+      },
+      {
+       "name": "Carl Starfelt",
+       "short": "Starfelt",
+       "pos": "D",
+       "jersey": "2",
+       "place": 5
+      },
+      {
+       "name": "Javi Rodríguez",
+       "short": "Rodríguez",
+       "pos": "D",
+       "jersey": "20",
+       "place": 6
+      },
+      {
+       "name": "Hugo Burcio",
+       "short": "Burcio",
+       "pos": "M",
+       "jersey": "30",
+       "place": 7
+      },
+      {
+       "name": "Ilaix Moriba",
+       "short": "Moriba",
+       "pos": "M",
+       "jersey": "6",
+       "place": 8
+      },
+      {
+       "name": "Pablo Durán",
+       "short": "Durán",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "Hugo Álvarez",
+       "short": "Álvarez",
+       "pos": "F",
+       "jersey": "23",
+       "place": 10
+      },
+      {
+       "name": "Ángel Arcos",
+       "short": "Arcos",
+       "pos": "F",
+       "jersey": "31",
+       "place": 11
+      }
+     ]
+    },
+    "1068": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Jan Oblak",
+       "short": "Oblak",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Marcos Llorente",
+       "short": "Llorente",
+       "pos": "D",
+       "jersey": "14",
+       "place": 2
+      },
+      {
+       "name": "Alejandro Grimaldo",
+       "short": "Grimaldo",
+       "pos": "D",
+       "jersey": "22",
+       "place": 3
+      },
+      {
+       "name": "Johnny Cardoso",
+       "short": "Cardoso",
+       "pos": "M",
+       "jersey": "5",
+       "place": 4
+      },
+      {
+       "name": "Cristian Romero",
+       "short": "Romero",
+       "pos": "D",
+       "jersey": "21",
+       "place": 5
+      },
+      {
+       "name": "Dávid Hancko",
+       "short": "Hancko",
+       "pos": "D",
+       "jersey": "17",
+       "place": 6
+      },
+      {
+       "name": "Giuliano Simeone",
+       "short": "Simeone",
+       "pos": "M",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Koke",
+       "short": "Koke",
+       "pos": "M",
+       "jersey": "6",
+       "place": 8
+      },
+      {
+       "name": "Lee Kang-In",
+       "short": "Kang-In",
+       "pos": "F",
+       "jersey": "7",
+       "place": 9
+      },
+      {
+       "name": "Arnau Ortiz",
+       "short": "Ortiz",
+       "pos": "F",
+       "jersey": "16",
+       "place": 10
+      },
+      {
+       "name": "Pablo Barrios",
+       "short": "Barrios",
+       "pos": "M",
+       "jersey": "8",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882766": {
    "slug": "esp.1",
@@ -22994,7 +23160,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:10:20.200144+00:00"
+   "pre_at": "2026-12-20T14:27:01.175053+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -23062,7 +23228,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:10:20.200144+00:00"
+   "pre_at": "2026-12-20T14:27:01.175053+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23813,5 +23979,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T14:10:20.200144+00:00"
+ "updated": "2026-12-20T14:27:01.175053+00:00"
 }
