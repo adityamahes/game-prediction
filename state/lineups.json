@@ -21106,7 +21106,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401879204": {
    "slug": "eng.1",
@@ -21174,7 +21174,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -21242,7 +21242,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401878739": {
    "slug": "eng.1",
@@ -21310,7 +21310,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -22126,7 +22126,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00",
+   "confirmed": {
+    "101": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Emil Audero",
+       "short": "Audero",
+       "pos": "G",
+       "jersey": "25",
+       "place": 1
+      },
+      {
+       "name": "Andrei Ratiu",
+       "short": "Ratiu",
+       "pos": "RB",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Adrià Pedrosa",
+       "short": "Pedrosa",
+       "pos": "LB",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Óscar Valentín",
+       "short": "Óscar Valentín",
+       "pos": "CM",
+       "jersey": "23",
+       "place": 4
+      },
+      {
+       "name": "Pathé Ciss",
+       "short": "Ciss",
+       "pos": "CD-R",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Mujaid Sadick",
+       "short": "Sadick",
+       "pos": "CD-L",
+       "jersey": "15",
+       "place": 6
+      },
+      {
+       "name": "Isi Palazón",
+       "short": "Palazón",
+       "pos": "RM",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Unai López",
+       "short": "López",
+       "pos": "LM",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Sergio Camello",
+       "short": "Camello",
+       "pos": "F",
+       "jersey": "10",
+       "place": 9
+      },
+      {
+       "name": "Jorge de Frutos",
+       "short": "de Frutos",
+       "pos": "RF",
+       "jersey": "19",
+       "place": 10
+      },
+      {
+       "name": "Álvaro García",
+       "short": "García",
+       "pos": "LF",
+       "jersey": "18",
+       "place": 11
+      }
+     ]
+    },
+    "99": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Alfonso Herrero",
+       "short": "Herrero",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Diego Murillo",
+       "short": "Murillo",
+       "pos": "D",
+       "jersey": "16",
+       "place": 2
+      },
+      {
+       "name": "Óscar González",
+       "short": "González",
+       "pos": "D",
+       "jersey": "26",
+       "place": 3
+      },
+      {
+       "name": "Rafa Rodríguez",
+       "short": "Rodríguez",
+       "pos": "M",
+       "jersey": "14",
+       "place": 4
+      },
+      {
+       "name": "Fernando Calero",
+       "short": "Calero",
+       "pos": "D",
+       "jersey": "20",
+       "place": 5
+      },
+      {
+       "name": "Ángel Recio",
+       "short": "Recio",
+       "pos": "D",
+       "jersey": "15",
+       "place": 6
+      },
+      {
+       "name": "David Larrubia",
+       "short": "Larrubia",
+       "pos": "M",
+       "jersey": "10",
+       "place": 7
+      },
+      {
+       "name": "Pablo Martínez",
+       "short": "Martínez",
+       "pos": "M",
+       "jersey": "18",
+       "place": 8
+      },
+      {
+       "name": "Chupete",
+       "short": "Chupete",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Adrián Niño",
+       "short": "Niño",
+       "pos": "F",
+       "jersey": "21",
+       "place": 10
+      },
+      {
+       "name": "Joaquín Muñoz",
+       "short": "Muñoz",
+       "pos": "M",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882763": {
    "slug": "esp.1",
@@ -22194,7 +22360,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22262,7 +22428,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -22330,7 +22496,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -22342,9 +22508,9 @@
     "city": "Getafe",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.387,
-     "d": 0.301,
-     "a": 0.311,
+     "h": 0.396,
+     "d": 0.297,
+     "a": 0.307,
      "ou": 2.5
     },
     "teams": {
@@ -22398,7 +22564,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T10:44:36.023273+00:00"
+   "pre_at": "2026-12-20T12:16:44.241379+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23149,5 +23315,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T10:44:36.023273+00:00"
+ "updated": "2026-12-20T12:16:44.241379+00:00"
 }
