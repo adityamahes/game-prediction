@@ -280,9 +280,9 @@
    "injured": []
   },
   "1068": {
-   "last_event": 401882776,
+   "last_event": 401882764,
    "last_xi": {
-    "formation": "4-4-2",
+    "formation": "4-5-1",
     "starters": [
      {
       "name": "Jan Oblak",
@@ -334,38 +334,38 @@
       "place": 7
      },
      {
-      "name": "Koke",
-      "short": "Koke",
+      "name": "Johnny Cardoso",
+      "short": "Cardoso",
       "pos": "CM-L",
-      "jersey": "6",
+      "jersey": "5",
       "place": 8
-     },
-     {
-      "name": "Jonathan David",
-      "short": "David",
-      "pos": "CF-L",
-      "jersey": "15",
-      "place": 9
      },
      {
       "name": "Lee Kang-In",
       "short": "Kang-In",
-      "pos": "CF-R",
+      "pos": "F",
       "jersey": "7",
+      "place": 9
+     },
+     {
+      "name": "Koke",
+      "short": "Koke",
+      "pos": "AM",
+      "jersey": "6",
       "place": 10
      },
      {
-      "name": "Johnny Cardoso",
-      "short": "Cardoso",
+      "name": "Arnau Ortiz",
+      "short": "Ortiz",
       "pos": "LM",
-      "jersey": "5",
+      "jersey": "16",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Valencia",
-   "last_score": "2-2",
+   "last_date": "2026-12-20",
+   "last_vs": "Celta Vigo",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Julián Álvarez",
@@ -553,6 +553,23 @@
       "Jonathan David",
       "Lee Kang-In",
       "Johnny Cardoso"
+     ]
+    },
+    {
+     "event": 401882764,
+     "date": "2026-12-20",
+     "players": [
+      "Jan Oblak",
+      "Marcos Llorente",
+      "Alejandro Grimaldo",
+      "Pablo Barrios",
+      "Cristian Romero",
+      "Dávid Hancko",
+      "Giuliano Simeone",
+      "Johnny Cardoso",
+      "Lee Kang-In",
+      "Koke",
+      "Arnau Ortiz"
      ]
     }
    ],
@@ -17285,7 +17302,7 @@
    "injured": []
   },
   "85": {
-   "last_event": 401882772,
+   "last_event": 401882764,
    "last_xi": {
     "formation": "3-4-3",
     "starters": [
@@ -17304,24 +17321,24 @@
       "place": 2
      },
      {
-      "name": "Javi Galán",
-      "short": "Galán",
+      "name": "Sergio Carreira",
+      "short": "Carreira",
       "pos": "LM",
-      "jersey": "22",
+      "jersey": "5",
       "place": 3
-     },
-     {
-      "name": "Marcos Alonso",
-      "short": "Alonso",
-      "pos": "CD-L",
-      "jersey": "3",
-      "place": 4
      },
      {
       "name": "Yoel Lago",
       "short": "Lago",
-      "pos": "CD",
+      "pos": "CD-L",
       "jersey": "18",
+      "place": 4
+     },
+     {
+      "name": "Carl Starfelt",
+      "short": "Starfelt",
+      "pos": "CD",
+      "jersey": "2",
       "place": 5
      },
      {
@@ -17332,17 +17349,17 @@
       "place": 6
      },
      {
-      "name": "Aleix Febas",
-      "short": "Febas",
+      "name": "Hugo Burcio",
+      "short": "Burcio",
       "pos": "CM-R",
-      "jersey": "14",
+      "jersey": "30",
       "place": 7
      },
      {
-      "name": "Hugo Burcio",
-      "short": "Burcio",
+      "name": "Ilaix Moriba",
+      "short": "Moriba",
       "pos": "CM-L",
-      "jersey": "30",
+      "jersey": "6",
       "place": 8
      },
      {
@@ -17353,24 +17370,24 @@
       "place": 9
      },
      {
-      "name": "Ferran Jutglà",
-      "short": "Jutglà",
+      "name": "Hugo Álvarez",
+      "short": "Álvarez",
       "pos": "CF-R",
-      "jersey": "9",
+      "jersey": "23",
       "place": 10
      },
      {
-      "name": "Hugo Álvarez",
-      "short": "Álvarez",
+      "name": "Ángel Arcos",
+      "short": "Arcos",
       "pos": "CF-L",
-      "jersey": "23",
+      "jersey": "31",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-14",
-   "last_vs": "Espanyol",
-   "last_score": "1-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Atlético Madrid",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Williot Swedberg",
@@ -17558,6 +17575,23 @@
       "Pablo Durán",
       "Ferran Jutglà",
       "Hugo Álvarez"
+     ]
+    },
+    {
+     "event": 401882764,
+     "date": "2026-12-20",
+     "players": [
+      "Andrei Radu",
+      "Javi Rueda",
+      "Sergio Carreira",
+      "Yoel Lago",
+      "Carl Starfelt",
+      "Javi Rodríguez",
+      "Hugo Burcio",
+      "Ilaix Moriba",
+      "Pablo Durán",
+      "Hugo Álvarez",
+      "Ángel Arcos"
      ]
     }
    ],
@@ -22258,241 +22292,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T16:53:29.419711+00:00"
-  },
-  "401882764": {
-   "slug": "esp.1",
-   "home": "85",
-   "away": "1068",
-   "kickoff": "2026-12-20T15:15:00+00:00",
-   "pre": {
-    "venue": "Balaidos",
-    "city": "Vigo",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.239,
-     "d": 0.282,
-     "a": 0.479,
-     "ou": 2.5
-    },
-    "teams": {
-     "85": {
-      "form": "DDLLL",
-      "record": "2-8-6",
-      "standing": {
-       "rank": 16,
-       "pts": 14,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Ferran Jutglà",
-       "n": 3
-      },
-      "assists": {
-       "name": "Williot Swedberg",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-5",
-       "Total Goals": "14",
-       "Assists": "11",
-       "Goals Against": "19"
-      }
-     },
-     "1068": {
-      "form": "DDDLL",
-      "record": "11-2-4",
-      "standing": {
-       "rank": 3,
-       "pts": 35,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Alejandro Grimaldo",
-       "n": 8
-      },
-      "assists": {
-       "name": "Julián Álvarez",
-       "n": 6
-      },
-      "stats": {
-       "Goal Difference": "15",
-       "Total Goals": "37",
-       "Assists": "25",
-       "Goals Against": "22"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T14:27:01.175053+00:00",
-   "confirmed": {
-    "85": {
-     "formation": "3-4-3",
-     "starters": [
-      {
-       "name": "Andrei Radu",
-       "short": "Radu",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Javi Rueda",
-       "short": "Rueda",
-       "pos": "M",
-       "jersey": "17",
-       "place": 2
-      },
-      {
-       "name": "Sergio Carreira",
-       "short": "Carreira",
-       "pos": "M",
-       "jersey": "5",
-       "place": 3
-      },
-      {
-       "name": "Yoel Lago",
-       "short": "Lago",
-       "pos": "D",
-       "jersey": "18",
-       "place": 4
-      },
-      {
-       "name": "Carl Starfelt",
-       "short": "Starfelt",
-       "pos": "D",
-       "jersey": "2",
-       "place": 5
-      },
-      {
-       "name": "Javi Rodríguez",
-       "short": "Rodríguez",
-       "pos": "D",
-       "jersey": "20",
-       "place": 6
-      },
-      {
-       "name": "Hugo Burcio",
-       "short": "Burcio",
-       "pos": "M",
-       "jersey": "30",
-       "place": 7
-      },
-      {
-       "name": "Ilaix Moriba",
-       "short": "Moriba",
-       "pos": "M",
-       "jersey": "6",
-       "place": 8
-      },
-      {
-       "name": "Pablo Durán",
-       "short": "Durán",
-       "pos": "F",
-       "jersey": "11",
-       "place": 9
-      },
-      {
-       "name": "Hugo Álvarez",
-       "short": "Álvarez",
-       "pos": "F",
-       "jersey": "23",
-       "place": 10
-      },
-      {
-       "name": "Ángel Arcos",
-       "short": "Arcos",
-       "pos": "F",
-       "jersey": "31",
-       "place": 11
-      }
-     ]
-    },
-    "1068": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Jan Oblak",
-       "short": "Oblak",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Marcos Llorente",
-       "short": "Llorente",
-       "pos": "D",
-       "jersey": "14",
-       "place": 2
-      },
-      {
-       "name": "Alejandro Grimaldo",
-       "short": "Grimaldo",
-       "pos": "D",
-       "jersey": "22",
-       "place": 3
-      },
-      {
-       "name": "Johnny Cardoso",
-       "short": "Cardoso",
-       "pos": "M",
-       "jersey": "5",
-       "place": 4
-      },
-      {
-       "name": "Cristian Romero",
-       "short": "Romero",
-       "pos": "D",
-       "jersey": "21",
-       "place": 5
-      },
-      {
-       "name": "Dávid Hancko",
-       "short": "Hancko",
-       "pos": "D",
-       "jersey": "17",
-       "place": 6
-      },
-      {
-       "name": "Giuliano Simeone",
-       "short": "Simeone",
-       "pos": "M",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Koke",
-       "short": "Koke",
-       "pos": "M",
-       "jersey": "6",
-       "place": 8
-      },
-      {
-       "name": "Lee Kang-In",
-       "short": "Kang-In",
-       "pos": "F",
-       "jersey": "7",
-       "place": 9
-      },
-      {
-       "name": "Arnau Ortiz",
-       "short": "Ortiz",
-       "pos": "F",
-       "jersey": "16",
-       "place": 10
-      },
-      {
-       "name": "Pablo Barrios",
-       "short": "Barrios",
-       "pos": "M",
-       "jersey": "8",
-       "place": 11
-      }
-     ]
-    }
-   }
+   "pre_at": "2026-12-20T17:09:56.360584+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -23711,5 +23511,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T16:53:29.419711+00:00"
+ "updated": "2026-12-20T17:09:56.360584+00:00"
 }

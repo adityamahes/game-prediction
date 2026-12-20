@@ -1,7 +1,7 @@
 club_id,club,played,won,drawn,lost,gf,ga,points,gd
 131,Barcelona,18,17,0,1,71,18,51,53
 418,Real Madrid,17,13,1,3,44,14,40,30
-13,Atlético Madrid,17,11,2,4,37,22,35,15
+13,Atlético Madrid,18,12,2,4,39,22,38,17
 150,Real Betis,16,9,4,3,28,23,31,5
 368,Sevilla,17,8,5,4,32,23,29,9
 1050,Villarreal,17,8,3,6,29,21,27,8
@@ -14,7 +14,7 @@ club_id,club,played,won,drawn,lost,gf,ga,points,gd
 897,Deportivo,16,4,7,5,20,24,19,-4
 331,Osasuna,17,5,4,8,17,32,19,-15
 1049,Valencia,17,4,5,8,15,25,17,-10
-940,Celta Vigo,16,2,8,6,14,19,14,-5
+940,Celta Vigo,17,2,8,7,14,21,14,-7
 3368,Levante,16,2,7,7,22,30,13,-8
 3709,Getafe,16,3,4,9,8,26,13,-18
 1531,Elche,16,2,6,8,17,26,12,-9
