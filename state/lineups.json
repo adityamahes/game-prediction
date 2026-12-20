@@ -22092,7 +22092,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T18:47:22.280698+00:00"
+   "pre_at": "2026-12-20T19:03:38.542485+00:00",
+   "confirmed": {
+    "90": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Leo Román",
+       "short": "Román",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Adrià Altimira",
+       "short": "Altimira",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Giacomo Quagliata",
+       "short": "Quagliata",
+       "pos": "D",
+       "jersey": "12",
+       "place": 3
+      },
+      {
+       "name": "Lorenzo Amatucci",
+       "short": "Amatucci",
+       "pos": "M",
+       "jersey": "16",
+       "place": 4
+      },
+      {
+       "name": "Lucas Noubi",
+       "short": "Noubi",
+       "pos": "D",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Miguel Loureiro",
+       "short": "Loureiro",
+       "pos": "D",
+       "jersey": "15",
+       "place": 6
+      },
+      {
+       "name": "David Mella",
+       "short": "Mella",
+       "pos": "M",
+       "jersey": "11",
+       "place": 7
+      },
+      {
+       "name": "Diego Villares",
+       "short": "Villares",
+       "pos": "M",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Bil Nsongo",
+       "short": "Nsongo",
+       "pos": "F",
+       "jersey": "32",
+       "place": 9
+      },
+      {
+       "name": "Pierre-Emerick Aubameyang",
+       "short": "Aubameyang",
+       "pos": "F",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Mario Soriano Carreno",
+       "short": "Soriano Carreno",
+       "pos": "M",
+       "jersey": "21",
+       "place": 11
+      }
+     ]
+    },
+    "86": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Thibaut Courtois",
+       "short": "Courtois",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Federico Valverde",
+       "short": "Valverde",
+       "pos": "D",
+       "jersey": "8",
+       "place": 2
+      },
+      {
+       "name": "Marc Cucurella",
+       "short": "Cucurella",
+       "pos": "D",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Eduardo Camavinga",
+       "short": "Camavinga",
+       "pos": "M",
+       "jersey": "6",
+       "place": 4
+      },
+      {
+       "name": "Ibrahima Konaté",
+       "short": "Konaté",
+       "pos": "D",
+       "jersey": "16",
+       "place": 5
+      },
+      {
+       "name": "Antonio Rüdiger",
+       "short": "Rüdiger",
+       "pos": "D",
+       "jersey": "22",
+       "place": 6
+      },
+      {
+       "name": "Arda Güler",
+       "short": "Güler",
+       "pos": "M",
+       "jersey": "15",
+       "place": 7
+      },
+      {
+       "name": "Aurélien Tchouaméni",
+       "short": "Tchouaméni",
+       "pos": "M",
+       "jersey": "14",
+       "place": 8
+      },
+      {
+       "name": "Kylian Mbappé",
+       "short": "Mbappé",
+       "pos": "F",
+       "jersey": "10",
+       "place": 9
+      },
+      {
+       "name": "Jude Bellingham",
+       "short": "Bellingham",
+       "pos": "M",
+       "jersey": "5",
+       "place": 10
+      },
+      {
+       "name": "Yan Diomande",
+       "short": "Diomande",
+       "pos": "M",
+       "jersey": "25",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882766": {
    "slug": "esp.1",
@@ -23311,5 +23477,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T18:47:22.280698+00:00"
+ "updated": "2026-12-20T19:03:38.542485+00:00"
 }
