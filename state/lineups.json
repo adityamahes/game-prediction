@@ -16278,9 +16278,9 @@
    "injured": []
   },
   "101": {
-   "last_event": 401882767,
+   "last_event": 401882759,
    "last_xi": {
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Emil Audero",
@@ -16297,24 +16297,24 @@
       "place": 2
      },
      {
-      "name": "Jozhua Vertrouwd",
-      "short": "Vertrouwd",
+      "name": "Adrià Pedrosa",
+      "short": "Pedrosa",
       "pos": "LB",
-      "jersey": "33",
+      "jersey": "17",
       "place": 3
      },
      {
       "name": "Óscar Valentín",
       "short": "Óscar Valentín",
-      "pos": "LM",
+      "pos": "CM",
       "jersey": "23",
       "place": 4
      },
      {
-      "name": "Florian Lejeune",
-      "short": "Lejeune",
+      "name": "Mujaid Sadick",
+      "short": "Sadick",
       "pos": "CD-R",
-      "jersey": "24",
+      "jersey": "15",
       "place": 5
      },
      {
@@ -16325,17 +16325,17 @@
       "place": 6
      },
      {
-      "name": "Giorgi Tsitaishvili",
-      "short": "Tsitaishvili",
-      "pos": "AM-R",
-      "jersey": "14",
+      "name": "Isi Palazón",
+      "short": "Palazón",
+      "pos": "RM",
+      "jersey": "7",
       "place": 7
      },
      {
-      "name": "Pedro Díaz",
-      "short": "Díaz",
-      "pos": "RM",
-      "jersey": "4",
+      "name": "Unai López",
+      "short": "López",
+      "pos": "LM",
+      "jersey": "8",
       "place": 8
      },
      {
@@ -16346,24 +16346,24 @@
       "place": 9
      },
      {
-      "name": "Isi Palazón",
-      "short": "Palazón",
-      "pos": "AM",
-      "jersey": "7",
+      "name": "Jorge de Frutos",
+      "short": "de Frutos",
+      "pos": "RF",
+      "jersey": "19",
       "place": 10
      },
      {
       "name": "Álvaro García",
       "short": "García",
-      "pos": "AM-L",
+      "pos": "LF",
       "jersey": "18",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Villarreal",
-   "last_score": "0-2",
+   "last_date": "2026-12-20",
+   "last_vs": "Málaga",
+   "last_score": "3-2",
    "known": [
     {
      "name": "Andrei Ratiu",
@@ -16552,12 +16552,29 @@
       "Isi Palazón",
       "Álvaro García"
      ]
+    },
+    {
+     "event": 401882759,
+     "date": "2026-12-20",
+     "players": [
+      "Emil Audero",
+      "Andrei Ratiu",
+      "Adrià Pedrosa",
+      "Óscar Valentín",
+      "Mujaid Sadick",
+      "Pathé Ciss",
+      "Isi Palazón",
+      "Unai López",
+      "Sergio Camello",
+      "Jorge de Frutos",
+      "Álvaro García"
+     ]
     }
    ],
    "injured": []
   },
   "99": {
-   "last_event": 401882770,
+   "last_event": 401882759,
    "last_xi": {
     "formation": "4-4-2",
     "starters": [
@@ -16569,10 +16586,10 @@
       "place": 1
      },
      {
-      "name": "Carlos Puga",
-      "short": "Puga",
+      "name": "Diego Murillo",
+      "short": "Murillo",
       "pos": "RB",
-      "jersey": "3",
+      "jersey": "16",
       "place": 2
      },
      {
@@ -16590,24 +16607,24 @@
       "place": 4
      },
      {
-      "name": "Ángel Recio",
-      "short": "Recio",
+      "name": "Fernando Calero",
+      "short": "Calero",
       "pos": "CD-R",
-      "jersey": "15",
+      "jersey": "20",
       "place": 5
      },
      {
-      "name": "Juan Berrocal",
-      "short": "Berrocal",
+      "name": "Ángel Recio",
+      "short": "Recio",
       "pos": "CD-L",
-      "jersey": "25",
+      "jersey": "15",
       "place": 6
      },
      {
-      "name": "Juan Cruz",
-      "short": "Cruz",
+      "name": "David Larrubia",
+      "short": "Larrubia",
       "pos": "RM",
-      "jersey": "19",
+      "jersey": "10",
       "place": 7
      },
      {
@@ -16632,17 +16649,17 @@
       "place": 10
      },
      {
-      "name": "Daniel Lorenzo",
-      "short": "Lorenzo",
+      "name": "Joaquín Muñoz",
+      "short": "Muñoz",
       "pos": "LM",
-      "jersey": "22",
+      "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Barcelona",
-   "last_score": "0-6",
+   "last_date": "2026-12-20",
+   "last_vs": "Rayo Vallecano",
+   "last_score": "2-3",
    "known": [
     {
      "name": "Jens Cajuste",
@@ -16830,6 +16847,23 @@
       "Adrián Niño",
       "Chupete",
       "Daniel Lorenzo"
+     ]
+    },
+    {
+     "event": 401882759,
+     "date": "2026-12-20",
+     "players": [
+      "Alfonso Herrero",
+      "Diego Murillo",
+      "Óscar González",
+      "Rafa Rodríguez",
+      "Fernando Calero",
+      "Ángel Recio",
+      "David Larrubia",
+      "Pablo Martínez",
+      "Adrián Niño",
+      "Chupete",
+      "Joaquín Muñoz"
      ]
     }
    ],
@@ -21340,7 +21374,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:43:16.238427+00:00"
+   "pre_at": "2026-12-20T14:59:49.524136+00:00"
   },
   "401878738": {
    "slug": "eng.1",
@@ -22558,240 +22592,6 @@
    },
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   },
-  "401882759": {
-   "slug": "esp.1",
-   "home": "101",
-   "away": "99",
-   "kickoff": "2026-12-20T13:00:00+00:00",
-   "pre": {
-    "venue": "Estadio de Vallecas",
-    "city": "Madrid",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.632,
-     "d": 0.211,
-     "a": 0.158,
-     "ou": 2.5
-    },
-    "teams": {
-     "101": {
-      "form": "LLWLW",
-      "record": "5-3-8",
-      "standing": {
-       "rank": 14,
-       "pts": 18,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Sergio Camello",
-       "n": 7
-      },
-      "assists": {
-       "name": "Unai López",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-12",
-       "Total Goals": "18",
-       "Assists": "14",
-       "Goals Against": "30"
-      }
-     },
-     "99": {
-      "form": "LLLWL",
-      "record": "0-5-11",
-      "standing": {
-       "rank": 20,
-       "pts": 5,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Adrián Niño",
-       "n": 7
-      },
-      "assists": {
-       "name": "Pablo Martínez",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-27",
-       "Total Goals": "13",
-       "Assists": "7",
-       "Goals Against": "40"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T12:16:44.241379+00:00",
-   "confirmed": {
-    "101": {
-     "formation": "4-3-3",
-     "starters": [
-      {
-       "name": "Emil Audero",
-       "short": "Audero",
-       "pos": "G",
-       "jersey": "25",
-       "place": 1
-      },
-      {
-       "name": "Andrei Ratiu",
-       "short": "Ratiu",
-       "pos": "RB",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Adrià Pedrosa",
-       "short": "Pedrosa",
-       "pos": "LB",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Óscar Valentín",
-       "short": "Óscar Valentín",
-       "pos": "CM",
-       "jersey": "23",
-       "place": 4
-      },
-      {
-       "name": "Pathé Ciss",
-       "short": "Ciss",
-       "pos": "CD-R",
-       "jersey": "6",
-       "place": 5
-      },
-      {
-       "name": "Mujaid Sadick",
-       "short": "Sadick",
-       "pos": "CD-L",
-       "jersey": "15",
-       "place": 6
-      },
-      {
-       "name": "Isi Palazón",
-       "short": "Palazón",
-       "pos": "RM",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Unai López",
-       "short": "López",
-       "pos": "LM",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Sergio Camello",
-       "short": "Camello",
-       "pos": "F",
-       "jersey": "10",
-       "place": 9
-      },
-      {
-       "name": "Jorge de Frutos",
-       "short": "de Frutos",
-       "pos": "RF",
-       "jersey": "19",
-       "place": 10
-      },
-      {
-       "name": "Álvaro García",
-       "short": "García",
-       "pos": "LF",
-       "jersey": "18",
-       "place": 11
-      }
-     ]
-    },
-    "99": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Alfonso Herrero",
-       "short": "Herrero",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Diego Murillo",
-       "short": "Murillo",
-       "pos": "D",
-       "jersey": "16",
-       "place": 2
-      },
-      {
-       "name": "Óscar González",
-       "short": "González",
-       "pos": "D",
-       "jersey": "26",
-       "place": 3
-      },
-      {
-       "name": "Rafa Rodríguez",
-       "short": "Rodríguez",
-       "pos": "M",
-       "jersey": "14",
-       "place": 4
-      },
-      {
-       "name": "Fernando Calero",
-       "short": "Calero",
-       "pos": "D",
-       "jersey": "20",
-       "place": 5
-      },
-      {
-       "name": "Ángel Recio",
-       "short": "Recio",
-       "pos": "D",
-       "jersey": "15",
-       "place": 6
-      },
-      {
-       "name": "David Larrubia",
-       "short": "Larrubia",
-       "pos": "M",
-       "jersey": "10",
-       "place": 7
-      },
-      {
-       "name": "Pablo Martínez",
-       "short": "Martínez",
-       "pos": "M",
-       "jersey": "18",
-       "place": 8
-      },
-      {
-       "name": "Chupete",
-       "short": "Chupete",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Adrián Niño",
-       "short": "Niño",
-       "pos": "F",
-       "jersey": "21",
-       "place": 10
-      },
-      {
-       "name": "Joaquín Muñoz",
-       "short": "Muñoz",
-       "pos": "M",
-       "jersey": "11",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882763": {
    "slug": "esp.1",
    "home": "90",
@@ -22812,7 +22612,7 @@
       "form": "WDWWL",
       "record": "4-7-5",
       "standing": {
-       "rank": 12,
+       "rank": 13,
        "pts": 19,
        "of": 20,
        "group": "Spanish LALIGA Standings"
@@ -22858,7 +22658,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:43:16.238427+00:00"
+   "pre_at": "2026-12-20T14:59:49.524136+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -23160,7 +22960,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:43:16.238427+00:00"
+   "pre_at": "2026-12-20T14:59:49.524136+00:00"
   },
   "401882761": {
    "slug": "esp.1",
@@ -23172,9 +22972,9 @@
     "city": "Getafe",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.396,
-     "d": 0.297,
-     "a": 0.307,
+     "h": 0.416,
+     "d": 0.299,
+     "a": 0.285,
      "ou": 2.5
     },
     "teams": {
@@ -23228,7 +23028,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T14:43:16.238427+00:00"
+   "pre_at": "2026-12-20T14:59:49.524136+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -23979,5 +23779,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T14:43:16.238427+00:00"
+ "updated": "2026-12-20T14:59:49.524136+00:00"
 }
