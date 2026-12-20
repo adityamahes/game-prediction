@@ -2876,15 +2876,15 @@
    "injured": []
   },
   "134": {
-   "last_event": 401884708,
+   "last_event": 401884697,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
      {
-      "name": "Fabian Bredlow",
-      "short": "Bredlow",
+      "name": "Dennis Seimen",
+      "short": "Seimen",
       "pos": "G",
-      "jersey": "1",
+      "jersey": "41",
       "place": 1
      },
      {
@@ -2895,10 +2895,10 @@
       "place": 2
      },
      {
-      "name": "Nikolas Nartey",
-      "short": "Nartey",
+      "name": "Maximilian Mittelstädt",
+      "short": "Mittelstädt",
       "pos": "LB",
-      "jersey": "28",
+      "jersey": "7",
       "place": 3
      },
      {
@@ -2916,10 +2916,10 @@
       "place": 5
      },
      {
-      "name": "Dan-Axel Zagadou",
-      "short": "Zagadou",
+      "name": "Luca Jaquez",
+      "short": "Jaquez",
       "pos": "CD-L",
-      "jersey": "23",
+      "jersey": "14",
       "place": 6
      },
      {
@@ -2937,10 +2937,10 @@
       "place": 8
      },
      {
-      "name": "Dzenan Pejcinovic",
-      "short": "Pejcinovic",
+      "name": "Ermedin Demirovic",
+      "short": "Demirovic",
       "pos": "F",
-      "jersey": "17",
+      "jersey": "9",
       "place": 9
      },
      {
@@ -2959,9 +2959,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "1. FC Union Berlin",
-   "last_score": "2-1",
+   "last_date": "2026-12-20",
+   "last_vs": "SC Freiburg",
+   "last_score": "1-2",
    "known": [
     {
      "name": "Angelo Stiller",
@@ -3147,6 +3147,23 @@
       "Tiago Tomás",
       "Atakan Karazor",
       "Dzenan Pejcinovic",
+      "Bilal El Khannouss",
+      "Chris Führich"
+     ]
+    },
+    {
+     "event": 401884697,
+     "date": "2026-12-20",
+     "players": [
+      "Dennis Seimen",
+      "Lorenz Assignon",
+      "Maximilian Mittelstädt",
+      "Angelo Stiller",
+      "Finn Jeltsch",
+      "Luca Jaquez",
+      "Tiago Tomás",
+      "Atakan Karazor",
+      "Ermedin Demirovic",
       "Bilal El Khannouss",
       "Chris Führich"
      ]
@@ -22241,7 +22258,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T16:20:46.887898+00:00"
+   "pre_at": "2026-12-20T16:37:25.337675+00:00"
   },
   "401882764": {
    "slug": "esp.1",
@@ -22543,7 +22560,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T16:20:46.887898+00:00"
+   "pre_at": "2026-12-20T16:37:25.337675+00:00",
+   "confirmed": {
+    "96": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Adrián Rodríguez",
+       "short": "Rodríguez",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Jonny",
+       "short": "Jonny",
+       "pos": "D",
+       "jersey": "17",
+       "place": 2
+      },
+      {
+       "name": "Abde Rebbach",
+       "short": "Rebbach",
+       "pos": "D",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Pablo Ibáñez",
+       "short": "Ibáñez",
+       "pos": "M",
+       "jersey": "19",
+       "place": 4
+      },
+      {
+       "name": "Nahuel Tenaglia",
+       "short": "Tenaglia",
+       "pos": "D",
+       "jersey": "14",
+       "place": 5
+      },
+      {
+       "name": "Ville Koski",
+       "short": "Koski",
+       "pos": "D",
+       "jersey": "16",
+       "place": 6
+      },
+      {
+       "name": "Ángel Pérez",
+       "short": "Pérez",
+       "pos": "M",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Antonio Blanco",
+       "short": "Blanco",
+       "pos": "M",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Lucas Boyé",
+       "short": "Boyé",
+       "pos": "F",
+       "jersey": "15",
+       "place": 9
+      },
+      {
+       "name": "Toni Martínez",
+       "short": "Martínez",
+       "pos": "F",
+       "jersey": "11",
+       "place": 10
+      },
+      {
+       "name": "Denis Suárez",
+       "short": "Suárez",
+       "pos": "M",
+       "jersey": "4",
+       "place": 11
+      }
+     ]
+    },
+    "3751": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Matías Dituro",
+       "short": "Dituro",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Buba Sangaré",
+       "short": "Sangaré",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Roy Revivo",
+       "short": "Revivo",
+       "pos": "D",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Marc Aguado",
+       "short": "Aguado",
+       "pos": "M",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "Víctor Chust",
+       "short": "Chust",
+       "pos": "D",
+       "jersey": "23",
+       "place": 5
+      },
+      {
+       "name": "Pedro Bigas",
+       "short": "Bigas",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Javier Morcillo",
+       "short": "Morcillo",
+       "pos": "M",
+       "jersey": "47",
+       "place": 7
+      },
+      {
+       "name": "Martim Neto",
+       "short": "Neto",
+       "pos": "M",
+       "jersey": "16",
+       "place": 8
+      },
+      {
+       "name": "Fer Niño",
+       "short": "Niño",
+       "pos": "F",
+       "jersey": "14",
+       "place": 9
+      },
+      {
+       "name": "José Antonio Morente",
+       "short": "Morente",
+       "pos": "F",
+       "jersey": "20",
+       "place": 10
+      },
+      {
+       "name": "Germán Valera",
+       "short": "Valera",
+       "pos": "F",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882761": {
    "slug": "esp.1",
@@ -22555,9 +22738,9 @@
     "city": "Getafe",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.416,
-     "d": 0.299,
-     "a": 0.285,
+     "h": 0.413,
+     "d": 0.307,
+     "a": 0.28,
      "ou": 2.5
     },
     "teams": {
@@ -22611,7 +22794,173 @@
      }
     }
    },
-   "pre_at": "2026-12-20T16:20:46.887898+00:00"
+   "pre_at": "2026-12-20T16:37:25.337675+00:00",
+   "confirmed": {
+    "2922": {
+     "formation": "5-4-1",
+     "starters": [
+      {
+       "name": "David Soria",
+       "short": "Soria",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Dani Carvajal",
+       "short": "Carvajal",
+       "pos": "RB",
+       "jersey": "14",
+       "place": 2
+      },
+      {
+       "name": "Johan Mojica",
+       "short": "Mojica",
+       "pos": "LB",
+       "jersey": "22",
+       "place": 3
+      },
+      {
+       "name": "Zaid Romero",
+       "short": "Romero",
+       "pos": "CD-L",
+       "jersey": "24",
+       "place": 4
+      },
+      {
+       "name": "Djené",
+       "short": "Djené",
+       "pos": "CD",
+       "jersey": "2",
+       "place": 5
+      },
+      {
+       "name": "Sebastián Boselli",
+       "short": "Boselli",
+       "pos": "CD-R",
+       "jersey": "15",
+       "place": 6
+      },
+      {
+       "name": "Andrés García",
+       "short": "García",
+       "pos": "RM",
+       "jersey": "21",
+       "place": 7
+      },
+      {
+       "name": "Nemanja Gudelj",
+       "short": "Gudelj",
+       "pos": "CM-R",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Ivan Azón",
+       "short": "Azón",
+       "pos": "F",
+       "jersey": "20",
+       "place": 9
+      },
+      {
+       "name": "Mario Martín",
+       "short": "Martín",
+       "pos": "CM-L",
+       "jersey": "6",
+       "place": 10
+      },
+      {
+       "name": "Martín Satriano",
+       "short": "Satriano",
+       "pos": "LM",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    },
+    "1538": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Mathew Ryan",
+       "short": "Ryan",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Nacho Pérez",
+       "short": "Pérez",
+       "pos": "D",
+       "jersey": "29",
+       "place": 2
+      },
+      {
+       "name": "Marc Santos Gavilán",
+       "short": "Santos Gavilán",
+       "pos": "D",
+       "jersey": "33",
+       "place": 3
+      },
+      {
+       "name": "Hugo Sotelo",
+       "short": "Sotelo",
+       "pos": "M",
+       "jersey": "5",
+       "place": 4
+      },
+      {
+       "name": "Adrián de la Fuente",
+       "short": "de la Fuente",
+       "pos": "D",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Aïssa Mandi",
+       "short": "Mandi",
+       "pos": "D",
+       "jersey": "2",
+       "place": 6
+      },
+      {
+       "name": "Enzo Bardeli",
+       "short": "Bardeli",
+       "pos": "M",
+       "jersey": "18",
+       "place": 7
+      },
+      {
+       "name": "Jon Ander Olasagasti",
+       "short": "Olasagasti",
+       "pos": "M",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Iván Romero",
+       "short": "Romero",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Petar Ratkov",
+       "short": "Ratkov",
+       "pos": "F",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Roger Brugué",
+       "short": "Brugué",
+       "pos": "M",
+       "jersey": "7",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882765": {
    "slug": "esp.1",
@@ -23362,5 +23711,5 @@
    "pre_at": "2026-12-20T10:44:36.023273+00:00"
   }
  },
- "updated": "2026-12-20T16:20:46.887898+00:00"
+ "updated": "2026-12-20T16:37:25.337675+00:00"
 }

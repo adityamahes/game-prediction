@@ -15,7 +15,7 @@ club_id,elo,league,last_game,club,in_ucl
 720,1793.5,PO1,2026-12-13,FC Porto,True
 1237,1791.4,GB1,2026-12-20,Brighton & Hove Albion,False
 13,1788.7,ES1,2026-12-13,Atlético Madrid,True
-60,1779.7,L1,2026-12-17,SC Freiburg,False
+60,1785.3,L1,2026-12-20,SC Freiburg,False
 398,1769.1,IT1,2026-12-18,Lazio,False
 336,1763.6,PO1,2026-12-12,Sporting CP,True
 989,1758.8,GB1,2026-12-19,AFC Bournemouth,False
@@ -59,9 +59,9 @@ club_id,elo,league,last_game,club,in_ucl
 413,1643.2,A1,2026-12-13,LASK Linz,True
 1082,1626.2,FR1,2026-12-13,Lille,True
 660,1623.1,UKR1,2026-12-09,Shakhtar Donetsk,True
-79,1614.8,L1,2026-12-12,VfB Stuttgart,True
 826,1612.0,FR1,2026-12-12,Lens,True
 62,1610.6,TS1,2026-12-08,Slavia Prague,True
+79,1609.2,L1,2026-12-20,VfB Stuttgart,True
 63993,1497.2,,2026-12-08,Sabah FK,True
 234,1493.7,NL1,2026-12-20,Feyenoord Rotterdam,True
 540,1393.9,,2026-12-09,Slovan Bratislava,True
