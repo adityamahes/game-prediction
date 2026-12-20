@@ -1,20 +1,20 @@
 {
  "stake": 100.0,
  "market": "DraftKings moneyline (match result), closing price, via ESPN",
- "updated": "2026-12-20T21:47:51.178631+00:00",
+ "updated": "2026-12-20T22:04:11.536431+00:00",
  "total": {
-  "n": 848,
-  "won": 504,
-  "staked": 84800.0,
-  "cashed": 81837.19,
-  "profit": -2962.81,
+  "n": 849,
+  "won": 505,
+  "staked": 84900.0,
+  "cashed": 81956.24,
+  "profit": -2943.76,
   "avg_dec": 1.742,
   "value": {
-   "n": 720,
+   "n": 721,
    "won": 281,
-   "staked": 72000.0,
+   "staked": 72100.0,
    "cashed": 62554.81,
-   "profit": -9445.19
+   "profit": -9545.19
   },
   "replayed": 831,
   "first": "2026-08-15"
@@ -58,20 +58,20 @@
   },
   "la-liga": {
    "name": "La Liga",
-   "n": 170,
-   "won": 95,
-   "staked": 17000.0,
-   "cashed": 16971.82,
-   "profit": -28.18,
-   "avg_dec": 1.967,
+   "n": 171,
+   "won": 96,
+   "staked": 17100.0,
+   "cashed": 17090.87,
+   "profit": -9.13,
+   "avg_dec": 1.962,
    "value": {
-    "n": 159,
+    "n": 160,
     "won": 46,
-    "staked": 15900.0,
+    "staked": 16000.0,
     "cashed": 11934.75,
-    "profit": -3965.25
+    "profit": -4065.25
    },
-   "finished": 170,
+   "finished": 171,
    "no_price": 0
   },
   "nba": {

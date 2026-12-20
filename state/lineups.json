@@ -3502,7 +3502,7 @@
    "injured": []
   },
   "86": {
-   "last_event": 401882769,
+   "last_event": 401882763,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -3521,31 +3521,31 @@
       "place": 2
      },
      {
-      "name": "Álvaro Carreras",
-      "short": "Carreras",
+      "name": "Marc Cucurella",
+      "short": "Cucurella",
       "pos": "LB",
-      "jersey": "18",
+      "jersey": "17",
       "place": 3
      },
      {
-      "name": "Eduardo Camavinga",
-      "short": "Camavinga",
+      "name": "Aurélien Tchouaméni",
+      "short": "Tchouaméni",
       "pos": "LM",
-      "jersey": "6",
+      "jersey": "14",
       "place": 4
+     },
+     {
+      "name": "Ibrahima Konaté",
+      "short": "Konaté",
+      "pos": "CD-R",
+      "jersey": "16",
+      "place": 5
      },
      {
       "name": "Antonio Rüdiger",
       "short": "Rüdiger",
-      "pos": "CD-R",
-      "jersey": "22",
-      "place": 5
-     },
-     {
-      "name": "Dean Huijsen",
-      "short": "Huijsen",
       "pos": "CD-L",
-      "jersey": "4",
+      "jersey": "22",
       "place": 6
      },
      {
@@ -3556,10 +3556,10 @@
       "place": 7
      },
      {
-      "name": "Bernardo Silva",
-      "short": "Silva",
+      "name": "Eduardo Camavinga",
+      "short": "Camavinga",
       "pos": "RM",
-      "jersey": "20",
+      "jersey": "6",
       "place": 8
      },
      {
@@ -3577,17 +3577,17 @@
       "place": 10
      },
      {
-      "name": "Vinícius Júnior",
-      "short": "Vinícius Júnior",
+      "name": "Yan Diomande",
+      "short": "Diomande",
       "pos": "AM-L",
-      "jersey": "7",
+      "jersey": "25",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Osasuna",
-   "last_score": "5-0",
+   "last_date": "2026-12-20",
+   "last_vs": "Deportivo",
+   "last_score": "3-0",
    "known": [
     {
      "name": "Kylian Mbappé",
@@ -3775,6 +3775,23 @@
       "Kylian Mbappé",
       "Jude Bellingham",
       "Vinícius Júnior"
+     ]
+    },
+    {
+     "event": 401882763,
+     "date": "2026-12-20",
+     "players": [
+      "Thibaut Courtois",
+      "Federico Valverde",
+      "Marc Cucurella",
+      "Aurélien Tchouaméni",
+      "Ibrahima Konaté",
+      "Antonio Rüdiger",
+      "Arda Güler",
+      "Eduardo Camavinga",
+      "Kylian Mbappé",
+      "Jude Bellingham",
+      "Yan Diomande"
      ]
     }
    ],
@@ -17125,9 +17142,9 @@
    "injured": []
   },
   "90": {
-   "last_event": 401882774,
+   "last_event": 401882763,
    "last_xi": {
-    "formation": "4-1-3-2",
+    "formation": "4-4-2",
     "starters": [
      {
       "name": "Leo Román",
@@ -17151,17 +17168,17 @@
       "place": 3
      },
      {
-      "name": "Lorenzo Amatucci",
-      "short": "Amatucci",
-      "pos": "SW",
-      "jersey": "16",
+      "name": "Mario Soriano Carreno",
+      "short": "Soriano Carreno",
+      "pos": "CM-R",
+      "jersey": "21",
       "place": 4
      },
      {
-      "name": "José María Giménez",
-      "short": "Giménez",
+      "name": "Lucas Noubi",
+      "short": "Noubi",
       "pos": "CD-R",
-      "jersey": "20",
+      "jersey": "4",
       "place": 5
      },
      {
@@ -17172,45 +17189,45 @@
       "place": 6
      },
      {
-      "name": "Mario Soriano Carreno",
-      "short": "Soriano Carreno",
+      "name": "David Mella",
+      "short": "Mella",
       "pos": "RM",
-      "jersey": "21",
+      "jersey": "11",
       "place": 7
      },
      {
-      "name": "Marc Casadó",
-      "short": "Casadó",
-      "pos": "CM",
-      "jersey": "6",
+      "name": "Lorenzo Amatucci",
+      "short": "Amatucci",
+      "pos": "CM-L",
+      "jersey": "16",
       "place": 8
-     },
-     {
-      "name": "Pierre-Emerick Aubameyang",
-      "short": "Aubameyang",
-      "pos": "CF-R",
-      "jersey": "7",
-      "place": 9
      },
      {
       "name": "Bil Nsongo",
       "short": "Nsongo",
       "pos": "CF-L",
       "jersey": "32",
+      "place": 9
+     },
+     {
+      "name": "Pierre-Emerick Aubameyang",
+      "short": "Aubameyang",
+      "pos": "CF-R",
+      "jersey": "7",
       "place": 10
      },
      {
-      "name": "David Mella",
-      "short": "Mella",
+      "name": "Diego Villares",
+      "short": "Villares",
       "pos": "LM",
-      "jersey": "11",
+      "jersey": "8",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Athletic Club",
-   "last_score": "1-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Real Madrid",
+   "last_score": "0-3",
    "known": [
     {
      "name": "Marc Casadó",
@@ -17398,6 +17415,23 @@
       "Pierre-Emerick Aubameyang",
       "Bil Nsongo",
       "David Mella"
+     ]
+    },
+    {
+     "event": 401882763,
+     "date": "2026-12-20",
+     "players": [
+      "Leo Román",
+      "Adrià Altimira",
+      "Giacomo Quagliata",
+      "Mario Soriano Carreno",
+      "Lucas Noubi",
+      "Miguel Loureiro",
+      "David Mella",
+      "Lorenzo Amatucci",
+      "Bil Nsongo",
+      "Pierre-Emerick Aubameyang",
+      "Diego Villares"
      ]
     }
    ],
@@ -21480,7 +21514,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T21:46:42.853639+00:00"
+   "pre_at": "2026-12-20T22:03:01.823628+00:00"
   },
   "401878737": {
    "slug": "eng.1",
@@ -22162,240 +22196,6 @@
    },
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   },
-  "401882763": {
-   "slug": "esp.1",
-   "home": "90",
-   "away": "86",
-   "kickoff": "2026-12-20T20:00:00+00:00",
-   "pre": {
-    "venue": "Riazor",
-    "city": "La Coruña",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.074,
-     "d": 0.128,
-     "a": 0.799,
-     "ou": 3.5
-    },
-    "teams": {
-     "90": {
-      "form": "WDWWL",
-      "record": "4-7-5",
-      "standing": {
-       "rank": 13,
-       "pts": 19,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Pierre-Emerick Aubameyang",
-       "n": 7
-      },
-      "assists": {
-       "name": "Mario Soriano Carreno",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-4",
-       "Total Goals": "20",
-       "Assists": "11",
-       "Goals Against": "24"
-      }
-     },
-     "86": {
-      "form": "WWWDW",
-      "record": "13-1-3",
-      "standing": {
-       "rank": 2,
-       "pts": 40,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Kylian Mbappé",
-       "n": 15
-      },
-      "assists": {
-       "name": "Arda Güler",
-       "n": 7
-      },
-      "stats": {
-       "Goal Difference": "30",
-       "Total Goals": "44",
-       "Assists": "28",
-       "Goals Against": "14"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T19:03:38.542485+00:00",
-   "confirmed": {
-    "90": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Leo Román",
-       "short": "Román",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Adrià Altimira",
-       "short": "Altimira",
-       "pos": "D",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Giacomo Quagliata",
-       "short": "Quagliata",
-       "pos": "D",
-       "jersey": "12",
-       "place": 3
-      },
-      {
-       "name": "Lorenzo Amatucci",
-       "short": "Amatucci",
-       "pos": "M",
-       "jersey": "16",
-       "place": 4
-      },
-      {
-       "name": "Lucas Noubi",
-       "short": "Noubi",
-       "pos": "D",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Miguel Loureiro",
-       "short": "Loureiro",
-       "pos": "D",
-       "jersey": "15",
-       "place": 6
-      },
-      {
-       "name": "David Mella",
-       "short": "Mella",
-       "pos": "M",
-       "jersey": "11",
-       "place": 7
-      },
-      {
-       "name": "Diego Villares",
-       "short": "Villares",
-       "pos": "M",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Bil Nsongo",
-       "short": "Nsongo",
-       "pos": "F",
-       "jersey": "32",
-       "place": 9
-      },
-      {
-       "name": "Pierre-Emerick Aubameyang",
-       "short": "Aubameyang",
-       "pos": "F",
-       "jersey": "7",
-       "place": 10
-      },
-      {
-       "name": "Mario Soriano Carreno",
-       "short": "Soriano Carreno",
-       "pos": "M",
-       "jersey": "21",
-       "place": 11
-      }
-     ]
-    },
-    "86": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Thibaut Courtois",
-       "short": "Courtois",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Federico Valverde",
-       "short": "Valverde",
-       "pos": "D",
-       "jersey": "8",
-       "place": 2
-      },
-      {
-       "name": "Marc Cucurella",
-       "short": "Cucurella",
-       "pos": "D",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Eduardo Camavinga",
-       "short": "Camavinga",
-       "pos": "M",
-       "jersey": "6",
-       "place": 4
-      },
-      {
-       "name": "Ibrahima Konaté",
-       "short": "Konaté",
-       "pos": "D",
-       "jersey": "16",
-       "place": 5
-      },
-      {
-       "name": "Antonio Rüdiger",
-       "short": "Rüdiger",
-       "pos": "D",
-       "jersey": "22",
-       "place": 6
-      },
-      {
-       "name": "Arda Güler",
-       "short": "Güler",
-       "pos": "M",
-       "jersey": "15",
-       "place": 7
-      },
-      {
-       "name": "Aurélien Tchouaméni",
-       "short": "Tchouaméni",
-       "pos": "M",
-       "jersey": "14",
-       "place": 8
-      },
-      {
-       "name": "Kylian Mbappé",
-       "short": "Mbappé",
-       "pos": "F",
-       "jersey": "10",
-       "place": 9
-      },
-      {
-       "name": "Jude Bellingham",
-       "short": "Bellingham",
-       "pos": "M",
-       "jersey": "5",
-       "place": 10
-      },
-      {
-       "name": "Yan Diomande",
-       "short": "Diomande",
-       "pos": "M",
-       "jersey": "25",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882765": {
    "slug": "esp.1",
    "home": "93",
@@ -22462,7 +22262,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T21:46:42.853639+00:00"
+   "pre_at": "2026-12-20T22:03:01.823628+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -23145,5 +22945,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T21:46:42.853639+00:00"
+ "updated": "2026-12-20T22:03:01.823628+00:00"
 }
