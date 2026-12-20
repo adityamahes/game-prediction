@@ -5649,7 +5649,7 @@
    "injured": []
   },
   "360": {
-   "last_event": 401879207,
+   "last_event": 401879204,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -5661,17 +5661,17 @@
       "place": 1
      },
      {
-      "name": "Diogo Dalot",
-      "short": "Dalot",
+      "name": "Noussair Mazraoui",
+      "short": "Mazraoui",
       "pos": "RB",
-      "jersey": "2",
+      "jersey": "3",
       "place": 2
      },
      {
-      "name": "Luke Shaw",
-      "short": "Shaw",
+      "name": "Diogo Dalot",
+      "short": "Dalot",
       "pos": "LB",
-      "jersey": "23",
+      "jersey": "2",
       "place": 3
      },
      {
@@ -5689,10 +5689,10 @@
       "place": 5
      },
      {
-      "name": "Ayden Heaven",
-      "short": "Heaven",
+      "name": "Luke Shaw",
+      "short": "Shaw",
       "pos": "CD-L",
-      "jersey": "26",
+      "jersey": "23",
       "place": 6
      },
      {
@@ -5703,17 +5703,17 @@
       "place": 7
      },
      {
-      "name": "Youri Tielemans",
-      "short": "Tielemans",
+      "name": "Kobbie Mainoo",
+      "short": "Mainoo",
       "pos": "RM",
-      "jersey": "18",
+      "jersey": "37",
       "place": 8
      },
      {
-      "name": "Joshua Zirkzee",
-      "short": "Zirkzee",
+      "name": "Marcus Rashford",
+      "short": "Rashford",
       "pos": "F",
-      "jersey": "11",
+      "jersey": "9",
       "place": 9
      },
      {
@@ -5732,9 +5732,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Crystal Palace",
-   "last_score": "1-2",
+   "last_date": "2026-12-20",
+   "last_vs": "Arsenal",
+   "last_score": "2-3",
    "known": [
     {
      "name": "Matheus Cunha",
@@ -5920,6 +5920,23 @@
       "Bryan Mbeumo",
       "Youri Tielemans",
       "Joshua Zirkzee",
+      "Bruno Fernandes",
+      "Mason Mount"
+     ]
+    },
+    {
+     "event": 401879204,
+     "date": "2026-12-20",
+     "players": [
+      "Senne Lammens",
+      "Noussair Mazraoui",
+      "Diogo Dalot",
+      "Andrey Santos",
+      "Harry Maguire",
+      "Luke Shaw",
+      "Bryan Mbeumo",
+      "Kobbie Mainoo",
+      "Marcus Rashford",
       "Bruno Fernandes",
       "Mason Mount"
      ]
@@ -8245,7 +8262,7 @@
    "injured": []
   },
   "359": {
-   "last_event": 401878746,
+   "last_event": 401879204,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -8264,10 +8281,10 @@
       "place": 2
      },
      {
-      "name": "Riccardo Calafiori",
-      "short": "Calafiori",
+      "name": "Piero Hincapié",
+      "short": "Hincapié",
       "pos": "LB",
-      "jersey": "33",
+      "jersey": "5",
       "place": 3
      },
      {
@@ -8278,10 +8295,10 @@
       "place": 4
      },
      {
-      "name": "William Saliba",
-      "short": "Saliba",
+      "name": "Ezri Konsa",
+      "short": "Konsa",
       "pos": "CD-R",
-      "jersey": "2",
+      "jersey": "15",
       "place": 5
      },
      {
@@ -8328,9 +8345,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "AFC Bournemouth",
-   "last_score": "4-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Manchester United",
+   "last_score": "3-2",
    "known": [
     {
      "name": "Declan Rice",
@@ -8512,6 +8529,23 @@
       "Riccardo Calafiori",
       "Bruno Guimarães",
       "William Saliba",
+      "Gabriel Magalhães",
+      "Noni Madueke",
+      "Declan Rice",
+      "Kai Havertz",
+      "Martin Ødegaard",
+      "Christos Tzolis"
+     ]
+    },
+    {
+     "event": 401879204,
+     "date": "2026-12-20",
+     "players": [
+      "David Raya",
+      "Ben White",
+      "Piero Hincapié",
+      "Bruno Guimarães",
+      "Ezri Konsa",
       "Gabriel Magalhães",
       "Noni Madueke",
       "Declan Rice",
@@ -21244,240 +21278,6 @@
    },
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   },
-  "401879204": {
-   "slug": "eng.1",
-   "home": "359",
-   "away": "360",
-   "kickoff": "2026-12-20T16:30:00+00:00",
-   "pre": {
-    "venue": "Emirates Stadium",
-    "city": "London",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.683,
-     "d": 0.181,
-     "a": 0.136,
-     "ou": 3.5
-    },
-    "teams": {
-     "359": {
-      "form": "DLDDD",
-      "record": "10-4-1",
-      "standing": {
-       "rank": 1,
-       "pts": 34,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Martin Ødegaard",
-       "n": 5
-      },
-      "assists": {
-       "name": "Declan Rice",
-       "n": 6
-      },
-      "stats": {
-       "Goal Difference": "13",
-       "Total Goals": "25",
-       "Assists": "17",
-       "Goals Against": "12"
-      }
-     },
-     "360": {
-      "form": "LDWLL",
-      "record": "2-5-8",
-      "standing": {
-       "rank": 19,
-       "pts": 11,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Bryan Mbeumo",
-       "n": 5
-      },
-      "assists": {
-       "name": "Bruno Fernandes",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "-13",
-       "Total Goals": "19",
-       "Assists": "15",
-       "Goals Against": "32"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T15:32:55.521788+00:00",
-   "confirmed": {
-    "359": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "David Raya",
-       "short": "Raya",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Ben White",
-       "short": "White",
-       "pos": "D",
-       "jersey": "4",
-       "place": 2
-      },
-      {
-       "name": "Piero Hincapié",
-       "short": "Hincapié",
-       "pos": "D",
-       "jersey": "5",
-       "place": 3
-      },
-      {
-       "name": "Bruno Guimarães",
-       "short": "Guimarães",
-       "pos": "M",
-       "jersey": "39",
-       "place": 4
-      },
-      {
-       "name": "Ezri Konsa",
-       "short": "Konsa",
-       "pos": "D",
-       "jersey": "15",
-       "place": 5
-      },
-      {
-       "name": "Gabriel Magalhães",
-       "short": "Magalhães",
-       "pos": "D",
-       "jersey": "6",
-       "place": 6
-      },
-      {
-       "name": "Noni Madueke",
-       "short": "Madueke",
-       "pos": "M",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Declan Rice",
-       "short": "Rice",
-       "pos": "M",
-       "jersey": "41",
-       "place": 8
-      },
-      {
-       "name": "Kai Havertz",
-       "short": "Havertz",
-       "pos": "F",
-       "jersey": "29",
-       "place": 9
-      },
-      {
-       "name": "Martin Ødegaard",
-       "short": "Ødegaard",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Christos Tzolis",
-       "short": "Tzolis",
-       "pos": "M",
-       "jersey": "17",
-       "place": 11
-      }
-     ]
-    },
-    "360": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Senne Lammens",
-       "short": "Lammens",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Diogo Dalot",
-       "short": "Dalot",
-       "pos": "D",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Luke Shaw",
-       "short": "Shaw",
-       "pos": "D",
-       "jersey": "23",
-       "place": 3
-      },
-      {
-       "name": "Kobbie Mainoo",
-       "short": "Mainoo",
-       "pos": "M",
-       "jersey": "37",
-       "place": 4
-      },
-      {
-       "name": "Harry Maguire",
-       "short": "Maguire",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Noussair Mazraoui",
-       "short": "Mazraoui",
-       "pos": "D",
-       "jersey": "3",
-       "place": 6
-      },
-      {
-       "name": "Bryan Mbeumo",
-       "short": "Mbeumo",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Andrey Santos",
-       "short": "Santos",
-       "pos": "M",
-       "jersey": "17",
-       "place": 8
-      },
-      {
-       "name": "Marcus Rashford",
-       "short": "Rashford",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Bruno Fernandes",
-       "short": "Fernandes",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Mason Mount",
-       "short": "Mount",
-       "pos": "M",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401879202": {
    "slug": "eng.1",
    "home": "363",
@@ -22292,7 +22092,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T18:15:07.223463+00:00"
+   "pre_at": "2026-12-20T18:31:07.469170+00:00"
   },
   "401882766": {
    "slug": "esp.1",
@@ -23511,5 +23311,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T18:15:07.223463+00:00"
+ "updated": "2026-12-20T18:31:07.469170+00:00"
 }

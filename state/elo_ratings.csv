@@ -2,7 +2,7 @@ club_id,elo,league,last_game,club,in_ucl
 131,2009.7,ES1,2026-12-19,Barcelona,True
 583,1991.7,FR1,2026-12-12,Paris Saint-Germain,True
 418,1983.9,ES1,2026-12-13,Real Madrid,True
-11,1923.7,GB1,2026-12-13,Arsenal,True
+11,1927.0,GB1,2026-12-20,Arsenal,True
 27,1861.5,L1,2026-12-18,Bayern Munich,True
 281,1850.0,GB1,2026-12-19,Manchester City,True
 15,1826.6,L1,2026-12-19,Bayer Leverkusen,False
@@ -36,13 +36,13 @@ club_id,elo,league,last_game,club,in_ucl
 141,1710.9,TR1,2026-12-19,Galatasaray,True
 265,1708.5,GR1,2026-12-20,Panathinaikos,False
 631,1706.3,GB1,2026-12-12,Chelsea,False
+533,1699.0,L1,2026-12-20,TSG Hoffenheim,False
 239,1696.4,NO1,2026-12-13,Viking FK,True
 2282,1694.4,BE1,2026-12-13,Club Brugge,True
 23826,1692.5,L1,2026-12-19,RB Leipzig,True
 2778,1690.0,DK1,2026-12-17,FC Nordsjælland,False
 865,1689.4,DK1,2026-12-17,FC Midtjylland,False
 964,1685.6,RU1,2026-12-05,Zenit St Petersburg,False
-533,1683.3,L1,2026-12-13,TSG Hoffenheim,False
 36,1681.7,TR1,2026-12-18,Fenerbahce,True
 148,1674.5,GB1,2026-12-19,Tottenham Hotspur,False
 683,1674.4,GR1,2026-12-20,Olympiacos,False
@@ -54,8 +54,8 @@ club_id,elo,league,last_game,club,in_ucl
 621,1654.1,ES1,2026-12-13,Athletic Club,False
 58,1652.0,BE1,2026-12-20,Anderlecht,False
 1025,1651.6,IT1,2026-12-20,Bologna,False
-985,1649.2,GB1,2026-12-13,Manchester United,True
 6195,1646.7,IT1,2026-12-13,Napoli,True
+985,1645.9,GB1,2026-12-20,Manchester United,True
 413,1643.2,A1,2026-12-13,LASK Linz,True
 1082,1626.2,FR1,2026-12-13,Lille,True
 660,1623.1,UKR1,2026-12-09,Shakhtar Donetsk,True
