@@ -1168,9 +1168,9 @@
    "injured": []
   },
   "887": {
-   "last_event": 401896749,
+   "last_event": 401896707,
    "last_xi": {
-    "formation": "4-4-2",
+    "formation": "4-2-3-1",
     "starters": [
      {
       "name": "Thomas Strakosha",
@@ -1194,10 +1194,10 @@
       "place": 3
      },
      {
-      "name": "Razvan Marin",
-      "short": "Marin",
-      "pos": "CM-R",
-      "jersey": "18",
+      "name": "Kaan Kairinen",
+      "short": "Kairinen",
+      "pos": "LM",
+      "jersey": "6",
       "place": 4
      },
      {
@@ -1217,43 +1217,43 @@
      {
       "name": "Aboubakary Koita",
       "short": "Koita",
-      "pos": "RM",
+      "pos": "AM-R",
       "jersey": "11",
       "place": 7
      },
      {
-      "name": "Milán Vitális",
-      "short": "Vitális",
-      "pos": "CM-L",
-      "jersey": "27",
+      "name": "Razvan Marin",
+      "short": "Marin",
+      "pos": "RM",
+      "jersey": "18",
       "place": 8
      },
      {
       "name": "Luka Jovic",
       "short": "Jovic",
-      "pos": "CF-L",
+      "pos": "F",
       "jersey": "9",
       "place": 9
      },
      {
-      "name": "Zini",
-      "short": "Zini",
-      "pos": "CF-R",
-      "jersey": "90",
+      "name": "Mijat Gacinovic",
+      "short": "Gacinovic",
+      "pos": "AM",
+      "jersey": "8",
       "place": 10
      },
      {
       "name": "Lovro Majer",
       "short": "Majer",
-      "pos": "LM",
+      "pos": "AM-L",
       "jersey": "14",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-16",
-   "last_vs": "Atromitos",
-   "last_score": "3-0",
+   "last_date": "2026-12-20",
+   "last_vs": "Aris",
+   "last_score": "0-0",
    "known": [
     {
      "name": "Luka Jovic",
@@ -1440,6 +1440,23 @@
       "Milán Vitális",
       "Luka Jovic",
       "Zini",
+      "Lovro Majer"
+     ]
+    },
+    {
+     "event": 401896707,
+     "date": "2026-12-20",
+     "players": [
+      "Thomas Strakosha",
+      "Lazaros Rota",
+      "Stavros Pilios",
+      "Kaan Kairinen",
+      "Harold Moukoudi",
+      "Filipe Relvas",
+      "Aboubakary Koita",
+      "Razvan Marin",
+      "Luka Jovic",
+      "Mijat Gacinovic",
       "Lovro Majer"
      ]
     }
@@ -3189,7 +3206,7 @@
    "injured": []
   },
   "570": {
-   "last_event": 401878918,
+   "last_event": 401878908,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -3222,10 +3239,10 @@
       "place": 4
      },
      {
-      "name": "Jorne Spileers",
-      "short": "Spileers",
+      "name": "Lee Han-Beom",
+      "short": "Han-Beom",
       "pos": "CD-R",
-      "jersey": "58",
+      "jersey": "3",
       "place": 5
      },
      {
@@ -3243,10 +3260,10 @@
       "place": 7
      },
      {
-      "name": "Freddie Potts",
-      "short": "Potts",
+      "name": "Jorne Spileers",
+      "short": "Spileers",
       "pos": "RM",
-      "jersey": "8",
+      "jersey": "58",
       "place": 8
      },
      {
@@ -3272,9 +3289,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "KVC Westerlo",
-   "last_score": "2-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Union St.-Gilloise",
+   "last_score": "2-2",
    "known": [
     {
      "name": "Joel Ordóñez",
@@ -3459,6 +3476,23 @@
       "Brandon Mechele",
       "Carlos Forbs",
       "Freddie Potts",
+      "Nicolo Tresoldi",
+      "Cheveyo Tsawa",
+      "Felix Lemarechal"
+     ]
+    },
+    {
+     "event": 401878908,
+     "date": "2026-12-20",
+     "players": [
+      "Yann Sommer",
+      "Kyriani Sabbe",
+      "Joaquin Seys",
+      "Hans Vanaken",
+      "Lee Han-Beom",
+      "Brandon Mechele",
+      "Carlos Forbs",
+      "Jorne Spileers",
       "Nicolo Tresoldi",
       "Cheveyo Tsawa",
       "Felix Lemarechal"
@@ -17632,71 +17666,71 @@
    "injured": []
   },
   "96": {
-   "last_event": 401882771,
+   "last_event": 401882766,
    "last_xi": {
-    "formation": "4-4-2",
+    "formation": "3-5-2",
     "starters": [
      {
-      "name": "Antonio Sivera",
-      "short": "Sivera",
+      "name": "Adrián Rodríguez",
+      "short": "Rodríguez",
       "pos": "G",
-      "jersey": "1",
+      "jersey": "13",
       "place": 1
-     },
-     {
-      "name": "Nahuel Tenaglia",
-      "short": "Tenaglia",
-      "pos": "RB",
-      "jersey": "14",
-      "place": 2
-     },
-     {
-      "name": "Youssef Lekhedim",
-      "short": "Lekhedim",
-      "pos": "LB",
-      "jersey": "3",
-      "place": 3
-     },
-     {
-      "name": "Ander Guevara",
-      "short": "Guevara",
-      "pos": "CM-R",
-      "jersey": "6",
-      "place": 4
-     },
-     {
-      "name": "Ville Koski",
-      "short": "Koski",
-      "pos": "CD-R",
-      "jersey": "16",
-      "place": 5
-     },
-     {
-      "name": "Nicolás Valentini",
-      "short": "Valentini",
-      "pos": "CD-L",
-      "jersey": "2",
-      "place": 6
      },
      {
       "name": "Ángel Pérez",
       "short": "Pérez",
       "pos": "RM",
       "jersey": "7",
+      "place": 2
+     },
+     {
+      "name": "Abde Rebbach",
+      "short": "Rebbach",
+      "pos": "LM",
+      "jersey": "21",
+      "place": 3
+     },
+     {
+      "name": "Jonny",
+      "short": "Jonny",
+      "pos": "CD-L",
+      "jersey": "17",
+      "place": 4
+     },
+     {
+      "name": "Ville Koski",
+      "short": "Koski",
+      "pos": "CD",
+      "jersey": "16",
+      "place": 5
+     },
+     {
+      "name": "Nahuel Tenaglia",
+      "short": "Tenaglia",
+      "pos": "CD-R",
+      "jersey": "14",
+      "place": 6
+     },
+     {
+      "name": "Pablo Ibáñez",
+      "short": "Ibáñez",
+      "pos": "CM-R",
+      "jersey": "19",
       "place": 7
      },
      {
-      "name": "Antonio Blanco",
-      "short": "Blanco",
+      "name": "Denis Suárez",
+      "short": "Suárez",
       "pos": "CM-L",
-      "jersey": "8",
+      "jersey": "4",
       "place": 8
      },
      {
-      "name": "Mariano Díaz",
-      "short": "Díaz",
+      "name": "Lucas Boyé",
+      "short": "Boyé",
       "pos": "CF-L",
-      "jersey": "9",
+      "jersey": "15",
       "place": 9
      },
      {
@@ -17707,17 +17741,17 @@
       "place": 10
      },
      {
-      "name": "Denis Suárez",
-      "short": "Suárez",
-      "pos": "LM",
-      "jersey": "4",
+      "name": "Antonio Blanco",
+      "short": "Blanco",
+      "pos": "AM",
+      "jersey": "8",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Levante",
-   "last_score": "3-3",
+   "last_date": "2026-12-20",
+   "last_vs": "Elche",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Antonio Blanco",
@@ -17906,14 +17940,31 @@
       "Toni Martínez",
       "Denis Suárez"
      ]
+    },
+    {
+     "event": 401882766,
+     "date": "2026-12-20",
+     "players": [
+      "Adrián Rodríguez",
+      "Ángel Pérez",
+      "Abde Rebbach",
+      "Jonny",
+      "Ville Koski",
+      "Nahuel Tenaglia",
+      "Pablo Ibáñez",
+      "Denis Suárez",
+      "Lucas Boyé",
+      "Toni Martínez",
+      "Antonio Blanco"
+     ]
     }
    ],
    "injured": []
   },
   "3751": {
-   "last_event": 401882773,
+   "last_event": 401882766,
    "last_xi": {
-    "formation": "4-1-4-1",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Matías Dituro",
@@ -17939,7 +17990,7 @@
      {
       "name": "Marc Aguado",
       "short": "Aguado",
-      "pos": "DM",
+      "pos": "CM",
       "jersey": "8",
       "place": 4
      },
@@ -17958,17 +18009,17 @@
       "place": 6
      },
      {
-      "name": "José Antonio Morente",
-      "short": "Morente",
+      "name": "Javier Morcillo",
+      "short": "Morcillo",
       "pos": "RM",
-      "jersey": "20",
+      "jersey": "47",
       "place": 7
      },
      {
-      "name": "Gonzalo Villar",
-      "short": "Villar",
-      "pos": "CM-R",
-      "jersey": "12",
+      "name": "Martim Neto",
+      "short": "Neto",
+      "pos": "LM",
+      "jersey": "16",
       "place": 8
      },
      {
@@ -17979,24 +18030,24 @@
       "place": 9
      },
      {
-      "name": "Martim Neto",
-      "short": "Neto",
-      "pos": "CM-L",
-      "jersey": "16",
+      "name": "José Antonio Morente",
+      "short": "Morente",
+      "pos": "RF",
+      "jersey": "20",
       "place": 10
      },
      {
       "name": "Germán Valera",
       "short": "Valera",
-      "pos": "LM",
+      "pos": "LF",
       "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-11",
-   "last_vs": "Sevilla",
-   "last_score": "0-0",
+   "last_date": "2026-12-20",
+   "last_vs": "Alavés",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Facundo Buonanotte",
@@ -18185,14 +18236,31 @@
       "Martim Neto",
       "Germán Valera"
      ]
+    },
+    {
+     "event": 401882766,
+     "date": "2026-12-20",
+     "players": [
+      "Matías Dituro",
+      "Buba Sangaré",
+      "Roy Revivo",
+      "Marc Aguado",
+      "Víctor Chust",
+      "Pedro Bigas",
+      "Javier Morcillo",
+      "Martim Neto",
+      "Fer Niño",
+      "José Antonio Morente",
+      "Germán Valera"
+     ]
     }
    ],
    "injured": []
   },
   "2922": {
-   "last_event": 401915731,
+   "last_event": 401882761,
    "last_xi": {
-    "formation": "5-3-2",
+    "formation": "4-4-2",
     "starters": [
      {
       "name": "David Soria",
@@ -18202,80 +18270,80 @@
       "place": 1
      },
      {
-      "name": "Andrés García",
-      "short": "García",
+      "name": "Dani Carvajal",
+      "short": "Carvajal",
       "pos": "RB",
-      "jersey": "21",
+      "jersey": "14",
       "place": 2
      },
      {
-      "name": "Davinchi",
-      "short": "Cordón Mancha",
+      "name": "Johan Mojica",
+      "short": "Mojica",
       "pos": "LB",
-      "jersey": "3",
+      "jersey": "22",
       "place": 3
-     },
-     {
-      "name": "Abdel Abqar",
-      "short": "Abqar",
-      "pos": "CD-L",
-      "jersey": "5",
-      "place": 4
-     },
-     {
-      "name": "Zaid Romero",
-      "short": "Romero",
-      "pos": "CD",
-      "jersey": "24",
-      "place": 5
-     },
-     {
-      "name": "Nemanja Gudelj",
-      "short": "Gudelj",
-      "pos": "CD-R",
-      "jersey": "8",
-      "place": 6
-     },
-     {
-      "name": "Francho Serrano",
-      "short": "Serrano",
-      "pos": "CM-R",
-      "jersey": "16",
-      "place": 7
-     },
-     {
-      "name": "Mario Martín",
-      "short": "Martín",
-      "pos": "CM",
-      "jersey": "6",
-      "place": 8
-     },
-     {
-      "name": "Enes Ünal",
-      "short": "Ünal",
-      "pos": "CF-L",
-      "jersey": "19",
-      "place": 9
-     },
-     {
-      "name": "Ivan Azón",
-      "short": "Azón",
-      "pos": "CF-R",
-      "jersey": "20",
-      "place": 10
      },
      {
       "name": "Sebastián Boselli",
       "short": "Boselli",
-      "pos": "CM-L",
+      "pos": "CM-R",
       "jersey": "15",
+      "place": 4
+     },
+     {
+      "name": "Djené",
+      "short": "Djené",
+      "pos": "CD-R",
+      "jersey": "2",
+      "place": 5
+     },
+     {
+      "name": "Zaid Romero",
+      "short": "Romero",
+      "pos": "CD-L",
+      "jersey": "24",
+      "place": 6
+     },
+     {
+      "name": "Andrés García",
+      "short": "García",
+      "pos": "RM",
+      "jersey": "21",
+      "place": 7
+     },
+     {
+      "name": "Nemanja Gudelj",
+      "short": "Gudelj",
+      "pos": "CM-L",
+      "jersey": "8",
+      "place": 8
+     },
+     {
+      "name": "Ivan Azón",
+      "short": "Azón",
+      "pos": "CF-L",
+      "jersey": "20",
+      "place": 9
+     },
+     {
+      "name": "Martín Satriano",
+      "short": "Satriano",
+      "pos": "CF-R",
+      "jersey": "10",
+      "place": 10
+     },
+     {
+      "name": "Mario Martín",
+      "short": "Martín",
+      "pos": "LM",
+      "jersey": "6",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-17",
-   "last_vs": "Ajax Amsterdam",
-   "last_score": "2-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Levante",
+   "last_score": "1-0",
    "known": [
     {
      "name": "Christantus Uche",
@@ -18464,14 +18532,31 @@
       "Ivan Azón",
       "Sebastián Boselli"
      ]
+    },
+    {
+     "event": 401882761,
+     "date": "2026-12-20",
+     "players": [
+      "David Soria",
+      "Dani Carvajal",
+      "Johan Mojica",
+      "Sebastián Boselli",
+      "Djené",
+      "Zaid Romero",
+      "Andrés García",
+      "Nemanja Gudelj",
+      "Ivan Azón",
+      "Martín Satriano",
+      "Mario Martín"
+     ]
     }
    ],
    "injured": []
   },
   "1538": {
-   "last_event": 401882771,
+   "last_event": 401882761,
    "last_xi": {
-    "formation": "4-3-3",
+    "formation": "4-1-4-1",
     "starters": [
      {
       "name": "Mathew Ryan",
@@ -18497,7 +18582,7 @@
      {
       "name": "Jon Ander Olasagasti",
       "short": "Olasagasti",
-      "pos": "CM",
+      "pos": "DM",
       "jersey": "8",
       "place": 4
      },
@@ -18516,17 +18601,17 @@
       "place": 6
      },
      {
-      "name": "Dani Requena",
-      "short": "Requena",
+      "name": "Roger Brugué",
+      "short": "Brugué",
       "pos": "RM",
-      "jersey": "6",
+      "jersey": "7",
       "place": 7
      },
      {
-      "name": "Enzo Bardeli",
-      "short": "Bardeli",
-      "pos": "LM",
-      "jersey": "18",
+      "name": "Hugo Sotelo",
+      "short": "Sotelo",
+      "pos": "CM-R",
+      "jersey": "5",
       "place": 8
      },
      {
@@ -18537,24 +18622,24 @@
       "place": 9
      },
      {
-      "name": "Roger Brugué",
-      "short": "Brugué",
-      "pos": "RF",
-      "jersey": "7",
+      "name": "Enzo Bardeli",
+      "short": "Bardeli",
+      "pos": "CM-L",
+      "jersey": "18",
       "place": 10
      },
      {
       "name": "Iván Romero",
       "short": "Romero",
-      "pos": "LF",
+      "pos": "LM",
       "jersey": "9",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Alavés",
-   "last_score": "3-3",
+   "last_date": "2026-12-20",
+   "last_vs": "Getafe",
+   "last_score": "0-1",
    "known": [
     {
      "name": "Petar Ratkov",
@@ -18741,6 +18826,23 @@
       "Enzo Bardeli",
       "Petar Ratkov",
       "Roger Brugué",
+      "Iván Romero"
+     ]
+    },
+    {
+     "event": 401882761,
+     "date": "2026-12-20",
+     "players": [
+      "Mathew Ryan",
+      "Nacho Pérez",
+      "Marc Santos Gavilán",
+      "Jon Ander Olasagasti",
+      "Aïssa Mandi",
+      "Adrián de la Fuente",
+      "Roger Brugué",
+      "Hugo Sotelo",
+      "Petar Ratkov",
+      "Enzo Bardeli",
       "Iván Romero"
      ]
     }
@@ -22260,474 +22362,6 @@
     }
    }
   },
-  "401882766": {
-   "slug": "esp.1",
-   "home": "96",
-   "away": "3751",
-   "kickoff": "2026-12-20T17:30:00+00:00",
-   "pre": {
-    "venue": "Mendizorrotza",
-    "city": "Vitoria-Gasteiz",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.528,
-     "d": 0.26,
-     "a": 0.211,
-     "ou": 2.5
-    },
-    "teams": {
-     "96": {
-      "form": "WDDWW",
-      "record": "5-6-5",
-      "standing": {
-       "rank": 10,
-       "pts": 21,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Lucas Boyé",
-       "n": 7
-      },
-      "assists": {
-       "name": "Mariano Díaz",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "1",
-       "Total Goals": "25",
-       "Assists": "14",
-       "Goals Against": "24"
-      }
-     },
-     "3751": {
-      "form": "DLLLD",
-      "record": "2-6-8",
-      "standing": {
-       "rank": 19,
-       "pts": 12,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Fer Niño",
-       "n": 6
-      },
-      "assists": {
-       "name": "José Antonio Morente",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-9",
-       "Total Goals": "17",
-       "Assists": "12",
-       "Goals Against": "26"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T16:37:25.337675+00:00",
-   "confirmed": {
-    "96": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Adrián Rodríguez",
-       "short": "Rodríguez",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Jonny",
-       "short": "Jonny",
-       "pos": "D",
-       "jersey": "17",
-       "place": 2
-      },
-      {
-       "name": "Abde Rebbach",
-       "short": "Rebbach",
-       "pos": "D",
-       "jersey": "21",
-       "place": 3
-      },
-      {
-       "name": "Pablo Ibáñez",
-       "short": "Ibáñez",
-       "pos": "M",
-       "jersey": "19",
-       "place": 4
-      },
-      {
-       "name": "Nahuel Tenaglia",
-       "short": "Tenaglia",
-       "pos": "D",
-       "jersey": "14",
-       "place": 5
-      },
-      {
-       "name": "Ville Koski",
-       "short": "Koski",
-       "pos": "D",
-       "jersey": "16",
-       "place": 6
-      },
-      {
-       "name": "Ángel Pérez",
-       "short": "Pérez",
-       "pos": "M",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Antonio Blanco",
-       "short": "Blanco",
-       "pos": "M",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Lucas Boyé",
-       "short": "Boyé",
-       "pos": "F",
-       "jersey": "15",
-       "place": 9
-      },
-      {
-       "name": "Toni Martínez",
-       "short": "Martínez",
-       "pos": "F",
-       "jersey": "11",
-       "place": 10
-      },
-      {
-       "name": "Denis Suárez",
-       "short": "Suárez",
-       "pos": "M",
-       "jersey": "4",
-       "place": 11
-      }
-     ]
-    },
-    "3751": {
-     "formation": "4-3-3",
-     "starters": [
-      {
-       "name": "Matías Dituro",
-       "short": "Dituro",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Buba Sangaré",
-       "short": "Sangaré",
-       "pos": "D",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Roy Revivo",
-       "short": "Revivo",
-       "pos": "D",
-       "jersey": "3",
-       "place": 3
-      },
-      {
-       "name": "Marc Aguado",
-       "short": "Aguado",
-       "pos": "M",
-       "jersey": "8",
-       "place": 4
-      },
-      {
-       "name": "Víctor Chust",
-       "short": "Chust",
-       "pos": "D",
-       "jersey": "23",
-       "place": 5
-      },
-      {
-       "name": "Pedro Bigas",
-       "short": "Bigas",
-       "pos": "D",
-       "jersey": "6",
-       "place": 6
-      },
-      {
-       "name": "Javier Morcillo",
-       "short": "Morcillo",
-       "pos": "M",
-       "jersey": "47",
-       "place": 7
-      },
-      {
-       "name": "Martim Neto",
-       "short": "Neto",
-       "pos": "M",
-       "jersey": "16",
-       "place": 8
-      },
-      {
-       "name": "Fer Niño",
-       "short": "Niño",
-       "pos": "F",
-       "jersey": "14",
-       "place": 9
-      },
-      {
-       "name": "José Antonio Morente",
-       "short": "Morente",
-       "pos": "F",
-       "jersey": "20",
-       "place": 10
-      },
-      {
-       "name": "Germán Valera",
-       "short": "Valera",
-       "pos": "F",
-       "jersey": "11",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
-  "401882761": {
-   "slug": "esp.1",
-   "home": "2922",
-   "away": "1538",
-   "kickoff": "2026-12-20T17:30:00+00:00",
-   "pre": {
-    "venue": "Estadio Coliseum",
-    "city": "Getafe",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.413,
-     "d": 0.307,
-     "a": 0.28,
-     "ou": 2.5
-    },
-    "teams": {
-     "2922": {
-      "form": "WLWLL",
-      "record": "3-4-9",
-      "standing": {
-       "rank": 18,
-       "pts": 13,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Martín Satriano",
-       "n": 3
-      },
-      "assists": {
-       "name": "Martín Satriano",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-18",
-       "Total Goals": "8",
-       "Assists": "6",
-       "Goals Against": "26"
-      }
-     },
-     "1538": {
-      "form": "DLLLD",
-      "record": "2-7-7",
-      "standing": {
-       "rank": 17,
-       "pts": 13,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Roger Brugué",
-       "n": 5
-      },
-      "assists": {
-       "name": "Jon Ander Olasagasti",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-8",
-       "Total Goals": "22",
-       "Assists": "13",
-       "Goals Against": "30"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-20T16:37:25.337675+00:00",
-   "confirmed": {
-    "2922": {
-     "formation": "5-4-1",
-     "starters": [
-      {
-       "name": "David Soria",
-       "short": "Soria",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Dani Carvajal",
-       "short": "Carvajal",
-       "pos": "RB",
-       "jersey": "14",
-       "place": 2
-      },
-      {
-       "name": "Johan Mojica",
-       "short": "Mojica",
-       "pos": "LB",
-       "jersey": "22",
-       "place": 3
-      },
-      {
-       "name": "Zaid Romero",
-       "short": "Romero",
-       "pos": "CD-L",
-       "jersey": "24",
-       "place": 4
-      },
-      {
-       "name": "Djené",
-       "short": "Djené",
-       "pos": "CD",
-       "jersey": "2",
-       "place": 5
-      },
-      {
-       "name": "Sebastián Boselli",
-       "short": "Boselli",
-       "pos": "CD-R",
-       "jersey": "15",
-       "place": 6
-      },
-      {
-       "name": "Andrés García",
-       "short": "García",
-       "pos": "RM",
-       "jersey": "21",
-       "place": 7
-      },
-      {
-       "name": "Nemanja Gudelj",
-       "short": "Gudelj",
-       "pos": "CM-R",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Ivan Azón",
-       "short": "Azón",
-       "pos": "F",
-       "jersey": "20",
-       "place": 9
-      },
-      {
-       "name": "Mario Martín",
-       "short": "Martín",
-       "pos": "CM-L",
-       "jersey": "6",
-       "place": 10
-      },
-      {
-       "name": "Martín Satriano",
-       "short": "Satriano",
-       "pos": "LM",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    },
-    "1538": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Mathew Ryan",
-       "short": "Ryan",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Nacho Pérez",
-       "short": "Pérez",
-       "pos": "D",
-       "jersey": "29",
-       "place": 2
-      },
-      {
-       "name": "Marc Santos Gavilán",
-       "short": "Santos Gavilán",
-       "pos": "D",
-       "jersey": "33",
-       "place": 3
-      },
-      {
-       "name": "Hugo Sotelo",
-       "short": "Sotelo",
-       "pos": "M",
-       "jersey": "5",
-       "place": 4
-      },
-      {
-       "name": "Adrián de la Fuente",
-       "short": "de la Fuente",
-       "pos": "D",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Aïssa Mandi",
-       "short": "Mandi",
-       "pos": "D",
-       "jersey": "2",
-       "place": 6
-      },
-      {
-       "name": "Enzo Bardeli",
-       "short": "Bardeli",
-       "pos": "M",
-       "jersey": "18",
-       "place": 7
-      },
-      {
-       "name": "Jon Ander Olasagasti",
-       "short": "Olasagasti",
-       "pos": "M",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Iván Romero",
-       "short": "Romero",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Petar Ratkov",
-       "short": "Ratkov",
-       "pos": "F",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Roger Brugué",
-       "short": "Brugué",
-       "pos": "M",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882765": {
    "slug": "esp.1",
    "home": "93",
@@ -23477,5 +23111,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T19:19:58.719863+00:00"
+ "updated": "2026-12-20T19:36:18.574647+00:00"
 }
