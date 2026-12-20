@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:21:30.706182",
+"updated": "2026-12-20T13:37:20.222999",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -1306,7 +1306,7 @@
 "comp": "Austrian BL"
 },
 "elo": 1643,
-"elo_rank": 58,
+"elo_rank": 59,
 "elo_of": 740
 },
 "2441@2027-01-19": {
@@ -1760,7 +1760,7 @@
 "comp": "Champions League"
 },
 "elo": 1497,
-"elo_rank": 162,
+"elo_rank": 161,
 "elo_of": 740
 },
 "6195@2027-01-20": {
@@ -1854,7 +1854,7 @@
 "comp": "Serie A"
 },
 "elo": 1647,
-"elo_rank": 55,
+"elo_rank": 56,
 "elo_of": 740
 },
 "36@2027-01-20": {
@@ -3256,7 +3256,7 @@
 "comp": "Premier League"
 },
 "elo": 1649,
-"elo_rank": 54,
+"elo_rank": 55,
 "elo_of": 740
 },
 "27@2027-01-20": {
@@ -4190,7 +4190,7 @@
 "comp": "Serie A"
 },
 "elo": 1647,
-"elo_rank": 55,
+"elo_rank": 56,
 "elo_of": 740
 },
 "239@2027-01-27": {
@@ -4800,7 +4800,7 @@
 "o25": 9
 },
 "elo": 1497,
-"elo_rank": 162,
+"elo_rank": 161,
 "elo_of": 740
 },
 "583@2027-01-27": {
@@ -5270,7 +5270,7 @@
 "comp": "Austrian BL"
 },
 "elo": 1643,
-"elo_rank": 58,
+"elo_rank": 59,
 "elo_of": 740
 },
 "720@2027-01-27": {
@@ -6478,7 +6478,7 @@
 "comp": "Premier League"
 },
 "elo": 1649,
-"elo_rank": 54,
+"elo_rank": 55,
 "elo_of": 740
 },
 "281@2027-01-27": {
@@ -7230,7 +7230,7 @@
 "comp": "Premier League"
 },
 "elo": 1643,
-"elo_rank": 57,
+"elo_rank": 58,
 "elo_of": 740
 },
 "11@2026-12-20": {
@@ -7418,7 +7418,7 @@
 "comp": "Premier League"
 },
 "elo": 1649,
-"elo_rank": 54,
+"elo_rank": 55,
 "elo_of": 740
 },
 "631@2026-12-21": {
@@ -8452,7 +8452,7 @@
 "comp": "Premier League"
 },
 "elo": 1643,
-"elo_rank": 57,
+"elo_rank": 58,
 "elo_of": 740
 },
 "289@2026-12-26": {
@@ -9204,7 +9204,7 @@
 "comp": "Premier League"
 },
 "elo": 1649,
-"elo_rank": 54,
+"elo_rank": 55,
 "elo_of": 740
 },
 "703@2026-12-27": {
@@ -10144,7 +10144,7 @@
 "comp": "La Liga"
 },
 "elo": 1501,
-"elo_rank": 158,
+"elo_rank": 157,
 "elo_of": 740
 },
 "3368@2026-12-20": {
@@ -11554,7 +11554,7 @@
 "comp": "La Liga"
 },
 "elo": 1640,
-"elo_rank": 59,
+"elo_rank": 60,
 "elo_of": 740
 },
 "418@2027-01-03": {
@@ -11742,7 +11742,7 @@
 "comp": "La Liga"
 },
 "elo": 1501,
-"elo_rank": 158,
+"elo_rank": 157,
 "elo_of": 740
 },
 "630@2027-01-03": {
@@ -11836,7 +11836,7 @@
 "comp": "La Liga"
 },
 "elo": 1490,
-"elo_rank": 171,
+"elo_rank": 170,
 "elo_of": 740
 },
 "621@2027-01-03": {
