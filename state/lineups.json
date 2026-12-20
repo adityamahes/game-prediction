@@ -9446,7 +9446,7 @@
    "injured": []
   },
   "148": {
-   "last_event": 401875514,
+   "last_event": 401875505,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -9486,10 +9486,10 @@
       "place": 5
      },
      {
-      "name": "Yarek Gasiorowski",
-      "short": "Gasiorowski",
+      "name": "Armando Obispo",
+      "short": "Obispo",
       "pos": "CD-L",
-      "jersey": "3",
+      "jersey": "4",
       "place": 6
      },
      {
@@ -9529,9 +9529,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Telstar",
-   "last_score": "4-1",
+   "last_date": "2026-12-20",
+   "last_vs": "PEC Zwolle",
+   "last_score": "1-0",
    "known": [
     {
      "name": "Ricardo Pepi",
@@ -9714,6 +9714,23 @@
       "Kodai Sano",
       "Lutsharel Geertruida",
       "Yarek Gasiorowski",
+      "Guus Til",
+      "Paul Wanner",
+      "Ricardo Pepi",
+      "Esmir Bajraktarevic",
+      "Ruben Van Bommel"
+     ]
+    },
+    {
+     "event": 401875505,
+     "date": "2026-12-20",
+     "players": [
+      "Matej Kovár",
+      "Sergiño Dest",
+      "Filip Kostic",
+      "Kodai Sano",
+      "Lutsharel Geertruida",
+      "Armando Obispo",
       "Guus Til",
       "Paul Wanner",
       "Ricardo Pepi",
@@ -21446,7 +21463,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T20:41:28.926171+00:00"
+   "pre_at": "2026-12-20T20:58:07.455735+00:00"
   },
   "401878737": {
    "slug": "eng.1",
@@ -22428,7 +22445,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T20:41:28.926171+00:00"
+   "pre_at": "2026-12-20T20:58:07.455735+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -23111,5 +23128,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T20:41:28.926171+00:00"
+ "updated": "2026-12-20T20:58:07.455735+00:00"
 }
