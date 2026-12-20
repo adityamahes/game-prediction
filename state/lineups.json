@@ -5404,7 +5404,7 @@
    "injured": []
   },
   "114": {
-   "last_event": 401875028,
+   "last_event": 401874777,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -5423,10 +5423,10 @@
       "place": 2
      },
      {
-      "name": "Noa Lang",
-      "short": "Lang",
+      "name": "Costantino Favasuli",
+      "short": "Favasuli",
       "pos": "LM",
-      "jersey": "70",
+      "jersey": "2",
       "place": 3
      },
      {
@@ -5437,31 +5437,31 @@
       "place": 4
      },
      {
-      "name": "Amir Rrahmani",
-      "short": "Rrahmani",
+      "name": "Benoît Badiashile",
+      "short": "Badiashile",
       "pos": "CD",
-      "jersey": "13",
+      "jersey": "5",
       "place": 5
      },
      {
-      "name": "Sam Beukema",
-      "short": "Beukema",
+      "name": "Rafa Marín",
+      "short": "Marín",
       "pos": "CD-R",
-      "jersey": "31",
+      "jersey": "16",
       "place": 6
-     },
-     {
-      "name": "Scott McTominay",
-      "short": "McTominay",
-      "pos": "CM-R",
-      "jersey": "8",
-      "place": 7
      },
      {
       "name": "Billy Gilmour",
       "short": "Gilmour",
-      "pos": "CM-L",
+      "pos": "CM-R",
       "jersey": "6",
+      "place": 7
+     },
+     {
+      "name": "Scott McTominay",
+      "short": "McTominay",
+      "pos": "CM-L",
+      "jersey": "8",
       "place": 8
      },
      {
@@ -5472,24 +5472,24 @@
       "place": 9
      },
      {
-      "name": "Giovane",
-      "short": "Giovane",
+      "name": "Matteo Politano",
+      "short": "Politano",
       "pos": "CF-R",
-      "jersey": "23",
+      "jersey": "21",
       "place": 10
      },
      {
-      "name": "Kevin De Bruyne",
-      "short": "De Bruyne",
+      "name": "Noa Lang",
+      "short": "Lang",
       "pos": "CF-L",
-      "jersey": "11",
+      "jersey": "70",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "AC Milan",
-   "last_score": "1-1",
+   "last_date": "2026-12-20",
+   "last_vs": "Atalanta",
+   "last_score": "2-2",
    "known": [
     {
      "name": "Rasmus Højlund",
@@ -5677,6 +5677,23 @@
       "Rasmus Højlund",
       "Giovane",
       "Kevin De Bruyne"
+     ]
+    },
+    {
+     "event": 401874777,
+     "date": "2026-12-20",
+     "players": [
+      "Vanja Milinkovic-Savic",
+      "Giovanni Di Lorenzo",
+      "Costantino Favasuli",
+      "Mathías Olivera",
+      "Benoît Badiashile",
+      "Rafa Marín",
+      "Billy Gilmour",
+      "Scott McTominay",
+      "Rasmus Højlund",
+      "Matteo Politano",
+      "Noa Lang"
      ]
     }
    ],
@@ -21463,7 +21480,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T21:30:17.978474+00:00"
+   "pre_at": "2026-12-20T21:46:42.853639+00:00"
   },
   "401878737": {
    "slug": "eng.1",
@@ -22445,7 +22462,7 @@
      }
     }
    },
-   "pre_at": "2026-12-20T21:30:17.978474+00:00"
+   "pre_at": "2026-12-20T21:46:42.853639+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -23128,5 +23145,5 @@
    "pre_at": "2026-12-20T16:53:29.419711+00:00"
   }
  },
- "updated": "2026-12-20T21:30:17.978474+00:00"
+ "updated": "2026-12-20T21:46:42.853639+00:00"
 }
