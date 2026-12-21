@@ -4077,7 +4077,7 @@
    "injured": []
   },
   "362": {
-   "last_event": 401879208,
+   "last_event": 401879202,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -4089,10 +4089,10 @@
       "place": 1
      },
      {
-      "name": "Taylor Harwood-Bellis",
-      "short": "Harwood-Bellis",
+      "name": "Matty Cash",
+      "short": "Cash",
       "pos": "RB",
-      "jersey": "4",
+      "jersey": "2",
       "place": 2
      },
      {
@@ -4103,31 +4103,31 @@
       "place": 3
      },
      {
-      "name": "Leon Goretzka",
-      "short": "Goretzka",
+      "name": "João Gomes",
+      "short": "Gomes",
       "pos": "LM",
-      "jersey": "27",
+      "jersey": "35",
       "place": 4
      },
      {
-      "name": "Victor Lindelöf",
-      "short": "Lindelöf",
+      "name": "Taylor Harwood-Bellis",
+      "short": "Harwood-Bellis",
       "pos": "CD-R",
-      "jersey": "3",
+      "jersey": "4",
       "place": 5
      },
      {
-      "name": "Tyrone Mings",
-      "short": "Mings",
+      "name": "Pau Torres",
+      "short": "Torres",
       "pos": "CD-L",
-      "jersey": "5",
+      "jersey": "14",
       "place": 6
      },
      {
-      "name": "Ibrahim Mbaye",
-      "short": "Mbaye",
+      "name": "Alysson",
+      "short": "Alysson",
       "pos": "AM-R",
-      "jersey": "19",
+      "jersey": "47",
       "place": 7
      },
      {
@@ -4160,9 +4160,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Coventry City",
-   "last_score": "6-0",
+   "last_date": "2026-12-21",
+   "last_vs": "Chelsea",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Johan Manzambi",
@@ -4346,6 +4346,23 @@
       "Victor Lindelöf",
       "Tyrone Mings",
       "Ibrahim Mbaye",
+      "Boubacar Kamara",
+      "Nicolas Jackson",
+      "John McGinn",
+      "Johan Manzambi"
+     ]
+    },
+    {
+     "event": 401879202,
+     "date": "2026-12-21",
+     "players": [
+      "Zion Suzuki",
+      "Matty Cash",
+      "Ian Maatsen",
+      "João Gomes",
+      "Taylor Harwood-Bellis",
+      "Pau Torres",
+      "Alysson",
       "Boubacar Kamara",
       "Nicolas Jackson",
       "John McGinn",
@@ -8051,7 +8068,7 @@
    "injured": []
   },
   "244": {
-   "last_event": 401882775,
+   "last_event": 401882765,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -8063,17 +8080,17 @@
       "place": 1
      },
      {
-      "name": "Ángel Ortiz",
-      "short": "Ortiz",
+      "name": "Héctor Bellerín",
+      "short": "Bellerín",
       "pos": "RB",
-      "jersey": "12",
+      "jersey": "2",
       "place": 2
      },
      {
-      "name": "Fran García",
-      "short": "García",
+      "name": "Junior Firpo",
+      "short": "Firpo",
       "pos": "LB",
-      "jersey": "11",
+      "jersey": "23",
       "place": 3
      },
      {
@@ -8091,17 +8108,17 @@
       "place": 5
      },
      {
-      "name": "Diego Llorente",
-      "short": "Llorente",
+      "name": "Natan",
+      "short": "Natan",
       "pos": "CD-L",
-      "jersey": "3",
+      "jersey": "4",
       "place": 6
      },
      {
-      "name": "Rodrigo Riquelme",
-      "short": "Riquelme",
+      "name": "Aitor Ruibal",
+      "short": "Ruibal",
       "pos": "AM-R",
-      "jersey": "17",
+      "jersey": "24",
       "place": 7
      },
      {
@@ -8134,9 +8151,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Racing Santander",
-   "last_score": "1-1",
+   "last_date": "2026-12-21",
+   "last_vs": "Athletic Club",
+   "last_score": "1-2",
    "known": [
     {
      "name": "Antony",
@@ -8320,6 +8337,23 @@
       "Marc Bartra",
       "Diego Llorente",
       "Rodrigo Riquelme",
+      "Nelson Deossa",
+      "Cucho Hernández",
+      "Isco",
+      "Abde Ezzalzouli"
+     ]
+    },
+    {
+     "event": 401882765,
+     "date": "2026-12-21",
+     "players": [
+      "Álvaro Valles",
+      "Héctor Bellerín",
+      "Junior Firpo",
+      "Marc Roca",
+      "Marc Bartra",
+      "Natan",
+      "Aitor Ruibal",
       "Nelson Deossa",
       "Cucho Hernández",
       "Isco",
@@ -14495,7 +14529,7 @@
    "injured": []
   },
   "363": {
-   "last_event": 401878742,
+   "last_event": 401879202,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -14507,10 +14541,10 @@
       "place": 1
      },
      {
-      "name": "Marco Palestra",
-      "short": "Palestra",
+      "name": "Malo Gusto",
+      "short": "Gusto",
       "pos": "RB",
-      "jersey": "2",
+      "jersey": "27",
       "place": 2
      },
      {
@@ -14521,10 +14555,10 @@
       "place": 3
      },
      {
-      "name": "Moisés Caicedo",
-      "short": "Caicedo",
+      "name": "Romeo Lavia",
+      "short": "Lavia",
       "pos": "LM",
-      "jersey": "25",
+      "jersey": "45",
       "place": 4
      },
      {
@@ -14542,24 +14576,24 @@
       "place": 6
      },
      {
-      "name": "Cole Palmer",
-      "short": "Palmer",
+      "name": "Estêvão",
+      "short": "Estêvão",
       "pos": "AM-R",
-      "jersey": "10",
+      "jersey": "41",
       "place": 7
      },
      {
-      "name": "Romeo Lavia",
-      "short": "Lavia",
+      "name": "Moisés Caicedo",
+      "short": "Caicedo",
       "pos": "RM",
-      "jersey": "45",
+      "jersey": "25",
       "place": 8
      },
      {
-      "name": "Emmanuel Emegha",
-      "short": "Emegha",
+      "name": "Danny Welbeck",
+      "short": "Welbeck",
       "pos": "F",
-      "jersey": "22",
+      "jersey": "18",
       "place": 9
      },
      {
@@ -14578,9 +14612,9 @@
      }
     ]
    },
-   "last_date": "2026-12-12",
-   "last_vs": "Manchester City",
-   "last_score": "3-3",
+   "last_date": "2026-12-21",
+   "last_vs": "Aston Villa",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Moisés Caicedo",
@@ -14766,6 +14800,23 @@
       "Cole Palmer",
       "Romeo Lavia",
       "Emmanuel Emegha",
+      "Morgan Rogers",
+      "Pedro Neto"
+     ]
+    },
+    {
+     "event": 401879202,
+     "date": "2026-12-21",
+     "players": [
+      "Emiliano Martínez",
+      "Malo Gusto",
+      "Pep Chavarría",
+      "Romeo Lavia",
+      "Josh Acheampong",
+      "Levi Colwill",
+      "Estêvão",
+      "Moisés Caicedo",
+      "Danny Welbeck",
       "Morgan Rogers",
       "Pedro Neto"
      ]
@@ -18918,7 +18969,7 @@
    "injured": []
   },
   "93": {
-   "last_event": 401882774,
+   "last_event": 401882765,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -18930,10 +18981,10 @@
       "place": 1
      },
      {
-      "name": "Jesús Areso",
-      "short": "Areso",
+      "name": "Hugo Rincón",
+      "short": "Rincón",
       "pos": "RB",
-      "jersey": "12",
+      "jersey": "15",
       "place": 2
      },
      {
@@ -18944,17 +18995,17 @@
       "place": 3
      },
      {
-      "name": "Beñat Prados",
-      "short": "Prados",
+      "name": "Beñat Gerenabarrena",
+      "short": "Gerenabarrena",
       "pos": "LM",
-      "jersey": "6",
+      "jersey": "24",
       "place": 4
      },
      {
-      "name": "Aitor Paredes",
-      "short": "Paredes",
+      "name": "Dani Vivian",
+      "short": "Vivian",
       "pos": "CD-R",
-      "jersey": "4",
+      "jersey": "3",
       "place": 5
      },
      {
@@ -18965,10 +19016,10 @@
       "place": 6
      },
      {
-      "name": "Álex Berenguer",
-      "short": "Berenguer",
+      "name": "Robert Navarro",
+      "short": "Navarro",
       "pos": "AM-R",
-      "jersey": "7",
+      "jersey": "23",
       "place": 7
      },
      {
@@ -19001,9 +19052,9 @@
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Deportivo",
-   "last_score": "1-1",
+   "last_date": "2026-12-21",
+   "last_vs": "Real Betis",
+   "last_score": "2-1",
    "known": [
     {
      "name": "Nico Williams",
@@ -19187,6 +19238,23 @@
       "Aitor Paredes",
       "Aymeric Laporte",
       "Álex Berenguer",
+      "Iñigo Ruiz de Galarreta",
+      "Iñaki Williams",
+      "Oihan Sancet",
+      "Nico Williams"
+     ]
+    },
+    {
+     "event": 401882765,
+     "date": "2026-12-21",
+     "players": [
+      "Unai Simón",
+      "Hugo Rincón",
+      "Yuri Berchiche",
+      "Beñat Gerenabarrena",
+      "Dani Vivian",
+      "Aymeric Laporte",
+      "Robert Navarro",
       "Iñigo Ruiz de Galarreta",
       "Iñaki Williams",
       "Oihan Sancet",
@@ -21448,270 +21516,6 @@
    },
    "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
-  "401879202": {
-   "slug": "eng.1",
-   "home": "363",
-   "away": "362",
-   "kickoff": "2026-12-21T20:00:00+00:00",
-   "pre": {
-    "venue": "Stamford Bridge",
-    "city": "London",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.469,
-     "d": 0.256,
-     "a": 0.275,
-     "ou": 2.5
-    },
-    "teams": {
-     "363": {
-      "record": "7-2-6",
-      "standing": {
-       "rank": 9,
-       "pts": 23,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "stats": {
-       "Fouls": "1",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "0",
-       "Saves": "0",
-       "Possession": "63",
-       "SHOTS": "1",
-       "ON GOAL": "0",
-       "On Target %": "0.0",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "75",
-       "Passes": "85",
-       "Pass Completion %": "0.9",
-       "Accurate Crosses": "0",
-       "Crosses": "1",
-       "Cross %": "0.0",
-       "Long Balls": "3",
-       "Accurate Long Balls": "1",
-       "Long Balls %": "0.3",
-       "Blocked Shots": "1",
-       "Effective Tackles": "1",
-       "Tackles": "3",
-       "Tackle %": "0.3",
-       "Interceptions": "0",
-       "Effective Clearances": "0",
-       "Clearances": "0"
-      }
-     },
-     "362": {
-      "record": "5-7-3",
-      "standing": {
-       "rank": 11,
-       "pts": 22,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "stats": {
-       "Fouls": "4",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "0",
-       "Saves": "0",
-       "Possession": "37",
-       "SHOTS": "3",
-       "ON GOAL": "1",
-       "On Target %": "0.3",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "41",
-       "Passes": "50",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "1",
-       "Crosses": "1",
-       "Cross %": "1.0",
-       "Long Balls": "8",
-       "Accurate Long Balls": "4",
-       "Long Balls %": "0.5",
-       "Blocked Shots": "0",
-       "Effective Tackles": "0",
-       "Tackles": "2",
-       "Tackle %": "0.0",
-       "Interceptions": "0",
-       "Effective Clearances": "2",
-       "Clearances": "2"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-21T20:13:15.985527+00:00",
-   "confirmed": {
-    "363": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Emiliano Martínez",
-       "short": "Martínez",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Malo Gusto",
-       "short": "Gusto",
-       "pos": "RB",
-       "jersey": "27",
-       "place": 2
-      },
-      {
-       "name": "Pep Chavarría",
-       "short": "Chavarría",
-       "pos": "LB",
-       "jersey": "29",
-       "place": 3
-      },
-      {
-       "name": "Romeo Lavia",
-       "short": "Lavia",
-       "pos": "LM",
-       "jersey": "45",
-       "place": 4
-      },
-      {
-       "name": "Josh Acheampong",
-       "short": "Acheampong",
-       "pos": "CD-R",
-       "jersey": "34",
-       "place": 5
-      },
-      {
-       "name": "Levi Colwill",
-       "short": "Colwill",
-       "pos": "CD-L",
-       "jersey": "6",
-       "place": 6
-      },
-      {
-       "name": "Estêvão",
-       "short": "Estêvão",
-       "pos": "AM-R",
-       "jersey": "41",
-       "place": 7
-      },
-      {
-       "name": "Moisés Caicedo",
-       "short": "Caicedo",
-       "pos": "RM",
-       "jersey": "25",
-       "place": 8
-      },
-      {
-       "name": "Danny Welbeck",
-       "short": "Welbeck",
-       "pos": "F",
-       "jersey": "18",
-       "place": 9
-      },
-      {
-       "name": "Morgan Rogers",
-       "short": "Rogers",
-       "pos": "AM",
-       "jersey": "17",
-       "place": 10
-      },
-      {
-       "name": "Pedro Neto",
-       "short": "Neto",
-       "pos": "AM-L",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    },
-    "362": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Zion Suzuki",
-       "short": "Suzuki",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Matty Cash",
-       "short": "Cash",
-       "pos": "RB",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Ian Maatsen",
-       "short": "Maatsen",
-       "pos": "LB",
-       "jersey": "22",
-       "place": 3
-      },
-      {
-       "name": "João Gomes",
-       "short": "Gomes",
-       "pos": "LM",
-       "jersey": "35",
-       "place": 4
-      },
-      {
-       "name": "Taylor Harwood-Bellis",
-       "short": "Harwood-Bellis",
-       "pos": "CD-R",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Pau Torres",
-       "short": "Torres",
-       "pos": "CD-L",
-       "jersey": "14",
-       "place": 6
-      },
-      {
-       "name": "Alysson",
-       "short": "Alysson",
-       "pos": "AM-R",
-       "jersey": "47",
-       "place": 7
-      },
-      {
-       "name": "Boubacar Kamara",
-       "short": "Kamara",
-       "pos": "RM",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Nicolas Jackson",
-       "short": "Jackson",
-       "pos": "F",
-       "jersey": "11",
-       "place": 9
-      },
-      {
-       "name": "John McGinn",
-       "short": "McGinn",
-       "pos": "AM",
-       "jersey": "7",
-       "place": 10
-      },
-      {
-       "name": "Johan Manzambi",
-       "short": "Manzambi",
-       "pos": "AM-L",
-       "jersey": "44",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401878737": {
    "slug": "eng.1",
    "home": "362",
@@ -22392,270 +22196,6 @@
    },
    "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
-  "401882765": {
-   "slug": "esp.1",
-   "home": "93",
-   "away": "244",
-   "kickoff": "2026-12-21T20:00:00+00:00",
-   "pre": {
-    "venue": "San Mamés",
-    "city": "Bilbao",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.512,
-     "d": 0.245,
-     "a": 0.242,
-     "ou": 3.5
-    },
-    "teams": {
-     "93": {
-      "record": "6-6-4",
-      "standing": {
-       "rank": 8,
-       "pts": 24,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "1",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "0",
-       "Saves": "0",
-       "Possession": "37.6",
-       "SHOTS": "1",
-       "ON GOAL": "0",
-       "On Target %": "0.0",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "33",
-       "Passes": "40",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "0",
-       "Crosses": "1",
-       "Cross %": "0.0",
-       "Long Balls": "3",
-       "Accurate Long Balls": "2",
-       "Long Balls %": "0.7",
-       "Blocked Shots": "0",
-       "Effective Tackles": "2",
-       "Tackles": "2",
-       "Tackle %": "1.0",
-       "Interceptions": "0",
-       "Effective Clearances": "1",
-       "Clearances": "1"
-      }
-     },
-     "244": {
-      "record": "9-4-3",
-      "standing": {
-       "rank": 4,
-       "pts": 31,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "1",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "1",
-       "Corner Kicks": "0",
-       "Saves": "0",
-       "Possession": "62.4",
-       "SHOTS": "1",
-       "ON GOAL": "1",
-       "On Target %": "1.0",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "57",
-       "Passes": "67",
-       "Pass Completion %": "0.9",
-       "Accurate Crosses": "0",
-       "Crosses": "1",
-       "Cross %": "0.0",
-       "Long Balls": "7",
-       "Accurate Long Balls": "4",
-       "Long Balls %": "0.6",
-       "Blocked Shots": "0",
-       "Effective Tackles": "2",
-       "Tackles": "3",
-       "Tackle %": "0.7",
-       "Interceptions": "2",
-       "Effective Clearances": "3",
-       "Clearances": "3"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-21T20:13:15.985527+00:00",
-   "confirmed": {
-    "93": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Unai Simón",
-       "short": "Simón",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Hugo Rincón",
-       "short": "Rincón",
-       "pos": "RB",
-       "jersey": "15",
-       "place": 2
-      },
-      {
-       "name": "Yuri Berchiche",
-       "short": "Berchiche",
-       "pos": "LB",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Beñat Gerenabarrena",
-       "short": "Gerenabarrena",
-       "pos": "LM",
-       "jersey": "24",
-       "place": 4
-      },
-      {
-       "name": "Dani Vivian",
-       "short": "Vivian",
-       "pos": "CD-R",
-       "jersey": "3",
-       "place": 5
-      },
-      {
-       "name": "Aymeric Laporte",
-       "short": "Laporte",
-       "pos": "CD-L",
-       "jersey": "14",
-       "place": 6
-      },
-      {
-       "name": "Robert Navarro",
-       "short": "Navarro",
-       "pos": "AM-R",
-       "jersey": "23",
-       "place": 7
-      },
-      {
-       "name": "Iñigo Ruiz de Galarreta",
-       "short": "Ruiz de Galarreta",
-       "pos": "RM",
-       "jersey": "16",
-       "place": 8
-      },
-      {
-       "name": "Iñaki Williams",
-       "short": "Williams",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Oihan Sancet",
-       "short": "Sancet",
-       "pos": "AM",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Nico Williams",
-       "short": "Williams",
-       "pos": "AM-L",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    },
-    "244": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Álvaro Valles",
-       "short": "Valles",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Héctor Bellerín",
-       "short": "Bellerín",
-       "pos": "RB",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Junior Firpo",
-       "short": "Firpo",
-       "pos": "LB",
-       "jersey": "23",
-       "place": 3
-      },
-      {
-       "name": "Marc Roca",
-       "short": "Roca",
-       "pos": "LM",
-       "jersey": "21",
-       "place": 4
-      },
-      {
-       "name": "Marc Bartra",
-       "short": "Bartra",
-       "pos": "CD-R",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Natan",
-       "short": "Natan",
-       "pos": "CD-L",
-       "jersey": "4",
-       "place": 6
-      },
-      {
-       "name": "Aitor Ruibal",
-       "short": "Ruibal",
-       "pos": "AM-R",
-       "jersey": "24",
-       "place": 7
-      },
-      {
-       "name": "Nelson Deossa",
-       "short": "Deossa",
-       "pos": "RM",
-       "jersey": "18",
-       "place": 8
-      },
-      {
-       "name": "Cucho Hernández",
-       "short": "Hernández",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Isco",
-       "short": "Isco",
-       "pos": "AM",
-       "jersey": "22",
-       "place": 10
-      },
-      {
-       "name": "Abde Ezzalzouli",
-       "short": "Ezzalzouli",
-       "pos": "AM-L",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882748": {
    "slug": "esp.1",
    "home": "89",
@@ -23335,7 +22875,1367 @@
     }
    },
    "pre_at": "2026-12-21T20:13:15.985527+00:00"
+  },
+  "401879190": {
+   "slug": "eng.1",
+   "home": "306",
+   "away": "357",
+   "kickoff": "2026-12-29T19:30:00+00:00",
+   "pre": {
+    "venue": "The MKM Stadium",
+    "city": "Hull",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.197,
+     "d": 0.259,
+     "a": 0.544,
+     "ou": 2.5
+    },
+    "teams": {
+     "306": {
+      "form": "LWWDW",
+      "record": "6-6-4",
+      "standing": {
+       "rank": 9,
+       "pts": 24,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Oliver McBurnie",
+       "n": 7
+      },
+      "assists": {
+       "name": "Mohamed Belloumi",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "6",
+       "Total Goals": "22",
+       "Assists": "12",
+       "Goals Against": "16"
+      }
+     },
+     "357": {
+      "form": "WDWLW",
+      "record": "7-6-3",
+      "standing": {
+       "rank": 5,
+       "pts": 27,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Dominic Calvert-Lewin",
+       "n": 9
+      },
+      "assists": {
+       "name": "Tarik Muharemovic",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "10",
+       "Total Goals": "22",
+       "Assists": "15",
+       "Goals Against": "12"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879186": {
+   "slug": "eng.1",
+   "home": "367",
+   "away": "331",
+   "kickoff": "2026-12-29T19:30:00+00:00",
+   "pre": {
+    "venue": "Tottenham Hotspur Stadium",
+    "city": "London",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.377,
+     "d": 0.261,
+     "a": 0.362,
+     "ou": 2.5
+    },
+    "teams": {
+     "367": {
+      "form": "LLDDW",
+      "record": "5-5-6",
+      "standing": {
+       "rank": 12,
+       "pts": 20,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "James Maddison",
+       "n": 4
+      },
+      "assists": {
+       "name": "Mohammed Kudus",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "0",
+       "Total Goals": "17",
+       "Assists": "12",
+       "Goals Against": "17"
+      }
+     },
+     "331": {
+      "form": "WDWDD",
+      "record": "9-3-4",
+      "standing": {
+       "rank": 3,
+       "pts": 30,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Pascal Gross",
+       "n": 6
+      },
+      "assists": {
+       "name": "Maxim De Cuyper",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "21",
+       "Total Goals": "32",
+       "Assists": "20",
+       "Goals Against": "11"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879192": {
+   "slug": "eng.1",
+   "home": "368",
+   "away": "382",
+   "kickoff": "2026-12-29T20:15:00+00:00",
+   "pre": {
+    "venue": "Hill Dickinson Stadium",
+    "city": "Liverpool",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.206,
+     "d": 0.232,
+     "a": 0.562,
+     "ou": 2.5
+    },
+    "teams": {
+     "368": {
+      "form": "DWLDL",
+      "record": "4-6-6",
+      "standing": {
+       "rank": 14,
+       "pts": 18,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Thierno Barry",
+       "n": 7
+      },
+      "assists": {
+       "name": "Thierno Barry",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-5",
+       "Total Goals": "18",
+       "Assists": "11",
+       "Goals Against": "23"
+      }
+     },
+     "382": {
+      "form": "WWDLD",
+      "record": "9-4-3",
+      "standing": {
+       "rank": 2,
+       "pts": 31,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Erling Haaland",
+       "n": 15
+      },
+      "assists": {
+       "name": "Josko Gvardiol",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "11",
+       "Total Goals": "32",
+       "Assists": "24",
+       "Goals Against": "21"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879193": {
+   "slug": "eng.1",
+   "home": "384",
+   "away": "349",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "pre": {
+    "venue": "Selhurst Park",
+    "city": "London",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.271,
+     "d": 0.25,
+     "a": 0.479,
+     "ou": 2.5
+    },
+    "teams": {
+     "384": {
+      "form": "DWWDD",
+      "record": "3-3-10",
+      "standing": {
+       "rank": 18,
+       "pts": 12,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Jean-Philippe Mateta",
+       "n": 5
+      },
+      "assists": {
+       "name": "Daichi Kamada",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-16",
+       "Total Goals": "22",
+       "Assists": "16",
+       "Goals Against": "38"
+      }
+     },
+     "349": {
+      "form": "DLLLL",
+      "record": "6-5-5",
+      "standing": {
+       "rank": 11,
+       "pts": 23,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Evanilson",
+       "n": 6
+      },
+      "assists": {
+       "name": "Evanilson",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "0",
+       "Total Goals": "22",
+       "Assists": "15",
+       "Goals Against": "22"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879191": {
+   "slug": "eng.1",
+   "home": "370",
+   "away": "359",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "pre": {
+    "venue": "Craven Cottage",
+    "city": "London",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.179,
+     "d": 0.229,
+     "a": 0.592,
+     "ou": 2.5
+    },
+    "teams": {
+     "370": {
+      "form": "LLDDL",
+      "record": "2-7-7",
+      "standing": {
+       "rank": 17,
+       "pts": 13,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Rodrigo Muniz",
+       "n": 4
+      },
+      "assists": {
+       "name": "Sander Berge",
+       "n": 1
+      },
+      "stats": {
+       "Goal Difference": "-8",
+       "Total Goals": "15",
+       "Assists": "7",
+       "Goals Against": "23"
+      }
+     },
+     "359": {
+      "form": "WWLDD",
+      "record": "11-4-1",
+      "standing": {
+       "rank": 1,
+       "pts": 37,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Kai Havertz",
+       "n": 6
+      },
+      "assists": {
+       "name": "Declan Rice",
+       "n": 6
+      },
+      "stats": {
+       "Goal Difference": "14",
+       "Total Goals": "28",
+       "Assists": "20",
+       "Goals Against": "14"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879188": {
+   "slug": "eng.1",
+   "home": "360",
+   "away": "366",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "pre": {
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.58,
+     "d": 0.233,
+     "a": 0.186,
+     "ou": 2.5
+    },
+    "teams": {
+     "360": {
+      "form": "LLDWL",
+      "record": "2-5-9",
+      "standing": {
+       "rank": 20,
+       "pts": 11,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Bruno Fernandes",
+       "n": 7
+      },
+      "assists": {
+       "name": "Bruno Fernandes",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "-14",
+       "Total Goals": "21",
+       "Assists": "16",
+       "Goals Against": "35"
+      }
+     },
+     "366": {
+      "form": "DLDLW",
+      "record": "3-5-8",
+      "standing": {
+       "rank": 16,
+       "pts": 14,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Wilson Isidor",
+       "n": 3
+      },
+      "assists": {
+       "name": "Trai Hume",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "-11",
+       "Total Goals": "14",
+       "Assists": "9",
+       "Goals Against": "25"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879187": {
+   "slug": "eng.1",
+   "home": "361",
+   "away": "393",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "pre": {
+    "venue": "St. James' Park",
+    "city": "Newcastle-upon-Tyne",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.447,
+     "d": 0.264,
+     "a": 0.289,
+     "ou": 2.5
+    },
+    "teams": {
+     "361": {
+      "form": "DWLWW",
+      "record": "7-4-5",
+      "standing": {
+       "rank": 8,
+       "pts": 25,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Harvey Barnes",
+       "n": 8
+      },
+      "assists": {
+       "name": "Jacob Murphy",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "4",
+       "Total Goals": "25",
+       "Assists": "20",
+       "Goals Against": "21"
+      }
+     },
+     "393": {
+      "form": "DDDDW",
+      "record": "4-6-6",
+      "standing": {
+       "rank": 13,
+       "pts": 18,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Liam Delap",
+       "n": 5
+      },
+      "assists": {
+       "name": "Morgan Gibbs-White",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "-4",
+       "Total Goals": "17",
+       "Assists": "12",
+       "Goals Against": "21"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401878730": {
+   "slug": "eng.1",
+   "home": "388",
+   "away": "337",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "pre": {
+    "venue": "Coventry Building Society Arena",
+    "city": "Coventry",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.249,
+     "d": 0.233,
+     "a": 0.518,
+     "ou": 2.5
+    },
+    "teams": {
+     "388": {
+      "form": "DLLWL",
+      "record": "5-1-10",
+      "standing": {
+       "rank": 15,
+       "pts": 16,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Jack Rudoni",
+       "n": 4
+      },
+      "assists": {
+       "name": "Jack Rudoni",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-17",
+       "Total Goals": "17",
+       "Assists": "9",
+       "Goals Against": "34"
+      }
+     },
+     "337": {
+      "form": "DWDDW",
+      "record": "6-7-3",
+      "standing": {
+       "rank": 6,
+       "pts": 25,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Keane Lewis-Potter",
+       "n": 5
+      },
+      "assists": {
+       "name": "Jaidon Anthony",
+       "n": 4
+      },
+      "stats": {
+       "Goal Difference": "12",
+       "Total Goals": "29",
+       "Assists": "17",
+       "Goals Against": "17"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879194": {
+   "slug": "eng.1",
+   "home": "362",
+   "away": "364",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "pre": {
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.362,
+     "d": 0.238,
+     "a": 0.4,
+     "ou": 3.5
+    },
+    "teams": {
+     "362": {
+      "form": "WWDDW",
+      "record": "5-7-3",
+      "standing": {
+       "rank": 7,
+       "pts": 25,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Nicolas Jackson",
+       "n": 9
+      },
+      "assists": {
+       "name": "John McGinn",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "4",
+       "Total Goals": "27",
+       "Assists": "18",
+       "Goals Against": "23"
+      }
+     },
+     "364": {
+      "form": "WWDLL",
+      "record": "8-5-3",
+      "standing": {
+       "rank": 4,
+       "pts": 29,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Alexander Isak",
+       "n": 7
+      },
+      "assists": {
+       "name": "Florian Wirtz",
+       "n": 6
+      },
+      "stats": {
+       "Goal Difference": "7",
+       "Total Goals": "23",
+       "Assists": "18",
+       "Goals Against": "16"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401879189": {
+   "slug": "eng.1",
+   "home": "373",
+   "away": "363",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "pre": {
+    "venue": "Portman Road",
+    "city": "Ipswich",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.217,
+     "d": 0.222,
+     "a": 0.56,
+     "ou": 3.5
+    },
+    "teams": {
+     "373": {
+      "form": "LLLLD",
+      "record": "3-3-10",
+      "standing": {
+       "rank": 19,
+       "pts": 12,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Leif Davis",
+       "n": 3
+      },
+      "assists": {
+       "name": "Julio Enciso",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-17",
+       "Total Goals": "18",
+       "Assists": "12",
+       "Goals Against": "35"
+      }
+     },
+     "363": {
+      "form": "LDWWL",
+      "record": "7-2-7",
+      "standing": {
+       "rank": 10,
+       "pts": 23,
+       "of": 20,
+       "group": "English Premier League Standings"
+      },
+      "goals": {
+       "name": "Morgan Rogers",
+       "n": 6
+      },
+      "assists": {
+       "name": "Pedro Neto",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "3",
+       "Total Goals": "30",
+       "Assists": "22",
+       "Goals Against": "27"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882742": {
+   "slug": "esp.1",
+   "home": "3751",
+   "away": "2922",
+   "kickoff": "2027-01-08T20:00:00+00:00",
+   "pre": {
+    "venue": "Estadio Martínez Valero",
+    "city": "Elche",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.392,
+     "d": 0.299,
+     "a": 0.309,
+     "ou": 2.5
+    },
+    "teams": {
+     "3751": {
+      "form": "LDLLL",
+      "record": "2-6-9",
+      "standing": {
+       "rank": 19,
+       "pts": 12,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Fer Niño",
+       "n": 6
+      },
+      "assists": {
+       "name": "José Antonio Morente",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-11",
+       "Total Goals": "17",
+       "Assists": "12",
+       "Goals Against": "28"
+      }
+     },
+     "2922": {
+      "form": "DWLWL",
+      "record": "4-4-9",
+      "standing": {
+       "rank": 16,
+       "pts": 16,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Martín Satriano",
+       "n": 3
+      },
+      "assists": {
+       "name": "Martín Satriano",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-17",
+       "Total Goals": "9",
+       "Assists": "6",
+       "Goals Against": "26"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882744": {
+   "slug": "esp.1",
+   "home": "1068",
+   "away": "87",
+   "kickoff": "2027-01-09T13:00:00+00:00",
+   "pre": {
+    "venue": "Riyadh Air Metropolitano",
+    "city": "Madrid",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.785,
+     "d": 0.126,
+     "a": 0.09,
+     "ou": 3.5
+    },
+    "teams": {
+     "1068": {
+      "form": "WWDDL",
+      "record": "12-2-4",
+      "standing": {
+       "rank": 3,
+       "pts": 38,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Alejandro Grimaldo",
+       "n": 8
+      },
+      "assists": {
+       "name": "Julián Álvarez",
+       "n": 6
+      },
+      "stats": {
+       "Goal Difference": "17",
+       "Total Goals": "39",
+       "Assists": "27",
+       "Goals Against": "22"
+      }
+     },
+     "87": {
+      "form": "LDLLW",
+      "record": "6-3-8",
+      "standing": {
+       "rank": 12,
+       "pts": 21,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Yassir Zabiri",
+       "n": 13
+      },
+      "assists": {
+       "name": "Iñigo Vicente",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "-15",
+       "Total Goals": "25",
+       "Assists": "13",
+       "Goals Against": "40"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882743": {
+   "slug": "esp.1",
+   "home": "90",
+   "away": "101",
+   "kickoff": "2027-01-09T15:15:00+00:00",
+   "pre": {
+    "venue": "Riazor",
+    "city": "La Coruña",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.396,
+     "d": 0.278,
+     "a": 0.326,
+     "ou": 2.5
+    },
+    "teams": {
+     "90": {
+      "form": "LWDWW",
+      "record": "4-7-6",
+      "standing": {
+       "rank": 13,
+       "pts": 19,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Pierre-Emerick Aubameyang",
+       "n": 7
+      },
+      "assists": {
+       "name": "Mario Soriano Carreno",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-7",
+       "Total Goals": "20",
+       "Assists": "11",
+       "Goals Against": "27"
+      }
+     },
+     "101": {
+      "form": "WLLWL",
+      "record": "6-3-8",
+      "standing": {
+       "rank": 11,
+       "pts": 21,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Sergio Camello",
+       "n": 7
+      },
+      "assists": {
+       "name": "Unai López",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-11",
+       "Total Goals": "21",
+       "Assists": "15",
+       "Goals Against": "32"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882737": {
+   "slug": "esp.1",
+   "home": "94",
+   "away": "99",
+   "kickoff": "2027-01-09T17:30:00+00:00",
+   "pre": {
+    "venue": "Mestalla Stadium",
+    "city": "Manises",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.584,
+     "d": 0.237,
+     "a": 0.179,
+     "ou": 2.5
+    },
+    "teams": {
+     "94": {
+      "form": "DWDWW",
+      "record": "4-5-8",
+      "standing": {
+       "rank": 15,
+       "pts": 17,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Arnaut Danjuma",
+       "n": 3
+      },
+      "assists": {
+       "name": "Javi Guerra",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "-10",
+       "Total Goals": "15",
+       "Assists": "10",
+       "Goals Against": "25"
+      }
+     },
+     "99": {
+      "form": "LLLLW",
+      "record": "0-5-12",
+      "standing": {
+       "rank": 20,
+       "pts": 5,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Adrián Niño",
+       "n": 9
+      },
+      "assists": {
+       "name": "Pablo Martínez",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-28",
+       "Total Goals": "15",
+       "Assists": "8",
+       "Goals Against": "43"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882739": {
+   "slug": "esp.1",
+   "home": "86",
+   "away": "1538",
+   "kickoff": "2027-01-09T20:00:00+00:00",
+   "pre": {
+    "venue": "Santiago Bernabéu",
+    "city": "Madrid",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.876,
+     "d": 0.072,
+     "a": 0.052,
+     "ou": 4.5
+    },
+    "teams": {
+     "86": {
+      "form": "WWWWD",
+      "record": "14-1-3",
+      "standing": {
+       "rank": 2,
+       "pts": 43,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Kylian Mbappé",
+       "n": 17
+      },
+      "assists": {
+       "name": "Arda Güler",
+       "n": 8
+      },
+      "stats": {
+       "Goal Difference": "33",
+       "Total Goals": "47",
+       "Assists": "30",
+       "Goals Against": "14"
+      }
+     },
+     "1538": {
+      "form": "DDLLL",
+      "record": "2-7-8",
+      "standing": {
+       "rank": 18,
+       "pts": 13,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Roger Brugué",
+       "n": 5
+      },
+      "assists": {
+       "name": "Jon Ander Olasagasti",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-9",
+       "Total Goals": "22",
+       "Assists": "13",
+       "Goals Against": "31"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882746": {
+   "slug": "esp.1",
+   "home": "96",
+   "away": "89",
+   "kickoff": "2027-01-10T13:00:00+00:00",
+   "pre": {
+    "venue": "Mendizorrotza",
+    "city": "Vitoria-Gasteiz",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.397,
+     "d": 0.27,
+     "a": 0.333,
+     "ou": 2.5
+    },
+    "teams": {
+     "96": {
+      "form": "WWDDW",
+      "record": "6-6-5",
+      "standing": {
+       "rank": 9,
+       "pts": 24,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Lucas Boyé",
+       "n": 8
+      },
+      "assists": {
+       "name": "Ángel Pérez",
+       "n": 6
+      },
+      "stats": {
+       "Goal Difference": "3",
+       "Total Goals": "27",
+       "Assists": "16",
+       "Goals Against": "24"
+      }
+     },
+     "89": {
+      "form": "LWWWL",
+      "record": "8-1-9",
+      "standing": {
+       "rank": 7,
+       "pts": 25,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Luka Sucic",
+       "n": 6
+      },
+      "assists": {
+       "name": "Mikel Oyarzabal",
+       "n": 5
+      },
+      "stats": {
+       "Goal Difference": "-9",
+       "Total Goals": "28",
+       "Assists": "20",
+       "Goals Against": "37"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882741": {
+   "slug": "esp.1",
+   "home": "88",
+   "away": "244",
+   "kickoff": "2027-01-10T15:15:00+00:00",
+   "pre": {
+    "venue": "RCDE Stadium",
+    "city": "Barcelona",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.316,
+     "d": 0.27,
+     "a": 0.414,
+     "ou": 2.5
+    },
+    "teams": {
+     "88": {
+      "form": "DDDDW",
+      "record": "5-6-6",
+      "standing": {
+       "rank": 10,
+       "pts": 21,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Roberto Fernández",
+       "n": 9
+      },
+      "assists": {
+       "name": "Javi Hernandez",
+       "n": 7
+      },
+      "stats": {
+       "Goal Difference": "2",
+       "Total Goals": "19",
+       "Assists": "15",
+       "Goals Against": "17"
+      }
+     },
+     "244": {
+      "form": "WDDWW",
+      "record": "9-4-3",
+      "standing": {
+       "rank": 4,
+       "pts": 31,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Abde Ezzalzouli",
+       "n": 5
+      },
+      "assists": {
+       "name": "Pablo Fornals",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "5",
+       "Total Goals": "28",
+       "Assists": "19",
+       "Goals Against": "23"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882745": {
+   "slug": "esp.1",
+   "home": "93",
+   "away": "102",
+   "kickoff": "2027-01-10T17:30:00+00:00",
+   "pre": {
+    "venue": "San Mamés",
+    "city": "Bilbao",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.479,
+     "d": 0.246,
+     "a": 0.275,
+     "ou": 3.5
+    },
+    "teams": {
+     "93": {
+      "form": "WDWDW",
+      "record": "6-6-4",
+      "standing": {
+       "rank": 8,
+       "pts": 24,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Álex Berenguer",
+       "n": 6
+      },
+      "assists": {
+       "name": "Álex Berenguer",
+       "n": 6
+      },
+      "stats": {
+       "Goal Difference": "9",
+       "Total Goals": "26",
+       "Assists": "17",
+       "Goals Against": "17"
+      }
+     },
+     "102": {
+      "form": "DLWWW",
+      "record": "8-3-6",
+      "standing": {
+       "rank": 6,
+       "pts": 27,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Georges Mikautadze",
+       "n": 8
+      },
+      "assists": {
+       "name": "Alberto Moleiro",
+       "n": 7
+      },
+      "stats": {
+       "Goal Difference": "8",
+       "Total Goals": "29",
+       "Assists": "21",
+       "Goals Against": "21"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882740": {
+   "slug": "esp.1",
+   "home": "97",
+   "away": "83",
+   "kickoff": "2027-01-10T20:00:00+00:00",
+   "pre": {
+    "venue": "El Sadar",
+    "city": "Pamplona",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.11,
+     "d": 0.156,
+     "a": 0.735,
+     "ou": 3.5
+    },
+    "teams": {
+     "97": {
+      "form": "DLLWW",
+      "record": "5-4-8",
+      "standing": {
+       "rank": 14,
+       "pts": 19,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Ante Budimir",
+       "n": 10
+      },
+      "assists": {
+       "name": "Raúl Moro",
+       "n": 2
+      },
+      "stats": {
+       "Goal Difference": "-15",
+       "Total Goals": "17",
+       "Assists": "8",
+       "Goals Against": "32"
+      }
+     },
+     "83": {
+      "form": "WWWWW",
+      "record": "17-0-1",
+      "standing": {
+       "rank": 1,
+       "pts": 51,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Raphinha",
+       "n": 24
+      },
+      "assists": {
+       "name": "Lamine Yamal",
+       "n": 11
+      },
+      "stats": {
+       "Goal Difference": "53",
+       "Total Goals": "71",
+       "Assists": "55",
+       "Goals Against": "18"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
+  },
+  "401882738": {
+   "slug": "esp.1",
+   "home": "243",
+   "away": "85",
+   "kickoff": "2027-01-11T20:00:00+00:00",
+   "pre": {
+    "venue": "Ramón Sánchez Pizjuán Stadium",
+    "city": "Sevilla",
+    "odds": {
+     "provider": "DraftKings",
+     "h": 0.49,
+     "d": 0.271,
+     "a": 0.24,
+     "ou": 2.5
+    },
+    "teams": {
+     "243": {
+      "form": "WWDWW",
+      "record": "8-5-4",
+      "standing": {
+       "rank": 5,
+       "pts": 29,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Isaac Romero",
+       "n": 5
+      },
+      "assists": {
+       "name": "Chidera Ejuke",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "9",
+       "Total Goals": "32",
+       "Assists": "24",
+       "Goals Against": "23"
+      }
+     },
+     "85": {
+      "form": "LDDLL",
+      "record": "2-8-7",
+      "standing": {
+       "rank": 17,
+       "pts": 14,
+       "of": 20,
+       "group": "Spanish LALIGA Standings"
+      },
+      "goals": {
+       "name": "Ferran Jutglà",
+       "n": 3
+      },
+      "assists": {
+       "name": "Williot Swedberg",
+       "n": 3
+      },
+      "stats": {
+       "Goal Difference": "-7",
+       "Total Goals": "14",
+       "Assists": "11",
+       "Goals Against": "21"
+      }
+     }
+    }
+   },
+   "pre_at": "2026-12-21T22:08:23.662390+00:00"
   }
  },
- "updated": "2026-12-21T21:51:45.393765+00:00"
+ "updated": "2026-12-21T22:08:23.662390+00:00"
 }
