@@ -33,14 +33,14 @@
   "neutral"
  ],
  "calibration": {
-  "a": 1.1160213295577723,
-  "b": -0.06532596687831495
+  "a": 1.115268729704463,
+  "b": -0.06557278628633427
  },
  "backtest_metrics": {
   "n": 3970.0,
-  "accuracy": 0.6695214105793451,
-  "log_loss": 0.6056783150709377,
-  "brier": 0.20918882749039636
+  "accuracy": 0.6690176322418137,
+  "log_loss": 0.6056392082881512,
+  "brier": 0.2091660971100282
  },
  "test_seasons": [
   2024,
@@ -59,8 +59,8 @@
    "lookback": 7,
    "half_life": null,
    "params": null,
-   "log_loss": 0.6057,
-   "accuracy": 0.6695
+   "log_loss": 0.6056,
+   "accuracy": 0.669
   },
   {
    "model": "logistic",
@@ -108,7 +108,7 @@
    "half_life": 2.0,
    "params": null,
    "log_loss": 0.6062,
-   "accuracy": 0.666
+   "accuracy": 0.6668
   },
   {
    "model": "margin",
@@ -119,6 +119,14 @@
    },
    "log_loss": 0.6062,
    "accuracy": 0.6683
+  },
+  {
+   "model": "ensemble",
+   "lookback": 4,
+   "half_life": null,
+   "params": null,
+   "log_loss": 0.6062,
+   "accuracy": 0.669
   },
   {
    "model": "logistic",
@@ -139,14 +147,6 @@
    },
    "log_loss": 0.6063,
    "accuracy": 0.668
-  },
-  {
-   "model": "ensemble",
-   "lookback": 4,
-   "half_life": null,
-   "params": null,
-   "log_loss": 0.6064,
-   "accuracy": 0.6675
   },
   {
    "model": "logistic",
