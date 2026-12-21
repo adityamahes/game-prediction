@@ -4178,7 +4178,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-21T04:30:22.036922+00:00",
+   "roster_at": "2026-12-21T20:13:15.985527+00:00",
    "squad_value": 540700000.0,
    "squad_valued": 26,
    "xis": [
@@ -8152,7 +8152,7 @@
     }
    ],
    "squad_size": 34,
-   "roster_at": "2026-12-21T04:30:22.036922+00:00",
+   "roster_at": "2026-12-21T20:13:15.985527+00:00",
    "squad_value": 254700000.0,
    "squad_valued": 26,
    "xis": [
@@ -14596,7 +14596,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-21T04:30:22.036922+00:00",
+   "roster_at": "2026-12-21T20:13:15.985527+00:00",
    "squad_value": 1053700000.0,
    "squad_valued": 26,
    "xis": [
@@ -19019,7 +19019,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-21T04:30:22.036922+00:00",
+   "roster_at": "2026-12-21T20:13:15.985527+00:00",
    "squad_value": 222600000.0,
    "squad_valued": 24,
    "xis": [
@@ -19262,7 +19262,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915363": {
    "slug": "uefa.champions",
@@ -19328,7 +19328,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915362": {
    "slug": "uefa.champions",
@@ -19394,7 +19394,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915361": {
    "slug": "uefa.champions",
@@ -19460,7 +19460,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915360": {
    "slug": "uefa.champions",
@@ -19526,7 +19526,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915359": {
    "slug": "uefa.champions",
@@ -19592,7 +19592,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915280": {
    "slug": "uefa.champions",
@@ -19658,7 +19658,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915279": {
    "slug": "uefa.champions",
@@ -19724,7 +19724,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915278": {
    "slug": "uefa.champions",
@@ -19790,7 +19790,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915358": {
    "slug": "uefa.champions",
@@ -19856,7 +19856,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915357": {
    "slug": "uefa.champions",
@@ -19922,7 +19922,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915356": {
    "slug": "uefa.champions",
@@ -19988,7 +19988,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915274": {
    "slug": "uefa.champions",
@@ -20054,7 +20054,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915277": {
    "slug": "uefa.champions",
@@ -20066,9 +20066,9 @@
     "city": "Istanbul",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.423,
-     "d": 0.251,
-     "a": 0.326,
+     "h": 0.414,
+     "d": 0.259,
+     "a": 0.327,
      "ou": 3.5
     },
     "teams": {
@@ -20120,7 +20120,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915275": {
    "slug": "uefa.champions",
@@ -20186,7 +20186,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915273": {
    "slug": "uefa.champions",
@@ -20252,7 +20252,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915272": {
    "slug": "uefa.champions",
@@ -20318,7 +20318,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915276": {
    "slug": "uefa.champions",
@@ -20384,7 +20384,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915353": {
    "slug": "uefa.champions",
@@ -20443,7 +20443,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915352": {
    "slug": "uefa.champions",
@@ -20502,7 +20502,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915351": {
    "slug": "uefa.champions",
@@ -20561,7 +20561,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915350": {
    "slug": "uefa.champions",
@@ -20620,7 +20620,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915349": {
    "slug": "uefa.champions",
@@ -20679,7 +20679,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915348": {
    "slug": "uefa.champions",
@@ -20738,7 +20738,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915354": {
    "slug": "uefa.champions",
@@ -20797,7 +20797,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915346": {
    "slug": "uefa.champions",
@@ -20856,7 +20856,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915265": {
    "slug": "uefa.champions",
@@ -20915,7 +20915,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915264": {
    "slug": "uefa.champions",
@@ -20974,7 +20974,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915266": {
    "slug": "uefa.champions",
@@ -21033,7 +21033,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915271": {
    "slug": "uefa.champions",
@@ -21092,7 +21092,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915268": {
    "slug": "uefa.champions",
@@ -21151,7 +21151,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915270": {
    "slug": "uefa.champions",
@@ -21210,7 +21210,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915269": {
    "slug": "uefa.champions",
@@ -21269,7 +21269,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915355": {
    "slug": "uefa.champions",
@@ -21328,7 +21328,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915267": {
    "slug": "uefa.champions",
@@ -21387,7 +21387,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401915347": {
    "slug": "uefa.champions",
@@ -21446,7 +21446,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401879202": {
    "slug": "eng.1",
@@ -21458,14 +21458,13 @@
     "city": "London",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.465,
-     "d": 0.254,
-     "a": 0.28,
-     "ou": 3.5
+     "h": 0.469,
+     "d": 0.256,
+     "a": 0.275,
+     "ou": 2.5
     },
     "teams": {
      "363": {
-      "form": "DWWLL",
       "record": "7-2-6",
       "standing": {
        "rank": 9,
@@ -21473,23 +21472,38 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Morgan Rogers",
-       "n": 6
-      },
-      "assists": {
-       "name": "Pedro Neto",
-       "n": 5
-      },
       "stats": {
-       "Goal Difference": "3",
-       "Total Goals": "30",
-       "Assists": "22",
-       "Goals Against": "27"
+       "Fouls": "1",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "0",
+       "Saves": "0",
+       "Possession": "63",
+       "SHOTS": "1",
+       "ON GOAL": "0",
+       "On Target %": "0.0",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "75",
+       "Passes": "85",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "0",
+       "Crosses": "1",
+       "Cross %": "0.0",
+       "Long Balls": "3",
+       "Accurate Long Balls": "1",
+       "Long Balls %": "0.3",
+       "Blocked Shots": "1",
+       "Effective Tackles": "1",
+       "Tackles": "3",
+       "Tackle %": "0.3",
+       "Interceptions": "0",
+       "Effective Clearances": "0",
+       "Clearances": "0"
       }
      },
      "362": {
-      "form": "WDDWD",
       "record": "5-7-3",
       "standing": {
        "rank": 11,
@@ -21497,24 +21511,206 @@
        "of": 20,
        "group": "English Premier League Standings"
       },
-      "goals": {
-       "name": "Nicolas Jackson",
-       "n": 9
-      },
-      "assists": {
-       "name": "John McGinn",
-       "n": 5
-      },
       "stats": {
-       "Goal Difference": "4",
-       "Total Goals": "27",
-       "Assists": "18",
-       "Goals Against": "23"
+       "Fouls": "4",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "0",
+       "Saves": "0",
+       "Possession": "37",
+       "SHOTS": "3",
+       "ON GOAL": "1",
+       "On Target %": "0.3",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "41",
+       "Passes": "50",
+       "Pass Completion %": "0.8",
+       "Accurate Crosses": "1",
+       "Crosses": "1",
+       "Cross %": "1.0",
+       "Long Balls": "8",
+       "Accurate Long Balls": "4",
+       "Long Balls %": "0.5",
+       "Blocked Shots": "0",
+       "Effective Tackles": "0",
+       "Tackles": "2",
+       "Tackle %": "0.0",
+       "Interceptions": "0",
+       "Effective Clearances": "2",
+       "Clearances": "2"
       }
      }
     }
    },
-   "pre_at": "2026-12-21T15:21:17.805205+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00",
+   "confirmed": {
+    "363": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Emiliano Martínez",
+       "short": "Martínez",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Malo Gusto",
+       "short": "Gusto",
+       "pos": "RB",
+       "jersey": "27",
+       "place": 2
+      },
+      {
+       "name": "Pep Chavarría",
+       "short": "Chavarría",
+       "pos": "LB",
+       "jersey": "29",
+       "place": 3
+      },
+      {
+       "name": "Romeo Lavia",
+       "short": "Lavia",
+       "pos": "LM",
+       "jersey": "45",
+       "place": 4
+      },
+      {
+       "name": "Josh Acheampong",
+       "short": "Acheampong",
+       "pos": "CD-R",
+       "jersey": "34",
+       "place": 5
+      },
+      {
+       "name": "Levi Colwill",
+       "short": "Colwill",
+       "pos": "CD-L",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Estêvão",
+       "short": "Estêvão",
+       "pos": "AM-R",
+       "jersey": "41",
+       "place": 7
+      },
+      {
+       "name": "Moisés Caicedo",
+       "short": "Caicedo",
+       "pos": "RM",
+       "jersey": "25",
+       "place": 8
+      },
+      {
+       "name": "Danny Welbeck",
+       "short": "Welbeck",
+       "pos": "F",
+       "jersey": "18",
+       "place": 9
+      },
+      {
+       "name": "Morgan Rogers",
+       "short": "Rogers",
+       "pos": "AM",
+       "jersey": "17",
+       "place": 10
+      },
+      {
+       "name": "Pedro Neto",
+       "short": "Neto",
+       "pos": "AM-L",
+       "jersey": "7",
+       "place": 11
+      }
+     ]
+    },
+    "362": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Zion Suzuki",
+       "short": "Suzuki",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Matty Cash",
+       "short": "Cash",
+       "pos": "RB",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Ian Maatsen",
+       "short": "Maatsen",
+       "pos": "LB",
+       "jersey": "22",
+       "place": 3
+      },
+      {
+       "name": "João Gomes",
+       "short": "Gomes",
+       "pos": "LM",
+       "jersey": "35",
+       "place": 4
+      },
+      {
+       "name": "Taylor Harwood-Bellis",
+       "short": "Harwood-Bellis",
+       "pos": "CD-R",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Pau Torres",
+       "short": "Torres",
+       "pos": "CD-L",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Alysson",
+       "short": "Alysson",
+       "pos": "AM-R",
+       "jersey": "47",
+       "place": 7
+      },
+      {
+       "name": "Boubacar Kamara",
+       "short": "Kamara",
+       "pos": "RM",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Nicolas Jackson",
+       "short": "Jackson",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "John McGinn",
+       "short": "McGinn",
+       "pos": "AM",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Johan Manzambi",
+       "short": "Manzambi",
+       "pos": "AM-L",
+       "jersey": "44",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878737": {
    "slug": "eng.1",
@@ -21582,7 +21778,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878733": {
    "slug": "eng.1",
@@ -21594,9 +21790,9 @@
     "city": "Hull",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.171,
-     "d": 0.214,
-     "a": 0.616,
+     "h": 0.165,
+     "d": 0.21,
+     "a": 0.625,
      "ou": 2.5
     },
     "teams": {
@@ -21650,7 +21846,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878732": {
    "slug": "eng.1",
@@ -21718,7 +21914,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878734": {
    "slug": "eng.1",
@@ -21786,7 +21982,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878731": {
    "slug": "eng.1",
@@ -21854,7 +22050,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401879196": {
    "slug": "eng.1",
@@ -21922,7 +22118,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401879197": {
    "slug": "eng.1",
@@ -21990,7 +22186,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878735": {
    "slug": "eng.1",
@@ -22002,9 +22198,9 @@
     "city": "London",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.146,
-     "d": 0.202,
-     "a": 0.652,
+     "h": 0.145,
+     "d": 0.201,
+     "a": 0.654,
      "ou": 2.5
     },
     "teams": {
@@ -22058,7 +22254,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401878736": {
    "slug": "eng.1",
@@ -22126,7 +22322,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -22194,7 +22390,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882765": {
    "slug": "esp.1",
@@ -22206,14 +22402,13 @@
     "city": "Bilbao",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.497,
-     "d": 0.246,
-     "a": 0.256,
+     "h": 0.512,
+     "d": 0.245,
+     "a": 0.242,
      "ou": 3.5
     },
     "teams": {
      "93": {
-      "form": "WDWDW",
       "record": "6-6-4",
       "standing": {
        "rank": 8,
@@ -22221,23 +22416,38 @@
        "of": 20,
        "group": "Spanish LALIGA Standings"
       },
-      "goals": {
-       "name": "Álex Berenguer",
-       "n": 6
-      },
-      "assists": {
-       "name": "Álex Berenguer",
-       "n": 6
-      },
       "stats": {
-       "Goal Difference": "9",
-       "Total Goals": "26",
-       "Assists": "17",
-       "Goals Against": "17"
+       "Fouls": "1",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "0",
+       "Corner Kicks": "0",
+       "Saves": "0",
+       "Possession": "37.6",
+       "SHOTS": "1",
+       "ON GOAL": "0",
+       "On Target %": "0.0",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "33",
+       "Passes": "40",
+       "Pass Completion %": "0.8",
+       "Accurate Crosses": "0",
+       "Crosses": "1",
+       "Cross %": "0.0",
+       "Long Balls": "3",
+       "Accurate Long Balls": "2",
+       "Long Balls %": "0.7",
+       "Blocked Shots": "0",
+       "Effective Tackles": "2",
+       "Tackles": "2",
+       "Tackle %": "1.0",
+       "Interceptions": "0",
+       "Effective Clearances": "1",
+       "Clearances": "1"
       }
      },
      "244": {
-      "form": "WDDWW",
       "record": "9-4-3",
       "standing": {
        "rank": 4,
@@ -22245,24 +22455,206 @@
        "of": 20,
        "group": "Spanish LALIGA Standings"
       },
-      "goals": {
-       "name": "Abde Ezzalzouli",
-       "n": 5
-      },
-      "assists": {
-       "name": "Pablo Fornals",
-       "n": 3
-      },
       "stats": {
-       "Goal Difference": "5",
-       "Total Goals": "28",
-       "Assists": "19",
-       "Goals Against": "23"
+       "Fouls": "1",
+       "Yellow Cards": "0",
+       "Red Cards": "0",
+       "Offsides": "1",
+       "Corner Kicks": "0",
+       "Saves": "0",
+       "Possession": "62.4",
+       "SHOTS": "1",
+       "ON GOAL": "1",
+       "On Target %": "1.0",
+       "Penalty Goals": "0",
+       "Penalty Kicks Taken": "0",
+       "Accurate Passes": "57",
+       "Passes": "67",
+       "Pass Completion %": "0.9",
+       "Accurate Crosses": "0",
+       "Crosses": "1",
+       "Cross %": "0.0",
+       "Long Balls": "7",
+       "Accurate Long Balls": "4",
+       "Long Balls %": "0.6",
+       "Blocked Shots": "0",
+       "Effective Tackles": "2",
+       "Tackles": "3",
+       "Tackle %": "0.7",
+       "Interceptions": "2",
+       "Effective Clearances": "3",
+       "Clearances": "3"
       }
      }
     }
    },
-   "pre_at": "2026-12-21T15:21:17.805205+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00",
+   "confirmed": {
+    "93": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Unai Simón",
+       "short": "Simón",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Hugo Rincón",
+       "short": "Rincón",
+       "pos": "RB",
+       "jersey": "15",
+       "place": 2
+      },
+      {
+       "name": "Yuri Berchiche",
+       "short": "Berchiche",
+       "pos": "LB",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Beñat Gerenabarrena",
+       "short": "Gerenabarrena",
+       "pos": "LM",
+       "jersey": "24",
+       "place": 4
+      },
+      {
+       "name": "Dani Vivian",
+       "short": "Vivian",
+       "pos": "CD-R",
+       "jersey": "3",
+       "place": 5
+      },
+      {
+       "name": "Aymeric Laporte",
+       "short": "Laporte",
+       "pos": "CD-L",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Robert Navarro",
+       "short": "Navarro",
+       "pos": "AM-R",
+       "jersey": "23",
+       "place": 7
+      },
+      {
+       "name": "Iñigo Ruiz de Galarreta",
+       "short": "Ruiz de Galarreta",
+       "pos": "RM",
+       "jersey": "16",
+       "place": 8
+      },
+      {
+       "name": "Iñaki Williams",
+       "short": "Williams",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Oihan Sancet",
+       "short": "Sancet",
+       "pos": "AM",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Nico Williams",
+       "short": "Williams",
+       "pos": "AM-L",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    },
+    "244": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Álvaro Valles",
+       "short": "Valles",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Héctor Bellerín",
+       "short": "Bellerín",
+       "pos": "RB",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Junior Firpo",
+       "short": "Firpo",
+       "pos": "LB",
+       "jersey": "23",
+       "place": 3
+      },
+      {
+       "name": "Marc Roca",
+       "short": "Roca",
+       "pos": "LM",
+       "jersey": "21",
+       "place": 4
+      },
+      {
+       "name": "Marc Bartra",
+       "short": "Bartra",
+       "pos": "CD-R",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Natan",
+       "short": "Natan",
+       "pos": "CD-L",
+       "jersey": "4",
+       "place": 6
+      },
+      {
+       "name": "Aitor Ruibal",
+       "short": "Ruibal",
+       "pos": "AM-R",
+       "jersey": "24",
+       "place": 7
+      },
+      {
+       "name": "Nelson Deossa",
+       "short": "Deossa",
+       "pos": "RM",
+       "jersey": "18",
+       "place": 8
+      },
+      {
+       "name": "Cucho Hernández",
+       "short": "Hernández",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Isco",
+       "short": "Isco",
+       "pos": "AM",
+       "jersey": "22",
+       "place": 10
+      },
+      {
+       "name": "Abde Ezzalzouli",
+       "short": "Ezzalzouli",
+       "pos": "AM-L",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882748": {
    "slug": "esp.1",
@@ -22330,7 +22722,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882750": {
    "slug": "esp.1",
@@ -22398,7 +22790,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882753": {
    "slug": "esp.1",
@@ -22466,7 +22858,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882754": {
    "slug": "esp.1",
@@ -22534,7 +22926,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22602,7 +22994,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -22670,7 +23062,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882755": {
    "slug": "esp.1",
@@ -22738,7 +23130,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882752": {
    "slug": "esp.1",
@@ -22806,7 +23198,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882751": {
    "slug": "esp.1",
@@ -22874,7 +23266,7 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   },
   "401882756": {
    "slug": "esp.1",
@@ -22942,8 +23334,8 @@
      }
     }
    },
-   "pre_at": "2026-12-21T13:29:55.855761+00:00"
+   "pre_at": "2026-12-21T20:13:15.985527+00:00"
   }
  },
- "updated": "2026-12-21T15:21:17.805205+00:00"
+ "updated": "2026-12-21T20:13:15.985527+00:00"
 }
