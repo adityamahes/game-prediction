@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T22:41:30.126815",
+"updated": "2026-12-21T22:57:20.115847",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -186,7 +186,7 @@
 "comp": "Eredivisie"
 },
 "elo": 1494,
-"elo_rank": 167,
+"elo_rank": 166,
 "elo_of": 740
 },
 "501@2027-01-19": {
@@ -381,14 +381,6 @@
 "form": [
 {
 "r": "W",
-"s": "1-0",
-"opp": "Feyenoord Rotterdam",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-11-24"
-},
-{
-"r": "W",
 "s": "2-0",
 "opp": "Sporting CP",
 "ha": "H",
@@ -418,6 +410,14 @@
 "ha": "H",
 "comp": "Liga Portugal",
 "d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "4-3",
+"opp": "FC Famalicao",
+"ha": "A",
+"comp": "Liga Portugal",
+"d": "2026-12-21"
 }
 ],
 "last_date": "2027-01-15",
@@ -430,34 +430,34 @@
 "ga": 8
 },
 "away": {
-"p": 10,
-"w": 8,
+"p": 11,
+"w": 9,
 "d": 1,
 "l": 1,
-"gf": 21,
-"ga": 9
+"gf": 25,
+"ga": 12
 },
 "season": {
-"p": 20,
-"w": 16,
+"p": 21,
+"w": 17,
 "d": 1,
 "l": 3,
-"gf": 43,
-"ga": 17
+"gf": 47,
+"ga": 20
 },
 "l10": {
 "n": 10,
-"gf": 2.1,
-"ga": 0.8,
+"gf": 2.5,
+"ga": 1.0,
 "cs": 4,
-"btts": 5,
-"o25": 6
+"btts": 6,
+"o25": 7
 },
 "league": {
-"pos": 2,
+"pos": 1,
 "of": 18,
-"pts": 40,
-"p": 14,
+"pts": 43,
+"p": 15,
 "comp": "PO1",
 "name": "Liga Portugal"
 },
@@ -467,8 +467,8 @@
 "d": "2027-01-24",
 "comp": "Liga Portugal"
 },
-"elo": 1794,
-"elo_rank": 15,
+"elo": 1800,
+"elo_rank": 14,
 "elo_of": 740
 },
 "62@2027-01-19": {
@@ -1118,7 +1118,7 @@
 "comp": "Premier League"
 },
 "elo": 1798,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "418@2027-01-19": {
@@ -3444,7 +3444,7 @@
 "comp": "Eredivisie"
 },
 "elo": 1494,
-"elo_rank": 167,
+"elo_rank": 166,
 "elo_of": 740
 },
 "23826@2027-01-27": {
@@ -5277,14 +5277,6 @@
 "form": [
 {
 "r": "W",
-"s": "1-0",
-"opp": "Feyenoord Rotterdam",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-11-24"
-},
-{
-"r": "W",
 "s": "2-0",
 "opp": "Sporting CP",
 "ha": "H",
@@ -5314,6 +5306,14 @@
 "ha": "H",
 "comp": "Liga Portugal",
 "d": "2026-12-13"
+},
+{
+"r": "W",
+"s": "4-3",
+"opp": "FC Famalicao",
+"ha": "A",
+"comp": "Liga Portugal",
+"d": "2026-12-21"
 }
 ],
 "last_date": "2027-01-24",
@@ -5326,34 +5326,34 @@
 "ga": 8
 },
 "away": {
-"p": 10,
-"w": 8,
+"p": 11,
+"w": 9,
 "d": 1,
 "l": 1,
-"gf": 21,
-"ga": 9
+"gf": 25,
+"ga": 12
 },
 "season": {
-"p": 20,
-"w": 16,
+"p": 21,
+"w": 17,
 "d": 1,
 "l": 3,
-"gf": 43,
-"ga": 17
+"gf": 47,
+"ga": 20
 },
 "l10": {
 "n": 10,
-"gf": 2.1,
-"ga": 0.8,
+"gf": 2.5,
+"ga": 1.0,
 "cs": 4,
-"btts": 5,
-"o25": 6
+"btts": 6,
+"o25": 7
 },
 "league": {
-"pos": 2,
+"pos": 1,
 "of": 18,
-"pts": 40,
-"p": 14,
+"pts": 43,
+"p": 15,
 "comp": "PO1",
 "name": "Liga Portugal"
 },
@@ -5363,8 +5363,8 @@
 "d": "2027-01-31",
 "comp": "Liga Portugal"
 },
-"elo": 1794,
-"elo_rank": 15,
+"elo": 1800,
+"elo_rank": 14,
 "elo_of": 740
 },
 "12@2027-01-27": {
@@ -5646,7 +5646,7 @@
 "comp": "Premier League"
 },
 "elo": 1798,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "826@2027-01-27": {
@@ -7794,7 +7794,7 @@
 "comp": "Premier League"
 },
 "elo": 1798,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "762@2026-12-26": {
@@ -10238,7 +10238,7 @@
 "comp": "Premier League"
 },
 "elo": 1798,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "677@2026-12-30": {
@@ -11648,7 +11648,7 @@
 "comp": "La Liga"
 },
 "elo": 1490,
-"elo_rank": 170,
+"elo_rank": 169,
 "elo_of": 740
 },
 "621@2027-01-03": {
@@ -12682,7 +12682,7 @@
 "comp": "La Liga"
 },
 "elo": 1490,
-"elo_rank": 170,
+"elo_rank": 169,
 "elo_of": 740
 },
 "897@2027-01-09": {

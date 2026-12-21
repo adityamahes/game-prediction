@@ -4669,7 +4669,7 @@
    "injured": []
   },
   "437": {
-   "last_event": 401885369,
+   "last_event": 401885362,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -4688,17 +4688,17 @@
       "place": 2
      },
      {
-      "name": "Martim Fernandes",
-      "short": "Fernandes",
+      "name": "Zaidu Sanusi",
+      "short": "Sanusi",
       "pos": "LB",
-      "jersey": "52",
+      "jersey": "12",
       "place": 3
      },
      {
-      "name": "Alan Varela",
-      "short": "Varela",
+      "name": "Pablo Rosario",
+      "short": "Rosario",
       "pos": "CM",
-      "jersey": "22",
+      "jersey": "13",
       "place": 4
      },
      {
@@ -4730,10 +4730,10 @@
       "place": 8
      },
      {
-      "name": "André Silva",
-      "short": "Silva",
+      "name": "Samu Aghehowa",
+      "short": "Aghehowa",
       "pos": "F",
-      "jersey": "19",
+      "jersey": "9",
       "place": 9
      },
      {
@@ -4744,17 +4744,17 @@
       "place": 10
      },
      {
-      "name": "Oskar Pietuszewski",
-      "short": "Pietuszewski",
+      "name": "Borja Sainz",
+      "short": "Sainz",
       "pos": "LF",
-      "jersey": "77",
+      "jersey": "17",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-13",
-   "last_vs": "Estrela",
-   "last_score": "3-2",
+   "last_date": "2026-12-21",
+   "last_vs": "FC Famalicao",
+   "last_score": "4-3",
    "known": [
     {
      "name": "Victor Froholdt",
@@ -4942,6 +4942,23 @@
       "André Silva",
       "Pepê",
       "Oskar Pietuszewski"
+     ]
+    },
+    {
+     "event": 401885362,
+     "date": "2026-12-21",
+     "players": [
+      "Diogo Costa",
+      "Alberto Costa",
+      "Zaidu Sanusi",
+      "Pablo Rosario",
+      "Jan Bednarek",
+      "Jakub Kiwior",
+      "Victor Froholdt",
+      "Gabri Veiga",
+      "Samu Aghehowa",
+      "Pepê",
+      "Borja Sainz"
      ]
     }
    ],
@@ -24237,5 +24254,5 @@
    "pre_at": "2026-12-21T22:08:23.662390+00:00"
   }
  },
- "updated": "2026-12-21T22:41:30.126815+00:00"
+ "updated": "2026-12-21T22:57:20.115847+00:00"
 }
