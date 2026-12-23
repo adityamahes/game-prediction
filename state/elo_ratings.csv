@@ -45,12 +45,12 @@ club_id,elo,league,last_game,club,in_ucl
 964,1685.6,RU1,2026-12-05,Zenit St Petersburg,False
 36,1681.7,TR1,2026-12-18,Fenerbahce,True
 148,1674.5,GB1,2026-12-19,Tottenham Hotspur,False
-683,1674.4,GR1,2026-12-20,Olympiacos,False
 610,1672.3,NL1,2026-12-20,Ajax Amsterdam,False
 317,1671.1,NL1,2026-12-20,FC Twente,False
+683,1671.0,GR1,2026-12-23,Olympiacos,False
 190,1670.6,DK1,2026-12-17,F.C. København,False
 621,1669.1,ES1,2026-12-21,Athletic Club,False
-2441,1663.7,GR1,2026-12-20,AEK Athens,True
+2441,1667.0,GR1,2026-12-23,AEK Athens,True
 800,1656.5,IT1,2026-12-20,Atalanta,False
 58,1652.0,BE1,2026-12-20,Anderlecht,False
 1025,1651.6,IT1,2026-12-20,Bologna,False
