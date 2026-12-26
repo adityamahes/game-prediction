@@ -21998,10 +21998,10 @@
     "city": "Newcastle-upon-Tyne",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.259,
-     "d": 0.249,
-     "a": 0.491,
-     "ou": 3.5
+     "h": 0.253,
+     "d": 0.256,
+     "a": 0.492,
+     "ou": 2.5
     },
     "teams": {
      "361": {
@@ -22054,7 +22054,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T18:45:02.368221+00:00"
+   "pre_at": "2026-12-26T19:01:09.568496+00:00",
+   "confirmed": {
+    "361": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Lukás Hornícek",
+       "short": "Hornícek",
+       "pos": "G",
+       "jersey": "21",
+       "place": 1
+      },
+      {
+       "name": "Lewis Miley",
+       "short": "Miley",
+       "pos": "D",
+       "jersey": "67",
+       "place": 2
+      },
+      {
+       "name": "Lewis Hall",
+       "short": "Hall",
+       "pos": "D",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Jacob Ramsey",
+       "short": "Ramsey",
+       "pos": "M",
+       "jersey": "41",
+       "place": 4
+      },
+      {
+       "name": "Malick Thiaw",
+       "short": "Thiaw",
+       "pos": "D",
+       "jersey": "12",
+       "place": 5
+      },
+      {
+       "name": "Dan Burn",
+       "short": "Burn",
+       "pos": "D",
+       "jersey": "33",
+       "place": 6
+      },
+      {
+       "name": "Jacob Murphy",
+       "short": "Murphy",
+       "pos": "M",
+       "jersey": "23",
+       "place": 7
+      },
+      {
+       "name": "Nico González",
+       "short": "González",
+       "pos": "M",
+       "jersey": "6",
+       "place": 8
+      },
+      {
+       "name": "Matias Fernandez-Pardo",
+       "short": "Fernandez-Pardo",
+       "pos": "F",
+       "jersey": "20",
+       "place": 9
+      },
+      {
+       "name": "Joelinton",
+       "short": "Joelinton",
+       "pos": "M",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Harvey Barnes",
+       "short": "Barnes",
+       "pos": "M",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    },
+    "382": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Gianluigi Donnarumma",
+       "short": "Donnarumma",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Abdukodir Khusanov",
+       "short": "Khusanov",
+       "pos": "D",
+       "jersey": "45",
+       "place": 2
+      },
+      {
+       "name": "Josko Gvardiol",
+       "short": "Gvardiol",
+       "pos": "D",
+       "jersey": "24",
+       "place": 3
+      },
+      {
+       "name": "Ayyoub Bouaddi",
+       "short": "Bouaddi",
+       "pos": "M",
+       "jersey": "32",
+       "place": 4
+      },
+      {
+       "name": "Rúben Dias",
+       "short": "Dias",
+       "pos": "D",
+       "jersey": "3",
+       "place": 5
+      },
+      {
+       "name": "Marc Guéhi",
+       "short": "Guéhi",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Antoine Semenyo",
+       "short": "Semenyo",
+       "pos": "M",
+       "jersey": "42",
+       "place": 7
+      },
+      {
+       "name": "Elliot Anderson",
+       "short": "Anderson",
+       "pos": "M",
+       "jersey": "5",
+       "place": 8
+      },
+      {
+       "name": "Erling Haaland",
+       "short": "Haaland",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Enzo Fernández",
+       "short": "Fernández",
+       "pos": "M",
+       "jersey": "17",
+       "place": 10
+      },
+      {
+       "name": "Jérémy Doku",
+       "short": "Doku",
+       "pos": "M",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878735": {
    "slug": "eng.1",
@@ -22122,7 +22288,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T18:12:30.029893+00:00"
+   "pre_at": "2026-12-26T19:01:09.568496+00:00"
   },
   "401878736": {
    "slug": "eng.1",
@@ -22190,7 +22356,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T18:45:02.368221+00:00"
+   "pre_at": "2026-12-26T19:01:09.568496+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -22258,7 +22424,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T18:45:02.368221+00:00"
+   "pre_at": "2026-12-26T19:01:09.568496+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -24301,5 +24467,5 @@
    "pre_at": "2026-12-26T18:12:30.029893+00:00"
   }
  },
- "updated": "2026-12-26T18:45:02.368221+00:00"
+ "updated": "2026-12-26T19:01:09.568496+00:00"
 }
