@@ -2631,9 +2631,9 @@
    "injured": []
   },
   "364": {
-   "last_event": 401879200,
+   "last_event": 401878733,
    "last_xi": {
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Alisson Becker",
@@ -2643,10 +2643,10 @@
       "place": 1
      },
      {
-      "name": "Dominik Szoboszlai",
-      "short": "Szoboszlai",
+      "name": "Jeremie Frimpong",
+      "short": "Frimpong",
       "pos": "RB",
-      "jersey": "8",
+      "jersey": "30",
       "place": 2
      },
      {
@@ -2659,15 +2659,15 @@
      {
       "name": "Trey Nyoni",
       "short": "Nyoni",
-      "pos": "LM",
+      "pos": "CM",
       "jersey": "42",
       "place": 4
      },
      {
-      "name": "Ronald Araujo",
-      "short": "Araujo",
+      "name": "Joe Gomez",
+      "short": "Gomez",
       "pos": "CD-R",
-      "jersey": "33",
+      "jersey": "2",
       "place": 5
      },
      {
@@ -2678,16 +2678,16 @@
       "place": 6
      },
      {
-      "name": "Bradley Barcola",
-      "short": "Barcola",
-      "pos": "AM-R",
-      "jersey": "29",
+      "name": "Dominik Szoboszlai",
+      "short": "Szoboszlai",
+      "pos": "RM",
+      "jersey": "8",
       "place": 7
      },
      {
       "name": "Alexis Mac Allister",
       "short": "Mac Allister",
-      "pos": "RM",
+      "pos": "LM",
       "jersey": "10",
       "place": 8
      },
@@ -2699,24 +2699,24 @@
       "place": 9
      },
      {
-      "name": "Florian Wirtz",
-      "short": "Wirtz",
-      "pos": "AM",
-      "jersey": "7",
+      "name": "Rio Ngumoha",
+      "short": "Ngumoha",
+      "pos": "RF",
+      "jersey": "73",
       "place": 10
      },
      {
-      "name": "Cody Gakpo",
-      "short": "Gakpo",
-      "pos": "AM-L",
-      "jersey": "18",
+      "name": "Víctor Muñoz",
+      "short": "Muñoz",
+      "pos": "LF",
+      "jersey": "23",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "Tottenham Hotspur",
-   "last_score": "2-1",
+   "last_date": "2026-12-26",
+   "last_vs": "Hull City",
+   "last_score": "1-1",
    "known": [
     {
      "name": "Dominik Szoboszlai",
@@ -2921,6 +2921,23 @@
       "Alexander Isak",
       "Florian Wirtz",
       "Cody Gakpo"
+     ]
+    },
+    {
+     "event": 401878733,
+     "date": "2026-12-26",
+     "players": [
+      "Alisson Becker",
+      "Jeremie Frimpong",
+      "Milos Kerkez",
+      "Trey Nyoni",
+      "Joe Gomez",
+      "Jérémy Jacquet",
+      "Dominik Szoboszlai",
+      "Alexis Mac Allister",
+      "Alexander Isak",
+      "Rio Ngumoha",
+      "Víctor Muñoz"
      ]
     }
    ],
@@ -11392,9 +11409,9 @@
    "injured": []
   },
   "306": {
-   "last_event": 401879199,
+   "last_event": 401878733,
    "last_xi": {
-    "formation": "5-3-2",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Konstantinos Tzolakis",
@@ -11411,73 +11428,73 @@
       "place": 2
      },
      {
-      "name": "Lewie Coyle",
-      "short": "Coyle",
-      "pos": "LB",
-      "jersey": "2",
-      "place": 3
-     },
-     {
       "name": "Nobel Mendy",
       "short": "Mendy",
-      "pos": "CD-L",
+      "pos": "LB",
       "jersey": "32",
-      "place": 4
-     },
-     {
-      "name": "John Egan",
-      "short": "Egan",
-      "pos": "CD",
-      "jersey": "15",
-      "place": 5
-     },
-     {
-      "name": "Semi Ajayi",
-      "short": "Ajayi",
-      "pos": "CD-R",
-      "jersey": "6",
-      "place": 6
-     },
-     {
-      "name": "Matt Crooks",
-      "short": "Crooks",
-      "pos": "CM-R",
-      "jersey": "25",
-      "place": 7
+      "place": 3
      },
      {
       "name": "Lucas Gourna-Douath",
       "short": "Gourna-Douath",
       "pos": "CM",
       "jersey": "29",
+      "place": 4
+     },
+     {
+      "name": "Semi Ajayi",
+      "short": "Ajayi",
+      "pos": "CD-R",
+      "jersey": "6",
+      "place": 5
+     },
+     {
+      "name": "John Egan",
+      "short": "Egan",
+      "pos": "CD-L",
+      "jersey": "15",
+      "place": 6
+     },
+     {
+      "name": "Matt Crooks",
+      "short": "Crooks",
+      "pos": "RM",
+      "jersey": "25",
+      "place": 7
+     },
+     {
+      "name": "Regan Slater",
+      "short": "Slater",
+      "pos": "LM",
+      "jersey": "27",
       "place": 8
      },
      {
-      "name": "Sorba Thomas",
-      "short": "Thomas",
-      "pos": "CF-L",
-      "jersey": "7",
+      "name": "Ilyas Ansah",
+      "short": "Ansah",
+      "pos": "F",
+      "jersey": "28",
       "place": 9
      },
      {
       "name": "Mohamed Belloumi",
       "short": "Belloumi",
-      "pos": "CF-R",
+      "pos": "RF",
       "jersey": "10",
       "place": 10
      },
      {
-      "name": "Regan Slater",
-      "short": "Slater",
-      "pos": "CM-L",
-      "jersey": "27",
+      "name": "Sorba Thomas",
+      "short": "Thomas",
+      "pos": "LF",
+      "jersey": "7",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "Manchester City",
-   "last_score": "1-2",
+   "last_date": "2026-12-26",
+   "last_vs": "Liverpool",
+   "last_score": "1-1",
    "known": [
     {
      "name": "Christos Mouzakitis",
@@ -11683,6 +11700,23 @@
       "Mohamed Belloumi",
       "Regan Slater"
      ]
+    },
+    {
+     "event": 401878733,
+     "date": "2026-12-26",
+     "players": [
+      "Konstantinos Tzolakis",
+      "Brooke Norton-Cuffy",
+      "Nobel Mendy",
+      "Lucas Gourna-Douath",
+      "Semi Ajayi",
+      "John Egan",
+      "Matt Crooks",
+      "Regan Slater",
+      "Ilyas Ansah",
+      "Mohamed Belloumi",
+      "Sorba Thomas"
+     ]
     }
    ],
    "injured": []
@@ -11789,7 +11823,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-26T05:42:42.366142+00:00",
+   "roster_at": "2026-12-26T19:33:36.779364+00:00",
    "squad_value": 394050000.0,
    "squad_valued": 23,
    "xis": [
@@ -21754,240 +21788,6 @@
    },
    "pre_at": "2026-12-26T18:12:30.029893+00:00"
   },
-  "401878733": {
-   "slug": "eng.1",
-   "home": "306",
-   "away": "364",
-   "kickoff": "2026-12-26T17:30:00+00:00",
-   "pre": {
-    "venue": "The MKM Stadium",
-    "city": "Hull",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.181,
-     "d": 0.221,
-     "a": 0.598,
-     "ou": 3.5
-    },
-    "teams": {
-     "306": {
-      "form": "LWWDW",
-      "record": "6-6-4",
-      "standing": {
-       "rank": 9,
-       "pts": 24,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Oliver McBurnie",
-       "n": 7
-      },
-      "assists": {
-       "name": "Mohamed Belloumi",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "6",
-       "Total Goals": "22",
-       "Assists": "12",
-       "Goals Against": "16"
-      }
-     },
-     "364": {
-      "form": "WWDLL",
-      "record": "8-5-3",
-      "standing": {
-       "rank": 4,
-       "pts": 29,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Alexander Isak",
-       "n": 7
-      },
-      "assists": {
-       "name": "Florian Wirtz",
-       "n": 6
-      },
-      "stats": {
-       "Goal Difference": "7",
-       "Total Goals": "23",
-       "Assists": "18",
-       "Goals Against": "16"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-26T16:34:46.555131+00:00",
-   "confirmed": {
-    "306": {
-     "formation": "5-3-2",
-     "starters": [
-      {
-       "name": "Konstantinos Tzolakis",
-       "short": "Tzolakis",
-       "pos": "G",
-       "jersey": "19",
-       "place": 1
-      },
-      {
-       "name": "Brooke Norton-Cuffy",
-       "short": "Norton-Cuffy",
-       "pos": "D",
-       "jersey": "18",
-       "place": 2
-      },
-      {
-       "name": "Sorba Thomas",
-       "short": "Thomas",
-       "pos": "D",
-       "jersey": "7",
-       "place": 3
-      },
-      {
-       "name": "Nobel Mendy",
-       "short": "Mendy",
-       "pos": "D",
-       "jersey": "32",
-       "place": 4
-      },
-      {
-       "name": "John Egan",
-       "short": "Egan",
-       "pos": "D",
-       "jersey": "15",
-       "place": 5
-      },
-      {
-       "name": "Semi Ajayi",
-       "short": "Ajayi",
-       "pos": "D",
-       "jersey": "6",
-       "place": 6
-      },
-      {
-       "name": "Matt Crooks",
-       "short": "Crooks",
-       "pos": "M",
-       "jersey": "25",
-       "place": 7
-      },
-      {
-       "name": "Lucas Gourna-Douath",
-       "short": "Gourna-Douath",
-       "pos": "M",
-       "jersey": "29",
-       "place": 8
-      },
-      {
-       "name": "Ilyas Ansah",
-       "short": "Ansah",
-       "pos": "F",
-       "jersey": "28",
-       "place": 9
-      },
-      {
-       "name": "Mohamed Belloumi",
-       "short": "Belloumi",
-       "pos": "F",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Regan Slater",
-       "short": "Slater",
-       "pos": "M",
-       "jersey": "27",
-       "place": 11
-      }
-     ]
-    },
-    "364": {
-     "formation": "4-3-3",
-     "starters": [
-      {
-       "name": "Alisson Becker",
-       "short": "Becker",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Jeremie Frimpong",
-       "short": "Frimpong",
-       "pos": "D",
-       "jersey": "30",
-       "place": 2
-      },
-      {
-       "name": "Milos Kerkez",
-       "short": "Kerkez",
-       "pos": "D",
-       "jersey": "6",
-       "place": 3
-      },
-      {
-       "name": "Trey Nyoni",
-       "short": "Nyoni",
-       "pos": "M",
-       "jersey": "42",
-       "place": 4
-      },
-      {
-       "name": "Joe Gomez",
-       "short": "Gomez",
-       "pos": "D",
-       "jersey": "2",
-       "place": 5
-      },
-      {
-       "name": "Jérémy Jacquet",
-       "short": "Jacquet",
-       "pos": "D",
-       "jersey": "5",
-       "place": 6
-      },
-      {
-       "name": "Dominik Szoboszlai",
-       "short": "Szoboszlai",
-       "pos": "M",
-       "jersey": "8",
-       "place": 7
-      },
-      {
-       "name": "Alexis Mac Allister",
-       "short": "Mac Allister",
-       "pos": "M",
-       "jersey": "10",
-       "place": 8
-      },
-      {
-       "name": "Alexander Isak",
-       "short": "Isak",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Víctor Muñoz",
-       "short": "Muñoz",
-       "pos": "F",
-       "jersey": "23",
-       "place": 10
-      },
-      {
-       "name": "Rio Ngumoha",
-       "short": "Ngumoha",
-       "pos": "F",
-       "jersey": "73",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401878732": {
    "slug": "eng.1",
    "home": "361",
@@ -22288,7 +22088,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T19:17:36.601252+00:00"
+   "pre_at": "2026-12-26T19:33:36.779364+00:00"
   },
   "401878736": {
    "slug": "eng.1",
@@ -22356,7 +22156,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T19:17:36.601252+00:00"
+   "pre_at": "2026-12-26T19:33:36.779364+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -22424,7 +22224,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T19:17:36.601252+00:00"
+   "pre_at": "2026-12-26T19:33:36.779364+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -24467,5 +24267,5 @@
    "pre_at": "2026-12-26T18:12:30.029893+00:00"
   }
  },
- "updated": "2026-12-26T19:17:36.601252+00:00"
+ "updated": "2026-12-26T19:33:36.779364+00:00"
 }
