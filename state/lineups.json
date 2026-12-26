@@ -2732,7 +2732,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 997800000.0,
    "squad_valued": 29,
    "xis": [
@@ -8516,7 +8516,7 @@
     }
    ],
    "squad_size": 33,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 1243300000.0,
    "squad_valued": 24,
    "xis": [
@@ -10537,7 +10537,7 @@
     }
    ],
    "squad_size": 31,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 742700000.0,
    "squad_valued": 27,
    "xis": [
@@ -10833,7 +10833,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 574200000.0,
    "squad_valued": 28,
    "xis": [
@@ -11425,7 +11425,7 @@
     }
    ],
    "squad_size": 34,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 201650000.0,
    "squad_valued": 28,
    "xis": [
@@ -12017,7 +12017,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 397200000.0,
    "squad_valued": 26,
    "xis": [
@@ -12313,7 +12313,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 539000000.0,
    "squad_valued": 26,
    "xis": [
@@ -13201,7 +13201,7 @@
     }
    ],
    "squad_size": 24,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 347100000.0,
    "squad_valued": 19,
    "xis": [
@@ -13497,7 +13497,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 387075000.0,
    "squad_valued": 24,
    "xis": [
@@ -13793,7 +13793,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 570200000.0,
    "squad_valued": 29,
    "xis": [
@@ -14089,7 +14089,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 500900000.0,
    "squad_valued": 26,
    "xis": [
@@ -14385,7 +14385,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-26T01:52:42.726551+00:00",
+   "roster_at": "2026-12-26T14:08:15.632030+00:00",
    "squad_value": 277000000.0,
    "squad_valued": 26,
    "xis": [
@@ -21867,7 +21867,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00"
   },
   "401878732": {
    "slug": "eng.1",
@@ -21935,7 +21935,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00"
   },
   "401878734": {
    "slug": "eng.1",
@@ -21947,9 +21947,9 @@
     "city": "London",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.217,
-     "d": 0.262,
-     "a": 0.521,
+     "h": 0.195,
+     "d": 0.255,
+     "a": 0.55,
      "ou": 2.5
     },
     "teams": {
@@ -22003,7 +22003,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00",
+   "confirmed": {
+    "370": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Bernd Leno",
+       "short": "Leno",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Kenny Tete",
+       "short": "Tete",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Timothy Castagne",
+       "short": "Castagne",
+       "pos": "D",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Harrison Reed",
+       "short": "Reed",
+       "pos": "M",
+       "jersey": "6",
+       "place": 4
+      },
+      {
+       "name": "David Affengruber",
+       "short": "Affengruber",
+       "pos": "D",
+       "jersey": "22",
+       "place": 5
+      },
+      {
+       "name": "Calvin Bassey",
+       "short": "Bassey",
+       "pos": "D",
+       "jersey": "3",
+       "place": 6
+      },
+      {
+       "name": "Manuel Ángel",
+       "short": "Ángel",
+       "pos": "M",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Sander Berge",
+       "short": "Berge",
+       "pos": "M",
+       "jersey": "16",
+       "place": 8
+      },
+      {
+       "name": "Rodrigo Muniz",
+       "short": "Muniz",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Macauley Zepa",
+       "short": "Zepa",
+       "pos": "F",
+       "jersey": "35",
+       "place": 10
+      },
+      {
+       "name": "Alex Iwobi",
+       "short": "Iwobi",
+       "pos": "F",
+       "jersey": "17",
+       "place": 11
+      }
+     ]
+    },
+    "331": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Bart Verbruggen",
+       "short": "Verbruggen",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Ferdi Kadioglu",
+       "short": "Kadioglu",
+       "pos": "D",
+       "jersey": "24",
+       "place": 2
+      },
+      {
+       "name": "Olivier Boscagli",
+       "short": "Boscagli",
+       "pos": "D",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Chema Andrés",
+       "short": "Andrés",
+       "pos": "M",
+       "jersey": "14",
+       "place": 4
+      },
+      {
+       "name": "Luka Vuskovic",
+       "short": "Vuskovic",
+       "pos": "D",
+       "jersey": "44",
+       "place": 5
+      },
+      {
+       "name": "Pascal Struijk",
+       "short": "Struijk",
+       "pos": "D",
+       "jersey": "4",
+       "place": 6
+      },
+      {
+       "name": "Diego Gómez",
+       "short": "Gómez",
+       "pos": "M",
+       "jersey": "25",
+       "place": 7
+      },
+      {
+       "name": "Pascal Gross",
+       "short": "Gross",
+       "pos": "M",
+       "jersey": "13",
+       "place": 8
+      },
+      {
+       "name": "Charalambos Kostoulas",
+       "short": "Kostoulas",
+       "pos": "F",
+       "jersey": "19",
+       "place": 9
+      },
+      {
+       "name": "Jack Hinshelwood",
+       "short": "Hinshelwood",
+       "pos": "M",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Maxim De Cuyper",
+       "short": "De Cuyper",
+       "pos": "M",
+       "jersey": "29",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878731": {
    "slug": "eng.1",
@@ -22071,7 +22237,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00",
+   "confirmed": {
+    "367": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Antonín Kinsky",
+       "short": "Kinsky",
+       "pos": "G",
+       "jersey": "31",
+       "place": 1
+      },
+      {
+       "name": "Pedro Porro",
+       "short": "Porro",
+       "pos": "D",
+       "jersey": "23",
+       "place": 2
+      },
+      {
+       "name": "Destiny Udogie",
+       "short": "Udogie",
+       "pos": "D",
+       "jersey": "13",
+       "place": 3
+      },
+      {
+       "name": "Mateus Fernandes",
+       "short": "Fernandes",
+       "pos": "M",
+       "jersey": "18",
+       "place": 4
+      },
+      {
+       "name": "Jan Paul van Hecke",
+       "short": "van Hecke",
+       "pos": "D",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Micky van de Ven",
+       "short": "van de Ven",
+       "pos": "D",
+       "jersey": "37",
+       "place": 6
+      },
+      {
+       "name": "Mohammed Kudus",
+       "short": "Kudus",
+       "pos": "M",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Sandro Tonali",
+       "short": "Tonali",
+       "pos": "M",
+       "jersey": "16",
+       "place": 8
+      },
+      {
+       "name": "Dominic Solanke",
+       "short": "Solanke",
+       "pos": "F",
+       "jersey": "19",
+       "place": 9
+      },
+      {
+       "name": "James Maddison",
+       "short": "Maddison",
+       "pos": "M",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Luca Williams-Barnett",
+       "short": "Williams-Barnett",
+       "pos": "M",
+       "jersey": "68",
+       "place": 11
+      }
+     ]
+    },
+    "349": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Djordje Petrovic",
+       "short": "Petrovic",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Adam Smith",
+       "short": "Smith",
+       "pos": "D",
+       "jersey": "15",
+       "place": 2
+      },
+      {
+       "name": "Adrien Truffert",
+       "short": "Truffert",
+       "pos": "D",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Alex Scott",
+       "short": "Scott",
+       "pos": "M",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "James Hill",
+       "short": "Hill",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "António Silva",
+       "short": "Silva",
+       "pos": "D",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Rayan",
+       "short": "Rayan",
+       "pos": "M",
+       "jersey": "37",
+       "place": 7
+      },
+      {
+       "name": "Tyler Adams",
+       "short": "Adams",
+       "pos": "M",
+       "jersey": "12",
+       "place": 8
+      },
+      {
+       "name": "Junior Kroupi",
+       "short": "Kroupi",
+       "pos": "F",
+       "jersey": "22",
+       "place": 9
+      },
+      {
+       "name": "Justin Kluivert",
+       "short": "Kluivert",
+       "pos": "M",
+       "jersey": "19",
+       "place": 10
+      },
+      {
+       "name": "Marcus Tavernier",
+       "short": "Tavernier",
+       "pos": "M",
+       "jersey": "16",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879196": {
    "slug": "eng.1",
@@ -22139,7 +22471,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00",
+   "confirmed": {
+    "373": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Christian Walton",
+       "short": "Walton",
+       "pos": "G",
+       "jersey": "28",
+       "place": 1
+      },
+      {
+       "name": "Abdoul Ouattara",
+       "short": "Ouattara",
+       "pos": "M",
+       "jersey": "42",
+       "place": 2
+      },
+      {
+       "name": "Leif Davis",
+       "short": "Davis",
+       "pos": "M",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Azor Matusiwa",
+       "short": "Matusiwa",
+       "pos": "D",
+       "jersey": "5",
+       "place": 4
+      },
+      {
+       "name": "Issa Diop",
+       "short": "Diop",
+       "pos": "D",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Dara O'Shea",
+       "short": "O'Shea",
+       "pos": "D",
+       "jersey": "26",
+       "place": 6
+      },
+      {
+       "name": "Florentino",
+       "short": "Florentino",
+       "pos": "M",
+       "jersey": "12",
+       "place": 7
+      },
+      {
+       "name": "Sasa Lukic",
+       "short": "Lukic",
+       "pos": "M",
+       "jersey": "23",
+       "place": 8
+      },
+      {
+       "name": "Zian Flemming",
+       "short": "Flemming",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Fatawu Issahaku",
+       "short": "Issahaku",
+       "pos": "M",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Jack Clarke",
+       "short": "Clarke",
+       "pos": "M",
+       "jersey": "47",
+       "place": 11
+      }
+     ]
+    },
+    "337": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Ellery Balcombe",
+       "short": "Balcombe",
+       "pos": "G",
+       "jersey": "31",
+       "place": 1
+      },
+      {
+       "name": "Michael Kayode",
+       "short": "Kayode",
+       "pos": "D",
+       "jersey": "33",
+       "place": 2
+      },
+      {
+       "name": "Keane Lewis-Potter",
+       "short": "Lewis-Potter",
+       "pos": "D",
+       "jersey": "23",
+       "place": 3
+      },
+      {
+       "name": "Vitaly Janelt",
+       "short": "Janelt",
+       "pos": "M",
+       "jersey": "27",
+       "place": 4
+      },
+      {
+       "name": "Sepp van den Berg",
+       "short": "van den Berg",
+       "pos": "D",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Kristoffer Ajer",
+       "short": "Ajer",
+       "pos": "D",
+       "jersey": "20",
+       "place": 6
+      },
+      {
+       "name": "Dango Ouattara",
+       "short": "Ouattara",
+       "pos": "M",
+       "jersey": "11",
+       "place": 7
+      },
+      {
+       "name": "Yehor Yarmoliuk",
+       "short": "Yarmoliuk",
+       "pos": "M",
+       "jersey": "6",
+       "place": 8
+      },
+      {
+       "name": "Igor Thiago",
+       "short": "Thiago",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Mikkel Damsgaard",
+       "short": "Damsgaard",
+       "pos": "M",
+       "jersey": "24",
+       "place": 10
+      },
+      {
+       "name": "Jaidon Anthony",
+       "short": "Anthony",
+       "pos": "M",
+       "jersey": "19",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879197": {
    "slug": "eng.1",
@@ -22207,7 +22705,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T13:52:02.745800+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00",
+   "confirmed": {
+    "368": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Jordan Pickford",
+       "short": "Pickford",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Merlin Röhl",
+       "short": "Röhl",
+       "pos": "RB",
+       "jersey": "34",
+       "place": 2
+      },
+      {
+       "name": "Vitaliy Mykolenko",
+       "short": "Mykolenko",
+       "pos": "LB",
+       "jersey": "16",
+       "place": 3
+      },
+      {
+       "name": "Hayden Hackney",
+       "short": "Hackney",
+       "pos": "LM",
+       "jersey": "30",
+       "place": 4
+      },
+      {
+       "name": "James Tarkowski",
+       "short": "Tarkowski",
+       "pos": "CD-R",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Jarrad Branthwaite",
+       "short": "Branthwaite",
+       "pos": "CD-L",
+       "jersey": "4",
+       "place": 6
+      },
+      {
+       "name": "Tyler Dibling",
+       "short": "Dibling",
+       "pos": "AM-R",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Harrison Armstrong",
+       "short": "Armstrong",
+       "pos": "RM",
+       "jersey": "45",
+       "place": 8
+      },
+      {
+       "name": "Thierno Barry",
+       "short": "Barry",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "Kiernan Dewsbury-Hall",
+       "short": "Dewsbury-Hall",
+       "pos": "AM",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Jack Grealish",
+       "short": "Grealish",
+       "pos": "AM-L",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    },
+    "366": {
+     "formation": "5-4-1",
+     "starters": [
+      {
+       "name": "Robin Roefs",
+       "short": "Roefs",
+       "pos": "G",
+       "jersey": "22",
+       "place": 1
+      },
+      {
+       "name": "Trai Hume",
+       "short": "Hume",
+       "pos": "RB",
+       "jersey": "32",
+       "place": 2
+      },
+      {
+       "name": "Reinildo Mandava",
+       "short": "Mandava",
+       "pos": "LB",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Luke O'Nien",
+       "short": "O'Nien",
+       "pos": "CD-L",
+       "jersey": "13",
+       "place": 4
+      },
+      {
+       "name": "Kevin Danso",
+       "short": "Danso",
+       "pos": "CD",
+       "jersey": "4",
+       "place": 5
+      },
+      {
+       "name": "Nordi Mukiele",
+       "short": "Mukiele",
+       "pos": "CD-R",
+       "jersey": "20",
+       "place": 6
+      },
+      {
+       "name": "Nilson Angulo",
+       "short": "Angulo",
+       "pos": "RM",
+       "jersey": "10",
+       "place": 7
+      },
+      {
+       "name": "Noah Sadiki",
+       "short": "Sadiki",
+       "pos": "CM-R",
+       "jersey": "27",
+       "place": 8
+      },
+      {
+       "name": "Tymur Tutierov",
+       "short": "Tutierov",
+       "pos": "F",
+       "jersey": "57",
+       "place": 9
+      },
+      {
+       "name": "Jules Ahoka",
+       "short": "Ahoka",
+       "pos": "CM-L",
+       "jersey": "29",
+       "place": 10
+      },
+      {
+       "name": "Habib Diarra",
+       "short": "Diarra",
+       "pos": "LM",
+       "jersey": "19",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878735": {
    "slug": "eng.1",
@@ -22343,7 +23007,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T11:56:41.289226+00:00"
+   "pre_at": "2026-12-26T14:08:15.632030+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -24454,5 +25118,5 @@
    "pre_at": "2026-12-26T11:56:41.289226+00:00"
   }
  },
- "updated": "2026-12-26T13:52:02.745800+00:00"
+ "updated": "2026-12-26T14:08:15.632030+00:00"
 }
