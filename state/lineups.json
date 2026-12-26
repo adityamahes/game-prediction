@@ -21628,9 +21628,9 @@
     "city": "Hull",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.166,
-     "d": 0.203,
-     "a": 0.631,
+     "h": 0.181,
+     "d": 0.221,
+     "a": 0.598,
      "ou": 3.5
     },
     "teams": {
@@ -21684,7 +21684,173 @@
      }
     }
    },
-   "pre_at": "2026-12-26T16:18:25.021037+00:00"
+   "pre_at": "2026-12-26T16:34:46.555131+00:00",
+   "confirmed": {
+    "306": {
+     "formation": "5-3-2",
+     "starters": [
+      {
+       "name": "Konstantinos Tzolakis",
+       "short": "Tzolakis",
+       "pos": "G",
+       "jersey": "19",
+       "place": 1
+      },
+      {
+       "name": "Brooke Norton-Cuffy",
+       "short": "Norton-Cuffy",
+       "pos": "D",
+       "jersey": "18",
+       "place": 2
+      },
+      {
+       "name": "Sorba Thomas",
+       "short": "Thomas",
+       "pos": "D",
+       "jersey": "7",
+       "place": 3
+      },
+      {
+       "name": "Nobel Mendy",
+       "short": "Mendy",
+       "pos": "D",
+       "jersey": "32",
+       "place": 4
+      },
+      {
+       "name": "John Egan",
+       "short": "Egan",
+       "pos": "D",
+       "jersey": "15",
+       "place": 5
+      },
+      {
+       "name": "Semi Ajayi",
+       "short": "Ajayi",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Matt Crooks",
+       "short": "Crooks",
+       "pos": "M",
+       "jersey": "25",
+       "place": 7
+      },
+      {
+       "name": "Lucas Gourna-Douath",
+       "short": "Gourna-Douath",
+       "pos": "M",
+       "jersey": "29",
+       "place": 8
+      },
+      {
+       "name": "Ilyas Ansah",
+       "short": "Ansah",
+       "pos": "F",
+       "jersey": "28",
+       "place": 9
+      },
+      {
+       "name": "Mohamed Belloumi",
+       "short": "Belloumi",
+       "pos": "F",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Regan Slater",
+       "short": "Slater",
+       "pos": "M",
+       "jersey": "27",
+       "place": 11
+      }
+     ]
+    },
+    "364": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Alisson Becker",
+       "short": "Becker",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Jeremie Frimpong",
+       "short": "Frimpong",
+       "pos": "D",
+       "jersey": "30",
+       "place": 2
+      },
+      {
+       "name": "Milos Kerkez",
+       "short": "Kerkez",
+       "pos": "D",
+       "jersey": "6",
+       "place": 3
+      },
+      {
+       "name": "Trey Nyoni",
+       "short": "Nyoni",
+       "pos": "M",
+       "jersey": "42",
+       "place": 4
+      },
+      {
+       "name": "Joe Gomez",
+       "short": "Gomez",
+       "pos": "D",
+       "jersey": "2",
+       "place": 5
+      },
+      {
+       "name": "Jérémy Jacquet",
+       "short": "Jacquet",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Dominik Szoboszlai",
+       "short": "Szoboszlai",
+       "pos": "M",
+       "jersey": "8",
+       "place": 7
+      },
+      {
+       "name": "Alexis Mac Allister",
+       "short": "Mac Allister",
+       "pos": "M",
+       "jersey": "10",
+       "place": 8
+      },
+      {
+       "name": "Alexander Isak",
+       "short": "Isak",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Víctor Muñoz",
+       "short": "Muñoz",
+       "pos": "F",
+       "jersey": "23",
+       "place": 10
+      },
+      {
+       "name": "Rio Ngumoha",
+       "short": "Ngumoha",
+       "pos": "F",
+       "jersey": "73",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401878732": {
    "slug": "eng.1",
@@ -21752,7 +21918,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T16:18:25.021037+00:00"
+   "pre_at": "2026-12-26T16:34:46.555131+00:00"
   },
   "401878734": {
    "slug": "eng.1",
@@ -22824,7 +22990,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T16:18:25.021037+00:00"
+   "pre_at": "2026-12-26T16:34:46.555131+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -22836,9 +23002,9 @@
     "city": "Manchester",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.465,
-     "d": 0.254,
-     "a": 0.28,
+     "h": 0.456,
+     "d": 0.259,
+     "a": 0.286,
      "ou": 2.5
     },
     "teams": {
@@ -22892,7 +23058,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T11:56:41.289226+00:00"
+   "pre_at": "2026-12-26T16:34:46.555131+00:00"
   },
   "401882748": {
    "slug": "esp.1",
@@ -24935,5 +25101,5 @@
    "pre_at": "2026-12-26T11:56:41.289226+00:00"
   }
  },
- "updated": "2026-12-26T16:18:25.021037+00:00"
+ "updated": "2026-12-26T16:34:46.555131+00:00"
 }
