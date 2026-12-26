@@ -5,8 +5,8 @@ club_id,elo,league,last_game,club,in_ucl
 11,1927.0,GB1,2026-12-20,Arsenal,True
 27,1861.5,L1,2026-12-18,Bayern Munich,True
 281,1850.0,GB1,2026-12-19,Manchester City,True
+405,1834.1,GB1,2026-12-26,Aston Villa,True
 15,1826.6,L1,2026-12-19,Bayer Leverkusen,False
-405,1821.5,GB1,2026-12-21,Aston Villa,True
 16,1817.4,L1,2026-12-19,Borussia Dortmund,True
 46,1815.7,IT1,2026-12-18,Internazionale,True
 294,1807.7,PO1,2026-12-21,Benfica,False
@@ -21,12 +21,12 @@ club_id,elo,league,last_game,club,in_ucl
 989,1758.8,GB1,2026-12-19,AFC Bournemouth,False
 1148,1756.7,GB1,2026-12-19,Brentford,False
 3948,1751.6,BE1,2026-12-20,Union St.-Gilloise,False
-399,1749.6,GB1,2026-12-19,Leeds United,False
 762,1746.6,GB1,2026-12-19,Newcastle United,False
 5,1746.5,IT1,2026-12-19,AC Milan,False
 506,1746.1,IT1,2026-12-19,Juventus,False
 383,1739.5,NL1,2026-12-20,PSV Eindhoven,True
 150,1739.4,ES1,2026-12-21,Real Betis,True
+399,1737.0,GB1,2026-12-26,Leeds United,False
 279,1736.0,,2026-12-10,Ferencvaros,False
 1050,1728.3,ES1,2026-12-19,Villarreal,True
 12,1722.2,IT1,2026-12-19,AS Roma,True

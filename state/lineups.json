@@ -4094,7 +4094,7 @@
    "injured": []
   },
   "362": {
-   "last_event": 401879202,
+   "last_event": 401878737,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -4120,10 +4120,10 @@
       "place": 3
      },
      {
-      "name": "João Gomes",
-      "short": "Gomes",
+      "name": "Ross Barkley",
+      "short": "Barkley",
       "pos": "LM",
-      "jersey": "35",
+      "jersey": "6",
       "place": 4
      },
      {
@@ -4134,17 +4134,17 @@
       "place": 5
      },
      {
-      "name": "Pau Torres",
-      "short": "Torres",
+      "name": "Tyrone Mings",
+      "short": "Mings",
       "pos": "CD-L",
-      "jersey": "14",
+      "jersey": "5",
       "place": 6
      },
      {
-      "name": "Alysson",
-      "short": "Alysson",
+      "name": "John McGinn",
+      "short": "McGinn",
       "pos": "AM-R",
-      "jersey": "47",
+      "jersey": "7",
       "place": 7
      },
      {
@@ -4162,10 +4162,10 @@
       "place": 9
      },
      {
-      "name": "John McGinn",
-      "short": "McGinn",
+      "name": "Emiliano Buendía",
+      "short": "Buendía",
       "pos": "AM",
-      "jersey": "7",
+      "jersey": "10",
       "place": 10
      },
      {
@@ -4177,8 +4177,8 @@
      }
     ]
    },
-   "last_date": "2026-12-21",
-   "last_vs": "Chelsea",
+   "last_date": "2026-12-26",
+   "last_vs": "Leeds United",
    "last_score": "2-0",
    "known": [
     {
@@ -4383,6 +4383,23 @@
       "Boubacar Kamara",
       "Nicolas Jackson",
       "John McGinn",
+      "Johan Manzambi"
+     ]
+    },
+    {
+     "event": 401878737,
+     "date": "2026-12-26",
+     "players": [
+      "Zion Suzuki",
+      "Matty Cash",
+      "Ian Maatsen",
+      "Ross Barkley",
+      "Taylor Harwood-Bellis",
+      "Tyrone Mings",
+      "John McGinn",
+      "Boubacar Kamara",
+      "Nicolas Jackson",
+      "Emiliano Buendía",
       "Johan Manzambi"
      ]
     }
@@ -11620,9 +11637,9 @@
    "injured": []
   },
   "357": {
-   "last_event": 401879201,
+   "last_event": 401878737,
    "last_xi": {
-    "formation": "4-2-3-1",
+    "formation": "3-4-2-1",
     "starters": [
      {
       "name": "James Trafford",
@@ -11632,52 +11649,52 @@
       "place": 1
      },
      {
-      "name": "James Justin",
-      "short": "Justin",
-      "pos": "RB",
-      "jersey": "24",
+      "name": "Jayden Bogle",
+      "short": "Bogle",
+      "pos": "RM",
+      "jersey": "2",
       "place": 2
      },
      {
-      "name": "Gabriel Gudmundsson",
-      "short": "Gudmundsson",
-      "pos": "LB",
-      "jersey": "3",
-      "place": 3
-     },
-     {
-      "name": "Ao Tanaka",
-      "short": "Tanaka",
+      "name": "Melvin Bard",
+      "short": "Bard",
       "pos": "LM",
-      "jersey": "22",
-      "place": 4
-     },
-     {
-      "name": "Nico Elvedi",
-      "short": "Elvedi",
-      "pos": "CD-R",
-      "jersey": "30",
-      "place": 5
+      "jersey": "26",
+      "place": 3
      },
      {
       "name": "Tarik Muharemovic",
       "short": "Muharemovic",
       "pos": "CD-L",
       "jersey": "5",
+      "place": 4
+     },
+     {
+      "name": "Nico Elvedi",
+      "short": "Elvedi",
+      "pos": "CD",
+      "jersey": "30",
+      "place": 5
+     },
+     {
+      "name": "James Justin",
+      "short": "Justin",
+      "pos": "CD-R",
+      "jersey": "24",
       "place": 6
      },
      {
-      "name": "Jayden Bogle",
-      "short": "Bogle",
-      "pos": "AM-R",
-      "jersey": "2",
+      "name": "Ilia Gruev",
+      "short": "Gruev",
+      "pos": "CM-R",
+      "jersey": "44",
       "place": 7
      },
      {
-      "name": "Ethan Ampadu",
-      "short": "Ampadu",
-      "pos": "RM",
-      "jersey": "4",
+      "name": "Ao Tanaka",
+      "short": "Tanaka",
+      "pos": "CM-L",
+      "jersey": "22",
       "place": 8
      },
      {
@@ -11690,22 +11707,22 @@
      {
       "name": "Sean Longstaff",
       "short": "Longstaff",
-      "pos": "AM",
+      "pos": "CF-R",
       "jersey": "8",
       "place": 10
      },
      {
       "name": "Harry Wilson",
       "short": "Wilson",
-      "pos": "AM-L",
+      "pos": "CF-L",
       "jersey": "10",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "Fulham",
-   "last_score": "3-0",
+   "last_date": "2026-12-26",
+   "last_vs": "Aston Villa",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Ethan Ampadu",
@@ -11907,6 +11924,23 @@
       "Tarik Muharemovic",
       "Jayden Bogle",
       "Ethan Ampadu",
+      "Dominic Calvert-Lewin",
+      "Sean Longstaff",
+      "Harry Wilson"
+     ]
+    },
+    {
+     "event": 401878737,
+     "date": "2026-12-26",
+     "players": [
+      "James Trafford",
+      "Jayden Bogle",
+      "Melvin Bard",
+      "Tarik Muharemovic",
+      "Nico Elvedi",
+      "James Justin",
+      "Ilia Gruev",
+      "Ao Tanaka",
       "Dominic Calvert-Lewin",
       "Sean Longstaff",
       "Harry Wilson"
@@ -21567,240 +21601,6 @@
    },
    "pre_at": "2026-12-26T11:56:41.289226+00:00"
   },
-  "401878737": {
-   "slug": "eng.1",
-   "home": "362",
-   "away": "357",
-   "kickoff": "2026-12-26T12:30:00+00:00",
-   "pre": {
-    "venue": "Villa Park",
-    "city": "Birmingham",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.456,
-     "d": 0.274,
-     "a": 0.27,
-     "ou": 2.5
-    },
-    "teams": {
-     "362": {
-      "form": "WWDDW",
-      "record": "6-7-3",
-      "standing": {
-       "rank": 7,
-       "pts": 25,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Nicolas Jackson",
-       "n": 9
-      },
-      "assists": {
-       "name": "Johan Manzambi",
-       "n": 7
-      },
-      "stats": {
-       "Goal Difference": "6",
-       "Total Goals": "29",
-       "Assists": "20",
-       "Goals Against": "23"
-      }
-     },
-     "357": {
-      "form": "WDWLW",
-      "record": "7-6-3",
-      "standing": {
-       "rank": 5,
-       "pts": 27,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Dominic Calvert-Lewin",
-       "n": 9
-      },
-      "assists": {
-       "name": "Tarik Muharemovic",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "10",
-       "Total Goals": "22",
-       "Assists": "15",
-       "Goals Against": "12"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-26T11:56:41.289226+00:00",
-   "confirmed": {
-    "362": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Zion Suzuki",
-       "short": "Suzuki",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Matty Cash",
-       "short": "Cash",
-       "pos": "D",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Ian Maatsen",
-       "short": "Maatsen",
-       "pos": "D",
-       "jersey": "22",
-       "place": 3
-      },
-      {
-       "name": "Ross Barkley",
-       "short": "Barkley",
-       "pos": "M",
-       "jersey": "6",
-       "place": 4
-      },
-      {
-       "name": "Taylor Harwood-Bellis",
-       "short": "Harwood-Bellis",
-       "pos": "D",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Tyrone Mings",
-       "short": "Mings",
-       "pos": "D",
-       "jersey": "5",
-       "place": 6
-      },
-      {
-       "name": "John McGinn",
-       "short": "McGinn",
-       "pos": "M",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Boubacar Kamara",
-       "short": "Kamara",
-       "pos": "M",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Nicolas Jackson",
-       "short": "Jackson",
-       "pos": "F",
-       "jersey": "11",
-       "place": 9
-      },
-      {
-       "name": "Emiliano Buendía",
-       "short": "Buendía",
-       "pos": "M",
-       "jersey": "10",
-       "place": 10
-      },
-      {
-       "name": "Johan Manzambi",
-       "short": "Manzambi",
-       "pos": "M",
-       "jersey": "44",
-       "place": 11
-      }
-     ]
-    },
-    "357": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "James Trafford",
-       "short": "Trafford",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Jayden Bogle",
-       "short": "Bogle",
-       "pos": "M",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Melvin Bard",
-       "short": "Bard",
-       "pos": "M",
-       "jersey": "26",
-       "place": 3
-      },
-      {
-       "name": "Tarik Muharemovic",
-       "short": "Muharemovic",
-       "pos": "D",
-       "jersey": "5",
-       "place": 4
-      },
-      {
-       "name": "Nico Elvedi",
-       "short": "Elvedi",
-       "pos": "D",
-       "jersey": "30",
-       "place": 5
-      },
-      {
-       "name": "James Justin",
-       "short": "Justin",
-       "pos": "D",
-       "jersey": "24",
-       "place": 6
-      },
-      {
-       "name": "Ilia Gruev",
-       "short": "Gruev",
-       "pos": "M",
-       "jersey": "44",
-       "place": 7
-      },
-      {
-       "name": "Ao Tanaka",
-       "short": "Tanaka",
-       "pos": "M",
-       "jersey": "22",
-       "place": 8
-      },
-      {
-       "name": "Dominic Calvert-Lewin",
-       "short": "Calvert-Lewin",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Sean Longstaff",
-       "short": "Longstaff",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Harry Wilson",
-       "short": "Wilson",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401878733": {
    "slug": "eng.1",
    "home": "306",
@@ -21867,7 +21667,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:08:15.632030+00:00"
+   "pre_at": "2026-12-26T14:24:28.844698+00:00"
   },
   "401878732": {
    "slug": "eng.1",
@@ -21935,7 +21735,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:08:15.632030+00:00"
+   "pre_at": "2026-12-26T14:24:28.844698+00:00"
   },
   "401878734": {
    "slug": "eng.1",
@@ -23007,7 +22807,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:08:15.632030+00:00"
+   "pre_at": "2026-12-26T14:24:28.844698+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -25118,5 +24918,5 @@
    "pre_at": "2026-12-26T11:56:41.289226+00:00"
   }
  },
- "updated": "2026-12-26T14:08:15.632030+00:00"
+ "updated": "2026-12-26T14:24:28.844698+00:00"
 }
