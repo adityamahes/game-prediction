@@ -3223,9 +3223,9 @@
    "injured": []
   },
   "570": {
-   "last_event": 401878908,
+   "last_event": 401878906,
    "last_xi": {
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Yann Sommer",
@@ -3249,10 +3249,10 @@
       "place": 3
      },
      {
-      "name": "Hans Vanaken",
-      "short": "Vanaken",
-      "pos": "LM",
-      "jersey": "20",
+      "name": "Freddie Potts",
+      "short": "Potts",
+      "pos": "CM",
+      "jersey": "8",
       "place": 4
      },
      {
@@ -3270,17 +3270,17 @@
       "place": 6
      },
      {
-      "name": "Carlos Forbs",
-      "short": "Forbs",
-      "pos": "AM-R",
-      "jersey": "9",
+      "name": "Cheveyo Tsawa",
+      "short": "Tsawa",
+      "pos": "RM",
+      "jersey": "16",
       "place": 7
      },
      {
-      "name": "Jorne Spileers",
-      "short": "Spileers",
-      "pos": "RM",
-      "jersey": "58",
+      "name": "Hans Vanaken",
+      "short": "Vanaken",
+      "pos": "LM",
+      "jersey": "20",
       "place": 8
      },
      {
@@ -3291,23 +3291,23 @@
       "place": 9
      },
      {
-      "name": "Cheveyo Tsawa",
-      "short": "Tsawa",
-      "pos": "AM",
-      "jersey": "16",
+      "name": "Carlos Forbs",
+      "short": "Forbs",
+      "pos": "RF",
+      "jersey": "9",
       "place": 10
      },
      {
-      "name": "Felix Lemarechal",
-      "short": "Lemarechal",
-      "pos": "AM-L",
-      "jersey": "80",
+      "name": "Jan Virgili",
+      "short": "Virgili",
+      "pos": "LF",
+      "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Union St.-Gilloise",
+   "last_date": "2026-12-26",
+   "last_vs": "Royal Charleroi SC",
    "last_score": "2-2",
    "known": [
     {
@@ -3513,6 +3513,23 @@
       "Nicolo Tresoldi",
       "Cheveyo Tsawa",
       "Felix Lemarechal"
+     ]
+    },
+    {
+     "event": 401878906,
+     "date": "2026-12-26",
+     "players": [
+      "Yann Sommer",
+      "Kyriani Sabbe",
+      "Joaquin Seys",
+      "Freddie Potts",
+      "Lee Han-Beom",
+      "Brandon Mechele",
+      "Cheveyo Tsawa",
+      "Hans Vanaken",
+      "Nicolo Tresoldi",
+      "Carlos Forbs",
+      "Jan Virgili"
      ]
     }
    ],
@@ -21667,7 +21684,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:24:28.844698+00:00"
+   "pre_at": "2026-12-26T14:41:01.547465+00:00"
   },
   "401878732": {
    "slug": "eng.1",
@@ -21735,7 +21752,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:24:28.844698+00:00"
+   "pre_at": "2026-12-26T14:41:01.547465+00:00"
   },
   "401878734": {
    "slug": "eng.1",
@@ -22807,7 +22824,7 @@
      }
     }
    },
-   "pre_at": "2026-12-26T14:24:28.844698+00:00"
+   "pre_at": "2026-12-26T14:41:01.547465+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -24918,5 +24935,5 @@
    "pre_at": "2026-12-26T11:56:41.289226+00:00"
   }
  },
- "updated": "2026-12-26T14:24:28.844698+00:00"
+ "updated": "2026-12-26T14:41:01.547465+00:00"
 }

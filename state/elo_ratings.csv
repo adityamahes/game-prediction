@@ -35,10 +35,10 @@ club_id,elo,league,last_game,club,in_ucl
 703,1714.0,GB1,2026-12-20,Nottingham Forest,False
 141,1710.9,TR1,2026-12-19,Galatasaray,True
 265,1708.5,GR1,2026-12-20,Panathinaikos,False
-2282,1699.6,BE1,2026-12-20,Club Brugge,True
 533,1699.0,L1,2026-12-20,TSG Hoffenheim,False
 239,1696.4,NO1,2026-12-13,Viking FK,True
 23826,1692.5,L1,2026-12-19,RB Leipzig,True
+2282,1690.1,BE1,2026-12-26,Club Brugge,True
 2778,1690.0,DK1,2026-12-17,FC Nordsjælland,False
 865,1689.4,DK1,2026-12-17,FC Midtjylland,False
 631,1686.5,GB1,2026-12-21,Chelsea,False
