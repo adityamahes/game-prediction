@@ -21888,7 +21888,7 @@
      }
     }
    },
-   "pre_at": "2026-12-27T15:19:49.701178+00:00"
+   "pre_at": "2026-12-27T15:36:13.376451+00:00"
   },
   "401878736": {
    "slug": "eng.1",
@@ -22134,9 +22134,9 @@
     "city": "Manchester",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.464,
-     "d": 0.261,
-     "a": 0.276,
+     "h": 0.475,
+     "d": 0.257,
+     "a": 0.268,
      "ou": 2.5
     },
     "teams": {
@@ -22190,7 +22190,173 @@
      }
     }
    },
-   "pre_at": "2026-12-27T15:19:49.701178+00:00"
+   "pre_at": "2026-12-27T15:36:13.376451+00:00",
+   "confirmed": {
+    "360": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Senne Lammens",
+       "short": "Lammens",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Noussair Mazraoui",
+       "short": "Mazraoui",
+       "pos": "D",
+       "jersey": "3",
+       "place": 2
+      },
+      {
+       "name": "Patrick Dorgu",
+       "short": "Dorgu",
+       "pos": "D",
+       "jersey": "13",
+       "place": 3
+      },
+      {
+       "name": "Youri Tielemans",
+       "short": "Tielemans",
+       "pos": "M",
+       "jersey": "18",
+       "place": 4
+      },
+      {
+       "name": "Harry Maguire",
+       "short": "Maguire",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Luke Shaw",
+       "short": "Shaw",
+       "pos": "D",
+       "jersey": "23",
+       "place": 6
+      },
+      {
+       "name": "Bryan Mbeumo",
+       "short": "Mbeumo",
+       "pos": "M",
+       "jersey": "19",
+       "place": 7
+      },
+      {
+       "name": "Kobbie Mainoo",
+       "short": "Mainoo",
+       "pos": "M",
+       "jersey": "37",
+       "place": 8
+      },
+      {
+       "name": "Marcus Rashford",
+       "short": "Rashford",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Bruno Fernandes",
+       "short": "Fernandes",
+       "pos": "M",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Mason Mount",
+       "short": "Mount",
+       "pos": "M",
+       "jersey": "7",
+       "place": 11
+      }
+     ]
+    },
+    "393": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Matz Sels",
+       "short": "Sels",
+       "pos": "G",
+       "jersey": "26",
+       "place": 1
+      },
+      {
+       "name": "Daniel Muñoz",
+       "short": "Muñoz",
+       "pos": "M",
+       "jersey": "27",
+       "place": 2
+      },
+      {
+       "name": "Luca Netz",
+       "short": "Netz",
+       "pos": "M",
+       "jersey": "25",
+       "place": 3
+      },
+      {
+       "name": "Ousmane Diomande",
+       "short": "Diomande",
+       "pos": "D",
+       "jersey": "2",
+       "place": 4
+      },
+      {
+       "name": "Murillo",
+       "short": "Murillo",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Jair Cunha",
+       "short": "Cunha",
+       "pos": "D",
+       "jersey": "23",
+       "place": 6
+      },
+      {
+       "name": "Ibrahim Sangaré",
+       "short": "Sangaré",
+       "pos": "M",
+       "jersey": "6",
+       "place": 7
+      },
+      {
+       "name": "Xaver Schlager",
+       "short": "Schlager",
+       "pos": "M",
+       "jersey": "21",
+       "place": 8
+      },
+      {
+       "name": "Liam Delap",
+       "short": "Delap",
+       "pos": "F",
+       "jersey": "19",
+       "place": 9
+      },
+      {
+       "name": "Dan Ndoye",
+       "short": "Ndoye",
+       "pos": "M",
+       "jersey": "14",
+       "place": 10
+      },
+      {
+       "name": "Morgan Gibbs-White",
+       "short": "Gibbs-White",
+       "pos": "M",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882748": {
    "slug": "esp.1",
@@ -24301,5 +24467,5 @@
    "pre_at": "2026-12-27T12:02:40.482877+00:00"
   }
  },
- "updated": "2026-12-27T15:19:49.701178+00:00"
+ "updated": "2026-12-27T15:36:13.376451+00:00"
 }
