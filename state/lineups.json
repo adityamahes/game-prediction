@@ -11130,7 +11130,7 @@
    "injured": []
   },
   "388": {
-   "last_event": 401878740,
+   "last_event": 401878736,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -11191,31 +11191,31 @@
       "place": 8
      },
      {
-      "name": "Brandon Thomas-Asante",
-      "short": "Thomas-Asante",
+      "name": "Sidiki Cherif",
+      "short": "Cherif",
       "pos": "F",
-      "jersey": "23",
+      "jersey": "49",
       "place": 9
      },
      {
-      "name": "Caleb Yirenkyi",
-      "short": "Yirenkyi",
+      "name": "Tatsuhiro Sakamoto",
+      "short": "Sakamoto",
       "pos": "CF-R",
-      "jersey": "8",
+      "jersey": "7",
       "place": 10
      },
      {
-      "name": "Jack Rudoni",
-      "short": "Rudoni",
+      "name": "Yann Gboho",
+      "short": "Gboho",
       "pos": "CF-L",
-      "jersey": "5",
+      "jersey": "34",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "AFC Bournemouth",
-   "last_score": "1-1",
+   "last_date": "2026-12-27",
+   "last_vs": "Chelsea",
+   "last_score": "1-3",
    "known": [
     {
      "name": "Yann Gboho",
@@ -11420,6 +11420,23 @@
       "Brandon Thomas-Asante",
       "Caleb Yirenkyi",
       "Jack Rudoni"
+     ]
+    },
+    {
+     "event": 401878736,
+     "date": "2026-12-27",
+     "players": [
+      "Carl Rushworth",
+      "Milan van Ewijk",
+      "Stephen Mfuni",
+      "Ethan Pinnock",
+      "Bobby Thomas",
+      "Aurèle Amenda",
+      "Victor Torp",
+      "Gustavo Hamer",
+      "Sidiki Cherif",
+      "Tatsuhiro Sakamoto",
+      "Yann Gboho"
      ]
     }
    ],
@@ -14835,7 +14852,7 @@
    "injured": []
   },
   "363": {
-   "last_event": 401879202,
+   "last_event": 401878736,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -14861,10 +14878,10 @@
       "place": 3
      },
      {
-      "name": "Romeo Lavia",
-      "short": "Lavia",
+      "name": "Moisés Caicedo",
+      "short": "Caicedo",
       "pos": "LM",
-      "jersey": "45",
+      "jersey": "25",
       "place": 4
      },
      {
@@ -14875,31 +14892,31 @@
       "place": 5
      },
      {
-      "name": "Levi Colwill",
-      "short": "Colwill",
+      "name": "Maxence Lacroix",
+      "short": "Lacroix",
       "pos": "CD-L",
-      "jersey": "6",
+      "jersey": "5",
       "place": 6
      },
      {
-      "name": "Estêvão",
-      "short": "Estêvão",
+      "name": "Cole Palmer",
+      "short": "Palmer",
       "pos": "AM-R",
-      "jersey": "41",
+      "jersey": "10",
       "place": 7
      },
      {
-      "name": "Moisés Caicedo",
-      "short": "Caicedo",
+      "name": "Jordan Henderson",
+      "short": "Henderson",
       "pos": "RM",
-      "jersey": "25",
+      "jersey": "14",
       "place": 8
      },
      {
-      "name": "Danny Welbeck",
-      "short": "Welbeck",
+      "name": "João Pedro",
+      "short": "João Pedro",
       "pos": "F",
-      "jersey": "18",
+      "jersey": "9",
       "place": 9
      },
      {
@@ -14918,9 +14935,9 @@
      }
     ]
    },
-   "last_date": "2026-12-21",
-   "last_vs": "Aston Villa",
-   "last_score": "0-2",
+   "last_date": "2026-12-27",
+   "last_vs": "Coventry City",
+   "last_score": "3-1",
    "known": [
     {
      "name": "Moisés Caicedo",
@@ -15123,6 +15140,23 @@
       "Estêvão",
       "Moisés Caicedo",
       "Danny Welbeck",
+      "Morgan Rogers",
+      "Pedro Neto"
+     ]
+    },
+    {
+     "event": 401878736,
+     "date": "2026-12-27",
+     "players": [
+      "Emiliano Martínez",
+      "Malo Gusto",
+      "Pep Chavarría",
+      "Moisés Caicedo",
+      "Josh Acheampong",
+      "Maxence Lacroix",
+      "Cole Palmer",
+      "Jordan Henderson",
+      "João Pedro",
       "Morgan Rogers",
       "Pedro Neto"
      ]
@@ -21832,9 +21866,9 @@
     "city": "London",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.119,
-     "d": 0.195,
-     "a": 0.686,
+     "h": 0.113,
+     "d": 0.192,
+     "a": 0.696,
      "ou": 2.5
     },
     "teams": {
@@ -21888,241 +21922,7 @@
      }
     }
    },
-   "pre_at": "2026-12-27T15:52:38.930641+00:00"
-  },
-  "401878736": {
-   "slug": "eng.1",
-   "home": "388",
-   "away": "363",
-   "kickoff": "2026-12-27T14:00:00+00:00",
-   "pre": {
-    "venue": "Coventry Building Society Arena",
-    "city": "Coventry",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.183,
-     "d": 0.234,
-     "a": 0.583,
-     "ou": 2.5
-    },
-    "teams": {
-     "388": {
-      "form": "DLLWL",
-      "record": "5-1-10",
-      "standing": {
-       "rank": 16,
-       "pts": 16,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Jack Rudoni",
-       "n": 4
-      },
-      "assists": {
-       "name": "Jack Rudoni",
-       "n": 3
-      },
-      "stats": {
-       "Goal Difference": "-17",
-       "Total Goals": "17",
-       "Assists": "9",
-       "Goals Against": "34"
-      }
-     },
-     "363": {
-      "form": "LDWWL",
-      "record": "7-2-7",
-      "standing": {
-       "rank": 10,
-       "pts": 23,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Morgan Rogers",
-       "n": 6
-      },
-      "assists": {
-       "name": "Pedro Neto",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "1",
-       "Total Goals": "30",
-       "Assists": "22",
-       "Goals Against": "29"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-27T13:09:00.666159+00:00",
-   "confirmed": {
-    "388": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Carl Rushworth",
-       "short": "Rushworth",
-       "pos": "G",
-       "jersey": "19",
-       "place": 1
-      },
-      {
-       "name": "Milan van Ewijk",
-       "short": "van Ewijk",
-       "pos": "M",
-       "jersey": "27",
-       "place": 2
-      },
-      {
-       "name": "Stephen Mfuni",
-       "short": "Mfuni",
-       "pos": "M",
-       "jersey": "12",
-       "place": 3
-      },
-      {
-       "name": "Ethan Pinnock",
-       "short": "Pinnock",
-       "pos": "D",
-       "jersey": "2",
-       "place": 4
-      },
-      {
-       "name": "Bobby Thomas",
-       "short": "Thomas",
-       "pos": "D",
-       "jersey": "4",
-       "place": 5
-      },
-      {
-       "name": "Aurèle Amenda",
-       "short": "Amenda",
-       "pos": "D",
-       "jersey": "24",
-       "place": 6
-      },
-      {
-       "name": "Victor Torp",
-       "short": "Torp",
-       "pos": "M",
-       "jersey": "29",
-       "place": 7
-      },
-      {
-       "name": "Gustavo Hamer",
-       "short": "Hamer",
-       "pos": "M",
-       "jersey": "38",
-       "place": 8
-      },
-      {
-       "name": "Sidiki Cherif",
-       "short": "Cherif",
-       "pos": "F",
-       "jersey": "49",
-       "place": 9
-      },
-      {
-       "name": "Yann Gboho",
-       "short": "Gboho",
-       "pos": "M",
-       "jersey": "34",
-       "place": 10
-      },
-      {
-       "name": "Tatsuhiro Sakamoto",
-       "short": "Sakamoto",
-       "pos": "M",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    },
-    "363": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Emiliano Martínez",
-       "short": "Martínez",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Malo Gusto",
-       "short": "Gusto",
-       "pos": "D",
-       "jersey": "27",
-       "place": 2
-      },
-      {
-       "name": "Pep Chavarría",
-       "short": "Chavarría",
-       "pos": "D",
-       "jersey": "29",
-       "place": 3
-      },
-      {
-       "name": "Moisés Caicedo",
-       "short": "Caicedo",
-       "pos": "M",
-       "jersey": "25",
-       "place": 4
-      },
-      {
-       "name": "Josh Acheampong",
-       "short": "Acheampong",
-       "pos": "D",
-       "jersey": "34",
-       "place": 5
-      },
-      {
-       "name": "Maxence Lacroix",
-       "short": "Lacroix",
-       "pos": "D",
-       "jersey": "5",
-       "place": 6
-      },
-      {
-       "name": "Cole Palmer",
-       "short": "Palmer",
-       "pos": "M",
-       "jersey": "10",
-       "place": 7
-      },
-      {
-       "name": "Jordan Henderson",
-       "short": "Henderson",
-       "pos": "M",
-       "jersey": "14",
-       "place": 8
-      },
-      {
-       "name": "João Pedro",
-       "short": "João Pedro",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Morgan Rogers",
-       "short": "Rogers",
-       "pos": "M",
-       "jersey": "17",
-       "place": 10
-      },
-      {
-       "name": "Pedro Neto",
-       "short": "Neto",
-       "pos": "M",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    }
-   }
+   "pre_at": "2026-12-27T16:08:42.931555+00:00"
   },
   "401879195": {
    "slug": "eng.1",
@@ -24467,5 +24267,5 @@
    "pre_at": "2026-12-27T12:02:40.482877+00:00"
   }
  },
- "updated": "2026-12-27T15:52:38.930641+00:00"
+ "updated": "2026-12-27T16:08:42.931555+00:00"
 }
