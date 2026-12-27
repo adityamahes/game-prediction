@@ -1,10 +1,10 @@
 {
  "model": "ensemble",
- "trained_on": 18689,
+ "trained_on": 18690,
  "season": 2026,
  "predicted": 58,
  "scored_now": 0,
  "remaining": 208,
  "sims": 5000,
- "updated": "2026-12-27T18:18:36.328715"
+ "updated": "2026-12-27T18:35:35.014094"
 }

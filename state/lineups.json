@@ -5819,7 +5819,7 @@
    "injured": []
   },
   "360": {
-   "last_event": 401879204,
+   "last_event": 401879195,
    "last_xi": {
     "formation": "4-2-3-1",
     "starters": [
@@ -5838,17 +5838,17 @@
       "place": 2
      },
      {
-      "name": "Diogo Dalot",
-      "short": "Dalot",
+      "name": "Patrick Dorgu",
+      "short": "Dorgu",
       "pos": "LB",
-      "jersey": "2",
+      "jersey": "13",
       "place": 3
      },
      {
-      "name": "Andrey Santos",
-      "short": "Santos",
+      "name": "Kobbie Mainoo",
+      "short": "Mainoo",
       "pos": "LM",
-      "jersey": "17",
+      "jersey": "37",
       "place": 4
      },
      {
@@ -5873,10 +5873,10 @@
       "place": 7
      },
      {
-      "name": "Kobbie Mainoo",
-      "short": "Mainoo",
+      "name": "Youri Tielemans",
+      "short": "Tielemans",
       "pos": "RM",
-      "jersey": "37",
+      "jersey": "18",
       "place": 8
      },
      {
@@ -5902,9 +5902,9 @@
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Arsenal",
-   "last_score": "2-3",
+   "last_date": "2026-12-27",
+   "last_vs": "Nottingham Forest",
+   "last_score": "2-0",
    "known": [
     {
      "name": "Matheus Cunha",
@@ -6106,6 +6106,23 @@
       "Luke Shaw",
       "Bryan Mbeumo",
       "Kobbie Mainoo",
+      "Marcus Rashford",
+      "Bruno Fernandes",
+      "Mason Mount"
+     ]
+    },
+    {
+     "event": 401879195,
+     "date": "2026-12-27",
+     "players": [
+      "Senne Lammens",
+      "Noussair Mazraoui",
+      "Patrick Dorgu",
+      "Kobbie Mainoo",
+      "Harry Maguire",
+      "Luke Shaw",
+      "Bryan Mbeumo",
+      "Youri Tielemans",
       "Marcus Rashford",
       "Bruno Fernandes",
       "Mason Mount"
@@ -13008,7 +13025,7 @@
    "injured": []
   },
   "393": {
-   "last_event": 401879198,
+   "last_event": 401879195,
    "last_xi": {
     "formation": "3-4-2-1",
     "starters": [
@@ -13034,17 +13051,17 @@
       "place": 3
      },
      {
-      "name": "Ousmane Diomande",
-      "short": "Diomande",
+      "name": "Murillo",
+      "short": "Murillo",
       "pos": "CD-L",
-      "jersey": "2",
+      "jersey": "5",
       "place": 4
      },
      {
-      "name": "Nikola Milenkovic",
-      "short": "Milenkovic",
+      "name": "Ousmane Diomande",
+      "short": "Diomande",
       "pos": "CD",
-      "jersey": "31",
+      "jersey": "2",
       "place": 5
      },
      {
@@ -13055,17 +13072,17 @@
       "place": 6
      },
      {
-      "name": "Xaver Schlager",
-      "short": "Schlager",
+      "name": "Ibrahim Sangaré",
+      "short": "Sangaré",
       "pos": "CM-R",
-      "jersey": "21",
+      "jersey": "6",
       "place": 7
      },
      {
-      "name": "Ibrahim Sangaré",
-      "short": "Sangaré",
+      "name": "Xaver Schlager",
+      "short": "Schlager",
       "pos": "CM-L",
-      "jersey": "6",
+      "jersey": "21",
       "place": 8
      },
      {
@@ -13091,9 +13108,9 @@
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Everton",
-   "last_score": "2-1",
+   "last_date": "2026-12-27",
+   "last_vs": "Manchester United",
+   "last_score": "0-2",
    "known": [
     {
      "name": "Morgan Gibbs-White",
@@ -13295,6 +13312,23 @@
       "Jair Cunha",
       "Xaver Schlager",
       "Ibrahim Sangaré",
+      "Liam Delap",
+      "Dan Ndoye",
+      "Morgan Gibbs-White"
+     ]
+    },
+    {
+     "event": 401879195,
+     "date": "2026-12-27",
+     "players": [
+      "Matz Sels",
+      "Daniel Muñoz",
+      "Luca Netz",
+      "Murillo",
+      "Ousmane Diomande",
+      "Jair Cunha",
+      "Ibrahim Sangaré",
+      "Xaver Schlager",
       "Liam Delap",
       "Dan Ndoye",
       "Morgan Gibbs-White"
@@ -22090,240 +22124,6 @@
     }
    }
   },
-  "401879195": {
-   "slug": "eng.1",
-   "home": "360",
-   "away": "393",
-   "kickoff": "2026-12-27T16:30:00+00:00",
-   "pre": {
-    "venue": "Old Trafford",
-    "city": "Manchester",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.475,
-     "d": 0.257,
-     "a": 0.268,
-     "ou": 2.5
-    },
-    "teams": {
-     "360": {
-      "form": "LLDWL",
-      "record": "2-5-9",
-      "standing": {
-       "rank": 20,
-       "pts": 11,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Bruno Fernandes",
-       "n": 7
-      },
-      "assists": {
-       "name": "Bruno Fernandes",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "-14",
-       "Total Goals": "21",
-       "Assists": "16",
-       "Goals Against": "35"
-      }
-     },
-     "393": {
-      "form": "DDDDW",
-      "record": "4-6-6",
-      "standing": {
-       "rank": 13,
-       "pts": 18,
-       "of": 20,
-       "group": "English Premier League Standings"
-      },
-      "goals": {
-       "name": "Liam Delap",
-       "n": 5
-      },
-      "assists": {
-       "name": "Morgan Gibbs-White",
-       "n": 4
-      },
-      "stats": {
-       "Goal Difference": "-4",
-       "Total Goals": "17",
-       "Assists": "12",
-       "Goals Against": "21"
-      }
-     }
-    }
-   },
-   "pre_at": "2026-12-27T15:36:13.376451+00:00",
-   "confirmed": {
-    "360": {
-     "formation": "4-2-3-1",
-     "starters": [
-      {
-       "name": "Senne Lammens",
-       "short": "Lammens",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Noussair Mazraoui",
-       "short": "Mazraoui",
-       "pos": "D",
-       "jersey": "3",
-       "place": 2
-      },
-      {
-       "name": "Patrick Dorgu",
-       "short": "Dorgu",
-       "pos": "D",
-       "jersey": "13",
-       "place": 3
-      },
-      {
-       "name": "Youri Tielemans",
-       "short": "Tielemans",
-       "pos": "M",
-       "jersey": "18",
-       "place": 4
-      },
-      {
-       "name": "Harry Maguire",
-       "short": "Maguire",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Luke Shaw",
-       "short": "Shaw",
-       "pos": "D",
-       "jersey": "23",
-       "place": 6
-      },
-      {
-       "name": "Bryan Mbeumo",
-       "short": "Mbeumo",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Kobbie Mainoo",
-       "short": "Mainoo",
-       "pos": "M",
-       "jersey": "37",
-       "place": 8
-      },
-      {
-       "name": "Marcus Rashford",
-       "short": "Rashford",
-       "pos": "F",
-       "jersey": "9",
-       "place": 9
-      },
-      {
-       "name": "Bruno Fernandes",
-       "short": "Fernandes",
-       "pos": "M",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Mason Mount",
-       "short": "Mount",
-       "pos": "M",
-       "jersey": "7",
-       "place": 11
-      }
-     ]
-    },
-    "393": {
-     "formation": "3-4-2-1",
-     "starters": [
-      {
-       "name": "Matz Sels",
-       "short": "Sels",
-       "pos": "G",
-       "jersey": "26",
-       "place": 1
-      },
-      {
-       "name": "Daniel Muñoz",
-       "short": "Muñoz",
-       "pos": "M",
-       "jersey": "27",
-       "place": 2
-      },
-      {
-       "name": "Luca Netz",
-       "short": "Netz",
-       "pos": "M",
-       "jersey": "25",
-       "place": 3
-      },
-      {
-       "name": "Ousmane Diomande",
-       "short": "Diomande",
-       "pos": "D",
-       "jersey": "2",
-       "place": 4
-      },
-      {
-       "name": "Murillo",
-       "short": "Murillo",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Jair Cunha",
-       "short": "Cunha",
-       "pos": "D",
-       "jersey": "23",
-       "place": 6
-      },
-      {
-       "name": "Ibrahim Sangaré",
-       "short": "Sangaré",
-       "pos": "M",
-       "jersey": "6",
-       "place": 7
-      },
-      {
-       "name": "Xaver Schlager",
-       "short": "Schlager",
-       "pos": "M",
-       "jersey": "21",
-       "place": 8
-      },
-      {
-       "name": "Liam Delap",
-       "short": "Delap",
-       "pos": "F",
-       "jersey": "19",
-       "place": 9
-      },
-      {
-       "name": "Dan Ndoye",
-       "short": "Ndoye",
-       "pos": "M",
-       "jersey": "14",
-       "place": 10
-      },
-      {
-       "name": "Morgan Gibbs-White",
-       "short": "Gibbs-White",
-       "pos": "M",
-       "jersey": "10",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882748": {
    "slug": "esp.1",
    "home": "89",
@@ -24433,5 +24233,5 @@
    "pre_at": "2026-12-27T18:18:36.328715+00:00"
   }
  },
- "updated": "2026-12-27T18:18:36.328715+00:00"
+ "updated": "2026-12-27T18:35:35.014094+00:00"
 }
