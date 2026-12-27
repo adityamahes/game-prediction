@@ -21866,9 +21866,9 @@
     "city": "London",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.12,
-     "d": 0.196,
-     "a": 0.685,
+     "h": 0.127,
+     "d": 0.207,
+     "a": 0.665,
      "ou": 2.5
     },
     "teams": {
@@ -21922,7 +21922,173 @@
      }
     }
    },
-   "pre_at": "2026-12-27T17:46:19.745733+00:00"
+   "pre_at": "2026-12-27T18:02:19.690280+00:00",
+   "confirmed": {
+    "384": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Dean Henderson",
+       "short": "Henderson",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Anan Khalaili",
+       "short": "Khalaili",
+       "pos": "M",
+       "jersey": "25",
+       "place": 2
+      },
+      {
+       "name": "Tyrick Mitchell",
+       "short": "Mitchell",
+       "pos": "M",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Jaydee Canvot",
+       "short": "Canvot",
+       "pos": "D",
+       "jersey": "6",
+       "place": 4
+      },
+      {
+       "name": "Axel Disasi",
+       "short": "Disasi",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Chris Richards",
+       "short": "Richards",
+       "pos": "D",
+       "jersey": "26",
+       "place": 6
+      },
+      {
+       "name": "Adam Wharton",
+       "short": "Wharton",
+       "pos": "M",
+       "jersey": "20",
+       "place": 7
+      },
+      {
+       "name": "Daichi Kamada",
+       "short": "Kamada",
+       "pos": "M",
+       "jersey": "18",
+       "place": 8
+      },
+      {
+       "name": "Eddie Nketiah",
+       "short": "Nketiah",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Darío Osorio",
+       "short": "Osorio",
+       "pos": "M",
+       "jersey": "24",
+       "place": 10
+      },
+      {
+       "name": "Yéremy Pino",
+       "short": "Pino",
+       "pos": "M",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    },
+    "359": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "David Raya",
+       "short": "Raya",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Ben White",
+       "short": "White",
+       "pos": "D",
+       "jersey": "4",
+       "place": 2
+      },
+      {
+       "name": "Riccardo Calafiori",
+       "short": "Calafiori",
+       "pos": "D",
+       "jersey": "33",
+       "place": 3
+      },
+      {
+       "name": "Mikel Merino",
+       "short": "Merino",
+       "pos": "M",
+       "jersey": "23",
+       "place": 4
+      },
+      {
+       "name": "William Saliba",
+       "short": "Saliba",
+       "pos": "D",
+       "jersey": "2",
+       "place": 5
+      },
+      {
+       "name": "Gabriel Magalhães",
+       "short": "Magalhães",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Max Dowman",
+       "short": "Dowman",
+       "pos": "M",
+       "jersey": "56",
+       "place": 7
+      },
+      {
+       "name": "Declan Rice",
+       "short": "Rice",
+       "pos": "M",
+       "jersey": "41",
+       "place": 8
+      },
+      {
+       "name": "Kai Havertz",
+       "short": "Havertz",
+       "pos": "F",
+       "jersey": "29",
+       "place": 9
+      },
+      {
+       "name": "Martin Ødegaard",
+       "short": "Ødegaard",
+       "pos": "M",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Christos Tzolis",
+       "short": "Tzolis",
+       "pos": "M",
+       "jersey": "17",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879195": {
    "slug": "eng.1",
@@ -24267,5 +24433,5 @@
    "pre_at": "2026-12-27T12:02:40.482877+00:00"
   }
  },
- "updated": "2026-12-27T17:46:19.745733+00:00"
+ "updated": "2026-12-27T18:02:19.690280+00:00"
 }
