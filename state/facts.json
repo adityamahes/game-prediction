@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T14:13:46.083772",
+"updated": "2026-12-27T14:30:41.281834",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -1854,7 +1854,7 @@
 "comp": "Serie A"
 },
 "elo": 1650,
-"elo_rank": 56,
+"elo_rank": 55,
 "elo_of": 740
 },
 "36@2027-01-20": {
@@ -3256,7 +3256,7 @@
 "comp": "Premier League"
 },
 "elo": 1646,
-"elo_rank": 57,
+"elo_rank": 56,
 "elo_of": 740
 },
 "27@2027-01-20": {
@@ -4190,7 +4190,7 @@
 "comp": "Serie A"
 },
 "elo": 1650,
-"elo_rank": 56,
+"elo_rank": 55,
 "elo_of": 740
 },
 "239@2027-01-27": {
@@ -6478,7 +6478,7 @@
 "comp": "Premier League"
 },
 "elo": 1646,
-"elo_rank": 57,
+"elo_rank": 56,
 "elo_of": 740
 },
 "281@2027-01-27": {
@@ -6948,7 +6948,7 @@
 "comp": "Premier League"
 },
 "elo": 1646,
-"elo_rank": 57,
+"elo_rank": 56,
 "elo_of": 740
 },
 "703@2026-12-27": {
@@ -8264,7 +8264,7 @@
 "comp": "Premier League"
 },
 "elo": 1646,
-"elo_rank": 57,
+"elo_rank": 56,
 "elo_of": 740
 },
 "289@2026-12-30": {

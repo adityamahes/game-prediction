@@ -52,7 +52,6 @@ club_id,elo,league,last_game,club,in_ucl
 621,1669.1,ES1,2026-12-21,Athletic Club,False
 2441,1667.0,GR1,2026-12-23,AEK Athens,True
 800,1656.5,IT1,2026-12-20,Atalanta,False
-58,1652.0,BE1,2026-12-20,Anderlecht,False
 1025,1651.6,IT1,2026-12-20,Bologna,False
 6195,1650.2,IT1,2026-12-20,Napoli,True
 985,1645.9,GB1,2026-12-20,Manchester United,True
