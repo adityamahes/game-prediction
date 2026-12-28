@@ -9,3 +9,4 @@ la-liga,2026-12-18T03:20:52+00:00,ensemble,,"8 seasons, half-life 3"
 la-liga,2026-12-18T12:11:03+00:00,ensemble,,8 seasons
 la-liga,2026-12-18T13:24:18+00:00,ensemble,"{""half_life"": null, ""lookback"": 10, ""model"": ""ensemble"", ""params"": {""booster"": {""max_depth"": 2}, ""logistic"": {""C"": 0.2}, ""poisson"": {""alpha"": 0.3}}, ""scope"": ""top5""}","top-5 leagues pooled, 10 seasons, alpha 0.3, max_depth 2, C 0.2"
 nba,2026-12-19T17:25:13+00:00,ensemble,"{""half_life"": null, ""lookback"": 7, ""model"": ""ensemble"", ""params"": null, ""scope"": null}",7 seasons
+la-liga,2026-12-28T11:37:55.755588+00:00,ensemble,"{""half_life"": 3.0, ""lookback"": 8, ""model"": ""ensemble"", ""params"": null, ""scope"": null}","8 seasons, half-life 3"

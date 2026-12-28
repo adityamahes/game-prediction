@@ -1,7 +1,7 @@
 {
  "model": "ensemble",
- "lookback": 10,
- "half_life": null,
+ "lookback": 8,
+ "half_life": 3.0,
  "features": [
   "home_elo",
   "away_elo",
@@ -48,11 +48,11 @@
   "away_regulars_missing"
  ],
  "calibration": {
-  "temperature": 0.9495,
-  "draw_shift": 0.0805,
-  "log_loss_before": 0.97972,
-  "log_loss_after": 0.97921,
-  "n": 2280
+  "temperature": 0.8812,
+  "draw_shift": 0.0363,
+  "log_loss_before": 0.97121,
+  "log_loss_after": 0.96988,
+  "n": 1140
  },
  "test_seasons": [
   2023,
@@ -61,103 +61,179 @@
  ],
  "backtest_metrics": {
   "n": 1140.0,
-  "accuracy": 0.5271929824561403,
-  "log_loss": 0.9674707022788004,
-  "rps": 0.19309319782373158,
-  "brier": 0.5749661678468556
+  "accuracy": 0.5245614035087719,
+  "log_loss": 0.9712109853085368,
+  "rps": 0.19428275043969442
  },
  "backtest": [
   {
    "model": "ensemble",
-   "lookback": 10,
-   "half_life": null,
-   "log_loss": 0.99197,
-   "accuracy": null
+   "lookback": 8,
+   "half_life": 3.0,
+   "n": 1140,
+   "accuracy": 0.5246,
+   "log_loss": 0.9712,
+   "rps": 0.1943,
+   "brier": 0.5778
   },
   {
    "model": "ensemble",
-   "lookback": 10,
+   "lookback": 8,
    "half_life": null,
-   "log_loss": 0.99199,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5289,
+   "log_loss": 0.9718,
+   "rps": 0.1942,
+   "brier": 0.578
   },
   {
    "model": "ensemble",
-   "lookback": 10,
+   "lookback": 5,
    "half_life": null,
-   "log_loss": 0.992,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5228,
+   "log_loss": 0.9731,
+   "rps": 0.1951,
+   "brier": 0.5787
   },
   {
-   "model": "ensemble",
-   "lookback": 10,
+   "model": "boosted_trees",
+   "lookback": 8,
    "half_life": null,
-   "log_loss": 0.992,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5237,
+   "log_loss": 0.9733,
+   "rps": 0.1942,
+   "brier": 0.579
   },
   {
-   "model": "ensemble",
-   "lookback": 10,
+   "model": "elo_only",
+   "lookback": 8,
    "half_life": null,
-   "log_loss": 0.99203,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5395,
+   "log_loss": 0.974,
+   "rps": 0.1948,
+   "brier": 0.5791
   },
   {
-   "model": "boosted_dixon_coles",
-   "lookback": 10,
-   "half_life": null,
-   "log_loss": 0.99229,
-   "accuracy": null
+   "model": "dixon_coles",
+   "lookback": 8,
+   "half_life": 3.0,
+   "n": 1140,
+   "accuracy": 0.536,
+   "log_loss": 0.9745,
+   "rps": 0.1951,
+   "brier": 0.5791
   },
   {
-   "model": "boosted_goals",
-   "lookback": 10,
+   "model": "dixon_coles",
+   "lookback": 8,
    "half_life": null,
-   "log_loss": 0.99231,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5307,
+   "log_loss": 0.9747,
+   "rps": 0.1951,
+   "brier": 0.5792
   },
   {
-   "model": "boosted_dixon_coles",
-   "lookback": 10,
+   "model": "dixon_coles",
+   "lookback": 5,
    "half_life": null,
-   "log_loss": 0.99241,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5342,
+   "log_loss": 0.9749,
+   "rps": 0.1953,
+   "brier": 0.5793
   },
   {
-   "model": "boosted_dixon_coles",
-   "lookback": 10,
-   "half_life": null,
-   "log_loss": 0.99246,
-   "accuracy": null
+   "model": "poisson_goals",
+   "lookback": 8,
+   "half_life": 3.0,
+   "n": 1140,
+   "accuracy": 0.536,
+   "log_loss": 0.9749,
+   "rps": 0.1953,
+   "brier": 0.5795
   },
   {
-   "model": "boosted_goals",
-   "lookback": 10,
+   "model": "poisson_goals",
+   "lookback": 8,
    "half_life": null,
-   "log_loss": 0.99246,
-   "accuracy": null
+   "n": 1140,
+   "accuracy": 0.5307,
+   "log_loss": 0.9753,
+   "rps": 0.1954,
+   "brier": 0.5798
+  },
+  {
+   "model": "poisson_goals",
+   "lookback": 5,
+   "half_life": null,
+   "n": 1140,
+   "accuracy": 0.5342,
+   "log_loss": 0.9756,
+   "rps": 0.1956,
+   "brier": 0.5799
+  },
+  {
+   "model": "boosted_trees",
+   "lookback": 8,
+   "half_life": 3.0,
+   "n": 1140,
+   "accuracy": 0.5167,
+   "log_loss": 0.9768,
+   "rps": 0.1953,
+   "brier": 0.582
+  },
+  {
+   "model": "logistic",
+   "lookback": 8,
+   "half_life": 3.0,
+   "n": 1140,
+   "accuracy": 0.5219,
+   "log_loss": 0.979,
+   "rps": 0.1962,
+   "brier": 0.5831
+  },
+  {
+   "model": "logistic",
+   "lookback": 8,
+   "half_life": null,
+   "n": 1140,
+   "accuracy": 0.5228,
+   "log_loss": 0.9805,
+   "rps": 0.1962,
+   "brier": 0.5841
+  },
+  {
+   "model": "logistic",
+   "lookback": 5,
+   "half_life": null,
+   "n": 1140,
+   "accuracy": 0.5298,
+   "log_loss": 0.9814,
+   "rps": 0.1969,
+   "brier": 0.584
+  },
+  {
+   "model": "boosted_trees",
+   "lookback": 5,
+   "half_life": null,
+   "n": 1140,
+   "accuracy": 0.5105,
+   "log_loss": 0.9819,
+   "rps": 0.1971,
+   "brier": 0.5845
   }
  ],
- "tuned_at": "2026-12-21T10:30+00:00",
+ "tuned_at": "2026-12-28T11:20+00:00",
  "ablation": {
-  "league": -0.00115,
-  "team_sheet": 0.00141,
-  "h2h": -0.00143,
-  "lineup": -1e-05,
-  "form": 0.0002,
-  "all new inputs": -0.00194
- },
- "scope": "top5",
- "params": {
-  "poisson": {
-   "alpha": 0.3
-  },
-  "booster": {
-   "max_depth": 2
-  },
-  "logistic": {
-   "C": 0.2
-  }
- },
- "improved_at": "2026-12-21T10:42+00:00"
+  "league": -0.001,
+  "team_sheet": 0.00117,
+  "h2h": -0.00144,
+  "lineup": 3e-05,
+  "form": -0.00011,
+  "all new inputs": -0.00196
+ }
 }

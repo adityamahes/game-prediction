@@ -103,7 +103,7 @@
    "params": null
   },
   "adopted": false,
-  "minutes": 3.6,
+  "minutes": 4.9,
   "top": [
    {
     "log_loss": 0.90591,
@@ -293,7 +293,7 @@
    "params": null
   },
   "adopted": true,
-  "minutes": 3.7,
+  "minutes": 4.9,
   "top": [
    {
     "log_loss": 0.98045,
@@ -336,24 +336,6 @@
     }
    },
    {
-    "log_loss": 0.98226,
-    "model": "ensemble",
-    "scope": "top5",
-    "lookback": 10,
-    "half_life": null,
-    "params": {
-     "poisson": {
-      "alpha": 0.3
-     },
-     "booster": {
-      "max_depth": 2
-     },
-     "logistic": {
-      "C": 0.05
-     }
-    }
-   },
-   {
     "log_loss": 0.9823,
     "model": "dixon_coles",
     "scope": "top5",
@@ -372,7 +354,25 @@
     }
    },
    {
-    "log_loss": 0.98243,
+    "log_loss": 0.98242,
+    "model": "ensemble",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
+    }
+   },
+   {
+    "log_loss": 0.98259,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
@@ -390,7 +390,7 @@
     }
    },
    {
-    "log_loss": 0.98258,
+    "log_loss": 0.98274,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
@@ -408,8 +408,8 @@
     }
    },
    {
-    "log_loss": 0.98275,
-    "model": "ensemble",
+    "log_loss": 0.98276,
+    "model": "poisson_goals",
     "scope": "top5",
     "lookback": 10,
     "half_life": null,
@@ -477,35 +477,30 @@
    ],
    "half_life": null,
    "params": {
-    "poisson": {
-     "alpha": 0.3
-    },
-    "booster": {
-     "max_depth": 2
-    },
-    "logistic": {
-     "C": 0.2
-    }
+    "max_depth": 3,
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "min_child_weight": 20
    },
    "stack": null,
-   "model": "ensemble",
+   "model": "boosted_dixon_coles",
    "scope": "top5",
    "lookback": 10
   },
-  "val_log_loss": 0.99197,
+  "val_log_loss": 0.99212,
   "test_new": {
    "n": 1140,
-   "accuracy": 0.52719,
-   "log_loss": 0.96747,
-   "rps": 0.19309,
-   "brier": 0.57497
+   "accuracy": 0.53158,
+   "log_loss": 0.97198,
+   "rps": 0.19444,
+   "brier": 0.57767
   },
   "test_current": {
    "n": 1140,
-   "accuracy": 0.52544,
-   "log_loss": 0.97126,
-   "rps": 0.19431,
-   "brier": 0.57781
+   "accuracy": 0.52456,
+   "log_loss": 0.97121,
+   "rps": 0.19428,
+   "brier": 0.5778
   },
   "current": {
    "model": "ensemble",
@@ -514,11 +509,63 @@
    "half_life": 3.0,
    "params": null
   },
-  "adopted": true,
-  "minutes": 4.7,
+  "adopted": false,
+  "minutes": 6.1,
   "top": [
    {
-    "log_loss": 0.99197,
+    "log_loss": 0.99212,
+    "model": "boosted_dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 200,
+     "learning_rate": 0.03,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.99214,
+    "model": "boosted_dixon_coles",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.99217,
+    "model": "boosted_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 200,
+     "learning_rate": 0.03,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.9922,
+    "model": "boosted_goals",
+    "scope": "top5",
+    "lookback": 10,
+    "half_life": null,
+    "params": {
+     "max_depth": 3,
+     "n_estimators": 500,
+     "learning_rate": 0.015,
+     "min_child_weight": 20
+    }
+   },
+   {
+    "log_loss": 0.99225,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
@@ -536,25 +583,7 @@
     }
    },
    {
-    "log_loss": 0.99199,
-    "model": "ensemble",
-    "scope": "top5",
-    "lookback": 10,
-    "half_life": null,
-    "params": {
-     "poisson": {
-      "alpha": 0.3
-     },
-     "booster": {
-      "max_depth": 2
-     },
-     "logistic": {
-      "C": 0.05
-     }
-    }
-   },
-   {
-    "log_loss": 0.992,
+    "log_loss": 0.99227,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
@@ -562,7 +591,7 @@
     "params": null
    },
    {
-    "log_loss": 0.992,
+    "log_loss": 0.99227,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
@@ -580,14 +609,14 @@
     }
    },
    {
-    "log_loss": 0.99203,
+    "log_loss": 0.99227,
     "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
     "half_life": null,
     "params": {
      "poisson": {
-      "alpha": 1.0
+      "alpha": 0.3
      },
      "booster": {
       "max_depth": 2
@@ -599,67 +628,38 @@
    },
    {
     "log_loss": 0.99229,
-    "model": "boosted_dixon_coles",
+    "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
     "half_life": null,
     "params": {
-     "max_depth": 3,
-     "n_estimators": 500,
-     "learning_rate": 0.015,
-     "min_child_weight": 20
+     "poisson": {
+      "alpha": 1.0
+     },
+     "booster": {
+      "max_depth": 2
+     },
+     "logistic": {
+      "C": 0.05
+     }
     }
    },
    {
-    "log_loss": 0.99231,
-    "model": "boosted_goals",
+    "log_loss": 0.99244,
+    "model": "ensemble",
     "scope": "top5",
     "lookback": 10,
     "half_life": null,
     "params": {
-     "max_depth": 3,
-     "n_estimators": 500,
-     "learning_rate": 0.015,
-     "min_child_weight": 20
-    }
-   },
-   {
-    "log_loss": 0.99241,
-    "model": "boosted_dixon_coles",
-    "scope": "top5",
-    "lookback": 10,
-    "half_life": null,
-    "params": {
-     "max_depth": 3,
-     "n_estimators": 200,
-     "learning_rate": 0.03,
-     "min_child_weight": 80
-    }
-   },
-   {
-    "log_loss": 0.99246,
-    "model": "boosted_dixon_coles",
-    "scope": "top5",
-    "lookback": 10,
-    "half_life": null,
-    "params": {
-     "max_depth": 3,
-     "n_estimators": 500,
-     "learning_rate": 0.015,
-     "min_child_weight": 80
-    }
-   },
-   {
-    "log_loss": 0.99246,
-    "model": "boosted_goals",
-    "scope": "top5",
-    "lookback": 10,
-    "half_life": null,
-    "params": {
-     "max_depth": 3,
-     "n_estimators": 500,
-     "learning_rate": 0.015,
-     "min_child_weight": 80
+     "poisson": {
+      "alpha": 0.3
+     },
+     "booster": {
+      "max_depth": 3
+     },
+     "logistic": {
+      "C": 0.2
+     }
     }
    }
   ]

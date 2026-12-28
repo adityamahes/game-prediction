@@ -2732,7 +2732,7 @@
     }
    ],
    "squad_size": 36,
-   "roster_at": "2026-12-27T20:29:38.607079+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 997800000.0,
    "squad_valued": 29,
    "xis": [
@@ -4229,7 +4229,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-27T20:29:38.607079+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 540700000.0,
    "squad_valued": 26,
    "xis": [
@@ -10952,7 +10952,7 @@
     }
    ],
    "squad_size": 32,
-   "roster_at": "2026-12-27T19:40:53.141982+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 574200000.0,
    "squad_valued": 28,
    "xis": [
@@ -12204,7 +12204,7 @@
     }
    ],
    "squad_size": 30,
-   "roster_at": "2026-12-27T19:40:53.141982+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 397200000.0,
    "squad_valued": 26,
    "xis": [
@@ -12517,7 +12517,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-27T19:40:53.141982+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 539000000.0,
    "squad_valued": 26,
    "xis": [
@@ -12830,7 +12830,7 @@
     }
    ],
    "squad_size": 31,
-   "roster_at": "2026-12-27T19:40:53.141982+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 580350000.0,
    "squad_valued": 25,
    "xis": [
@@ -13769,7 +13769,7 @@
     }
    ],
    "squad_size": 35,
-   "roster_at": "2026-12-27T19:40:53.141982+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 387075000.0,
    "squad_valued": 24,
    "xis": [
@@ -14708,7 +14708,7 @@
     }
    ],
    "squad_size": 29,
-   "roster_at": "2026-12-27T20:29:38.607079+00:00",
+   "roster_at": "2026-12-28T11:18:12.786463+00:00",
    "squad_value": 277000000.0,
    "squad_valued": 26,
    "xis": [
@@ -24087,18 +24087,18 @@
       },
       "assists": {
        "name": "Bruno Fernandes",
-       "n": 4
+       "n": 5
       },
       "stats": {
-       "Goal Difference": "-14",
-       "Total Goals": "21",
-       "Assists": "16",
+       "Goal Difference": "-12",
+       "Total Goals": "23",
+       "Assists": "17",
        "Goals Against": "35"
       }
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879185": {
    "slug": "eng.1",
@@ -24127,7 +24127,7 @@
       },
       "goals": {
        "name": "Kai Havertz",
-       "n": 6
+       "n": 7
       },
       "assists": {
        "name": "Declan Rice",
@@ -24135,9 +24135,9 @@
       },
       "stats": {
        "Goal Difference": "14",
-       "Total Goals": "28",
-       "Assists": "20",
-       "Goals Against": "14"
+       "Total Goals": "29",
+       "Assists": "21",
+       "Goals Against": "15"
       }
      },
      "373": {
@@ -24166,7 +24166,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879184": {
    "slug": "eng.1",
@@ -24223,18 +24223,18 @@
       },
       "assists": {
        "name": "Daichi Kamada",
-       "n": 3
+       "n": 4
       },
       "stats": {
        "Goal Difference": "-16",
-       "Total Goals": "22",
-       "Assists": "16",
-       "Goals Against": "38"
+       "Total Goals": "23",
+       "Assists": "17",
+       "Goals Against": "39"
       }
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879181": {
    "slug": "eng.1",
@@ -24290,19 +24290,19 @@
        "n": 4
       },
       "assists": {
-       "name": "Jack Rudoni",
+       "name": "Brandon Thomas-Asante",
        "n": 3
       },
       "stats": {
-       "Goal Difference": "-17",
-       "Total Goals": "17",
-       "Assists": "9",
-       "Goals Against": "34"
+       "Goal Difference": "-19",
+       "Total Goals": "18",
+       "Assists": "10",
+       "Goals Against": "37"
       }
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879179": {
    "slug": "eng.1",
@@ -24338,10 +24338,10 @@
        "n": 4
       },
       "stats": {
-       "Goal Difference": "-4",
+       "Goal Difference": "-6",
        "Total Goals": "17",
        "Assists": "12",
-       "Goals Against": "21"
+       "Goals Against": "23"
       }
      },
      "370": {
@@ -24370,7 +24370,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879178": {
    "slug": "eng.1",
@@ -24438,7 +24438,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401878729": {
    "slug": "eng.1",
@@ -24506,7 +24506,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879183": {
    "slug": "eng.1",
@@ -24534,18 +24534,18 @@
        "group": "English Premier League Standings"
       },
       "goals": {
-       "name": "Morgan Rogers",
-       "n": 6
+       "name": "João Pedro",
+       "n": 8
       },
       "assists": {
        "name": "Pedro Neto",
        "n": 5
       },
       "stats": {
-       "Goal Difference": "1",
-       "Total Goals": "30",
-       "Assists": "22",
-       "Goals Against": "29"
+       "Goal Difference": "3",
+       "Total Goals": "33",
+       "Assists": "25",
+       "Goals Against": "30"
       }
      },
      "361": {
@@ -24574,7 +24574,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -24642,8 +24642,8 @@
      }
     }
    },
-   "pre_at": "2026-12-28T03:04:03.127558+00:00"
+   "pre_at": "2026-12-28T11:18:12.786463+00:00"
   }
  },
- "updated": "2026-12-28T06:32:45.218355+00:00"
+ "updated": "2026-12-28T11:18:12.786463+00:00"
 }

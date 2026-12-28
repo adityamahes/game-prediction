@@ -62,9 +62,9 @@
  "backtest_metrics": {
   "n": 1140.0,
   "accuracy": 0.5307017543859649,
-  "log_loss": 0.9768869866365696,
-  "rps": 0.19925602873455311,
-  "brier": 0.5819167990650337
+  "log_loss": 0.9768869866346471,
+  "rps": 0.19925602873253365,
+  "brier": 0.5819167990529148
  },
  "backtest": [
   {
@@ -96,13 +96,6 @@
    "accuracy": null
   },
   {
-   "model": "ensemble",
-   "lookback": 10,
-   "half_life": null,
-   "log_loss": 0.98226,
-   "accuracy": null
-  },
-  {
    "model": "dixon_coles",
    "lookback": 10,
    "half_life": null,
@@ -120,25 +113,32 @@
    "model": "ensemble",
    "lookback": 10,
    "half_life": null,
-   "log_loss": 0.98243,
+   "log_loss": 0.98242,
    "accuracy": null
   },
   {
    "model": "ensemble",
    "lookback": 10,
    "half_life": null,
-   "log_loss": 0.98258,
+   "log_loss": 0.98259,
    "accuracy": null
   },
   {
    "model": "ensemble",
    "lookback": 10,
    "half_life": null,
-   "log_loss": 0.98275,
+   "log_loss": 0.98274,
+   "accuracy": null
+  },
+  {
+   "model": "poisson_goals",
+   "lookback": 10,
+   "half_life": null,
+   "log_loss": 0.98276,
    "accuracy": null
   }
  ],
- "tuned_at": "2026-12-21T10:29+00:00",
+ "tuned_at": "2026-12-28T11:20+00:00",
  "ablation": {
   "league": -0.0011,
   "team_sheet": 0.00048,
@@ -151,5 +151,5 @@
  "params": {
   "alpha": 0.1
  },
- "improved_at": "2026-12-21T10:38+00:00"
+ "improved_at": "2026-12-28T11:31+00:00"
 }
