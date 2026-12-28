@@ -4737,7 +4737,7 @@
    "injured": []
   },
   "437": {
-   "last_event": 401885362,
+   "last_event": 401885352,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -4820,9 +4820,9 @@
      }
     ]
    },
-   "last_date": "2026-12-21",
-   "last_vs": "FC Famalicao",
-   "last_score": "4-3",
+   "last_date": "2026-12-28",
+   "last_vs": "C.D. Nacional",
+   "last_score": "3-1",
    "known": [
     {
      "name": "Victor Froholdt",
@@ -5015,6 +5015,23 @@
     {
      "event": 401885362,
      "date": "2026-12-21",
+     "players": [
+      "Diogo Costa",
+      "Alberto Costa",
+      "Zaidu Sanusi",
+      "Pablo Rosario",
+      "Jan Bednarek",
+      "Jakub Kiwior",
+      "Victor Froholdt",
+      "Gabri Veiga",
+      "Samu Aghehowa",
+      "Pepê",
+      "Borja Sainz"
+     ]
+    },
+    {
+     "event": 401885352,
+     "date": "2026-12-28",
      "players": [
       "Diogo Costa",
       "Alberto Costa",
@@ -22670,7 +22687,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T22:29:26.358829+00:00"
+   "pre_at": "2026-12-28T22:45:34.000766+00:00"
   },
   "401879186": {
    "slug": "eng.1",
@@ -22738,7 +22755,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T22:29:26.358829+00:00"
+   "pre_at": "2026-12-28T22:45:34.000766+00:00"
   },
   "401879192": {
    "slug": "eng.1",
@@ -22806,7 +22823,7 @@
      }
     }
    },
-   "pre_at": "2026-12-28T22:29:26.358829+00:00"
+   "pre_at": "2026-12-28T22:45:34.000766+00:00"
   },
   "401879193": {
    "slug": "eng.1",
@@ -24645,5 +24662,5 @@
    "pre_at": "2026-12-28T21:28:36.065933+00:00"
   }
  },
- "updated": "2026-12-28T22:29:26.358829+00:00"
+ "updated": "2026-12-28T22:45:34.000766+00:00"
 }
