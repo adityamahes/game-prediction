@@ -1,6 +1,6 @@
 # Champions League predictions
 
-_Updated 2026-12-29 21:13 UTC. Results through 29 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
+_Updated 2026-12-29 21:29 UTC. Results through 29 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
@@ -47,26 +47,26 @@ _Updated 2026-12-29 21:13 UTC. Results through 29 Dec 2026. Model: poisson_goals
 
 | Club | Pts (P) | Top 8 | Play-off | Out | Quarter-final | Final | **Win** |
 |---|---|---|---|---|---|---|---|
-| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 45% | **28%** |
-| Barcelona | 15 (6) | 100% | 0% | 0% | 85% | 43% | **23%** |
-| Paris Saint-Germain | 14 (6) | 98% | 2% | 0% | 84% | 38% | **21%** |
-| Arsenal | 11 (6) | 80% | 20% | 0% | 70% | 20% | **10%** |
-| Manchester City | 10 (6) | 53% | 47% | 0% | 53% | 9% | **3%** |
-| Aston Villa | 10 (6) | 41% | 59% | 0% | 43% | 7% | **2%** |
-| Bayern Munich | 8 (6) | 9% | 86% | 5% | 34% | 6% | **2%** |
-| Borussia Dortmund | 13 (6) | 84% | 16% | 0% | 54% | 7% | **2%** |
-| Como | 13 (6) | 37% | 63% | 0% | 40% | 4% | **2%** |
-| Liverpool | 12 (6) | 76% | 24% | 0% | 48% | 4% | **1%** |
-| Internazionale | 9 (6) | 34% | 66% | 1% | 35% | 4% | **1%** |
-| FC Porto | 9 (6) | 29% | 70% | 2% | 32% | 3% | **1%** |
-| Atlético Madrid | 8 (6) | 3% | 89% | 8% | 22% | 3% | **1%** |
-| Sporting CP | 11 (6) | 8% | 92% | 0% | 18% | 2% | **0%** |
-| Real Betis | 13 (6) | 27% | 73% | 0% | 21% | 1% | **0%** |
-| Villarreal | 9 (6) | 6% | 80% | 14% | 12% | 1% | **0%** |
-| AS Roma | 6 (6) | 0% | 65% | 35% | 7% | 0% | **0%** |
+| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 44% | **28%** |
+| Barcelona | 15 (6) | 100% | 0% | 0% | 85% | 44% | **24%** |
+| Paris Saint-Germain | 14 (6) | 97% | 3% | 0% | 84% | 37% | **20%** |
+| Arsenal | 11 (6) | 80% | 20% | 0% | 71% | 21% | **11%** |
+| Manchester City | 10 (6) | 54% | 46% | 0% | 53% | 9% | **3%** |
+| Bayern Munich | 8 (6) | 10% | 86% | 5% | 34% | 6% | **3%** |
+| Borussia Dortmund | 13 (6) | 83% | 17% | 0% | 53% | 7% | **2%** |
+| Aston Villa | 10 (6) | 41% | 59% | 0% | 44% | 6% | **2%** |
+| Internazionale | 9 (6) | 32% | 67% | 1% | 35% | 5% | **2%** |
+| Liverpool | 12 (6) | 76% | 24% | 0% | 46% | 4% | **1%** |
+| Como | 13 (6) | 37% | 63% | 0% | 40% | 4% | **1%** |
+| FC Porto | 9 (6) | 27% | 71% | 2% | 30% | 3% | **1%** |
+| Atlético Madrid | 8 (6) | 4% | 89% | 8% | 22% | 2% | **1%** |
+| Sporting CP | 11 (6) | 7% | 93% | 0% | 18% | 2% | **0%** |
+| Real Betis | 13 (6) | 28% | 72% | 0% | 22% | 1% | **0%** |
+| Villarreal | 9 (6) | 7% | 80% | 14% | 11% | 1% | **0%** |
+| AS Roma | 6 (6) | 0% | 66% | 34% | 7% | 0% | **0%** |
 | Club Brugge | 9 (6) | 8% | 82% | 10% | 10% | 0% | **0%** |
-| Galatasaray | 10 (6) | 6% | 91% | 3% | 11% | 0% | **0%** |
-| Fenerbahce | 9 (6) | 2% | 70% | 28% | 5% | 0% | **0%** |
+| Fenerbahce | 9 (6) | 2% | 69% | 29% | 6% | 0% | **0%** |
+| PSV Eindhoven | 5 (6) | 0% | 38% | 62% | 5% | 0% | **0%** |
 
 _Knockout bracket is approximate (seeded path, no draw randomness)._
 
