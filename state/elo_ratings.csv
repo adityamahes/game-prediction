@@ -3,8 +3,8 @@ club_id,elo,league,last_game,club,in_ucl
 583,1991.7,FR1,2026-12-12,Paris Saint-Germain,True
 418,1989.3,ES1,2026-12-20,Real Madrid,True
 11,1918.6,GB1,2026-12-27,Arsenal,True
-281,1862.8,GB1,2026-12-26,Manchester City,True
 27,1861.5,L1,2026-12-18,Bayern Munich,True
+281,1856.1,GB1,2026-12-29,Manchester City,True
 405,1834.1,GB1,2026-12-26,Aston Villa,True
 15,1826.6,L1,2026-12-19,Bayer Leverkusen,False
 16,1817.4,L1,2026-12-19,Borussia Dortmund,True
