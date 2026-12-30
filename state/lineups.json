@@ -23818,9 +23818,9 @@
     "city": "Birmingham",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.383,
-     "d": 0.255,
-     "a": 0.361,
+     "h": 0.367,
+     "d": 0.258,
+     "a": 0.375,
      "ou": 3.5
     },
     "teams": {
@@ -23874,7 +23874,173 @@
      }
     }
    },
-   "pre_at": "2026-12-30T18:58:50.742657+00:00"
+   "pre_at": "2026-12-30T19:15:10.252360+00:00",
+   "confirmed": {
+    "362": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Zion Suzuki",
+       "short": "Suzuki",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Matty Cash",
+       "short": "Cash",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Ian Maatsen",
+       "short": "Maatsen",
+       "pos": "D",
+       "jersey": "22",
+       "place": 3
+      },
+      {
+       "name": "Taylor Harwood-Bellis",
+       "short": "Harwood-Bellis",
+       "pos": "M",
+       "jersey": "4",
+       "place": 4
+      },
+      {
+       "name": "Tyrone Mings",
+       "short": "Mings",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Pau Torres",
+       "short": "Torres",
+       "pos": "D",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Ibrahim Mbaye",
+       "short": "Mbaye",
+       "pos": "M",
+       "jersey": "19",
+       "place": 7
+      },
+      {
+       "name": "Boubacar Kamara",
+       "short": "Kamara",
+       "pos": "M",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Nicolas Jackson",
+       "short": "Jackson",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "John McGinn",
+       "short": "McGinn",
+       "pos": "M",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Johan Manzambi",
+       "short": "Manzambi",
+       "pos": "M",
+       "jersey": "44",
+       "place": 11
+      }
+     ]
+    },
+    "364": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Alisson Becker",
+       "short": "Becker",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Jeremie Frimpong",
+       "short": "Frimpong",
+       "pos": "D",
+       "jersey": "30",
+       "place": 2
+      },
+      {
+       "name": "Kostas Tsimikas",
+       "short": "Tsimikas",
+       "pos": "D",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Alexis Mac Allister",
+       "short": "Mac Allister",
+       "pos": "M",
+       "jersey": "10",
+       "place": 4
+      },
+      {
+       "name": "Ronald Araujo",
+       "short": "Araujo",
+       "pos": "D",
+       "jersey": "33",
+       "place": 5
+      },
+      {
+       "name": "Jérémy Jacquet",
+       "short": "Jacquet",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Dominik Szoboszlai",
+       "short": "Szoboszlai",
+       "pos": "M",
+       "jersey": "8",
+       "place": 7
+      },
+      {
+       "name": "Trey Nyoni",
+       "short": "Nyoni",
+       "pos": "M",
+       "jersey": "42",
+       "place": 8
+      },
+      {
+       "name": "Alexander Isak",
+       "short": "Isak",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Florian Wirtz",
+       "short": "Wirtz",
+       "pos": "M",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Bradley Barcola",
+       "short": "Barcola",
+       "pos": "M",
+       "jersey": "29",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879189": {
    "slug": "eng.1",
@@ -23886,9 +24052,9 @@
     "city": "Ipswich",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.191,
-     "d": 0.242,
-     "a": 0.566,
+     "h": 0.196,
+     "d": 0.243,
+     "a": 0.561,
      "ou": 2.5
     },
     "teams": {
@@ -23942,7 +24108,7 @@
      }
     }
    },
-   "pre_at": "2026-12-30T18:58:50.742657+00:00"
+   "pre_at": "2026-12-30T19:15:10.252360+00:00"
   },
   "401882742": {
    "slug": "esp.1",
@@ -25305,5 +25471,5 @@
    "pre_at": "2026-12-30T18:25:51.663723+00:00"
   }
  },
- "updated": "2026-12-30T18:58:50.742657+00:00"
+ "updated": "2026-12-30T19:15:10.252360+00:00"
 }
