@@ -24052,9 +24052,9 @@
     "city": "Ipswich",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.196,
-     "d": 0.243,
-     "a": 0.561,
+     "h": 0.191,
+     "d": 0.242,
+     "a": 0.566,
      "ou": 2.5
     },
     "teams": {
@@ -24108,7 +24108,173 @@
      }
     }
    },
-   "pre_at": "2026-12-30T19:15:10.252360+00:00"
+   "pre_at": "2026-12-30T19:31:19.456511+00:00",
+   "confirmed": {
+    "373": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Christian Walton",
+       "short": "Walton",
+       "pos": "G",
+       "jersey": "28",
+       "place": 1
+      },
+      {
+       "name": "Abdoul Ouattara",
+       "short": "Ouattara",
+       "pos": "D",
+       "jersey": "42",
+       "place": 2
+      },
+      {
+       "name": "Leif Davis",
+       "short": "Davis",
+       "pos": "D",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Sasa Lukic",
+       "short": "Lukic",
+       "pos": "M",
+       "jersey": "23",
+       "place": 4
+      },
+      {
+       "name": "Issa Diop",
+       "short": "Diop",
+       "pos": "D",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Dara O'Shea",
+       "short": "O'Shea",
+       "pos": "D",
+       "jersey": "26",
+       "place": 6
+      },
+      {
+       "name": "Daizen Maeda",
+       "short": "Maeda",
+       "pos": "M",
+       "jersey": "38",
+       "place": 7
+      },
+      {
+       "name": "Azor Matusiwa",
+       "short": "Matusiwa",
+       "pos": "M",
+       "jersey": "5",
+       "place": 8
+      },
+      {
+       "name": "Chuba Akpom",
+       "short": "Akpom",
+       "pos": "F",
+       "jersey": "29",
+       "place": 9
+      },
+      {
+       "name": "Julio Enciso",
+       "short": "Enciso",
+       "pos": "M",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Jack Clarke",
+       "short": "Clarke",
+       "pos": "M",
+       "jersey": "47",
+       "place": 11
+      }
+     ]
+    },
+    "363": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Emiliano Martínez",
+       "short": "Martínez",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Malo Gusto",
+       "short": "Gusto",
+       "pos": "D",
+       "jersey": "27",
+       "place": 2
+      },
+      {
+       "name": "Pep Chavarría",
+       "short": "Chavarría",
+       "pos": "D",
+       "jersey": "29",
+       "place": 3
+      },
+      {
+       "name": "Moisés Caicedo",
+       "short": "Caicedo",
+       "pos": "M",
+       "jersey": "25",
+       "place": 4
+      },
+      {
+       "name": "Maxence Lacroix",
+       "short": "Lacroix",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Levi Colwill",
+       "short": "Colwill",
+       "pos": "D",
+       "jersey": "6",
+       "place": 6
+      },
+      {
+       "name": "Cole Palmer",
+       "short": "Palmer",
+       "pos": "M",
+       "jersey": "10",
+       "place": 7
+      },
+      {
+       "name": "Romeo Lavia",
+       "short": "Lavia",
+       "pos": "M",
+       "jersey": "45",
+       "place": 8
+      },
+      {
+       "name": "Chizaram Ezenwata",
+       "short": "Ezenwata",
+       "pos": "F",
+       "jersey": "62",
+       "place": 9
+      },
+      {
+       "name": "Morgan Rogers",
+       "short": "Rogers",
+       "pos": "M",
+       "jersey": "17",
+       "place": 10
+      },
+      {
+       "name": "Pedro Neto",
+       "short": "Neto",
+       "pos": "M",
+       "jersey": "7",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882742": {
    "slug": "esp.1",
@@ -25471,5 +25637,5 @@
    "pre_at": "2026-12-30T18:25:51.663723+00:00"
   }
  },
- "updated": "2026-12-30T19:15:10.252360+00:00"
+ "updated": "2026-12-30T19:31:19.456511+00:00"
 }
