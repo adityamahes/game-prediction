@@ -17,17 +17,17 @@ club_id,elo,league,last_game,club,in_ucl
 31,1793.8,GB1,2026-12-26,Liverpool,True
 60,1785.3,L1,2026-12-20,SC Freiburg,False
 398,1769.1,IT1,2026-12-18,Lazio,False
+989,1762.4,GB1,2026-12-30,AFC Bournemouth,False
 3948,1762.3,BE1,2026-12-26,Union St.-Gilloise,False
 399,1761.6,GB1,2026-12-29,Leeds United,False
 1148,1758.0,GB1,2026-12-30,Brentford,False
 336,1751.6,PO1,2026-12-29,Sporting CP,True
 5,1746.5,IT1,2026-12-19,AC Milan,False
 506,1746.1,IT1,2026-12-19,Juventus,False
-989,1744.4,GB1,2026-12-26,AFC Bournemouth,False
 383,1739.5,NL1,2026-12-20,PSV Eindhoven,True
 150,1739.4,ES1,2026-12-21,Real Betis,True
 279,1736.0,,2026-12-10,Ferencvaros,False
-762,1733.7,GB1,2026-12-26,Newcastle United,False
+762,1729.2,GB1,2026-12-30,Newcastle United,False
 1050,1728.3,ES1,2026-12-19,Villarreal,True
 12,1722.2,IT1,2026-12-19,AS Roma,True
 162,1716.4,FR1,2026-12-17,AS Monaco,False
@@ -36,8 +36,8 @@ club_id,elo,league,last_game,club,in_ucl
 265,1708.5,GR1,2026-12-20,Panathinaikos,False
 631,1699.8,GB1,2026-12-27,Chelsea,False
 533,1699.0,L1,2026-12-20,TSG Hoffenheim,False
+703,1697.9,GB1,2026-12-30,Nottingham Forest,False
 239,1696.4,NO1,2026-12-13,Viking FK,True
-703,1693.4,GB1,2026-12-27,Nottingham Forest,False
 23826,1692.5,L1,2026-12-19,RB Leipzig,True
 148,1690.7,GB1,2026-12-29,Tottenham Hotspur,False
 2282,1690.1,BE1,2026-12-26,Club Brugge,True
