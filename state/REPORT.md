@@ -1,6 +1,6 @@
 # Champions League predictions
 
-_Updated 2026-12-30 18:25 UTC. Results through 29 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
+_Updated 2026-12-30 18:42 UTC. Results through 29 Dec 2026. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
@@ -19,7 +19,7 @@ _Updated 2026-12-30 18:25 UTC. Results through 29 Dec 2026. Model: poisson_goals
 | Wed 20 Jan | Fenerbahce | Villarreal | **42%** | 20% | 39% | 1-1 | 1.6-1.5 |
 | Wed 20 Jan | Viking FK | PSV Eindhoven | 27% | 16% | **57%** | 1-2 | 1.5-2.3 |
 | Wed 20 Jan | Como | Paris Saint-Germain | 26% | 17% | **57%** | 1-2 | 1.4-2.2 |
-| Wed 20 Jan | Real Betis | Arsenal | 18% | 15% | **66%** | 1-2 | 1.1-2.4 |
+| Wed 20 Jan | Real Betis | Arsenal | 19% | 15% | **66%** | 1-2 | 1.2-2.4 |
 | Wed 20 Jan | RB Leipzig | Shakhtar Donetsk | **62%** | 16% | 22% | 2-1 | 2.3-1.3 |
 | Wed 20 Jan | Lens | Manchester City | 16% | 15% | **69%** | 1-2 | 1.1-2.5 |
 | Wed 20 Jan | Sporting CP | Barcelona | 19% | 15% | **66%** | 1-2 | 1.2-2.5 |
@@ -31,7 +31,7 @@ _Updated 2026-12-30 18:25 UTC. Results through 29 Dec 2026. Model: poisson_goals
 | Wed 27 Jan | Borussia Dortmund | AEK Athens | **78%** | 12% | 10% | 2-0 | 2.8-0.9 |
 | Wed 27 Jan | Feyenoord Rotterdam | RB Leipzig | 24% | 18% | **58%** | 1-2 | 1.2-2.0 |
 | Wed 27 Jan | Club Brugge | Bodo/Glimt | **53%** | 19% | 28% | 1-1 | 1.9-1.3 |
-| Wed 27 Jan | Arsenal | Sabah FK | **95%** | 4% | 2% | 4-0 | 4.6-0.6 |
+| Wed 27 Jan | Arsenal | Sabah FK | **94%** | 4% | 2% | 4-0 | 4.5-0.6 |
 | Wed 27 Jan | Paris Saint-Germain | Galatasaray | **74%** | 13% | 13% | 2-1 | 2.8-1.0 |
 | Wed 27 Jan | Bayern Munich | Real Betis | **74%** | 14% | 13% | 2-0 | 2.5-0.9 |
 | Wed 27 Jan | LASK Linz | FC Porto | 23% | 17% | **60%** | 1-2 | 1.2-2.2 |
@@ -40,33 +40,33 @@ _Updated 2026-12-30 18:25 UTC. Results through 29 Dec 2026. Model: poisson_goals
 | Wed 27 Jan | Atlético Madrid | Fenerbahce | **69%** | 15% | 17% | 2-1 | 2.5-1.1 |
 | Wed 27 Jan | Slavia Prague | Aston Villa | 15% | 15% | **70%** | 0-2 | 1.0-2.4 |
 | Wed 27 Jan | PSV Eindhoven | VfB Stuttgart | **59%** | 17% | 24% | 2-1 | 2.2-1.3 |
-| Wed 27 Jan | Villarreal | Manchester United | **50%** | 19% | 31% | 1-1 | 1.9-1.4 |
+| Wed 27 Jan | Villarreal | Manchester United | **51%** | 19% | 30% | 1-1 | 1.9-1.4 |
 | Wed 27 Jan | Manchester City | Sporting CP | **63%** | 17% | 21% | 2-1 | 2.2-1.1 |
 
 ## Season outlook (simulated 5,000 times)
 
 | Club | Pts (P) | Top 8 | Play-off | Out | Quarter-final | Final | **Win** |
 |---|---|---|---|---|---|---|---|
-| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 45% | **28%** |
-| Barcelona | 15 (6) | 100% | 0% | 0% | 86% | 45% | **25%** |
-| Paris Saint-Germain | 14 (6) | 98% | 2% | 0% | 83% | 37% | **20%** |
-| Arsenal | 11 (6) | 80% | 20% | 0% | 70% | 20% | **10%** |
+| Real Madrid | 18 (6) | 100% | 0% | 0% | 83% | 44% | **28%** |
+| Barcelona | 15 (6) | 100% | 0% | 0% | 85% | 44% | **24%** |
+| Paris Saint-Germain | 14 (6) | 97% | 3% | 0% | 84% | 38% | **21%** |
+| Arsenal | 11 (6) | 79% | 21% | 0% | 71% | 20% | **10%** |
 | Manchester City | 10 (6) | 46% | 54% | 0% | 50% | 8% | **3%** |
-| Bayern Munich | 8 (6) | 10% | 85% | 5% | 34% | 6% | **3%** |
-| Aston Villa | 10 (6) | 41% | 59% | 0% | 44% | 6% | **2%** |
-| Borussia Dortmund | 13 (6) | 85% | 15% | 0% | 54% | 7% | **2%** |
-| Liverpool | 12 (6) | 76% | 24% | 0% | 49% | 4% | **1%** |
-| Internazionale | 9 (6) | 33% | 66% | 0% | 34% | 4% | **1%** |
+| Bayern Munich | 8 (6) | 10% | 85% | 5% | 33% | 6% | **2%** |
+| Aston Villa | 10 (6) | 41% | 59% | 0% | 45% | 7% | **2%** |
+| Borussia Dortmund | 13 (6) | 85% | 15% | 0% | 56% | 6% | **2%** |
+| Internazionale | 9 (6) | 32% | 67% | 1% | 34% | 4% | **1%** |
+| Liverpool | 12 (6) | 76% | 24% | 0% | 46% | 4% | **1%** |
 | Como | 13 (6) | 38% | 62% | 0% | 41% | 4% | **1%** |
-| FC Porto | 9 (6) | 28% | 70% | 2% | 32% | 3% | **1%** |
-| Atlético Madrid | 8 (6) | 4% | 89% | 7% | 22% | 3% | **1%** |
-| Sporting CP | 11 (6) | 10% | 90% | 0% | 17% | 1% | **0%** |
-| Real Betis | 13 (6) | 28% | 72% | 0% | 22% | 1% | **0%** |
-| AS Roma | 6 (6) | 0% | 65% | 35% | 7% | 0% | **0%** |
-| Galatasaray | 10 (6) | 6% | 91% | 3% | 11% | 1% | **0%** |
-| Villarreal | 9 (6) | 7% | 79% | 14% | 11% | 1% | **0%** |
-| RB Leipzig | 7 (6) | 0% | 79% | 21% | 7% | 0% | **0%** |
-| LASK Linz | 7 (6) | 0% | 19% | 81% | 1% | 0% | **0%** |
+| FC Porto | 9 (6) | 29% | 69% | 2% | 31% | 3% | **1%** |
+| Atlético Madrid | 8 (6) | 3% | 89% | 8% | 23% | 3% | **1%** |
+| Real Betis | 13 (6) | 29% | 71% | 0% | 22% | 1% | **0%** |
+| Sporting CP | 11 (6) | 9% | 91% | 0% | 17% | 1% | **0%** |
+| Villarreal | 9 (6) | 7% | 79% | 14% | 12% | 1% | **0%** |
+| Galatasaray | 10 (6) | 6% | 92% | 2% | 11% | 0% | **0%** |
+| AS Roma | 6 (6) | 0% | 66% | 34% | 6% | 0% | **0%** |
+| PSV Eindhoven | 5 (6) | 0% | 39% | 61% | 5% | 0% | **0%** |
+| Club Brugge | 9 (6) | 9% | 80% | 10% | 10% | 0% | **0%** |
 
 _Knockout bracket is approximate (seeded path, no draw randomness)._
 
