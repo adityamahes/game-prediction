@@ -2,8 +2,8 @@ club_id,club,played,won,drawn,lost,gf,ga,points,gd
 11,Arsenal,18,12,5,1,31,16,41,15
 281,Manchester City,18,10,5,3,34,22,35,12
 1237,Brighton & Hove Albion,18,10,4,4,37,12,34,25
+399,Leeds United,19,9,6,4,30,15,33,15
 31,Liverpool,18,9,6,3,29,19,33,10
-399,Leeds United,18,8,6,4,27,14,30,13
 1148,Brentford,18,7,8,3,32,18,29,14
 631,Chelsea,18,9,2,7,37,30,29,7
 405,Aston Villa,18,7,7,4,33,28,28,5
@@ -12,7 +12,7 @@ club_id,club,played,won,drawn,lost,gf,ga,points,gd
 3008,Hull City,18,6,7,5,23,22,25,1
 148,Tottenham Hotspur,18,6,6,6,19,18,24,1
 703,Nottingham Forest,18,4,7,7,19,25,19,-6
-29,Everton,18,4,7,7,18,25,19,-7
+29,Everton,19,4,7,8,19,28,19,-9
 985,Manchester United,18,4,5,9,25,35,17,-10
 289,Sunderland,18,4,5,9,16,27,17,-11
 990,Coventry City,18,5,1,12,19,40,16,-21
