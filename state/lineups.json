@@ -22002,9 +22002,9 @@
     "city": "San Sebastian",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.579,
-     "d": 0.227,
-     "a": 0.194,
+     "h": 0.567,
+     "d": 0.234,
+     "a": 0.2,
      "ou": 2.5
     },
     "teams": {
@@ -22058,7 +22058,173 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00",
+   "confirmed": {
+    "89": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Álex Remiro",
+       "short": "Remiro",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Jon Aramburu",
+       "short": "Aramburu",
+       "pos": "D",
+       "jersey": "2",
+       "place": 2
+      },
+      {
+       "name": "Sergio Gómez",
+       "short": "Gómez",
+       "pos": "D",
+       "jersey": "17",
+       "place": 3
+      },
+      {
+       "name": "Jon Gorrotxategi",
+       "short": "Gorrotxategi",
+       "pos": "M",
+       "jersey": "4",
+       "place": 4
+      },
+      {
+       "name": "Jon Martín",
+       "short": "Martín",
+       "pos": "D",
+       "jersey": "6",
+       "place": 5
+      },
+      {
+       "name": "Igor Zubeldia",
+       "short": "Zubeldia",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Takefusa Kubo",
+       "short": "Kubo",
+       "pos": "M",
+       "jersey": "14",
+       "place": 7
+      },
+      {
+       "name": "Yangel Herrera",
+       "short": "Herrera",
+       "pos": "M",
+       "jersey": "21",
+       "place": 8
+      },
+      {
+       "name": "Orri Óskarsson",
+       "short": "Óskarsson",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Luka Sucic",
+       "short": "Sucic",
+       "pos": "M",
+       "jersey": "24",
+       "place": 10
+      },
+      {
+       "name": "Mikel Oyarzabal",
+       "short": "Oyarzabal",
+       "pos": "M",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    },
+    "97": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Sergio Herrera",
+       "short": "Herrera",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Valentin Rosier",
+       "short": "Rosier",
+       "pos": "D",
+       "jersey": "19",
+       "place": 2
+      },
+      {
+       "name": "Diego Rico",
+       "short": "Rico",
+       "pos": "D",
+       "jersey": "15",
+       "place": 3
+      },
+      {
+       "name": "Lucas Torró",
+       "short": "Torró",
+       "pos": "M",
+       "jersey": "6",
+       "place": 4
+      },
+      {
+       "name": "Alejandro Catena",
+       "short": "Catena",
+       "pos": "D",
+       "jersey": "24",
+       "place": 5
+      },
+      {
+       "name": "Jorge Herrando",
+       "short": "Herrando",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Rubén García",
+       "short": "García",
+       "pos": "M",
+       "jersey": "14",
+       "place": 7
+      },
+      {
+       "name": "Moi Gómez",
+       "short": "Moi Gómez",
+       "pos": "M",
+       "jersey": "16",
+       "place": 8
+      },
+      {
+       "name": "Ante Budimir",
+       "short": "Budimir",
+       "pos": "F",
+       "jersey": "17",
+       "place": 9
+      },
+      {
+       "name": "Aimar Oroz",
+       "short": "Oroz",
+       "pos": "M",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Raúl Moro",
+       "short": "Moro",
+       "pos": "M",
+       "jersey": "18",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882753": {
    "slug": "esp.1",
@@ -22360,7 +22526,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22428,7 +22594,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -22496,7 +22662,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00"
   },
   "401882755": {
    "slug": "esp.1",
@@ -24630,9 +24796,9 @@
     "city": "Bournemouth",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.437,
-     "d": 0.263,
-     "a": 0.3,
+     "h": 0.434,
+     "d": 0.258,
+     "a": 0.308,
      "ou": 2.5
     },
     "teams": {
@@ -24686,7 +24852,173 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00",
+   "confirmed": {
+    "349": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Djordje Petrovic",
+       "short": "Petrovic",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Adam Smith",
+       "short": "Smith",
+       "pos": "D",
+       "jersey": "15",
+       "place": 2
+      },
+      {
+       "name": "Adrien Truffert",
+       "short": "Truffert",
+       "pos": "D",
+       "jersey": "3",
+       "place": 3
+      },
+      {
+       "name": "Alex Scott",
+       "short": "Scott",
+       "pos": "M",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "Bafodé Diakité",
+       "short": "Diakité",
+       "pos": "D",
+       "jersey": "18",
+       "place": 5
+      },
+      {
+       "name": "António Silva",
+       "short": "Silva",
+       "pos": "D",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Rayan",
+       "short": "Rayan",
+       "pos": "M",
+       "jersey": "37",
+       "place": 7
+      },
+      {
+       "name": "Lewis Cook",
+       "short": "Cook",
+       "pos": "M",
+       "jersey": "4",
+       "place": 8
+      },
+      {
+       "name": "Evanilson",
+       "short": "Evanilson",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Justin Kluivert",
+       "short": "Kluivert",
+       "pos": "M",
+       "jersey": "19",
+       "place": 10
+      },
+      {
+       "name": "Marcus Tavernier",
+       "short": "Tavernier",
+       "pos": "M",
+       "jersey": "16",
+       "place": 11
+      }
+     ]
+    },
+    "362": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Zion Suzuki",
+       "short": "Suzuki",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Taylor Harwood-Bellis",
+       "short": "Harwood-Bellis",
+       "pos": "D",
+       "jersey": "4",
+       "place": 2
+      },
+      {
+       "name": "Ian Maatsen",
+       "short": "Maatsen",
+       "pos": "D",
+       "jersey": "22",
+       "place": 3
+      },
+      {
+       "name": "João Gomes",
+       "short": "Gomes",
+       "pos": "M",
+       "jersey": "35",
+       "place": 4
+      },
+      {
+       "name": "Victor Lindelöf",
+       "short": "Lindelöf",
+       "pos": "D",
+       "jersey": "3",
+       "place": 5
+      },
+      {
+       "name": "Pau Torres",
+       "short": "Torres",
+       "pos": "D",
+       "jersey": "14",
+       "place": 6
+      },
+      {
+       "name": "Alysson",
+       "short": "Alysson",
+       "pos": "M",
+       "jersey": "47",
+       "place": 7
+      },
+      {
+       "name": "Boubacar Kamara",
+       "short": "Kamara",
+       "pos": "M",
+       "jersey": "8",
+       "place": 8
+      },
+      {
+       "name": "Nicolas Jackson",
+       "short": "Jackson",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "John McGinn",
+       "short": "McGinn",
+       "pos": "M",
+       "jersey": "7",
+       "place": 10
+      },
+      {
+       "name": "Emiliano Buendía",
+       "short": "Buendía",
+       "pos": "M",
+       "jersey": "10",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401879183": {
    "slug": "eng.1",
@@ -24754,7 +25086,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T16:16:21.051914+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -24776,7 +25108,7 @@
       "form": "DWWWD",
       "record": "10-5-3",
       "standing": {
-       "rank": 2,
+       "rank": 3,
        "pts": 35,
        "of": 20,
        "group": "English Premier League Standings"
@@ -24822,7 +25154,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T13:48:58.895984+00:00"
+   "pre_at": "2027-01-02T16:32:58.291215+00:00"
   },
   "401879177": {
    "slug": "eng.1",
@@ -25505,5 +25837,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T16:16:21.051914+00:00"
+ "updated": "2027-01-02T16:32:58.291215+00:00"
 }
