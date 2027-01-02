@@ -15876,7 +15876,7 @@
    "injured": []
   },
   "94": {
-   "last_event": 401882757,
+   "last_event": 401882753,
    "last_xi": {
     "formation": "4-4-2",
     "starters": [
@@ -15888,10 +15888,10 @@
       "place": 1
      },
      {
-      "name": "Pablo Maffeo",
-      "short": "Maffeo",
+      "name": "Arnau Martínez",
+      "short": "Martínez",
       "pos": "RB",
-      "jersey": "24",
+      "jersey": "22",
       "place": 2
      },
      {
@@ -15923,17 +15923,17 @@
       "place": 6
      },
      {
-      "name": "Luis Rioja",
-      "short": "Rioja",
+      "name": "Dani Raba",
+      "short": "Raba",
       "pos": "RM",
-      "jersey": "11",
+      "jersey": "19",
       "place": 7
      },
      {
-      "name": "Javi Guerra",
-      "short": "Guerra",
+      "name": "Pepelu",
+      "short": "Pepelu",
       "pos": "CM-L",
-      "jersey": "8",
+      "jersey": "18",
       "place": 8
      },
      {
@@ -15944,24 +15944,24 @@
       "place": 9
      },
      {
-      "name": "Arnaut Danjuma",
-      "short": "Danjuma",
+      "name": "Javi Guerra",
+      "short": "Guerra",
       "pos": "CF-R",
-      "jersey": "7",
+      "jersey": "8",
       "place": 10
      },
      {
-      "name": "Filip Ugrinic",
-      "short": "Ugrinic",
+      "name": "Luis Rioja",
+      "short": "Rioja",
       "pos": "LM",
-      "jersey": "23",
+      "jersey": "11",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "Espanyol",
-   "last_score": "0-2",
+   "last_date": "2027-01-02",
+   "last_vs": "Levante",
+   "last_score": "0-0",
    "known": [
     {
      "name": "Javi Guerra",
@@ -16166,6 +16166,23 @@
       "Umar Sadiq",
       "Arnaut Danjuma",
       "Filip Ugrinic"
+     ]
+    },
+    {
+     "event": 401882753,
+     "date": "2027-01-02",
+     "players": [
+      "Stole Dimitrievski",
+      "Arnau Martínez",
+      "José Gayà",
+      "Guido Rodríguez",
+      "César Tárrega",
+      "Copete",
+      "Dani Raba",
+      "Pepelu",
+      "Umar Sadiq",
+      "Javi Guerra",
+      "Luis Rioja"
      ]
     }
    ],
@@ -19149,9 +19166,9 @@
    "injured": []
   },
   "1538": {
-   "last_event": 401882761,
+   "last_event": 401882753,
    "last_xi": {
-    "formation": "4-1-4-1",
+    "formation": "4-2-3-1",
     "starters": [
      {
       "name": "Mathew Ryan",
@@ -19161,10 +19178,10 @@
       "place": 1
      },
      {
-      "name": "Nacho Pérez",
-      "short": "Pérez",
+      "name": "Adrián de la Fuente",
+      "short": "de la Fuente",
       "pos": "RB",
-      "jersey": "29",
+      "jersey": "4",
       "place": 2
      },
      {
@@ -19177,7 +19194,7 @@
      {
       "name": "Jon Ander Olasagasti",
       "short": "Olasagasti",
-      "pos": "DM",
+      "pos": "LM",
       "jersey": "8",
       "place": 4
      },
@@ -19189,52 +19206,52 @@
       "place": 5
      },
      {
-      "name": "Adrián de la Fuente",
-      "short": "de la Fuente",
+      "name": "Dominik Prpic",
+      "short": "Prpic",
       "pos": "CD-L",
-      "jersey": "4",
+      "jersey": "19",
       "place": 6
      },
      {
       "name": "Roger Brugué",
       "short": "Brugué",
-      "pos": "RM",
+      "pos": "AM-R",
       "jersey": "7",
       "place": 7
      },
      {
-      "name": "Hugo Sotelo",
-      "short": "Sotelo",
-      "pos": "CM-R",
-      "jersey": "5",
+      "name": "Orio Rey",
+      "short": "Rey",
+      "pos": "RM",
+      "jersey": "20",
       "place": 8
      },
      {
-      "name": "Petar Ratkov",
-      "short": "Ratkov",
+      "name": "Etta Eyong",
+      "short": "Eyong",
       "pos": "F",
-      "jersey": "10",
+      "jersey": "21",
       "place": 9
      },
      {
-      "name": "Enzo Bardeli",
-      "short": "Bardeli",
-      "pos": "CM-L",
-      "jersey": "18",
+      "name": "Dani Requena",
+      "short": "Requena",
+      "pos": "AM",
+      "jersey": "6",
       "place": 10
      },
      {
       "name": "Iván Romero",
       "short": "Romero",
-      "pos": "LM",
+      "pos": "AM-L",
       "jersey": "9",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Getafe",
-   "last_score": "0-1",
+   "last_date": "2027-01-02",
+   "last_vs": "Valencia",
+   "last_score": "0-0",
    "known": [
     {
      "name": "Petar Ratkov",
@@ -19438,6 +19455,23 @@
       "Hugo Sotelo",
       "Petar Ratkov",
       "Enzo Bardeli",
+      "Iván Romero"
+     ]
+    },
+    {
+     "event": 401882753,
+     "date": "2027-01-02",
+     "players": [
+      "Mathew Ryan",
+      "Adrián de la Fuente",
+      "Marc Santos Gavilán",
+      "Jon Ander Olasagasti",
+      "Aïssa Mandi",
+      "Dominik Prpic",
+      "Roger Brugué",
+      "Orio Rey",
+      "Etta Eyong",
+      "Dani Requena",
       "Iván Romero"
      ]
     }
@@ -22226,240 +22260,6 @@
     }
    }
   },
-  "401882753": {
-   "slug": "esp.1",
-   "home": "1538",
-   "away": "94",
-   "kickoff": "2027-01-02T15:15:00+00:00",
-   "pre": {
-    "venue": "Estadi Ciutat de València",
-    "city": "Manises",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.354,
-     "d": 0.299,
-     "a": 0.347,
-     "ou": 2.5
-    },
-    "teams": {
-     "1538": {
-      "form": "DDLLL",
-      "record": "2-7-8",
-      "standing": {
-       "rank": 18,
-       "pts": 13,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Roger Brugué",
-       "n": 5
-      },
-      "assists": {
-       "name": "Jon Ander Olasagasti",
-       "n": 2
-      },
-      "stats": {
-       "Goal Difference": "-9",
-       "Total Goals": "22",
-       "Assists": "13",
-       "Goals Against": "31"
-      }
-     },
-     "94": {
-      "form": "DWDWW",
-      "record": "4-5-8",
-      "standing": {
-       "rank": 15,
-       "pts": 17,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "goals": {
-       "name": "Arnaut Danjuma",
-       "n": 3
-      },
-      "assists": {
-       "name": "Javi Guerra",
-       "n": 5
-      },
-      "stats": {
-       "Goal Difference": "-10",
-       "Total Goals": "15",
-       "Assists": "10",
-       "Goals Against": "25"
-      }
-     }
-    }
-   },
-   "pre_at": "2027-01-02T14:21:32.678728+00:00",
-   "confirmed": {
-    "1538": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Mathew Ryan",
-       "short": "Ryan",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Adrián de la Fuente",
-       "short": "de la Fuente",
-       "pos": "D",
-       "jersey": "4",
-       "place": 2
-      },
-      {
-       "name": "Marc Santos Gavilán",
-       "short": "Santos Gavilán",
-       "pos": "D",
-       "jersey": "33",
-       "place": 3
-      },
-      {
-       "name": "Jon Ander Olasagasti",
-       "short": "Olasagasti",
-       "pos": "M",
-       "jersey": "8",
-       "place": 4
-      },
-      {
-       "name": "Aïssa Mandi",
-       "short": "Mandi",
-       "pos": "D",
-       "jersey": "2",
-       "place": 5
-      },
-      {
-       "name": "Dominik Prpic",
-       "short": "Prpic",
-       "pos": "D",
-       "jersey": "19",
-       "place": 6
-      },
-      {
-       "name": "Roger Brugué",
-       "short": "Brugué",
-       "pos": "M",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Orio Rey",
-       "short": "Rey",
-       "pos": "M",
-       "jersey": "20",
-       "place": 8
-      },
-      {
-       "name": "Etta Eyong",
-       "short": "Eyong",
-       "pos": "F",
-       "jersey": "21",
-       "place": 9
-      },
-      {
-       "name": "Iván Romero",
-       "short": "Romero",
-       "pos": "F",
-       "jersey": "9",
-       "place": 10
-      },
-      {
-       "name": "Dani Requena",
-       "short": "Requena",
-       "pos": "M",
-       "jersey": "6",
-       "place": 11
-      }
-     ]
-    },
-    "94": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Stole Dimitrievski",
-       "short": "Dimitrievski",
-       "pos": "G",
-       "jersey": "1",
-       "place": 1
-      },
-      {
-       "name": "Arnau Martínez",
-       "short": "Martínez",
-       "pos": "D",
-       "jersey": "22",
-       "place": 2
-      },
-      {
-       "name": "José Gayà",
-       "short": "Gayà",
-       "pos": "D",
-       "jersey": "14",
-       "place": 3
-      },
-      {
-       "name": "Guido Rodríguez",
-       "short": "Rodríguez",
-       "pos": "M",
-       "jersey": "2",
-       "place": 4
-      },
-      {
-       "name": "César Tárrega",
-       "short": "Tárrega",
-       "pos": "D",
-       "jersey": "5",
-       "place": 5
-      },
-      {
-       "name": "Copete",
-       "short": "Copete",
-       "pos": "D",
-       "jersey": "3",
-       "place": 6
-      },
-      {
-       "name": "Dani Raba",
-       "short": "Raba",
-       "pos": "M",
-       "jersey": "19",
-       "place": 7
-      },
-      {
-       "name": "Pepelu",
-       "short": "Pepelu",
-       "pos": "M",
-       "jersey": "18",
-       "place": 8
-      },
-      {
-       "name": "Umar Sadiq",
-       "short": "Sadiq",
-       "pos": "F",
-       "jersey": "6",
-       "place": 9
-      },
-      {
-       "name": "Javi Guerra",
-       "short": "Guerra",
-       "pos": "F",
-       "jersey": "8",
-       "place": 10
-      },
-      {
-       "name": "Luis Rioja",
-       "short": "Rioja",
-       "pos": "M",
-       "jersey": "11",
-       "place": 11
-      }
-     ]
-    }
-   }
-  },
   "401882754": {
    "slug": "esp.1",
    "home": "88",
@@ -22526,7 +22326,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T17:05:21.261167+00:00"
+   "pre_at": "2027-01-02T17:21:26.515793+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22594,7 +22394,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T17:05:21.261167+00:00"
+   "pre_at": "2027-01-02T17:21:26.515793+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -22662,7 +22462,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T17:05:21.261167+00:00"
+   "pre_at": "2027-01-02T17:21:26.515793+00:00"
   },
   "401882755": {
    "slug": "esp.1",
@@ -23916,7 +23716,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T17:05:21.261167+00:00"
+   "pre_at": "2027-01-02T17:21:26.515793+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -23984,7 +23784,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T17:05:21.261167+00:00"
+   "pre_at": "2027-01-02T17:21:26.515793+00:00"
   },
   "401879177": {
    "slug": "eng.1",
@@ -24667,5 +24467,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T17:05:21.261167+00:00"
+ "updated": "2027-01-02T17:21:26.515793+00:00"
 }
