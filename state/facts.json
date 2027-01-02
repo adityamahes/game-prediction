@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:54:31.641755",
+"updated": "2027-01-02T15:11:03.216177",
 "clubs": {
 "141@2027-01-19": {
 "form": [
@@ -287,14 +287,6 @@
 "form": [
 {
 "r": "L",
-"s": "1-2",
-"opp": "Barcelona",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-02"
-},
-{
-"r": "L",
 "s": "5-6",
 "opp": "Real Betis",
 "ha": "H",
@@ -324,6 +316,14 @@
 "ha": "A",
 "comp": "La Liga",
 "d": "2026-12-20"
+},
+{
+"r": "W",
+"s": "2-1",
+"opp": "Rayo Vallecano",
+"ha": "A",
+"comp": "La Liga",
+"d": "2027-01-02"
 }
 ],
 "last_date": "2027-01-16",
@@ -336,34 +336,34 @@
 "ga": 15
 },
 "away": {
-"p": 13,
-"w": 8,
+"p": 14,
+"w": 9,
 "d": 2,
 "l": 3,
-"gf": 23,
-"ga": 13
+"gf": 25,
+"ga": 14
 },
 "season": {
-"p": 24,
-"w": 14,
+"p": 25,
+"w": 15,
 "d": 4,
 "l": 6,
-"gf": 46,
-"ga": 28
+"gf": 48,
+"ga": 29
 },
 "l10": {
 "n": 10,
-"gf": 2.0,
-"ga": 1.7,
+"gf": 2.2,
+"ga": 1.6,
 "cs": 3,
-"btts": 6,
-"o25": 6
+"btts": 7,
+"o25": 7
 },
 "league": {
 "pos": 3,
 "of": 20,
-"pts": 38,
-"p": 18,
+"pts": 41,
+"p": 19,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -373,8 +373,8 @@
 "d": "2027-01-24",
 "comp": "La Liga"
 },
-"elo": 1801,
-"elo_rank": 16,
+"elo": 1810,
+"elo_rank": 13,
 "elo_of": 740
 },
 "720@2027-01-19": {
@@ -468,7 +468,7 @@
 "comp": "Liga Portugal"
 },
 "elo": 1802,
-"elo_rank": 15,
+"elo_rank": 16,
 "elo_of": 740
 },
 "62@2027-01-19": {
@@ -1212,7 +1212,7 @@
 "comp": "Premier League"
 },
 "elo": 1802,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "16@2027-01-19": {
@@ -2324,7 +2324,7 @@
 "comp": "Serie A"
 },
 "elo": 1803,
-"elo_rank": 13,
+"elo_rank": 14,
 "elo_of": 740
 },
 "583@2027-01-20": {
@@ -4068,7 +4068,7 @@
 "comp": "Serie A"
 },
 "elo": 1803,
-"elo_rank": 13,
+"elo_rank": 14,
 "elo_of": 740
 },
 "16@2027-01-27": {
@@ -5364,7 +5364,7 @@
 "comp": "Liga Portugal"
 },
 "elo": 1802,
-"elo_rank": 15,
+"elo_rank": 16,
 "elo_of": 740
 },
 "12@2027-01-27": {
@@ -5747,14 +5747,6 @@
 "form": [
 {
 "r": "L",
-"s": "1-2",
-"opp": "Barcelona",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-02"
-},
-{
-"r": "L",
 "s": "5-6",
 "opp": "Real Betis",
 "ha": "H",
@@ -5784,6 +5776,14 @@
 "ha": "A",
 "comp": "La Liga",
 "d": "2026-12-20"
+},
+{
+"r": "W",
+"s": "2-1",
+"opp": "Rayo Vallecano",
+"ha": "A",
+"comp": "La Liga",
+"d": "2027-01-02"
 }
 ],
 "last_date": "2027-01-24",
@@ -5796,34 +5796,34 @@
 "ga": 15
 },
 "away": {
-"p": 13,
-"w": 8,
+"p": 14,
+"w": 9,
 "d": 2,
 "l": 3,
-"gf": 23,
-"ga": 13
+"gf": 25,
+"ga": 14
 },
 "season": {
-"p": 24,
-"w": 14,
+"p": 25,
+"w": 15,
 "d": 4,
 "l": 6,
-"gf": 46,
-"ga": 28
+"gf": 48,
+"ga": 29
 },
 "l10": {
 "n": 10,
-"gf": 2.0,
-"ga": 1.7,
+"gf": 2.2,
+"ga": 1.6,
 "cs": 3,
-"btts": 6,
-"o25": 6
+"btts": 7,
+"o25": 7
 },
 "league": {
 "pos": 3,
 "of": 20,
-"pts": 38,
-"p": 18,
+"pts": 41,
+"p": 19,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -5833,8 +5833,8 @@
 "d": "2027-01-31",
 "comp": "La Liga"
 },
-"elo": 1801,
-"elo_rank": 16,
+"elo": 1810,
+"elo_rank": 13,
 "elo_of": 740
 },
 "36@2027-01-27": {
@@ -6102,7 +6102,7 @@
 "comp": "Premier League"
 },
 "elo": 1802,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "383@2027-01-27": {
@@ -7418,7 +7418,7 @@
 "comp": "Premier League"
 },
 "elo": 1596,
-"elo_rank": 97,
+"elo_rank": 96,
 "elo_of": 740
 },
 "1148@2027-01-02": {
@@ -7794,7 +7794,7 @@
 "comp": "Premier League"
 },
 "elo": 1802,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "631@2027-01-03": {
@@ -8546,7 +8546,7 @@
 "comp": "Premier League"
 },
 "elo": 1802,
-"elo_rank": 14,
+"elo_rank": 15,
 "elo_of": 740
 },
 "11@2027-01-05": {
@@ -8922,7 +8922,7 @@
 "comp": "Premier League"
 },
 "elo": 1596,
-"elo_rank": 97,
+"elo_rank": 96,
 "elo_of": 740
 },
 "289@2027-01-05": {
@@ -10053,194 +10053,6 @@
 "elo_rank": 29,
 "elo_of": 740
 },
-"367@2027-01-02": {
-"form": [
-{
-"r": "W",
-"s": "1-0",
-"opp": "Real Betis",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-28"
-},
-{
-"r": "W",
-"s": "2-1",
-"opp": "Levante",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-05"
-},
-{
-"r": "L",
-"s": "0-5",
-"opp": "Athletic Club",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-09"
-},
-{
-"r": "L",
-"s": "0-2",
-"opp": "Villarreal",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-12"
-},
-{
-"r": "W",
-"s": "3-2",
-"opp": "Málaga",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-20"
-}
-],
-"last_date": "2026-12-20",
-"home": {
-"p": 9,
-"w": 5,
-"d": 1,
-"l": 3,
-"gf": 14,
-"ga": 16
-},
-"away": {
-"p": 8,
-"w": 1,
-"d": 2,
-"l": 5,
-"gf": 7,
-"ga": 16
-},
-"season": {
-"p": 17,
-"w": 6,
-"d": 3,
-"l": 8,
-"gf": 21,
-"ga": 32
-},
-"l10": {
-"n": 10,
-"gf": 1.0,
-"ga": 1.6,
-"cs": 2,
-"btts": 3,
-"o25": 5
-},
-"league": {
-"pos": 11,
-"of": 20,
-"pts": 21,
-"p": 17,
-"comp": "ES1",
-"name": "La Liga"
-},
-"next": {
-"opp": "Deportivo",
-"ha": "A",
-"d": "2027-01-09",
-"comp": "La Liga"
-},
-"elo": 1598,
-"elo_rank": 95,
-"elo_of": 740
-},
-"13@2027-01-02": {
-"form": [
-{
-"r": "L",
-"s": "1-2",
-"opp": "Barcelona",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-02"
-},
-{
-"r": "L",
-"s": "5-6",
-"opp": "Real Betis",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-06"
-},
-{
-"r": "D",
-"s": "1-1",
-"opp": "PSV Eindhoven",
-"ha": "A",
-"comp": "Champions League",
-"d": "2026-12-09"
-},
-{
-"r": "D",
-"s": "2-2",
-"opp": "Valencia",
-"ha": "H",
-"comp": "La Liga",
-"d": "2026-12-13"
-},
-{
-"r": "W",
-"s": "2-0",
-"opp": "Celta Vigo",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-20"
-}
-],
-"last_date": "2026-12-20",
-"home": {
-"p": 11,
-"w": 6,
-"d": 2,
-"l": 3,
-"gf": 23,
-"ga": 15
-},
-"away": {
-"p": 13,
-"w": 8,
-"d": 2,
-"l": 3,
-"gf": 23,
-"ga": 13
-},
-"season": {
-"p": 24,
-"w": 14,
-"d": 4,
-"l": 6,
-"gf": 46,
-"ga": 28
-},
-"l10": {
-"n": 10,
-"gf": 2.0,
-"ga": 1.7,
-"cs": 3,
-"btts": 6,
-"o25": 6
-},
-"league": {
-"pos": 3,
-"of": 20,
-"pts": 38,
-"p": 18,
-"comp": "ES1",
-"name": "La Liga"
-},
-"next": {
-"opp": "Racing Santander",
-"ha": "H",
-"d": "2027-01-09",
-"comp": "La Liga"
-},
-"elo": 1801,
-"elo_rank": 16,
-"elo_of": 740
-},
 "3368@2027-01-02": {
 "form": [
 {
@@ -10708,7 +10520,7 @@
 "comp": "La Liga"
 },
 "elo": 1591,
-"elo_rank": 98,
+"elo_rank": 97,
 "elo_of": 740
 },
 "131@2027-01-02": {
@@ -12125,14 +11937,6 @@
 "form": [
 {
 "r": "L",
-"s": "1-2",
-"opp": "Barcelona",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-12-02"
-},
-{
-"r": "L",
 "s": "5-6",
 "opp": "Real Betis",
 "ha": "H",
@@ -12162,6 +11966,14 @@
 "ha": "A",
 "comp": "La Liga",
 "d": "2026-12-20"
+},
+{
+"r": "W",
+"s": "2-1",
+"opp": "Rayo Vallecano",
+"ha": "A",
+"comp": "La Liga",
+"d": "2027-01-02"
 }
 ],
 "last_date": "2027-01-02",
@@ -12174,34 +11986,34 @@
 "ga": 15
 },
 "away": {
-"p": 13,
-"w": 8,
+"p": 14,
+"w": 9,
 "d": 2,
 "l": 3,
-"gf": 23,
-"ga": 13
+"gf": 25,
+"ga": 14
 },
 "season": {
-"p": 24,
-"w": 14,
+"p": 25,
+"w": 15,
 "d": 4,
 "l": 6,
-"gf": 46,
-"ga": 28
+"gf": 48,
+"ga": 29
 },
 "l10": {
 "n": 10,
-"gf": 2.0,
-"ga": 1.7,
+"gf": 2.2,
+"ga": 1.6,
 "cs": 3,
-"btts": 6,
-"o25": 6
+"btts": 7,
+"o25": 7
 },
 "league": {
 "pos": 3,
 "of": 20,
-"pts": 38,
-"p": 18,
+"pts": 41,
+"p": 19,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -12211,8 +12023,8 @@
 "d": "2027-01-16",
 "comp": "La Liga"
 },
-"elo": 1801,
-"elo_rank": 16,
+"elo": 1810,
+"elo_rank": 13,
 "elo_of": 740
 },
 "630@2027-01-09": {
@@ -12407,14 +12219,6 @@
 "form": [
 {
 "r": "W",
-"s": "1-0",
-"opp": "Real Betis",
-"ha": "A",
-"comp": "La Liga",
-"d": "2026-11-28"
-},
-{
-"r": "W",
 "s": "2-1",
 "opp": "Levante",
 "ha": "H",
@@ -12444,16 +12248,24 @@
 "ha": "H",
 "comp": "La Liga",
 "d": "2026-12-20"
+},
+{
+"r": "L",
+"s": "1-2",
+"opp": "Atlético Madrid",
+"ha": "H",
+"comp": "La Liga",
+"d": "2027-01-02"
 }
 ],
 "last_date": "2027-01-02",
 "home": {
-"p": 9,
+"p": 10,
 "w": 5,
 "d": 1,
-"l": 3,
-"gf": 14,
-"ga": 16
+"l": 4,
+"gf": 15,
+"ga": 18
 },
 "away": {
 "p": 8,
@@ -12464,26 +12276,26 @@
 "ga": 16
 },
 "season": {
-"p": 17,
+"p": 18,
 "w": 6,
 "d": 3,
-"l": 8,
-"gf": 21,
-"ga": 32
+"l": 9,
+"gf": 22,
+"ga": 34
 },
 "l10": {
 "n": 10,
 "gf": 1.0,
-"ga": 1.6,
+"ga": 1.7,
 "cs": 2,
 "btts": 3,
-"o25": 5
+"o25": 6
 },
 "league": {
 "pos": 11,
 "of": 20,
 "pts": 21,
-"p": 17,
+"p": 18,
 "comp": "ES1",
 "name": "La Liga"
 },
@@ -12493,8 +12305,8 @@
 "d": "2027-01-17",
 "comp": "La Liga"
 },
-"elo": 1598,
-"elo_rank": 95,
+"elo": 1589,
+"elo_rank": 98,
 "elo_of": 740
 },
 "418@2027-01-09": {
@@ -13152,7 +12964,7 @@
 "comp": "La Liga"
 },
 "elo": 1591,
-"elo_rank": 98,
+"elo_rank": 97,
 "elo_of": 740
 },
 "150@2027-01-10": {
@@ -15124,55 +14936,6 @@
 "away": "Newcastle United",
 "s": "0-2",
 "comp": "Premier League"
-}
-]
-},
-"-401882750": {
-"n": 22,
-"rec": {
-"p": 22,
-"w": 2,
-"d": 4,
-"l": 16,
-"gf": 18,
-"ga": 48
-},
-"since": "2006",
-"last": [
-{
-"d": "2026-02-15",
-"home": "Rayo Vallecano",
-"away": "Atlético Madrid",
-"s": "3-0",
-"comp": "La Liga"
-},
-{
-"d": "2025-09-24",
-"home": "Atlético Madrid",
-"away": "Rayo Vallecano",
-"s": "3-2",
-"comp": "La Liga"
-},
-{
-"d": "2025-04-24",
-"home": "Atlético Madrid",
-"away": "Rayo Vallecano",
-"s": "3-0",
-"comp": "La Liga"
-},
-{
-"d": "2024-09-22",
-"home": "Rayo Vallecano",
-"away": "Atlético Madrid",
-"s": "1-1",
-"comp": "La Liga"
-},
-{
-"d": "2024-01-31",
-"home": "Atlético Madrid",
-"away": "Rayo Vallecano",
-"s": "2-1",
-"comp": "La Liga"
 }
 ]
 },

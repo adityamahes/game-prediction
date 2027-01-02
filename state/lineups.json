@@ -280,9 +280,9 @@
    "injured": []
   },
   "1068": {
-   "last_event": 401882764,
+   "last_event": 401882750,
    "last_xi": {
-    "formation": "4-5-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "name": "Jan Oblak",
@@ -320,10 +320,10 @@
       "place": 5
      },
      {
-      "name": "Dávid Hancko",
-      "short": "Hancko",
+      "name": "Marc Pubill",
+      "short": "Pubill",
       "pos": "CD-L",
-      "jersey": "17",
+      "jersey": "18",
       "place": 6
      },
      {
@@ -334,38 +334,38 @@
       "place": 7
      },
      {
-      "name": "Johnny Cardoso",
-      "short": "Cardoso",
+      "name": "Koke",
+      "short": "Koke",
       "pos": "CM-L",
-      "jersey": "5",
+      "jersey": "6",
       "place": 8
      },
      {
-      "name": "Lee Kang-In",
-      "short": "Kang-In",
-      "pos": "F",
-      "jersey": "7",
+      "name": "Jonathan David",
+      "short": "David",
+      "pos": "CF-L",
+      "jersey": "15",
       "place": 9
      },
      {
-      "name": "Koke",
-      "short": "Koke",
-      "pos": "AM",
-      "jersey": "6",
+      "name": "Julián Álvarez",
+      "short": "Álvarez",
+      "pos": "CF-R",
+      "jersey": "19",
       "place": 10
      },
      {
-      "name": "Arnau Ortiz",
-      "short": "Ortiz",
+      "name": "Johnny Cardoso",
+      "short": "Cardoso",
       "pos": "LM",
-      "jersey": "16",
+      "jersey": "5",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Celta Vigo",
-   "last_score": "2-0",
+   "last_date": "2027-01-02",
+   "last_vs": "Rayo Vallecano",
+   "last_score": "2-1",
    "known": [
     {
      "name": "Julián Álvarez",
@@ -570,6 +570,23 @@
       "Lee Kang-In",
       "Koke",
       "Arnau Ortiz"
+     ]
+    },
+    {
+     "event": 401882750,
+     "date": "2027-01-02",
+     "players": [
+      "Jan Oblak",
+      "Marcos Llorente",
+      "Alejandro Grimaldo",
+      "Pablo Barrios",
+      "Cristian Romero",
+      "Marc Pubill",
+      "Giuliano Simeone",
+      "Koke",
+      "Jonathan David",
+      "Julián Álvarez",
+      "Johnny Cardoso"
      ]
     }
    ],
@@ -17043,7 +17060,7 @@
    "injured": []
   },
   "101": {
-   "last_event": 401882759,
+   "last_event": 401882750,
    "last_xi": {
     "formation": "4-3-3",
     "starters": [
@@ -17076,10 +17093,10 @@
       "place": 4
      },
      {
-      "name": "Mujaid Sadick",
-      "short": "Sadick",
+      "name": "Marash Kumbulla",
+      "short": "Kumbulla",
       "pos": "CD-R",
-      "jersey": "15",
+      "jersey": "3",
       "place": 5
      },
      {
@@ -17126,9 +17143,9 @@
      }
     ]
    },
-   "last_date": "2026-12-20",
-   "last_vs": "Málaga",
-   "last_score": "3-2",
+   "last_date": "2027-01-02",
+   "last_vs": "Atlético Madrid",
+   "last_score": "1-2",
    "known": [
     {
      "name": "Andrei Ratiu",
@@ -17327,6 +17344,23 @@
       "Adrià Pedrosa",
       "Óscar Valentín",
       "Mujaid Sadick",
+      "Pathé Ciss",
+      "Isi Palazón",
+      "Unai López",
+      "Sergio Camello",
+      "Jorge de Frutos",
+      "Álvaro García"
+     ]
+    },
+    {
+     "event": 401882750,
+     "date": "2027-01-02",
+     "players": [
+      "Emil Audero",
+      "Andrei Ratiu",
+      "Adrià Pedrosa",
+      "Óscar Valentín",
+      "Marash Kumbulla",
       "Pathé Ciss",
       "Isi Palazón",
       "Unai López",
@@ -22024,271 +22058,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:54:31.641755+00:00"
-  },
-  "401882750": {
-   "slug": "esp.1",
-   "home": "101",
-   "away": "1068",
-   "kickoff": "2027-01-02T13:00:00+00:00",
-   "pre": {
-    "venue": "Estadio de Vallecas",
-    "city": "Madrid",
-    "odds": {
-     "provider": "DraftKings",
-     "h": 0.19,
-     "d": 0.238,
-     "a": 0.571,
-     "ou": 2.5
-    },
-    "teams": {
-     "101": {
-      "record": "6-3-8",
-      "standing": {
-       "rank": 11,
-       "pts": 21,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "6",
-       "Yellow Cards": "1",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "2",
-       "Saves": "2",
-       "Possession": "41.1",
-       "SHOTS": "6",
-       "ON GOAL": "2",
-       "On Target %": "0.3",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "151",
-       "Passes": "189",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "2",
-       "Crosses": "10",
-       "Cross %": "0.2",
-       "Long Balls": "23",
-       "Accurate Long Balls": "11",
-       "Long Balls %": "0.5",
-       "Blocked Shots": "2",
-       "Effective Tackles": "7",
-       "Tackles": "9",
-       "Tackle %": "0.8",
-       "Interceptions": "5",
-       "Effective Clearances": "14",
-       "Clearances": "14"
-      }
-     },
-     "1068": {
-      "record": "12-2-4",
-      "standing": {
-       "rank": 3,
-       "pts": 38,
-       "of": 20,
-       "group": "Spanish LALIGA Standings"
-      },
-      "stats": {
-       "Fouls": "2",
-       "Yellow Cards": "0",
-       "Red Cards": "0",
-       "Offsides": "0",
-       "Corner Kicks": "2",
-       "Saves": "1",
-       "Possession": "58.9",
-       "SHOTS": "10",
-       "ON GOAL": "3",
-       "On Target %": "0.3",
-       "Penalty Goals": "0",
-       "Penalty Kicks Taken": "0",
-       "Accurate Passes": "229",
-       "Passes": "282",
-       "Pass Completion %": "0.8",
-       "Accurate Crosses": "3",
-       "Crosses": "5",
-       "Cross %": "0.6",
-       "Long Balls": "36",
-       "Accurate Long Balls": "18",
-       "Long Balls %": "0.5",
-       "Blocked Shots": "3",
-       "Effective Tackles": "3",
-       "Tackles": "7",
-       "Tackle %": "0.4",
-       "Interceptions": "7",
-       "Effective Clearances": "10",
-       "Clearances": "10"
-      }
-     }
-    }
-   },
-   "pre_at": "2027-01-02T13:48:58.895984+00:00",
-   "confirmed": {
-    "101": {
-     "formation": "4-3-3",
-     "starters": [
-      {
-       "name": "Emil Audero",
-       "short": "Audero",
-       "pos": "G",
-       "jersey": "25",
-       "place": 1
-      },
-      {
-       "name": "Andrei Ratiu",
-       "short": "Ratiu",
-       "pos": "RB",
-       "jersey": "2",
-       "place": 2
-      },
-      {
-       "name": "Adrià Pedrosa",
-       "short": "Pedrosa",
-       "pos": "LB",
-       "jersey": "17",
-       "place": 3
-      },
-      {
-       "name": "Óscar Valentín",
-       "short": "Óscar Valentín",
-       "pos": "CM",
-       "jersey": "23",
-       "place": 4
-      },
-      {
-       "name": "Marash Kumbulla",
-       "short": "Kumbulla",
-       "pos": "CD-R",
-       "jersey": "3",
-       "place": 5
-      },
-      {
-       "name": "Pathé Ciss",
-       "short": "Ciss",
-       "pos": "CD-L",
-       "jersey": "6",
-       "place": 6
-      },
-      {
-       "name": "Isi Palazón",
-       "short": "Palazón",
-       "pos": "RM",
-       "jersey": "7",
-       "place": 7
-      },
-      {
-       "name": "Unai López",
-       "short": "López",
-       "pos": "LM",
-       "jersey": "8",
-       "place": 8
-      },
-      {
-       "name": "Sergio Camello",
-       "short": "Camello",
-       "pos": "F",
-       "jersey": "10",
-       "place": 9
-      },
-      {
-       "name": "Jorge de Frutos",
-       "short": "de Frutos",
-       "pos": "RF",
-       "jersey": "19",
-       "place": 10
-      },
-      {
-       "name": "Álvaro García",
-       "short": "García",
-       "pos": "LF",
-       "jersey": "18",
-       "place": 11
-      }
-     ]
-    },
-    "1068": {
-     "formation": "4-4-2",
-     "starters": [
-      {
-       "name": "Jan Oblak",
-       "short": "Oblak",
-       "pos": "G",
-       "jersey": "13",
-       "place": 1
-      },
-      {
-       "name": "Marcos Llorente",
-       "short": "Llorente",
-       "pos": "RB",
-       "jersey": "14",
-       "place": 2
-      },
-      {
-       "name": "Alejandro Grimaldo",
-       "short": "Grimaldo",
-       "pos": "LB",
-       "jersey": "22",
-       "place": 3
-      },
-      {
-       "name": "Pablo Barrios",
-       "short": "Barrios",
-       "pos": "CM-R",
-       "jersey": "8",
-       "place": 4
-      },
-      {
-       "name": "Cristian Romero",
-       "short": "Romero",
-       "pos": "CD-R",
-       "jersey": "21",
-       "place": 5
-      },
-      {
-       "name": "Marc Pubill",
-       "short": "Pubill",
-       "pos": "CD-L",
-       "jersey": "18",
-       "place": 6
-      },
-      {
-       "name": "Giuliano Simeone",
-       "short": "Simeone",
-       "pos": "RM",
-       "jersey": "20",
-       "place": 7
-      },
-      {
-       "name": "Koke",
-       "short": "Koke",
-       "pos": "CM-L",
-       "jersey": "6",
-       "place": 8
-      },
-      {
-       "name": "Jonathan David",
-       "short": "David",
-       "pos": "CF-L",
-       "jersey": "15",
-       "place": 9
-      },
-      {
-       "name": "Julián Álvarez",
-       "short": "Álvarez",
-       "pos": "CF-R",
-       "jersey": "19",
-       "place": 10
-      },
-      {
-       "name": "Johnny Cardoso",
-       "short": "Cardoso",
-       "pos": "LM",
-       "jersey": "5",
-       "place": 11
-      }
-     ]
-    }
-   }
+   "pre_at": "2027-01-02T15:11:03.216177+00:00"
   },
   "401882753": {
    "slug": "esp.1",
@@ -22590,7 +22360,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:54:31.641755+00:00"
+   "pre_at": "2027-01-02T15:11:03.216177+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22658,7 +22428,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:54:31.641755+00:00"
+   "pre_at": "2027-01-02T15:11:03.216177+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -24916,7 +24686,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:54:31.641755+00:00"
+   "pre_at": "2027-01-02T15:11:03.216177+00:00"
   },
   "401879183": {
    "slug": "eng.1",
@@ -24984,7 +24754,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:54:31.641755+00:00"
+   "pre_at": "2027-01-02T15:11:03.216177+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -25735,5 +25505,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T14:54:31.641755+00:00"
+ "updated": "2027-01-02T15:11:03.216177+00:00"
 }
