@@ -22287,10 +22287,10 @@
     "city": "Barcelona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.079,
+     "h": 0.073,
      "d": 0.119,
-     "a": 0.801,
-     "ou": 4.5
+     "a": 0.807,
+     "ou": 3.5
     },
     "teams": {
      "88": {
@@ -22343,7 +22343,173 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00",
+   "confirmed": {
+    "88": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "Ángel Fortuño",
+       "short": "Fortuño",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Omar El Hilali",
+       "short": "El Hilali",
+       "pos": "M",
+       "jersey": "23",
+       "place": 2
+      },
+      {
+       "name": "Roger Hinojo",
+       "short": "Hinojo",
+       "pos": "M",
+       "jersey": "21",
+       "place": 3
+      },
+      {
+       "name": "Quilindschy Hartman",
+       "short": "Hartman",
+       "pos": "D",
+       "jersey": "3",
+       "place": 4
+      },
+      {
+       "name": "Vanja Drkusic",
+       "short": "Drkusic",
+       "pos": "D",
+       "jersey": "16",
+       "place": 5
+      },
+      {
+       "name": "Clemens Riedel",
+       "short": "Riedel",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Javi Hernandez",
+       "short": "Hernandez",
+       "pos": "M",
+       "jersey": "28",
+       "place": 7
+      },
+      {
+       "name": "Pol Lozano",
+       "short": "Lozano",
+       "pos": "M",
+       "jersey": "10",
+       "place": 8
+      },
+      {
+       "name": "Roberto Fernández",
+       "short": "Fernández",
+       "pos": "F",
+       "jersey": "9",
+       "place": 9
+      },
+      {
+       "name": "Jofre Carreras",
+       "short": "Carreras",
+       "pos": "M",
+       "jersey": "17",
+       "place": 10
+      },
+      {
+       "name": "Bryan Zaragoza",
+       "short": "Zaragoza",
+       "pos": "M",
+       "jersey": "15",
+       "place": 11
+      }
+     ]
+    },
+    "83": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Joan García",
+       "short": "García",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Xavi Espart",
+       "short": "Espart",
+       "pos": "D",
+       "jersey": "12",
+       "place": 2
+      },
+      {
+       "name": "João Cancelo",
+       "short": "Cancelo",
+       "pos": "D",
+       "jersey": "2",
+       "place": 3
+      },
+      {
+       "name": "Rodri",
+       "short": "Rodri",
+       "pos": "M",
+       "jersey": "16",
+       "place": 4
+      },
+      {
+       "name": "Jules Koundé",
+       "short": "Koundé",
+       "pos": "D",
+       "jersey": "23",
+       "place": 5
+      },
+      {
+       "name": "Pau Cubarsí",
+       "short": "Cubarsí",
+       "pos": "D",
+       "jersey": "5",
+       "place": 6
+      },
+      {
+       "name": "Fermín López",
+       "short": "López",
+       "pos": "M",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Dani Olmo",
+       "short": "Olmo",
+       "pos": "M",
+       "jersey": "20",
+       "place": 8
+      },
+      {
+       "name": "Raphinha",
+       "short": "Raphinha",
+       "pos": "F",
+       "jersey": "11",
+       "place": 9
+      },
+      {
+       "name": "Lamine Yamal",
+       "short": "Yamal",
+       "pos": "F",
+       "jersey": "10",
+       "place": 10
+      },
+      {
+       "name": "Anthony Gordon",
+       "short": "Gordon",
+       "pos": "F",
+       "jersey": "17",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882747": {
    "slug": "esp.1",
@@ -22411,7 +22577,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -22479,7 +22645,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401882755": {
    "slug": "esp.1",
@@ -22615,7 +22781,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401882751": {
    "slug": "esp.1",
@@ -22683,7 +22849,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401882756": {
    "slug": "esp.1",
@@ -23733,7 +23899,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -23801,7 +23967,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:58:56.481225+00:00"
+   "pre_at": "2027-01-02T19:15:01.833683+00:00"
   },
   "401879177": {
    "slug": "eng.1",
@@ -24484,5 +24650,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T18:58:56.481225+00:00"
+ "updated": "2027-01-02T19:15:01.833683+00:00"
 }
