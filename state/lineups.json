@@ -1498,9 +1498,9 @@
    "injured": []
   },
   "104": {
-   "last_event": 401874813,
+   "last_event": 401875076,
    "last_xi": {
-    "formation": "3-4-2-1",
+    "formation": "3-5-2",
     "starters": [
      {
       "name": "Mile Svilar",
@@ -1510,10 +1510,10 @@
       "place": 1
      },
      {
-      "name": "Emanuele Lulli",
-      "short": "Lulli",
+      "name": "Wesley",
+      "short": "Wesley",
       "pos": "RM",
-      "jersey": "77",
+      "jersey": "43",
       "place": 2
      },
      {
@@ -1524,10 +1524,10 @@
       "place": 3
      },
      {
-      "name": "Mario Hermoso",
-      "short": "Hermoso",
+      "name": "Leonardo Balerdi",
+      "short": "Balerdi",
       "pos": "CD-L",
-      "jersey": "22",
+      "jersey": "26",
       "place": 4
      },
      {
@@ -1538,52 +1538,52 @@
       "place": 5
      },
      {
-      "name": "Leonardo Balerdi",
-      "short": "Balerdi",
+      "name": "Daniele Ghilardi",
+      "short": "Ghilardi",
       "pos": "CD-R",
-      "jersey": "26",
+      "jersey": "87",
       "place": 6
-     },
-     {
-      "name": "Bryan Cristante",
-      "short": "Cristante",
-      "pos": "CM-R",
-      "jersey": "4",
-      "place": 7
      },
      {
       "name": "Marten de Roon",
       "short": "de Roon",
-      "pos": "CM-L",
+      "pos": "CM-R",
       "jersey": "15",
+      "place": 7
+     },
+     {
+      "name": "Niccolò Pisilli",
+      "short": "Pisilli",
+      "pos": "CM-L",
+      "jersey": "61",
       "place": 8
      },
      {
       "name": "Donyell Malen",
       "short": "Malen",
-      "pos": "F",
+      "pos": "CF-L",
       "jersey": "14",
       "place": 9
      },
      {
-      "name": "Paulo Dybala",
-      "short": "Dybala",
+      "name": "Matìas Soulè",
+      "short": "Soulè",
       "pos": "CF-R",
-      "jersey": "21",
+      "jersey": "18",
       "place": 10
      },
      {
-      "name": "Matìas Soulè",
-      "short": "Soulè",
-      "pos": "CF-L",
-      "jersey": "18",
+      "name": "Bryan Cristante",
+      "short": "Cristante",
+      "pos": "AM",
+      "jersey": "4",
       "place": 11
      }
     ]
    },
-   "last_date": "2026-12-19",
-   "last_vs": "Juventus",
-   "last_score": "0-3",
+   "last_date": "2027-01-02",
+   "last_vs": "Frosinone",
+   "last_score": "2-1",
    "known": [
     {
      "name": "Manu Koné",
@@ -1788,6 +1788,23 @@
       "Donyell Malen",
       "Paulo Dybala",
       "Matìas Soulè"
+     ]
+    },
+    {
+     "event": 401875076,
+     "date": "2027-01-02",
+     "players": [
+      "Mile Svilar",
+      "Wesley",
+      "Devyne Rensch",
+      "Leonardo Balerdi",
+      "Evan Ndicka",
+      "Daniele Ghilardi",
+      "Marten de Roon",
+      "Niccolò Pisilli",
+      "Donyell Malen",
+      "Matìas Soulè",
+      "Bryan Cristante"
      ]
     }
    ],
@@ -22270,9 +22287,9 @@
     "city": "Barcelona",
     "odds": {
      "provider": "DraftKings",
-     "h": 0.068,
+     "h": 0.079,
      "d": 0.119,
-     "a": 0.813,
+     "a": 0.801,
      "ou": 4.5
     },
     "teams": {
@@ -22326,7 +22343,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22394,7 +22411,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -22462,7 +22479,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401882755": {
    "slug": "esp.1",
@@ -22598,7 +22615,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401882751": {
    "slug": "esp.1",
@@ -22666,7 +22683,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401882756": {
    "slug": "esp.1",
@@ -23716,7 +23733,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -23784,7 +23801,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T18:42:25.387482+00:00"
+   "pre_at": "2027-01-02T18:58:56.481225+00:00"
   },
   "401879177": {
    "slug": "eng.1",
@@ -24467,5 +24484,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T18:42:25.387482+00:00"
+ "updated": "2027-01-02T18:58:56.481225+00:00"
 }
