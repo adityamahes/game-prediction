@@ -12,13 +12,13 @@ club_id,elo,league,last_game,club,in_ucl
 16,1817.4,L1,2026-12-19,Borussia Dortmund,True
 46,1815.7,IT1,2026-12-18,Internazionale,True
 13,1809.8,ES1,2027-01-02,Atlético Madrid,True
+405,1803.2,GB1,2027-01-02,Aston Villa,True
 1047,1802.9,IT1,2026-12-19,Como,True
-405,1801.8,GB1,2026-12-30,Aston Villa,True
 720,1801.6,PO1,2026-12-28,FC Porto,True
 60,1785.3,L1,2026-12-20,SC Freiburg,False
 399,1770.7,GB1,2027-01-01,Leeds United,False
-989,1762.4,GB1,2026-12-30,AFC Bournemouth,False
 3948,1762.3,BE1,2026-12-26,Union St.-Gilloise,False
+989,1761.0,GB1,2027-01-02,AFC Bournemouth,False
 336,1751.6,PO1,2026-12-29,Sporting CP,True
 1148,1749.8,GB1,2027-01-02,Brentford,False
 5,1746.5,IT1,2026-12-19,AC Milan,False

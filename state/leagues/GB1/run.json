@@ -1,10 +1,10 @@
 {
  "model": "dixon_coles",
- "trained_on": 18715,
+ "trained_on": 18717,
  "season": 2026,
- "predicted": 63,
- "scored_now": 0,
- "remaining": 193,
+ "predicted": 62,
+ "scored_now": 1,
+ "remaining": 192,
  "sims": 5000,
- "updated": "2027-01-02T19:15:01.833683"
+ "updated": "2027-01-02T19:31:08.955956"
 }
