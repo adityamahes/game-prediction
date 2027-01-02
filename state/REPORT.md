@@ -1,6 +1,6 @@
 # Champions League predictions
 
-_Updated 2027-01-02 18:09 UTC. Results through 02 Jan 2027. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
+_Updated 2027-01-02 18:26 UTC. Results through 02 Jan 2027. Model: poisson_goals trained on 1480 games (see [how it works](../README.md))._
 
 ## Upcoming games
 
