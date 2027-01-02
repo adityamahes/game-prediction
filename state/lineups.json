@@ -22024,7 +22024,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00"
   },
   "401882750": {
    "slug": "esp.1",
@@ -22356,7 +22356,173 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00",
+   "confirmed": {
+    "1538": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Mathew Ryan",
+       "short": "Ryan",
+       "pos": "G",
+       "jersey": "13",
+       "place": 1
+      },
+      {
+       "name": "Adrián de la Fuente",
+       "short": "de la Fuente",
+       "pos": "D",
+       "jersey": "4",
+       "place": 2
+      },
+      {
+       "name": "Marc Santos Gavilán",
+       "short": "Santos Gavilán",
+       "pos": "D",
+       "jersey": "33",
+       "place": 3
+      },
+      {
+       "name": "Jon Ander Olasagasti",
+       "short": "Olasagasti",
+       "pos": "M",
+       "jersey": "8",
+       "place": 4
+      },
+      {
+       "name": "Aïssa Mandi",
+       "short": "Mandi",
+       "pos": "D",
+       "jersey": "2",
+       "place": 5
+      },
+      {
+       "name": "Dominik Prpic",
+       "short": "Prpic",
+       "pos": "D",
+       "jersey": "19",
+       "place": 6
+      },
+      {
+       "name": "Roger Brugué",
+       "short": "Brugué",
+       "pos": "M",
+       "jersey": "7",
+       "place": 7
+      },
+      {
+       "name": "Orio Rey",
+       "short": "Rey",
+       "pos": "M",
+       "jersey": "20",
+       "place": 8
+      },
+      {
+       "name": "Etta Eyong",
+       "short": "Eyong",
+       "pos": "F",
+       "jersey": "21",
+       "place": 9
+      },
+      {
+       "name": "Iván Romero",
+       "short": "Romero",
+       "pos": "F",
+       "jersey": "9",
+       "place": 10
+      },
+      {
+       "name": "Dani Requena",
+       "short": "Requena",
+       "pos": "M",
+       "jersey": "6",
+       "place": 11
+      }
+     ]
+    },
+    "94": {
+     "formation": "4-4-2",
+     "starters": [
+      {
+       "name": "Stole Dimitrievski",
+       "short": "Dimitrievski",
+       "pos": "G",
+       "jersey": "1",
+       "place": 1
+      },
+      {
+       "name": "Arnau Martínez",
+       "short": "Martínez",
+       "pos": "D",
+       "jersey": "22",
+       "place": 2
+      },
+      {
+       "name": "José Gayà",
+       "short": "Gayà",
+       "pos": "D",
+       "jersey": "14",
+       "place": 3
+      },
+      {
+       "name": "Guido Rodríguez",
+       "short": "Rodríguez",
+       "pos": "M",
+       "jersey": "2",
+       "place": 4
+      },
+      {
+       "name": "César Tárrega",
+       "short": "Tárrega",
+       "pos": "D",
+       "jersey": "5",
+       "place": 5
+      },
+      {
+       "name": "Copete",
+       "short": "Copete",
+       "pos": "D",
+       "jersey": "3",
+       "place": 6
+      },
+      {
+       "name": "Dani Raba",
+       "short": "Raba",
+       "pos": "M",
+       "jersey": "19",
+       "place": 7
+      },
+      {
+       "name": "Pepelu",
+       "short": "Pepelu",
+       "pos": "M",
+       "jersey": "18",
+       "place": 8
+      },
+      {
+       "name": "Umar Sadiq",
+       "short": "Sadiq",
+       "pos": "F",
+       "jersey": "6",
+       "place": 9
+      },
+      {
+       "name": "Javi Guerra",
+       "short": "Guerra",
+       "pos": "F",
+       "jersey": "8",
+       "place": 10
+      },
+      {
+       "name": "Luis Rioja",
+       "short": "Rioja",
+       "pos": "M",
+       "jersey": "11",
+       "place": 11
+      }
+     ]
+    }
+   }
   },
   "401882754": {
    "slug": "esp.1",
@@ -22424,7 +22590,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00"
   },
   "401882747": {
    "slug": "esp.1",
@@ -22492,7 +22658,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00"
   },
   "401882749": {
    "slug": "esp.1",
@@ -25014,7 +25180,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00"
   },
   "401879183": {
    "slug": "eng.1",
@@ -25082,7 +25248,7 @@
      }
     }
    },
-   "pre_at": "2027-01-02T14:05:27.704155+00:00"
+   "pre_at": "2027-01-02T14:21:32.678728+00:00"
   },
   "401879180": {
    "slug": "eng.1",
@@ -25833,5 +25999,5 @@
    "pre_at": "2027-01-02T13:48:58.895984+00:00"
   }
  },
- "updated": "2027-01-02T14:05:27.704155+00:00"
+ "updated": "2027-01-02T14:21:32.678728+00:00"
 }
