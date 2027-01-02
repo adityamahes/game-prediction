@@ -1,20 +1,20 @@
 {
  "stake": 100.0,
  "market": "DraftKings moneyline (match result), closing price, via ESPN",
- "updated": "2027-01-02T16:50:18.845860+00:00",
+ "updated": "2027-01-02T17:06:35.319026+00:00",
  "total": {
-  "n": 874,
-  "won": 520,
-  "staked": 87400.0,
-  "cashed": 84632.24,
-  "profit": -2767.76,
-  "avg_dec": 1.746,
+  "n": 879,
+  "won": 523,
+  "staked": 87900.0,
+  "cashed": 85066.71,
+  "profit": -2833.29,
+  "avg_dec": 1.745,
   "value": {
-   "n": 743,
-   "won": 287,
-   "staked": 74300.0,
-   "cashed": 64175.92,
-   "profit": -10124.08
+   "n": 748,
+   "won": 289,
+   "staked": 74800.0,
+   "cashed": 64415.15,
+   "profit": -10384.85
   },
   "replayed": 831,
   "first": "2026-08-15"
@@ -40,20 +40,20 @@
   },
   "premier-league": {
    "name": "Premier League",
-   "n": 182,
-   "won": 89,
-   "staked": 18200.0,
-   "cashed": 16674.63,
-   "profit": -1525.37,
-   "avg_dec": 1.968,
+   "n": 187,
+   "won": 92,
+   "staked": 18700.0,
+   "cashed": 17109.1,
+   "profit": -1590.9,
+   "avg_dec": 1.957,
    "value": {
-    "n": 161,
-    "won": 57,
-    "staked": 16100.0,
-    "cashed": 14890.72,
-    "profit": -1209.28
+    "n": 166,
+    "won": 59,
+    "staked": 16600.0,
+    "cashed": 15129.95,
+    "profit": -1470.05
    },
-   "finished": 182,
+   "finished": 187,
    "no_price": 0
   },
   "la-liga": {
